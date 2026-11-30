@@ -53,7 +53,7 @@ extraScripts: |
 <script type="application/ld+json">{{ jsonLdPage | dump | safe }}</script>
 <section class="fiche-hero">
   {%- set heroSrcset = heroImage | imgSrcset %}
-  <img class="fiche-hero-img" src="{{ heroImage | optimizeImg | safe }}"{% if heroSrcset %} srcset="{{ heroSrcset | safe }}" sizes="100vw"{% endif %} alt="{% if 'unsplash' in (heroImage or '') %}Photo d'illustration{% elif photoCoco %}{{ photoCoco | safe }}{% else %}{{ h1 | safe }}, {{ tag | lower | safe }} à {{ lieu | safe }}{% endif %}" loading="eager" fetchpriority="high"{% if heroImagePosition %} style="object-position: {{ heroImagePosition | safe }};"{% endif %}>
+  <img class="fiche-hero-img" src="{{ heroImage | optimizeImg | safe }}"{% if heroSrcset %} srcset="{{ heroSrcset | safe }}" sizes="100vw"{% endif %} alt="{% if 'unsplash' in (heroImage or '') %}Photo d'illustration{% elif photoCoco or photoCredit %}{{ (photoCoco or photoCredit) | safe }}{% else %}{{ h1 | safe }}, {{ tag | lower | safe }} à {{ lieu | safe }}{% endif %}" loading="eager" fetchpriority="high"{% if heroImagePosition %} style="object-position: {{ heroImagePosition | safe }};"{% endif %}>
   <button type="button" class="fav-toggle" id="fav-toggle" data-slug="{{ permalinkPath | cleanUrl }}" aria-pressed="false" aria-label="{{ "Add to favourites" if lang == "en" else "Ajouter aux favoris" }}">
     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5l2.6 5.6 6.1.6-4.6 4.2 1.3 6.1L12 17l-5.4 3 1.3-6.1-4.6-4.2 6.1-.6z"/></svg>
   </button>
@@ -69,8 +69,8 @@ extraScripts: |
     {%- set ficheLastmod = page.inputPath | lastmod %}
     <span class="fiche-updated"><svg class="fiche-verified-icon" width="13" height="13" aria-hidden="true"><use href="#i-check"/></svg>{% if lang == "en" %}Checked against official sources{% else %}<a href="/notre-methode" class="fiche-method-link">Infos vérifiées sur sources officielles</a>{% endif %} · {% if ficheLastmod >= "2026-10-01" %}{{ "updated" if lang == "en" else "mise à jour le" }} {{ ficheLastmod | dateLong(lang) }}{% else %}{{ "October 2026" if lang == "en" else "octobre 2026" }}{% endif %}</span>
   </div>
-  {%- if photoCoco %}
-  <span class="fiche-photo-credit">{{ "Photo: " if lang == "en" else "Photo : " }}{{ photoCoco | safe }}</span>
+  {%- if photoCoco or photoCredit %}
+  <span class="fiche-photo-credit">{{ "Photo: " if lang == "en" else "Photo : " }}{{ (photoCoco or photoCredit) | safe }}</span>
   {%- endif %}
   {%- if photoUsername %}
   <span class="fiche-photo-credit">{{ "Illustrative photo" if lang == "en" else "Photo d'illustration" }} · <a href="https://unsplash.com/@{{ photoUsername | safe }}?utm_source=coco_explore&amp;utm_medium=referral" target="_blank" rel="noopener">{{ photoName | safe }}</a> / <a href="https://unsplash.com/?utm_source=coco_explore&amp;utm_medium=referral" target="_blank" rel="noopener">Unsplash</a></span>

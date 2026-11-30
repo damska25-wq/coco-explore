@@ -970,6 +970,8 @@ a.brand:hover .paw { transform: rotate(-8deg) scale(1.08); }
 .fiche-figure figcaption { font-size: 0.85rem; opacity: 0.75; margin-top: 0.4rem; }
 .fiche-figure-duo .duo { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 .fiche-figure-duo .duo img { aspect-ratio: 3 / 4; object-fit: cover; }
+.fiche-figure-pair .duo { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; align-items: start; }
+@media (max-width: 520px) { .fiche-figure-pair .duo { grid-template-columns: 1fr; } }
 .fiche-collab {
   display: flex;
   align-items: center;
