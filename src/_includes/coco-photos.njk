@@ -6,7 +6,7 @@
   <div class="coco-photos-grid">
     {%- for p in cp %}
     <figure>
-      <img src="{{ p.src }}" alt="{{ p.alt }}" loading="lazy" width="675" height="900">
+      <img src="{{ p.src }}" alt="{{ p.alt }}" loading="lazy" width="{{ p.w or 675 }}" height="{{ p.h or 900 }}">
       <figcaption><strong>{{ p.legende }}</strong>{% if p.date %} · {{ p.date | dateLong }}{% endif %}{% if p.commentaire %}<br>{{ p.commentaire }}{% endif %}</figcaption>
     </figure>
     {%- endfor %}

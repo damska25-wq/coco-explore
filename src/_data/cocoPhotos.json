@@ -20,6 +20,11 @@
       "alt": "Coco sur une passerelle en bois dans les roseaux, sur le sentier vers Bonporteau",
       "legende": "Sur le sentier, côté Bonporteau",
       "commentaire": "Le passage dans les roseaux, à l'ombre : un vrai coin de fraîcheur sur le sentier. Coco s'est assise au milieu comme pour dire « on fait une pause ? »."
+    },
+    {
+      "src": "/assets/coco-sentier.jpg",
+      "alt": "Coco sur le sentier de la Corniche des Maures, près de Bonporteau",
+      "legende": "Sur le sentier de la Corniche des Maures, près de Bonporteau"
     }
   ],
   "le-lavandou-avec-son-chien": [
@@ -28,6 +33,22 @@
       "alt": "Coco sur un chemin de terre ombragé au Lavandou",
       "legende": "Balade sur un chemin du Lavandou",
       "commentaire": "Une balade tranquille sous les arbres, le matin, quand il fait encore frais. Coco ralentit à chaque buisson, c'est elle qui donne le rythme."
+    }
+  ],
+  "activite-caniludique-grand-jardin-lavandou": [
+    {
+      "src": "/assets/coco-lavandou-chemin.jpg",
+      "alt": "Coco sur un chemin de terre aux abords du parc du Grand Jardin, au Lavandou",
+      "legende": "Sur un chemin aux abords du parc du Grand Jardin"
+    }
+  ],
+  "balade-mont-vinaigre-esterel-frejus": [
+    {
+      "src": "/assets/coco-esterel.jpg",
+      "alt": "Coco et un ami labrador au sommet d'une balade dans les roches rouges de l'Estérel",
+      "legende": "Au sommet d'une balade du massif de l'Estérel",
+      "w": 900,
+      "h": 506
     }
   ]
 }

@@ -29,7 +29,7 @@
       });
     }
 
-    if (emptyMsg) emptyMsg.hidden = found;
+    if (emptyMsg) { emptyMsg.textContent = found ? "" : "Aucune fiche dans cette catégorie pour ce département."; emptyMsg.hidden = found; }
 
     buttons.forEach(function (b) {
       var active = b.getAttribute("data-cat") === cat;
