@@ -6,3 +6,6 @@
 - Roquebrune-Cap-Martin (plage du Buse / Cabbé ?) : la page « Les plages » de l'office Menton Riviera & Merveilles dit les animaux admis « à condition de s'installer sur la partie ouest de la plage » ; la fiche dit que les sources divergent → préciser la règle (fiche non modifiée).
 - balade-plage-arthur-calieux-saint-mitre-les-remparts : position à vérifier (fiche 43.5362, 5.0047 ; office de Martigues donne 43.468528, 5.020709 pour Calieu, ~7 km).
 - Houlgate (plage du Casino) : Normandie Tourisme dit chiens en laisse de mai à septembre « sur la bande de sable humide à marée basse, à 200 m du sable sec », la mairie (arrêté AP25/13) les autorise aux deux extrémités : divergence à ajouter dans l'encadré (fiche suit la mairie).
+- Île d'Aix (Grande Plage) : office (fiche 15/06/2024) « animaux acceptés, chiens tenus en laisse » vs mairie « animaux interdits sur les plages » ; fiche reste « interdit » → divergence à ajouter dans l'encadré, appel mairie possible.
+- Sword Beach (Colleville-Montgomery) : office « animaux non acceptés » (règle déjà « incertain »).
+- Villers-sur-Mer : horaires de la règle chiens divergents (10h/19h vs 9h/20h ; mairie 9h/20h).
