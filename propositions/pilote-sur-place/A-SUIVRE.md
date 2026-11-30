@@ -9,3 +9,4 @@
 - Île d'Aix (Grande Plage) : office (fiche 15/06/2024) « animaux acceptés, chiens tenus en laisse » vs mairie « animaux interdits sur les plages » ; fiche reste « interdit » → divergence à ajouter dans l'encadré, appel mairie possible.
 - Sword Beach (Colleville-Montgomery) : office « animaux non acceptés » (règle déjà « incertain »).
 - Villers-sur-Mer : horaires de la règle chiens divergents (10h/19h vs 9h/20h ; mairie 9h/20h).
+- Les Portes-en-Ré (Trousse-Chemise) : fiche office « chiens autorisés du 1/10 au 31/05, avant 9h et après 19h » ; 3e variante horaire face à 9h-20h (office) et 10h-19h30 (arrêté) : à arbitrer.
