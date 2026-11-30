@@ -3,3 +3,5 @@
 - Cabasson (Bormes) : office « animaux non acceptés » sans période vs mairie (doute ajouté dans la fiche, 30/11).
 - Villefranche : le CRT PACA dit qu'une « petite crique voisine » de l'Ange Gardien accepte les chiens ; l'office ne cite que les Deux Rups (fiche non modifiée).
 - Mandelieu-la-Napoule : mandelieu.fr marque la plage des Dauphins « Plage canine », alors que l'office dit toutes les plages interdites aux chiens → piste d'une plage pour chiens à vérifier (fiche plage-mineurs non modifiée).
+- Roquebrune-Cap-Martin (plage du Buse / Cabbé ?) : la page « Les plages » de l'office Menton Riviera & Merveilles dit les animaux admis « à condition de s'installer sur la partie ouest de la plage » ; la fiche dit que les sources divergent → préciser la règle (fiche non modifiée).
+- balade-plage-arthur-calieux-saint-mitre-les-remparts : position à vérifier (fiche 43.5362, 5.0047 ; office de Martigues donne 43.468528, 5.020709 pour Calieu, ~7 km).
