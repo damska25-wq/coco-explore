@@ -1,0 +1,343 @@
+diff --git a/src/fiches/anse-tabarly-toulon.njk b/src/fiches/anse-tabarly-toulon.njk
+index c3cf05e..ffe84fb 100644
+--- a/src/fiches/anse-tabarly-toulon.njk
++++ b/src/fiches/anse-tabarly-toulon.njk
+@@ -41,6 +41,9 @@ infoItems:
+   - icon: "i-parking"
+     label: "Parking"
+     value: "Parking des plages du Mourillon : 1 300 places gratuites (toulon.fr)"
++  - icon: "i-parking"
++    label: "Sur place"
++    value: "Plage de gravier avec rampe d'accès à l'eau (office de tourisme Provence Méditerranée) ; toilettes automatiques gratuites et douches sur les quatre anses du Mourillon, sans précision pour l'anse Tabarly (toulon.fr ; douches parfois coupées en cas de sécheresse)"
+ bodyHtml: |
+   <section class="wrap fiche-body">
+     <div>
+@@ -73,6 +76,7 @@ bodyHtml: |
+           <li><svg><use href="#i-link"/></svg> toulon.fr (arrêté municipal du 28/09/2026 sur les plages du Mourillon et page Règlement des plages du Mourillon), lus le 15/11/2026</li>
+           <li><svg><use href="#i-link"/></svg> toulon.fr (actualités du 06/07/2026 et du 31/07/2026 sur la caniplage de Pipady), lues le 15/11/2026</li>
+           <li><svg><use href="#i-link"/></svg> provence-alpes-cotedazur.com (fiche Cani-plage de Toulon, anse Tabarly), lue le 15/11/2026</li>
++          <li><svg><use href="#i-link"/></svg> toulon.fr (page « Les plages toulonnaises ») et fiche « Cani-plage de Toulon - Anse Tabarly » de l'office de tourisme Provence Méditerranée, lues le 30/11/2026</li>
+         </ul>
+       </div>
+       <div class="sidebar-card">
+diff --git a/src/fiches/bonne-terrasse.njk b/src/fiches/bonne-terrasse.njk
+index 60e0316..736ecb1 100644
+--- a/src/fiches/bonne-terrasse.njk
++++ b/src/fiches/bonne-terrasse.njk
+@@ -38,6 +38,9 @@ infoItems:
+   - icon: "i-trail"
+     label: "Accès"
+     value: "Par des escaliers, environ 10 minutes depuis le parking (office de tourisme de Ramatuelle)"
++  - icon: "i-parking"
++    label: "Sur place"
++    value: "Parking municipal de Bonne Terrasse à horodateurs (tarifs 2026 publiés par la commune ; stationnement gratuit jusqu'à 11 h et à partir de 17 h selon son flyer) ; une trentaine de places le long de la route en direction du restaurant Chez Camille ; depuis le parking de Pampelonne, 500 m (environ 15 min) par le sentier du littoral ; plage de sable, non surveillée"
+   - icon: "i-drop"
+     label: "Point d'eau"
+     value: "Aucun signalé par l'office de tourisme : prévois de l'eau"
+@@ -53,6 +56,7 @@ bodyHtml: |
+       <h2>Ce qu'il faut savoir avant d'y aller</h2>
+       <p>L'office de tourisme de Ramatuelle indique dans sa foire aux questions que toutes les plages de la commune (baie de Pampelonne, anse de Bonne Terrasse, plage de l'Escalet et criques du Canadel) sont autorisées aux chiens tenus en laisse. Sa fiche de la plage, publiée sur le site de l'office de tourisme de Grimaud et mise à jour par l'office de Ramatuelle le 6 février 2026, précise : « Les chiens sont autorisés, tenus en laisse, tout au long de l'année », plage en accès libre et ouverte tous les jours. Aucun créneau horaire n'est annoncé.</p>
+       <p>Le dépliant « Dog friendly » 2025 de l'office ajoute que la baignade est autorisée aux chiens sauf dans les ZRUB, les zones réservées uniquement à la baignade ; les postes de secours renseignent sur leur emplacement. Ceux de la commune ne fonctionnent qu'en saison (trois sur la baie de Pampelonne, un à l'Escalet), et la plage de Bonne Terrasse n'est pas surveillée : la baignade du chien se fait sous ta responsabilité, en fonction de la météo et de la mer.</p>
++      <p>Côté stationnement, l'office de tourisme signale une trentaine de places le long de la route vers le restaurant Chez Camille, et propose aussi de rejoindre l'anse à pied depuis le parking de Pampelonne (500 m, environ 15 minutes) par le sentier du littoral.</p>
+       <div class="callout">Le conseil de Coco : l'accès se fait par des escaliers (environ 10 minutes depuis le parking) : vérifie que ton chien est à l'aise avec les marches et prévois de l'eau pour lui, aucun point d'eau n'étant signalé.</div>
+ 
+       <h2>Aux alentours</h2>
+@@ -72,6 +76,7 @@ bodyHtml: |
+         <h3>Sources</h3>
+         <ul>
+           <li><svg><use href="#i-link"/></svg> Office de tourisme et de la culture de Ramatuelle : foire aux questions et dépliant « Dog friendly » 2025 ; fiche de la plage (mise à jour le 06/02/2026), lus le 13/11/2026</li>
++          <li><svg><use href="#i-link"/></svg> Commune de Ramatuelle (page « Parkings publics des plages », mise à jour le 08/07/2026), flyer parkings 2026 et carte touristique 2025 de l'office de tourisme, lus le 30/11/2026</li>
+         </ul>
+       </div>
+       <div class="sidebar-card">
+diff --git a/src/fiches/bormes-les-mimosas.njk b/src/fiches/bormes-les-mimosas.njk
+index 9b33925..e17c834 100644
+--- a/src/fiches/bormes-les-mimosas.njk
++++ b/src/fiches/bormes-les-mimosas.njk
+@@ -37,7 +37,7 @@ infoItems:
+     value: "Plage de galets"
+   - icon: "i-trail"
+     label: "Accès"
+-    value: "À pied uniquement, depuis la plage de Cabasson ; parking payant obligatoire au Parc Capalo (avril à octobre)"
++    value: "À pied uniquement, depuis la plage de Cabasson ; parking payant obligatoire au Parc Capalo, parking privé ombragé, payant d'avril à octobre de 8h30 à 19h (12 € par voiture, 10 € à partir de 17h30, tarif indicatif donné par la ville ; ouvert toute l'année)"
+   - icon: "i-wc"
+     label: "Équipements"
+     value: "WC, douches, tables de pique-nique et restaurant à disposition (office de tourisme)"
+@@ -51,7 +51,7 @@ bodyHtml: |
+       <p>Autour du Lavandou et de Bormes-les-Mimosas, les options dog-friendly se font rares. Juste après les cabanons de pêcheurs qui précèdent le Fort de Brégançon, la petite plage de galets de Brégançon offre une vue sur la baie de Cabasson et la presqu'île de Giens. L'office de tourisme de Bormes-les-Mimosas y indique « les animaux sont acceptés », et précise sur sa page des plages que « nos amis à quatre pattes sont autorisés sur les plages de Brégançon et du Gouron toute l'année ».</p>
+ 
+       <h2>Ce qu'il faut savoir avant d'y aller</h2>
+-      <p>L'accès se fait uniquement à pied depuis la plage de Cabasson, avec parking payant obligatoire au Parc Capalo, le parking privé des plages de Cabasson et de Brégançon (payant d'avril à octobre). La fiche de l'office de tourisme (mise à jour le 28 août 2026) précise que les chiens sont autorisés toute l'année, qu'ils peuvent y courir librement dans la zone délimitée, mais qu'ils doivent être tenus en laisse sur le sentier d'accès. La plage est ouverte tous les jours, avec WC, douches, tables de pique-nique et un restaurant à proximité.</p>
++      <p>L'accès se fait uniquement à pied depuis la plage de Cabasson, avec parking payant obligatoire au Parc Capalo, le parking privé des plages de Cabasson et de Brégançon (payant d'avril à octobre, de 8h30 à 19h ; la ville le décrit comme ombragé et donne 12 € par voiture à titre indicatif, tarif à confirmer auprès du parc). La fiche de l'office de tourisme (mise à jour le 28 août 2026) précise que les chiens sont autorisés toute l'année, qu'ils peuvent y courir librement dans la zone délimitée, mais qu'ils doivent être tenus en laisse sur le sentier d'accès. La plage est ouverte tous les jours, avec WC, douches, tables de pique-nique et un restaurant à proximité.</p>
+       <p>La plage de Brégançon est la petite plage à gauche de celle de Cabasson, collée au Fort. Ne confonds pas avec Cabasson, longue de 375 mètres et surveillée : l'office de tourisme écrit sur sa fiche que la plage de Cabasson est autorisée aux chiens de novembre à mars, et qu'en saison estivale ils ont accès à la petite plage de Brégançon.</p>
+       <p>Le Fort de Brégançon, résidence d'été des présidents de la République, ne se visite pas avec un chien (FAQ de l'office de tourisme). Les chiens sont en revanche admis à la visite guidée historique du village de Bormes, mais pas dans les parcs de la ville.</p>
+       <div class="callout">Le conseil de Coco : garde ton chien en laisse sur le sentier d'accès, comme le demande l'office de tourisme, et vérifie les règles du sentier du littoral avant de t'y engager plus loin.</div>
+@@ -73,6 +73,7 @@ bodyHtml: |
+         <h3>Sources</h3>
+         <ul>
+           <li><svg><use href="#i-link"/></svg> Office de tourisme de Bormes-les-Mimosas (fiche de la plage, plages de Cabasson et du Gouron, foire aux questions) ; ville de Bormes-les-Mimosas (page « Les animaux domestiques »), lues le 13/11/2026</li>
++          <li><svg><use href="#i-link"/></svg> Ville de Bormes-les-Mimosas (page « Parkings de Cabasson »), lue le 30/11/2026</li>
+         </ul>
+       </div>
+       <div class="sidebar-card">
+diff --git a/src/fiches/canadel.njk b/src/fiches/canadel.njk
+index 8feb190..fef7f9b 100644
+--- a/src/fiches/canadel.njk
++++ b/src/fiches/canadel.njk
+@@ -46,6 +46,9 @@ infoItems:
+   - icon: "i-wc"
+     label: "Toilettes"
+     value: "Toilettes publiques (commune et office de tourisme)"
++  - icon: "i-trail"
++    label: "Sur place"
++    value: "Plage de sable, accessible par une série de marches ; bar et restaurant ; arrêt de bus à moins de 500 m (office de tourisme du Golfe de Saint-Tropez)"
+ bodyHtml: |
+   <section class="wrap fiche-body">
+     <div>
+@@ -75,7 +78,7 @@ bodyHtml: |
+         <h3>Sources</h3>
+         <ul>
+           <li><svg><use href="#i-link"/></svg> Commune du Rayol-Canadel-sur-Mer, actualité « Présence des chiens sur les plages » du 23/06/2026 et pages loisirs et patrimoine naturel (lues le 15/11/2026)</li>
+-          <li><svg><use href="#i-link"/></svg> Office de tourisme du Golfe de Saint-Tropez, fiche « Plage du Canadel » (lue le 15/11/2026)</li>
++          <li><svg><use href="#i-link"/></svg> Office de tourisme du Golfe de Saint-Tropez, fiche « Plage du Canadel » (lue le 15/11/2026 ; page « Les plages du Rayol-Canadel », mise à jour le 12/12/2025, lue le 30/11/2026)</li>
+         </ul>
+       </div>
+       <div class="sidebar-card">
+diff --git a/src/fiches/escalet.njk b/src/fiches/escalet.njk
+index d3b9d5c..48479ae 100644
+--- a/src/fiches/escalet.njk
++++ b/src/fiches/escalet.njk
+@@ -39,7 +39,7 @@ infoItems:
+     value: "Toute l'année, tous les jours, accès libre (fiche de l'office de tourisme)"
+   - icon: "i-parking"
+     label: "Parking et équipements"
+-    value: "Parking, toilettes et restaurant indiqués sur la fiche de l'office de tourisme"
++    value: "Parking à horodateurs, payant du 2 avril au 4 octobre 2026 (commune de Ramatuelle ; gratuit jusqu'à 9 h et à partir de 17 h selon le flyer des parkings 2026) ; toilettes et restaurant (office de tourisme) ; cani-douche pour rincer les chiens (Visit Var) ; plage non accessible en fauteuil roulant (fiche de l'office de tourisme)"
+   - icon: "i-alert"
+     label: "Baignade"
+     value: "Autorisée sauf dans les zones réservées uniquement à la baignade ; plage surveillée en saison (un poste de secours à l'Escalet)"
+@@ -51,7 +51,7 @@ bodyHtml: |
+ 
+       <h2>Ce qu'il faut savoir avant d'y aller</h2>
+       <p>Selon l'office de tourisme de Ramatuelle (FAQ, flyer « dog friendly » 2025 et fiche de la plage mise à jour le 06/02/2026), toutes les plages de la commune, dont l'Escalet, sont autorisées aux chiens tenus en laisse, toute l'année. Aucun créneau horaire n'est annoncé pour les chiens. La baignade est autorisée sauf dans les zones réservées uniquement à la baignade (ZRUB) ; renseignements aux postes de secours, dont un à l'Escalet en saison.</p>
+-      <p>Sur le sentier du littoral, l'accès est toléré aux chiens tenus en laisse, sans sortir du sentier. Le flyer demande de ramasser les déjections et indique des distributeurs de sacs dans la commune.</p>
++      <p>Sur le sentier du littoral, l'accès est toléré aux chiens tenus en laisse, sans sortir du sentier. Le flyer demande de ramasser les déjections et indique des distributeurs de sacs dans la commune. Visit Var signale une cani-douche à l'Escalet pour rincer ton chien après la baignade ; le parking est payant en saison, calculé selon le temps de présence.</p>
+       <div class="callout">Le conseil de Coco : apporte de l'eau et une gamelle pour ton chien, et arrive tôt en été, quand la plage est la plus fréquentée.</div>
+ 
+       <h2>Aux alentours</h2>
+@@ -78,6 +78,7 @@ bodyHtml: |
+         <ul>
+           <li><svg><use href="#i-link"/></svg> ramatuelle-tourisme.com (FAQ et flyer Dog friendly 2025), lues le 20/11/2026</li>
+           <li><svg><use href="#i-link"/></svg> Fiche Plage de l'Escalet de l'office de tourisme de Ramatuelle (mise à jour 06/02/2026), lue le 20/11/2026 sur grimaud-provence.com</li>
++          <li><svg><use href="#i-link"/></svg> Commune de Ramatuelle (page « Parkings publics des plages », mise à jour le 08/07/2026), flyer parkings 2026 de l'office de tourisme et page « Cani-plages du Var » de Visit Var, lus le 30/11/2026</li>
+         </ul>
+       </div>
+     </aside>
+diff --git a/src/fiches/frejus-argens.njk b/src/fiches/frejus-argens.njk
+index 6ec7935..b4e6ccd 100644
+--- a/src/fiches/frejus-argens.njk
++++ b/src/fiches/frejus-argens.njk
+@@ -37,6 +37,9 @@ infoItems:
+   - icon: "i-clock"
+     label: "Période"
+     value: "L'arrêté 2026-1797 vaut pour la saison estivale, du 4 juin au 20 septembre 2026 (terminée). Il ne précise pas de créneau horaire pour les chiens ; hors saison, renseigne-toi auprès de l'office de tourisme (04 94 51 83 83)"
++  - icon: "i-parking"
++    label: "Sur place"
++    value: "Plage de sable ; parking payant à proximité (office de tourisme Estérel Côte d'Azur) ; douches et toilettes sur la plage des Esclamandes (offices de tourisme de Fréjus et Estérel Côte d'Azur, sans précision pour les zones réservées aux chiens) ; accès facile"
+   - icon: "i-alert"
+     label: "Autour"
+     value: "Naturisme toléré sur une portion de plage de 150 m (art. 13 de l'arrêté, valable jusqu'au 5 octobre 2026, échu) ; kitesurf sur la Base Nature, de l'autre côté de l'Argens"
+@@ -68,6 +71,7 @@ bodyHtml: |
+         <h3>Sources</h3>
+         <ul>
+           <li><svg><use href="#i-link"/></svg> Arrêté municipal n° 2026-1797 (ville de Fréjus) ; office de tourisme de Fréjus (« Plages pour les chiens », « Info plages ») ; page « Les plages » de la ville de Fréjus ; lus le 15/11/2026</li>
++          <li><svg><use href="#i-link"/></svg> Offices de tourisme de Fréjus (fiche « Plage des Esclamandes ») et Estérel Côte d'Azur (fiche « Plage des Esclamandes »), lues le 30/11/2026</li>
+         </ul>
+       </div>
+       <div class="sidebar-card">
+diff --git a/src/fiches/le-pradet-caniplouf.njk b/src/fiches/le-pradet-caniplouf.njk
+index 83f6279..082055e 100644
+--- a/src/fiches/le-pradet-caniplouf.njk
++++ b/src/fiches/le-pradet-caniplouf.njk
+@@ -37,6 +37,9 @@ infoItems:
+   - icon: "i-alert"
+     label: "Ailleurs au Pradet"
+     value: "Office de tourisme : chiens en laisse tolérés du 1er novembre au 31 mars ; la mairie indique l'accès de tout animal, même en laisse, interdit sur la plage de la Garonne ; l'arrêté permanent de 2022 interdit les plages et criques aux chiens du 1er mai au 31 octobre, avec laisse obligatoire le reste de l'année"
++  - icon: "i-parking"
++    label: "Sur place"
++    value: "Aucun parking dédié publié ; la plage de la Garonne voisine dispose d'un parking gratuit et d'un WC (mairie) ; moins de 10 minutes à pied d'un arrêt de bus (office de tourisme)"
+   - icon: "i-pin"
+     label: "Adresse"
+     value: "Crique du Moulin, avenue Louis Valérie Roussel, 83220 Le Pradet"
+@@ -68,6 +71,7 @@ bodyHtml: |
+         <h3>Sources</h3>
+         <ul>
+           <li><svg><use href="#i-link"/></svg> Office de tourisme Provence Méditerranée et Provence-Alpes-Côte d'Azur Tourisme (fiche Cani Plouf), mairie du Pradet (plages, arrêtés 2022 et 2025), actu.fr (08/04/2025), lus le 14/11/2026</li>
++          <li><svg><use href="#i-link"/></svg> Mairie du Pradet (pages « Les plages » et « Bien-être et protection animale »), lues le 30/11/2026</li>
+         </ul>
+       </div>
+       <div class="sidebar-card">
+diff --git a/src/fiches/mourillon-toulon.njk b/src/fiches/mourillon-toulon.njk
+index f4f173f..87b5685 100644
+--- a/src/fiches/mourillon-toulon.njk
++++ b/src/fiches/mourillon-toulon.njk
+@@ -45,6 +45,9 @@ infoItems:
+   - icon: "i-parking"
+     label: "Parking"
+     value: "Plus de 1 300 places gratuites (toulon.fr)"
++  - icon: "i-info"
++    label: "Sur place"
++    value: "Toilettes automatiques gratuites sur les quatre anses (6 h-22 h du 1er novembre au 30 avril, 6 h-24 h du 1er mai au 30 octobre) ; douches de 8 h à 19 h, sauf restriction préfectorale en cas de sécheresse ; vaste parc arboré ; accès pour les personnes à mobilité réduite (fauteuils de mise à l'eau, rampe à l'anse du Lido)"
+ bodyHtml: |
+   <section class="wrap fiche-body">
+     <div>
+@@ -72,7 +75,7 @@ bodyHtml: |
+       <div class="sidebar-card">
+         <h3>Sources</h3>
+         <ul>
+-          <li><svg><use href="#i-link"/></svg> toulon.fr (règlement des plages du Mourillon, arrêté du 28/09/2026, actualité du 11/06/2026, page « Les plages toulonnaises »), visitvar.fr (fiche du 02/08/2026), lues le 19/11/2026</li>
++          <li><svg><use href="#i-link"/></svg> toulon.fr (règlement des plages du Mourillon, arrêté du 28/09/2026, actualité du 11/06/2026, page « Les plages toulonnaises »), visitvar.fr (fiche du 02/08/2026), lues le 19/11/2026 ; page « Les plages toulonnaises » et communiqué du 10/06/2026 relus le 30/11/2026 pour les services</li>
+         </ul>
+       </div>
+       <div class="sidebar-card">
+diff --git a/src/fiches/pampelonne.njk b/src/fiches/pampelonne.njk
+index e145cb6..07d48c4 100644
+--- a/src/fiches/pampelonne.njk
++++ b/src/fiches/pampelonne.njk
+@@ -40,8 +40,8 @@ infoItems:
+     label: "Le site"
+     value: "Longue plage de sable fin de 4,5 km, classée espace naturel remarquable ; accès libre, plage surveillée (fiche de l'office de tourisme)"
+   - icon: "i-info"
+-    label: "Services"
+-    value: "Parkings, douches, toilettes et restauration à proximité selon la fiche de l'office de tourisme ; emplacement exact variable selon les secteurs, à repérer sur place"
++    label: "Sur place"
++    value: "Parkings payants du 2 avril au 4 octobre 2026, gratuits jusqu'à 11 h et à partir de 17 h ; douches, toilettes et restauration selon la fiche de l'office de tourisme (emplacement variable selon les secteurs) ; accessible en fauteuil avec aide ; navette gratuite depuis le village du 15 juin au 22 septembre (commune de Ramatuelle)"
+ bodyHtml: |
+   <section class="wrap fiche-body">
+     <div>
+@@ -57,7 +57,7 @@ bodyHtml: |
+ 
+       <h2>Aux alentours</h2>
+       <p>Le sentier du littoral permet de rejoindre l'anse de Bonne Terrasse au sud de la baie, puis la plage de l'Escalet et le cap Taillat. Le village perché de Ramatuelle complète la sortie.</p>
+-      <p><small>Sources lues le 25/11/2026 : office de tourisme de Ramatuelle (FAQ, dépliant Dog friendly 2025, fiche de la plage via Grimaud Tourisme et Provence-Alpes-Côte d'Azur Tourisme), règlement de police de la plage de Pampelonne (2021) publié par la commune, page « Règlementation des plages » de ramatuelle.fr, page cani-plages de Var Tourisme.</small></p>
++      <p><small>Sources lues le 25/11/2026 : office de tourisme de Ramatuelle (FAQ, dépliant Dog friendly 2025, fiche de la plage via Grimaud Tourisme et Provence-Alpes-Côte d'Azur Tourisme), règlement de police de la plage de Pampelonne (2021) publié par la commune, page « Règlementation des plages » de ramatuelle.fr, page cani-plages de Var Tourisme ; pages « Parkings publics des plages » et « Postes de secours & pontons » de ramatuelle.fr, lues le 30/11/2026.</small></p>
+     </div>
+ 
+     <aside>
+diff --git a/src/fiches/plage-actinies-issambres-roquebrune-sur-argens.njk b/src/fiches/plage-actinies-issambres-roquebrune-sur-argens.njk
+index 8850caf..6264c19 100644
+--- a/src/fiches/plage-actinies-issambres-roquebrune-sur-argens.njk
++++ b/src/fiches/plage-actinies-issambres-roquebrune-sur-argens.njk
+@@ -40,6 +40,9 @@ infoItems:
+   - icon: "i-info"
+     label: "Nature du sol"
+     value: "Mélange de sable, de galets et de rochers (office de tourisme)"
++  - icon: "i-parking"
++    label: "Sur place"
++    value: "Parking à proximité ; arrêt de bus à moins de 500 m ; le parc Bédouce voisin offre une pinède aménagée et ombragée pour pique-niquer"
+ bodyHtml: |
+   <section class="wrap fiche-body">
+     <div>
+@@ -73,7 +76,7 @@ bodyHtml: |
+       <div class="sidebar-card">
+         <h3>Sources</h3>
+         <ul>
+-          <li><svg><use href="#i-link"/></svg> Office de tourisme de Roquebrune-sur-Argens : fiche « Plage des Actinies », lue le 19/11/2026</li>
++          <li><svg><use href="#i-link"/></svg> Office de tourisme de Roquebrune-sur-Argens : fiche « Plage des Actinies », lue le 19/11/2026 ; fiche et page « Parc Bedouce » relues le 30/11/2026 (équipements) ; Provence-Alpes-Côte d'Azur Tourisme, fiche de la plage, lue le 30/11/2026</li>
+         </ul>
+       </div>
+     </aside>
+diff --git a/src/fiches/plage-eclaireurs-issambres-roquebrune-sur-argens.njk b/src/fiches/plage-eclaireurs-issambres-roquebrune-sur-argens.njk
+index 1c8d0cf..25bbcb6 100644
+--- a/src/fiches/plage-eclaireurs-issambres-roquebrune-sur-argens.njk
++++ b/src/fiches/plage-eclaireurs-issambres-roquebrune-sur-argens.njk
+@@ -38,8 +38,8 @@ infoItems:
+     label: "Situation"
+     value: "Extrémité de la plage de la Gaillarde, Corniche des Issambres ; petite plage de sable, non surveillée, accès libre"
+   - icon: "i-parking"
+-    label: "Accès"
+-    value: "Parking gratuit à proximité immédiate, au niveau de la plage de la Gaillarde (office de tourisme)"
++    label: "Sur place"
++    value: "Parking gratuit à proximité immédiate, au niveau de la plage de la Gaillarde (office de tourisme) ; arrêt de bus à moins de 500 m (Estérel Côte d'Azur)"
+ bodyHtml: |
+   <section class="wrap fiche-body">
+     <div>
+@@ -74,7 +74,7 @@ bodyHtml: |
+       <div class="sidebar-card">
+         <h3>Sources</h3>
+         <ul>
+-          <li><svg><use href="#i-link"/></svg> Office de tourisme de Roquebrune-sur-Argens (roquebrunesurargens-tourisme.fr) : fiches « Plage des Eclaireurs » et « Plage des Actinies », lues le 19/11/2026</li>
++          <li><svg><use href="#i-link"/></svg> Office de tourisme de Roquebrune-sur-Argens (roquebrunesurargens-tourisme.fr) : fiches « Plage des Eclaireurs » et « Plage des Actinies », lues le 19/11/2026 ; Estérel Côte d'Azur (circuits.esterel-cotedazur.com), fiche de la plage, lue le 30/11/2026</li>
+         </ul>
+       </div>
+     </aside>
+diff --git a/src/fiches/plage-gouron-bormes-les-mimosas.njk b/src/fiches/plage-gouron-bormes-les-mimosas.njk
+index 68bbe4f..616c384 100644
+--- a/src/fiches/plage-gouron-bormes-les-mimosas.njk
++++ b/src/fiches/plage-gouron-bormes-les-mimosas.njk
+@@ -38,6 +38,9 @@ infoItems:
+   - icon: "i-pin"
+     label: "Localisation"
+     value: "Entre la pointe du Gouron et La Favière, en direction du Lavandou"
++  - icon: "i-parking"
++    label: "Sur place"
++    value: "Parking du Gouron (192 places, places PMR) : payant du 15 juin au 15 septembre, de 8 h à 19 h (30 min gratuites, 1,80 € l'heure, 8 € la journée), gratuit le reste de l'année ; pinède qui ombrage la plage ; aire de pique-nique et espace de santé en plein air ; sable un peu granuleux (ville de Bormes-les-Mimosas, office de tourisme)"
+ bodyHtml: |
+   <section class="wrap fiche-body">
+     <div>
+@@ -64,6 +67,7 @@ bodyHtml: |
+         <h3>Sources</h3>
+         <ul>
+           <li><svg><use href="#i-info"/></svg> Ville de Bormes-les-Mimosas, page « Les animaux domestiques », lue le 13/11/2026</li>
++          <li><svg><use href="#i-info"/></svg> Ville de Bormes-les-Mimosas, page « Parkings de la Favière », lue le 30/11/2026</li>
+           <li><svg><use href="#i-info"/></svg> Office de tourisme de Bormes-les-Mimosas, pages « La plage du Gouron », lues le 13/11/2026 (04 94 01 38 38)</li>
+         </ul>
+       </div>
+diff --git a/src/fiches/plage-pacha-frejus.njk b/src/fiches/plage-pacha-frejus.njk
+index 9c463ed..511a375 100644
+--- a/src/fiches/plage-pacha-frejus.njk
++++ b/src/fiches/plage-pacha-frejus.njk
+@@ -38,8 +38,8 @@ infoItems:
+     label: "Ambiance"
+     value: "Plage isolée et tranquille, vue sur Saint-Aygulf de l'autre côté de l'embouchure de l'Argens (non reliée à pied)"
+   - icon: "i-parking"
+-    label: "Parking"
+-    value: "Parking de la Base Nature François Léotard, puis marche à pied"
++    label: "Sur place"
++    value: "Parking de la Base Nature François Léotard, puis marche à pied ; parking payant en juillet et août de 8 h 30 à 21 h (0,50 € par quart d'heure), gratuit du 1er septembre au 30 juin ; toilettes publiques et aire de jeux au parking (office de tourisme de Fréjus)"
+ bodyHtml: |
+   <section class="wrap fiche-body">
+     <div>
+@@ -67,7 +67,7 @@ bodyHtml: |
+         <h3>Sources</h3>
+         <ul>
+           <li><svg><use href="#i-info"/></svg> Arrêté municipal n° 2026-1797, ville-frejus.fr, lu le 14/11/2026.</li>
+-          <li><svg><use href="#i-info"/></svg> Office de tourisme de Fréjus et Estérel Côte d'Azur, fiche Plage du Pacha, lues le 14/11/2026.</li>
++          <li><svg><use href="#i-info"/></svg> Office de tourisme de Fréjus et Estérel Côte d'Azur, fiche Plage du Pacha, lues le 14/11/2026 ; fiche « Parking Base Nature » de l'office de tourisme de Fréjus, lue le 30/11/2026.</li>
+           <li><svg><use href="#i-info"/></svg> Var Tourisme (visitvar.fr), cani-plages du Var, lu le 14/11/2026.</li>
+         </ul>
+       </div>
+diff --git a/src/fiches/six-fours.njk b/src/fiches/six-fours.njk
+index be3cb43..3975b2d 100644
+--- a/src/fiches/six-fours.njk
++++ b/src/fiches/six-fours.njk
+@@ -37,6 +37,9 @@ infoItems:
+   - icon: "i-parking"
+     label: "Repère"
+     value: "Promenade Charles-de-Gaulle, juste avant le Port de la Méditerranée ; parking payant (office de tourisme)"
++  - icon: "i-info"
++    label: "Sur place"
++    value: "Stationnement payant par horodateur toute l'année de 8 h à 19 h (parking des Galets, parking Marcel-Pagnol, promenade), places gratuites quelques centaines de mètres plus loin ; défibrillateur ; plage accessible aux personnes handicapées ; arrêt de bus à moins de 500 m (lignes Réseau Mistral 70 et 72)"
+   - icon: "i-leash"
+     label: "Laisse"
+     value: "Obligatoire ; ramassage des déjections et surveillance permanente de l'animal (ville de Six-Fours)"
+@@ -78,7 +81,8 @@ bodyHtml: |
+         <h3>Sources</h3>
+         <ul>
+           <li><svg><use href="#i-link"/></svg> ville-six-fours.fr, page « Plage Amie des Animaux » et publication Facebook de la ville (lues le 14/11/2026)</li>
+-          <li><svg><use href="#i-link"/></svg> Office de tourisme Provence Méditerranée, fiches Plage de Bonnegrâce et Doggy Beach (lues le 14/11/2026)</li>
++          <li><svg><use href="#i-link"/></svg> Office de tourisme Provence Méditerranée, fiches Plage de Bonnegrâce et Doggy Beach (lues le 14/11/2026 et le 30/11/2026)</li>
++          <li><svg><use href="#i-link"/></svg> ville-six-fours.fr, page « Se garer aux Lônes » (lue le 30/11/2026)</li>
+         </ul>
+       </div>
+       <div class="sidebar-card">
