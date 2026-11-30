@@ -1,0 +1,677 @@
+83	Plage	grande-plage-cavalaire	
+83	Plage	la-londe-bormettes	EN
+83	Plage	plage-cap-taillat	
+83	Plage	plage-moutte-saint-tropez	EN
+83	Plage	plage-port-grimaud-nord-grimaud	
+83	Plage	plage-pramousquier-rayol-canadel	EN
+83	Plage	plage-rayol-rayol-canadel	EN
+83	Plage	plage-saint-pons-les-mures-grimaud	
+83	Plage	plage-saint-raphael-agay-boulouris-chiens-interdits	
+83	Plage	plage-salins-saint-tropez	EN
+83	Plage	plage-sylvabelle-croix-valmer	
+83	Plage	plage-vergeron-croix-valmer	
+83	Plage	plages-centre-ville-saint-tropez	EN
+83	Plage	pointe-des-sardinaux-sainte-maxime	EN
+83	Plage	port-grimaud	EN
+83	Plage	saint-raphael-beaurivage	EN
+83	Plage	sainte-maxime	EN
+83	Lac	lac-carces	EN
+83	Lac	lac-revest	EN
+83	Lac	lac-saintcassien	EN
+83	Lac	lac-sainte-croix	EN
+83	Point d'eau	pont-mons-siagnole	EN
+83	Point d'eau	riviere-argens	EN
+83	Point d'eau	riviere-nartuby	EN
+06	Plage	antibes-salis	EN
+06	Plage	cagnes-hippodrome	EN
+06	Plage	cap-dail	EN
+06	Plage	iles-lerins	EN
+06	Plage	menton	EN
+06	Plage	nice-lanterne	EN
+06	Plage	nice-lenval	EN
+06	Plage	plage-baie-eze-chiens-interdits	
+06	Plage	plage-beaulieu-sur-mer-chiens-interdits	
+06	Plage	plage-brigitte-bardot-cannes	
+06	Plage	plage-casino-menton	
+06	Plage	plage-deux-rups-villefranche	
+06	Plage	plage-du-midi-cannes	
+06	Plage	plage-gazagnaire-cannes	
+06	Plage	plage-mineurs-mandelieu-la-napoule	
+06	Plage	plage-pont-de-l-aube-golfe-juan	
+06	Plage	plage-theoule-sur-mer-chiens-interdits	
+06	Plage	plage-zamenhof-cannes	
+06	Plage	roquebrune-cap-martin	EN
+06	Plage	saint-jean-cap-ferrat	EN
+06	Plage	saint-laurent-du-var-vespins	EN
+06	Plage	villefranche	EN
+06	Plage	villeneuve-loubet	EN
+06	Lac	lac-vens-saint-etienne-de-tinee-06	
+13	Plage	balade-plage-arthur-calieux-saint-mitre-les-remparts	
+13	Plage	balade-plage-champigny-berre-letang	
+13	Plage	beauduc-camargue	
+13	Plage	capucins-la-ciotat	
+13	Plage	carro-martigues	
+13	Plage	etang-berre-bouquet	
+13	Plage	frioul-marseille	
+13	Plage	ile-verte	
+13	Plage	napoleon-port-saint-louis	
+13	Plage	niolon	
+13	Plage	piemanson-arles	
+13	Plage	plage-est-saintes-maries	
+13	Lac	barrage-bimont	
+13	Lac	etang-olivier-istres	
+05	Plage	baie-de-chanteloube-chorges	
+05	Plage	plage-eaux-douces-crots	
+09	Plage	plage-lac-montbel-leran	
+11	Plage	balade-grande-plage-saint-pierre-la-mer	
+11	Plage	balade-plage-vieille-nouvelle-port-la-nouvelle	
+11	Plage	plage-gruissan-grazel	
+11	Plage	plage-leucate	
+11	Plage	plage-narbonne-plage-zone-chiens	
+14	Plage	crique-vauban-port-en-bessin-14	
+14	Plage	plage-port-en-bessin-14	
+14	Plage	plages-cabourg-14	
+14	Plage	plages-deauville-14	
+14	Plage	plages-gold-beach-arromanches-14	
+14	Plage	plages-gold-beach-asnelles-14	
+14	Plage	plages-gold-beach-ver-sur-mer-14	
+14	Plage	plages-honfleur-vasouy-14	
+14	Plage	plages-houlgate-14	
+14	Plage	plages-juno-beach-courseulles-sur-mer-14	
+14	Plage	plages-omaha-beach-saint-laurent-sur-mer-14	
+14	Plage	plages-omaha-beach-vierville-colleville-14	
+14	Plage	plages-riva-bella-ouistreham-14	
+14	Plage	plages-sword-beach-colleville-montgomery-14	
+14	Plage	plages-trouville-sur-mer-14	
+14	Plage	plages-villers-sur-mer-14	
+17	Plage	ars-en-re-plages	
+17	Plage	baie-bonne-anse-la-palmyre	
+17	Plage	conche-des-baleines-saint-clement	
+17	Plage	grande-plage-ile-aix	
+17	Plage	grande-plage-saint-trojan-oleron	
+17	Plage	les-portes-en-re-plages	
+17	Plage	plage-bourcefranc-le-chapus	
+17	Plage	plage-chatelaillon	
+17	Plage	plage-de-la-cible-saint-martin-de-re	
+17	Plage	plage-ecussiere-dolus-oleron	
+17	Plage	plage-gouillauds-bois-plage-en-re	
+17	Plage	plage-platere-angoulins	
+17	Plage	plage-saumonards-boyardville-oleron	
+17	Plage	plage-sud-fouras	
+17	Plage	plages-royan	
+17	Plage	plages-saint-georges-de-didonne	
+17	Plage	plages-saint-palais-sur-mer	
+17	Plage	plages-vaux-sur-mer	
+22	Plage	plage-arcades-perros-guirec-22	
+22	Plage	plage-beg-leguer-lannion-22	
+22	Plage	plage-grandville-hillion-22	
+22	Plage	plage-isnain-saint-quay-portrieux-22	
+22	Plage	plage-notenno-trebeurden-22	
+22	Plage	plage-pors-pin-plouezec-22	
+22	Plage	plage-valais-saint-brieuc-22	
+22	Plage	plages-binic-etables-sur-mer-22	
+22	Plage	plages-erquy-22	
+22	Plage	plages-greves-paimpol-22	
+22	Plage	plages-perros-guirec-22	
+22	Plage	plages-pleneuf-val-andre-22	
+22	Plage	plages-pleumeur-bodou-22	
+22	Plage	plages-pordic-plouha-22	
+22	Plage	plages-rosaires-plerin-22	
+22	Plage	plages-saint-cast-le-guildo-22	
+22	Plage	plages-tregastel-22	
+24	Plage	halte-nautique-carsac	
+24	Plage	plage-dronne-lisle	
+24	Plage	plage-etang-grolejac	
+24	Plage	plage-pont-vitrac-cenac	
+29	Plage	plage-aber-laber-roscoff-29	
+29	Plage	plage-du-ris-douarnenez-29	
+29	Plage	plage-laita-bas-pouldu-clohars-carnoet-29	
+29	Plage	plage-lerret-kerlouan-29	
+29	Plage	plage-lividic-plouneour-brignogan-29	
+29	Plage	plage-loctudy-29	
+29	Plage	plage-lostmarch-crozon-29	
+29	Plage	plage-morgat-crozon-29	
+29	Plage	plage-sables-blancs-treboul-douarnenez-29	
+29	Plage	plage-saint-jean-treboul-douarnenez-29	
+29	Plage	plages-concarneau-29	
+29	Plage	plages-coq-saint-gilles-benodet-29	
+29	Plage	plages-criques-plougastel-daoulas-29	
+29	Plage	plages-guisseny-29	
+29	Plage	plages-pays-bigouden-29	
+29	Plage	plages-tregunc-29	
+2A	Plage	plage-argent-coti-chiavari-2a	
+2A	Plage	plage-capo-di-feno-ajaccio-2a	
+2A	Plage	plage-cupabia-coti-chiavari-2a	
+2A	Plage	plage-lido-propriano-2a	
+2A	Plage	plage-palombaggia-santa-giulia-porto-vecchio-2a	
+2A	Plage	plage-porticcio-capitello-2a	
+2A	Plage	plage-ricanto-ajaccio-2a	
+2A	Plage	plage-rondinara-bonifacio-2a	
+2A	Plage	plage-verghia-coti-chiavari-2a	
+2B	Plage	crique-pietra-ile-rousse-2b	
+2B	Plage	plage-barcaggio-ersa-2b	
+2B	Plage	plage-bodri-2b	
+2B	Plage	plage-marana-lucciana-2b	
+2B	Plage	plage-nonza-2b	
+30	Plage	camping-libellules-cornillon	
+30	Plage	plage-boucanet-grau-du-roi	
+30	Plage	plage-espiguette-grau-du-roi	
+30	Plage	plage-gardon-collias	
+30	Plage	plage-pont-anduze-gardon	
+30	Plage	plage-pont-du-gard-baignade	
+30	Plage	plage-redoute-port-camargue	
+30	Plage	plage-sautadet-roque-sur-ceze	
+33	Plage	andernos-les-bains-plage-interdite	
+33	Plage	lacanau-ocean-plages	
+33	Plage	le-teich-sentier-littoral	
+33	Plage	lege-cap-ferret-plages-interdites	
+33	Plage	plage-arcachon	
+33	Plage	plage-ares	
+33	Plage	plage-carcans-plage	
+33	Plage	plage-hourtin-plage	
+33	Plage	plage-hume-gujan-mestras	
+33	Plage	plage-lanton	
+33	Plage	plage-montalivet	
+33	Plage	plage-naturiste-montalivet	
+33	Plage	plage-salie-sud-pyla	
+33	Plage	plage-soulac-sur-mer	
+33	Plage	plage-teste-de-buch	
+33	Plage	plage-verdon-sur-mer	
+34	Plage	plage-balaruc-les-bains	
+34	Plage	plage-carnon-mauguio	
+34	Plage	plage-corniche-lazaret-sete	
+34	Plage	plage-frontignan-acces-34-40	
+34	Plage	plage-grand-travers-grande-motte	
+34	Plage	plage-lido-sete	
+34	Plage	plage-marseillan-cani-plages	
+34	Plage	plage-mezee-cani-plage	
+34	Plage	plage-ouest-portiragnes	
+34	Plage	plage-serignan-secteur-seoune-maire	
+34	Plage	plage-tamarissiere-agde	
+34	Plage	plage-vassal-sete	
+34	Plage	plage-vias	
+35	Plage	anse-guesclin-saint-coulomb-35	
+35	Plage	plage-grande-plage-longchamp-saint-lunaire-35	
+35	Plage	plage-guimorais-mites-saint-coulomb-35	
+35	Plage	plage-tertre-pele-saint-briac-35	
+35	Plage	plage-val-rotheneuf-saint-malo-35	
+35	Plage	plages-baie-mont-saint-michel-35	
+35	Plage	plages-cancale-pointe-du-grouin-35	
+35	Plage	plages-dinard-35	
+35	Plage	plages-saint-malo-35	
+36	Plage	plage-baignade-le-blanc-36	
+36	Plage	plage-chambon-eguzon-36	
+37	Plage	plage-ile-metairie-ville-aux-dames-37	
+38	Plage	lac-de-petichet-plage-miradou	
+40	Plage	biscarrosse-plage-ocean	
+40	Plage	capbreton-plages	
+40	Plage	contis-plage	
+40	Plage	hossegor-plages	
+40	Plage	labenne-ocean-plages	
+40	Plage	lac-peyre-labouheyre	
+40	Plage	lac-plage-vielle-saint-girons	
+40	Plage	messanges-plages	
+40	Plage	mimizan-plages	
+40	Plage	moliets-plages	
+40	Plage	ondres-plages	
+40	Plage	plage-beau-rivage-sanguinet	
+40	Plage	plage-cap-de-l-homy-lit-et-mixe-40	
+40	Plage	seignosse-plages	
+40	Plage	vieux-boucau-plages	
+41	Plage	plage-ile-plage-saint-aignan-41	
+41	Plage	plage-parc-plage-montrichard-41	
+44	Plage	balade-grande-plage-baule-44	
+44	Plage	balade-grande-plage-saint-nazaire-44	
+44	Plage	balade-plage-govelle-batz-sur-mer-44	
+44	Plage	balade-plage-noeveillard-pornic-44	
+44	Plage	balade-plages-pornichet-44	
+44	Plage	balade-plages-pouliguen-44	
+44	Plage	plage-lancastria-collet-les-moutiers-en-retz-44	
+44	Plage	plage-ocean-pins-saint-brevin-les-pins-44	
+45	Plage	plage-base-ile-charlemagne-orleans-45	
+45	Plage	plage-etang-du-puits-cerdon-45	
+45	Plage	plage-gien-plage-45	
+45	Plage	plage-rives-de-beaugency-45	
+46	Plage	baignade-caix-luzech	
+46	Plage	baignade-puy-leveque	
+46	Plage	plage-saint-cirq-lapopie	
+47	Plage	plage-filhole-marmande	
+50	Plage	plage-blainville-sur-mer-50	
+50	Plage	plage-brehal-50	
+50	Plage	plage-collignon-cherbourg-en-cotentin-50	
+50	Plage	plage-gouville-sur-mer-50	
+50	Plage	plage-hauteville-sur-mer-50	
+50	Plage	plage-jullouville-50	
+50	Plage	plage-pirou-50	
+50	Plage	plage-saint-germain-sur-ay-50	
+50	Plage	plage-saint-pair-sur-mer-50	
+50	Plage	plage-saline-cherbourg-en-cotentin-50	
+50	Plage	plages-agon-coutainville-50	
+50	Plage	plages-barneville-carteret-50	
+50	Plage	plages-granville-50	
+50	Plage	plages-querqueville-cherbourg-50	
+56	Plage	caniplages-quiberon-56	
+56	Plage	plage-conleau-vannes-56	
+56	Plage	plage-mane-gwen-plouharnel-56	
+56	Plage	plages-arzon-port-navalo-56	
+56	Plage	plages-carnac-56	
+56	Plage	plages-damgan-56	
+56	Plage	plages-erdeven-56	
+56	Plage	plages-golfe-morbihan-rive-nord-56	
+56	Plage	plages-la-trinite-sur-mer-56	
+56	Plage	plages-larmor-plage-56	
+56	Plage	plages-locmariaquer-56	
+56	Plage	plages-lomener-ploemeur-56	
+56	Plage	plages-sarzeau-56	
+58	Plage	lac-branlasses-settons-58	
+59	Plage	balade-plage-leffrinckoucke-59	
+59	Plage	balade-plages-bray-dunes-59	
+59	Plage	plage-malo-les-bains-dunkerque-59	
+62	Plage	balade-plage-aux-oies-wimereux-62	
+62	Plage	balade-plage-baie-canche-touquet-62	
+62	Plage	balade-plage-dunes-touquet-62	
+62	Plage	balade-plage-escardines-oye-plage-62	
+62	Plage	balade-plage-sud-baie-authie-berck-62	
+62	Plage	balade-plage-sud-dune-aval-wissant-62	
+62	Plage	balade-plage-wimereux-principale-digue-62	
+64	Plage	cote-des-basques-biarritz	
+64	Plage	grande-plage-miramar-biarritz	
+64	Plage	grande-plage-saint-jean-de-luz	
+64	Plage	plage-cavaliers-anglet	
+64	Plage	plage-lafitenia-saint-jean-de-luz	
+64	Plage	plage-socoa-ciboure	
+64	Plage	plages-anglet	
+64	Plage	plages-biarritz-marbella-milady-port-vieux	
+64	Plage	plages-bidart	
+64	Plage	plages-hendaye	
+66	Plage	plage-bocal-tech-elne	
+66	Plage	plage-embouchure-barcares	
+66	Plage	plage-embouchure-torreilles	
+66	Plage	plage-lido-canet-roussillon	
+66	Plage	plage-marenda-argeles	
+66	Plage	plage-peyrefite-cerbere	
+66	Plage	plage-racou-argeles	
+66	Plage	plage-saint-cyprien-plage-chiens-interdits-66	
+74	Plage	plage-aquarama-talloires	
+74	Plage	plage-corzent-thonon	
+74	Plage	plage-glieres-doussard	
+74	Plage	plage-municipale-excenevex	
+74	Plage	plage-sciez-sur-leman	
+74	Plage	plages-anthy-sur-leman	
+74	Plage	saint-jorioz-interdiction-plage	
+76	Plage	plage-antifer-saint-jouin-bruneval-76	
+76	Plage	plage-berneval-le-grand-76	
+76	Plage	plage-dieppe-76	
+76	Plage	plage-etretat-76	
+76	Plage	plage-fecamp-76	
+76	Plage	plage-le-havre-76	
+76	Plage	plage-le-treport-76	
+76	Plage	plage-octeville-sur-mer-76	
+76	Plage	plage-petit-caux-76	
+76	Plage	plage-quiberville-76	
+76	Plage	plage-saint-leonard-fecamp-76	
+76	Plage	plage-saint-valery-en-caux-76	
+76	Plage	plage-sainte-adresse-76	
+76	Plage	plage-sainte-marguerite-sur-mer-76	
+76	Plage	plage-varengeville-sur-mer-76	
+76	Plage	plage-vaucottes-vattetot-sur-mer-76	
+76	Plage	plage-veules-les-roses-76	
+76	Plage	plage-veulettes-sur-mer-76	
+76	Plage	plage-yport-76	
+80	Plage	balade-plage-cayeux-sur-mer-80	
+80	Plage	balade-plage-crotoy-80	
+80	Plage	balade-plage-fort-mahon-plage-80	
+80	Plage	balade-plage-mers-les-bains-80	
+80	Plage	balade-plage-quend-plage-les-pins-80	
+80	Plage	balade-plage-saint-valery-sur-somme-80	
+81	Plage	plage-de-trebas-les-bains	
+85	Plage	balade-grande-plage-aiguillon-sur-mer-85	
+85	Plage	balade-grande-plage-sables-olonne-85	
+85	Plage	balade-petit-pont-criques-sauzaie-bretignolles-85	
+85	Plage	balade-plage-dunes-1-bretignolles-85	
+85	Plage	balade-plage-rocher-conches-longeville-sur-mer-85	
+85	Plage	balade-plages-daviere-paree-jonc-tonnelles-85	
+85	Plage	balade-plages-granges-sauveterre-sables-olonne-85	
+85	Plage	balade-plages-regates-braie-notre-dame-monts-85	
+85	Plage	balade-plages-tranche-sur-mer-85	
+85	Plage	plage-boisvinet-saint-gilles-croix-de-vie-85	
+85	Plage	plage-grande-plage-saint-gilles-croix-de-vie-85	
+85	Plage	plage-perre-senegalais-pointe-du-devin-noirmoutier-85	
+971	Plage	balade-grande-anse-deshaies-971	
+971	Plage	balade-plage-malendure-971	
+971	Plage	balade-plages-desirade-971	
+971	Plage	balade-plages-gosier-971	
+971	Plage	balade-plages-marie-galante-971	
+971	Plage	balade-plages-saint-francois-971	
+971	Plage	balade-plages-sainte-anne-971	
+971	Plage	balade-plages-terre-de-haut-saintes-971	
+972	Plage	balade-anse-couleuvre-precheur-972	
+972	Plage	balade-anses-arlet-972	
+972	Plage	balade-plage-carbet-972	
+972	Plage	balade-plage-diamant-972	
+972	Plage	balade-plage-saint-pierre-972	
+972	Plage	balade-plages-marin-972	
+972	Plage	balade-plages-sainte-anne-972	
+972	Plage	balade-plages-sainte-luce-972	
+972	Plage	balade-trois-ilets-972	
+973	Plage	balade-plage-montjoly-973	
+973	Plage	balade-plage-roches-kourou-973	
+973	Plage	balade-plage-zephyr-973	
+973	Plage	balade-plages-bourda-gosselin-973	
+974	Plage	balade-front-mer-saint-pierre-974	
+974	Plage	balade-lagon-saint-leu-974	
+974	Plage	balade-plage-boucan-canot-974	
+974	Plage	balade-plage-ermitage-saint-paul-974	
+974	Plage	balade-plage-etang-sale-974	
+974	Plage	balade-plage-roches-noires-974	
+974	Plage	balade-reserve-marine-reunion-974	
+976	Plage	balade-autres-plages-mayotte-976	
+976	Plage	balade-plages-tortues-interdites-mayotte-976	
+01	Lac	lac-aqualoisirs-seyssel	
+01	Lac	lac-genin-charix	
+01	Lac	lac-nantua	
+01	Lac	lac-sylans-neyrolles	
+03	Lac	lac-etang-goule-valigny	
+04	Lac	lac-castillon	
+04	Lac	lac-esparron	
+04	Plan d'eau	lac-plan-eau-ferreols-digne-les-bains-04	
+04	Lac	lac-quinson	
+05	Lac	rives-sauvages-serre-poncon-prunieres-pontis	
+05	Lac	serre-poncon	
+07	Plage de rivière	chassezac-berrias-mazet-chaulet	
+07	Plage de rivière	cirque-de-gens-chauzon	
+07	Lac	lac-devesset	
+07	Balade autour d'un lac	lac-issarles	
+07	Lac	lac-palisse-cros-de-georand	
+07	Lac	lac-ramiers-vernoux	
+07	Plage de rivière	plage-pont-arc-vallon	
+07	Plage de rivière	plage-sauze-saint-martin-ardeche	
+07	Plage surveillée	plage-theoule-eyrieux	
+07	Plages de rivière	plages-labeaume	
+07	Repère pratique	plages-surveillees-gorges-ardeche	
+07	Baignade sauvage	trou-de-la-lune-ibie	
+09	Lac	etang-bleu-rabat-les-trois-seigneurs	
+09	Lac	etang-de-soulcem	
+09	Lac	etang-garbet-aulus-les-bains	
+09	Lac	etang-laurenti-donezan	
+09	Lac	etangs-de-bassies	
+09	Lac	lac-de-bethmale	
+09	Lac	lac-de-labarre-foix	
+09	Lac	lac-izourt-vicdessos	
+10	Lac	lac-amance-dienville-10	
+11	Lac	lac-cavayere-carcassonne	
+11	Lac	lac-jouarres-homps	
+12	Point d'eau	baignade-millau-gourg-de-bades	
+12	Lac	lac-de-pareloup	
+12	Lac	lac-de-pont-de-salars	
+12	Lac	lac-de-villefranche-de-panat	
+12	Point d'eau	riviere-aveyron-najac	
+14	Lac	lac-terre-dauge-pont-leveque-14	
+15	Lac	lac-cregut-tremouille-15	
+15	Lac	lac-graves-lascelle-15	
+15	Lac	lac-lastioulles	
+15	Lac	lac-saint-etienne-cantales	
+17	Lac	lac-baron-desqueyroux-montendre-17	
+18	Lac	etang-loubiere-vesdun-18	
+18	Lac	lac-sidiailles-18	
+18	Lac	lac-val-auron-bourges-18	
+18	Lac	lac-virlay-18	
+19	Lac	lac-bariousses-treignac	
+19	Lac	lac-causse-correzien	
+19	Lac	lac-coiroux-aubazine	
+19	Lac	lac-feyt-servieres-le-chateau	
+19	Lac	lac-plan-eau-forges-masseret	
+19	Lac	lac-valette-marcillac	
+21	Lac	lac-de-chamboux-saint-martin-de-la-mer	
+22	Lac	lac-guerledan-22	
+23	Lac	lac-age-bourg-dhem	
+23	Lac	lac-eguzon-crozant	
+23	Réserve naturelle	lac-etang-des-landes-lussat	
+23	Lac	lac-etang-ramade-flayat	
+23	Lac	lac-vassiviere-creuse	
+24	Point d'eau	baignade-vezere-montignac	
+24	Lac	etang-jemaye-la-jemaye-ponteyraud	
+24	Lac	etang-tamnies	
+24	Lac	lac-neufont-le-bugue	
+24	Lac	lac-rouffiac-angoisse	
+25	Lac	lac-mortes-chapelle-des-bois-25	
+26	Point d'eau	baignade-riviere-bez-cobonne	
+26	Étang	etang-truite-pere-eugene-beaumont-les-valence	
+26	Lac	lac-bouvante	
+26	Base de loisirs	lac-de-champos-saint-donat	
+26	Lac	lac-du-lauzon	
+26	Base de loisirs	lac-montmeillan-montelimar	
+26	Base de loisirs	pas-des-ondes-remuzat	
+26	Point d'eau	riviere-drome-saillans	
+27	Lac	lac-deux-amants-lery-poses-27	
+28	Lac	lac-base-loisirs-brou-28	
+28	Lac	lac-etang-chatelets-dreux-28	
+28	Lac	lac-mezieres-ecluzelles-28	
+28	Lac	lac-zone-loisirs-arrou-28	
+29	Lac	lac-drennec-sizun-commana-29	
+29	Zone de baignade	mer-blanche-polders-mousterlin-benodet-29	
+2A	Lac	lac-creno-soccia-2a	
+2A	Lac	lac-tolla-2a	
+2A	Rivière	lac-vasques-gravona-carbuccia-2a	
+2B	Baignade sauvage	desert-agriates-saleccia-2b	
+2B	Lac de montagne	lac-capitello-restonica-corte-2b	
+2B	Lac de montagne	lac-melo-restonica-corte-2b	
+2B	Lac de montagne	lac-nino-albertacce-2b	
+2B	Plage surveillée	plage-macinaggio-rogliano-2b	
+2B	Baignade sauvage	plage-tamarone-rogliano-2b	
+31	Lac	base-de-loisirs-de-brioudes-muret	
+31	Lac	lac-de-la-thesauque-nailloux	
+31	Lac	lac-de-touille-comminges	
+31	Lac	lac-des-bonnets-muret	
+31	Lac	lac-ramee-tournefeuille	
+31	Lac	lac-saint-ferreol-revel	
+32	Lac	lac-de-la-gimone	
+32	Lac	lac-de-lastarac	
+32	Lac	lac-de-luby-cazaubon	
+32	Balade	lac-isle-jourdain-base-loisirs	
+33	Lac	etang-cousseau-lacanau	
+33	Lac	lac-base-loisirs-cantefrene	
+33	Lac	lac-bleu-leognan	
+33	Lac	lac-dagueys-libourne	
+33	Lac	lac-hourtin-carcans	
+33	Lac	lac-lacanau	
+34	Point d'eau	la-vis-gornies	
+34	Balade	lac-de-la-raviege-la-salvetat	
+34	Lac	lac-des-olivettes-vailhan	
+34	Lac	lac-salagou	
+35	Lac	etang-boulet-feins-35	
+35	Lac	etang-cantache-champeaux-35	
+35	Lac	etang-moulin-neuf-argentre-du-plessis-35	
+35	Lac	etangs-apigne-rennes-le-rheu-35	
+35	Lac	lac-tremelin-iffendic-35	
+36	Lac	etang-baron-buzancais-36	
+36	Lac	etang-mer-rouge-rosnay-36	
+36	Lac	etang-touche-rosnay-36	
+36	Lac	lac-bellebouche-mezieres-36	
+36	Lac	lac-etang-buzancais-esnard-36	
+36	Lac	lac-plan-eau-saint-genou-36	
+36	Lac	plan-eau-ecueille-36	
+37	Lac	lac-chemille-sur-indrois-37	
+37	Lac	lac-hommes-37	
+37	Lac	lac-rille-37	
+37	Lac	lac-val-joyeux-chateau-la-valliere-37	
+38	Forêt et étangs	etang-de-lemps-optevoz	
+38	Forêt et étangs	etang-des-essarts-saint-simeon-de-bressieux	
+38	Balade familiale	etang-du-marais-mens	
+38	Étangs	etangs-de-la-serre	
+38	Lac	grand-lac-de-laffrey	
+38	Lac	lac-achard-chamrousse	
+38	Lac	lac-de-crop-laval-en-belledonne	
+38	Lac	lac-de-la-mirande-allevard	
+38	Lac	lac-de-la-muzelle-deux-alpes	
+38	Lac	lac-de-paladru	
+38	Lac	lac-de-roybon	
+38	Baignade	lac-des-lones-pontcharra	
+38	Lac	lac-du-poursollet-livet-et-gavet	
+38	Lac	lac-luitel-sechilienne	
+38	Lac	lac-mort-laffrey	
+38	Lac	passerelles-himalayennes-monteynard-avignonet	
+39	Plage de lac	balade-plage-bellecin-vouglans-39	
+39	Plage de lac	balade-plage-mercantine-vouglans-39	
+39	Plage de lac	balade-plage-surchauffant-vouglans-39	
+39	Lac	lac-bellefontaine-bellefontaine-39	
+39	Lac	lac-ilay-la-chaux-du-dombief-39	
+39	Lac	lac-narlay-le-frasnois-39	
+39	Lac	lac-vouglans-maisod-39	
+40	Lac	etang-aureilhan	
+40	Lac	etang-cazaux-sanguinet-estey-broustaricq	
+40	Lac	etang-leon	
+40	Lac	lac-arjuzanx	
+40	Lac	lac-christus	
+40	Lac	lac-etang-noir-seignosse	
+40	Lac	lac-marin-hossegor	
+40	Lac	lac-soustons	
+40	Lac	plages-lac-nord-biscarrosse	
+41	Étang	etang-souge-41	
+41	Étang	lac-etang-chapoton-41	
+41	Lac	plan-eau-villiers-sur-loir-41	
+42	Lac	lac-de-grangent-base-nautique-saint-victor-sur-loire	
+42	Lac — règles contradictoires	lac-de-villerest-base-loisirs-chien	
+42	Plan d'eau — règle saisonnière	plan-deau-usson-en-forez	
+43	Lac — interdiction saisonnière	lac-de-lavalette-chien	
+43	Lac volcanique	lac-du-bouchet-chien	
+43	Rivière — règles contradictoires	plage-lignon-chambon-sur-lignon-chien	
+44	Lac	lac-grand-lieu-bouaye-44	
+45	Lac	lac-etang-chalette-sur-loing-45	
+45	Lac	lac-etang-de-la-vallee-combreux-45	
+45	Lac	lac-etang-des-aisses-la-ferte-saint-aubin-45	
+45	Base de loisirs	lac-etang-des-bois-vieilles-maisons-sur-joudry-45	
+45	Lac	lac-etang-dordives-45	
+45	Lac	lac-etang-du-ravoir-ouzouer-sur-loire-45	
+46	Point d'eau	baignade-douelle	
+46	Lac	lac-du-tolerme	
+47	Lac	base-loisirs-xtrem-village-lamontjoie	
+47	Lac	lac-clarens-casteljaloux	
+47	Lac	lac-coulon-monflanquin	
+47	Lac	lac-laroque-timbaut	
+47	Lac	lac-latapie-clairac	
+47	Lac	lac-lauzun	
+48	Lac	lac-de-naussac	
+48	Lac	lac-de-saint-andeol-marchastel	
+48	Lac	lac-de-villefort	
+48	Point d'eau	saint-chely-du-tarn	
+56	Île	belle-ile-en-mer-traversee-plages-56	
+56	Île	houat-hoedic-traversee-plages-56	
+56	Île	ile-aux-moines-plages-56	
+56	Île	ile-d-arz-plages-56	
+56	Île	ile-de-groix-plages-56	
+56	Lac	lac-au-duc-ploermel-56	
+58	Lac — baignade non surveillée	lac-chaumecon-58	
+58	Lac et base de loisirs	lac-etang-baye-bazolles-58	
+58	Étang	lac-etang-goulot-lormes-58	
+58	Lac — animaux bienvenus	lac-etang-grenetier-la-machine-58	
+58	Lac — baignade chien interdite en été	lac-etang-merle-crux-la-ville-58	
+58	Lac	lac-etang-vaux-la-collancelle-58	
+58	Lac	lac-panneciere-58	
+59	Lac	lac-val-joly-eppe-sauvage-59	
+61	Lac	plan-deau-noe-argentan-61	
+62	Lac	lac-miroirs-condette-62	
+63	Lac — base de loisirs	activite-base-loisirs-fades-besserve	
+63	Lac	lac-aubusson-auvergne-63	
+63	Lac	lac-aydat	
+63	Lac	lac-cassiere-aydat-63	
+63	Lac	lac-chambon-63	
+63	Lac	lac-chauvet-picherande	
+63	Lac	lac-de-guery	
+63	Lac — baignade interdite	lac-de-servieres-orcival	
+63	Lac — baignade interdite	lac-pavin	
+64	Lac	base-loisirs-orthez-biron	
+64	Lac	lac-ansabere-lescun	
+64	Lac	lac-artouste-laruns	
+64	Lac	lac-bious-artigues-laruns	
+64	Lac	lac-fabreges-laruns	
+64	Lac	lac-laroin	
+64	Lac	lac-mouriscot-biarritz	
+64	Lac	lacs-ayous-laruns	
+65	Point d'eau	lac-de-lourdes	
+65	Point d'eau	lac-de-payolle	
+65	Point d'eau	lac-destaing-val-dazun	
+65	Point d'eau	lac-disaby-beaucens	
+65	Point d'eau	lac-genos-loudenvielle	
+65	Lac de montagne	lac-oncet	
+65	Point d'eau	pont-despagne-lac-de-gaube	
+66	Lac	lac-de-balcere-les-angles	
+66	Lac	lac-de-matemale	
+66	Lac	lac-de-vinca	
+68	Lac	lac-alfeld-sewen-68	
+69	Lac	lac-sapins-cublize-69	
+69	Parc	miribel-jonage-69	
+69	Lac	plan-eau-colombier-anse-69	
+70	Lac	lac-vesoul-vaivre-70	
+70	Plage de rivière	plage-autet-saone-70	
+70	Baignade sauvage	riviere-ognon-melisey-praille-70	
+71	Lac	lac-laives-base-nautique-71	
+72	Lac	lac-sille-sille-le-guillaume-72	
+73	Parc national — accès interdit	coeur-parc-national-vanoise-chien	
+73	Lac	lac-aiguebelette	
+73	Lac de montagne	lac-de-la-plagne-rosuel	
+73	Lac de montagne	lac-de-la-rosiere-courchevel	
+73	Lac	lac-de-la-sassiere	
+73	Lac	lac-de-la-thuile	
+73	Lac de barrage	lac-de-roselend	
+73	Lac de barrage	lac-de-saint-guerin	
+73	Lac — baignade interdite à tous	lac-de-tignes	
+73	Lac — accès interdit	lac-des-vaches-pralognan	
+73	Lac	lac-du-bourget	
+73	Lac de barrage	lac-du-chevril-tignes	
+73	Lac	lac-du-mont-cenis	
+73	Lac	lac-plage-aqualac-aix-les-bains-73	
+73	Lac	lac-saint-andre-grand-lac	
+73	Lacs de montagne	lacs-plan-amont-plan-aval-aussois	
+73	Lac — chiens interdits	plan-deau-saint-jean-de-chevelu	
+74	Lac	bord-lac-leman-publier	
+74	Lac	lac-annecy-plages-municipales	
+74	Lac	lac-d-arvouin-chien	
+74	Lac	lac-de-gers-chien	
+74	Lac — accès interdit	lac-de-la-vogealle-chien	
+74	Lac	lac-de-lessy-chien	
+74	Lac — accès très limité	lac-de-passy-chien	
+74	Lac	lac-de-peyre-grand-bornand-chien	
+74	Lac	lac-des-confins-la-clusaz-chien	
+74	Lac	lac-du-mole-chien	
+74	Lac	lac-vert-passy-chien	
+74	Réserve naturelle — accès interdit	reserve-aiguilles-rouges-lac-blanc-chien	
+74	Lac	reserve-bout-lac-annecy	
+74	Lac	site-pointe-messery	
+75	Point d'eau	lac-daumesnil-paris-12	
+76	Lac	lac-caniel-vittefleur-76	
+77	Point d'eau	lac-bois-le-roi-77	
+77	Point d'eau — accès interdit	lac-grand-voyeux-77	
+77	Point d'eau	lac-jablines-annet-77	
+78	Point d'eau	lac-boucles-seine-moisson-78	
+78	Point d'eau	lac-etangs-hollande-perray-78	
+78	Point d'eau	lac-saint-quentin-en-yvelines-78	
+81	Lac	base-de-loisirs-aigueleze-rivieres	
+81	Lac	lac-de-la-bancalie-terre-de-bancalie	
+81	Lac	lac-de-razisse-teillet	
+81	Lac	lac-de-tecou	
+81	Lac	lac-des-montagnes-mazamet	
+81	Lac	lac-du-laouzas-nages	
+81	Lac	lac-du-merle-lacrouzette	
+82	Point d'eau	base-de-loisirs-saint-nicolas-de-la-grave	
+82	Balade	lac-de-la-piboulette-montauban	
+82	Lac	lac-de-molieres	
+82	Lac	lac-de-parisot	
+82	Point d'eau	plage-dardus-lamothe-capdeville	
+82	Point d'eau	saint-antonin-noble-val-gorges-aveyron	
+84	Lac	etang-de-la-bonde-cabrieres-daigues	
+84	Lac	lac-de-deves-lapalud	
+84	Lac	lac-du-paty-caromb	
+84	Rivière	ouveze-vaison-entrechaux	
+86	Lac	lac-moncontour-active-park-moncontour-86	
+87	Lac	lac-arfeuille-saint-yrieix	
+87	Lac	lac-boischenu-rochechouart	
+87	Lac	lac-saint-pardoux	
+87	Lac	lac-vassiviere-haute-vienne	
+88	Lac	lac-bouzey-sanchey-88	
+90	Lac	etang-veronne-sermamagny-90	
+90	Base de loisirs	lac-malsaucy-sermamagny-90	
+91	Point d'eau	lac-etang-trevoix-ollainville-91	
+91	Point d'eau	lac-port-aux-cerises-draveil-91	
+95	Lac	lac-enghien-enghien-les-bains-95	
+973	Balade	balade-salines-montjoly-973	
