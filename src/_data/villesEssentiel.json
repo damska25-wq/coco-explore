@@ -3962,11 +3962,15 @@
     ]
   },
   "thionville-avec-son-chien": {
-    "html": "<p>À Thionville, la laisse est obligatoire en ville, rappelle la direction des services de la Ville (Républicain Lorrain, 14/05/2025). La Ville publie un règlement des parcs et jardins en PDF (non repris ici). Les parcs ouvrent de 7 h à 21 h du 1er novembre au 30 avril et de 7 h à 23 h du 1er mai au 31 octobre ; pour les parcs Napoléon et Wilson, de 7 h à 19 h du 1er octobre au 30 avril et de 7 h à minuit du 1er mai au 30 septembre.</p><p>L'office de tourisme classe le <a href=\"/fiche-balade-parc-napoleon-thionville-57\">parc Napoléon</a> et le <a href=\"/fiche-balade-parc-wilson-thionville-57\">parc Wilson</a> « animaux acceptés » ; chacun a une aire de jeux, à éviter avec ton chien. En forêt, la règle nationale s'applique : chien à moins de 100 m de toi toute l'année, en laisse hors allées du 15 avril au 30 juin (ONF Thionville, même article).</p>",
+    "html": "<p>À Thionville, la laisse est obligatoire en ville, rappelle la direction des services de la Ville (Républicain Lorrain, 14/05/2025). Dans les parcs et jardins, le règlement municipal (arrêté du 11 avril 2023) impose la laisse, interdit les chiens dans les massifs et sur les aires de jeux, interdit le dressage et la baignade ou l'abreuvement dans les fontaines et pièces d'eau (bornes d'eau potable dans certains parcs), et oblige à ramasser les déjections sous peine d'amende ; la Ville a aussi créé des espaces clos réservés aux chiens. Les parcs ouvrent de 7 h à 21 h du 1er novembre au 30 avril et de 7 h à 23 h du 1er mai au 31 octobre ; pour les parcs Napoléon et Wilson, de 7 h à 19 h du 1er octobre au 30 avril et de 7 h à minuit du 1er mai au 30 septembre.</p><p>L'office de tourisme classe le <a href=\"/fiche-balade-parc-napoleon-thionville-57\">parc Napoléon</a> et le <a href=\"/fiche-balade-parc-wilson-thionville-57\">parc Wilson</a> « animaux acceptés » ; chacun a une aire de jeux, interdite aux chiens. En forêt, la règle nationale s'applique : chien à moins de 100 m de toi toute l'année, en laisse hors allées du 15 avril au 30 juin (ONF Thionville, même article).</p>",
     "sources": [
       {
         "label": "Le Républicain Lorrain — « En ville, la laisse est obligatoire pour votre chien » (14/05/2025)",
         "url": "https://www.republicain-lorrain.fr/culture-loisirs/2025/05/14/le-saviez-vous-en-ville-la-laisse-est-obligatoire-pour-votre-chien"
+      },
+      {
+        "label": "Ville de Thionville — Règlement des parcs et jardins, arrêté n° 2023-002-DCV du 11/04/2023 (lu le 30/11/2026)",
+        "url": "https://www.thionville.fr/fileadmin/user_upload/Arrete_DCV_2023-02_Parcs_et_Jardins_CL.pdf"
       },
       {
         "label": "Ville de Thionville — Parcs et sentiers, horaires (mis à jour le 03/11/2026)",
