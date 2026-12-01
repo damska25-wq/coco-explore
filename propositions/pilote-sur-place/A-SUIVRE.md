@@ -49,3 +49,4 @@
 - lac-etang-noir-seignosse : passerelle rouverte (fin des travaux annoncée par etang-noir.fr), fiche mise à jour le 01/12.
 - lac-etang-des-bois-vieilles-maisons-sur-joudry-45 : horaires de parking du dépliant 2026 confus entre les deux étangs, non repris.
 - lac-du-tolerme : accessibilité PMR divergente sur le site de la commune (FAQ « pas aménagé » / sentier « en grande partie »), seulement « poussette » écrit.
+- belle-ile-en-mer-traversee-plages-56 : tarif chien BreizhGo Océane 6,70 € A/R cité d'après la page de l'office (peut-être ancienne), à vérifier sur breizhgo.bzh.
