@@ -24,3 +24,4 @@
 - Mané Gwen (Plouharnel) : office « sable fin » vs fiche (galets et algues, sources non officielles).
 - Damgan : office « accessible aux chiens du 15/09 au 13/06 » (3 plages) ; la fiche dit l'arrêté 2026-0068 illisible → ajouter la date de l'office dans l'encadré.
 - Golfe du Morbihan rive nord : golfedumorbihan.bzh confirme Locmiquel (Larmor-Baden) autorisé du 01/10 au 30/04, Toulindac et Penboc'h du 01/10 au 31/05 → la fiche peut citer cette source.
+- Lac de Sylans : Montagnes du Jura (organisme du massif) liste Sylans parmi les lacs à baignade interdite en permanence ; l'encadré de la fiche parle seulement de « guides non officiels » → reformuler avec cette source.
