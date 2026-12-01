@@ -43,3 +43,9 @@
 - lac-chemille-sur-indrois-37 : accès PMR divergent (Loches : « pas d'accès PMR » pour la base nautique, Touraine Val de Loire : « accueil PMR »), non écrit.
 - etang-des-essarts-saint-simeon-de-bressieux : Alpes Isère situe l'accès à Saint-Pierre-de-Bressieux.
 - lac-etang-buzancais-esnard-36 : parking de la fiche tiré de park4night (non officiel).
+
+### Lots 052-054
+- etang-aureilhan : la fiche de Mimizan Tourisme (plage du Ponton) coche « Animaux non acceptés » ; la fiche dit qu'aucune règle n'est publiée pour la plage du lac. À trancher (`regleChien: incertain` gardé).
+- lac-etang-noir-seignosse : passerelle rouverte (fin des travaux annoncée par etang-noir.fr), fiche mise à jour le 01/12.
+- lac-etang-des-bois-vieilles-maisons-sur-joudry-45 : horaires de parking du dépliant 2026 confus entre les deux étangs, non repris.
+- lac-du-tolerme : accessibilité PMR divergente sur le site de la commune (FAQ « pas aménagé » / sentier « en grande partie »), seulement « poussette » écrit.
