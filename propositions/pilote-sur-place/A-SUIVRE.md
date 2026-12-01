@@ -13,3 +13,6 @@
 - Grève du Valais (Saint-Brieuc) : l'office écrit « baignade interdite et animaux non autorisés sur la plage jusqu'au 31 décembre 2026 » ; la fiche dit « date de fin non publiée » → mettre à jour (et reformuler après le 31/12/2026).
 - Lerret (Kerlouan) : profil de baignade du ministère « animaux interdits », baignade interdite depuis 2016 ; l'office cite Lerret comme exception estivale pour les chiens (doute ajouté dans l'encadré, regleChien incertain) → appel mairie 02 98 83 93 13 possible.
 - plage-dronne-lisle : position à recaler (fiche 45.3987, 0.6039 ; Dordogne Périgord Tourisme 45.2805778, 0.53833343, ~14 km).
+- Marseillan (le Pous) : zone chiens 50 m (mairie, suivie par la fiche) vs 100 m (Tourisme Hérault, office Archipel de Thau).
+- Agde Tamarissière : un arrêté A_AP_2026_0188 du 03/07/2026 (cité par un site tiers) donnerait une saison du 14/05 au 20/09, contre 25/05-12/09 dans la fiche (office) → lire l'arrêté.
+- Plage de Verdon-sur-Mer (Saint-Nicolas) : Médoc Atlantique affiche « fermeture temporaire » de la plage surveillée, sans date → à contrôler.
