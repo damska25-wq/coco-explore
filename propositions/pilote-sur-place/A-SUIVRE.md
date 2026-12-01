@@ -37,3 +37,9 @@
 ### Lots 045-047
 - lac-tolla-2a : arrêté municipal n° 09/2023 (camping, bivouac, feux, stationnement des véhicules d'hébergement interdits sur toute la commune) absent de la fiche : à décider.
 - lac-base-loisirs-cantefrene : Gironde Tourisme écrit « barbecue strictement interdit », la ligne « Le site » parle de barbecues (Sud Ouest, 2017) : à corriger.
+
+### Lots 048-051
+- balade-plage-surchauffant-vouglans-39 : Terre d'Émeraude Tourisme décrit la plage « sable-cailloux très inclinée », la ligne « Terrain » dit « sable fin, pente douce » (sources privées) : à corriger.
+- lac-chemille-sur-indrois-37 : accès PMR divergent (Loches : « pas d'accès PMR » pour la base nautique, Touraine Val de Loire : « accueil PMR »), non écrit.
+- etang-des-essarts-saint-simeon-de-bressieux : Alpes Isère situe l'accès à Saint-Pierre-de-Bressieux.
+- lac-etang-buzancais-esnard-36 : parking de la fiche tiré de park4night (non officiel).
