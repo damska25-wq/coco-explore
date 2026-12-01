@@ -26,3 +26,10 @@
 - Golfe du Morbihan rive nord : golfedumorbihan.bzh confirme Locmiquel (Larmor-Baden) autorisé du 01/10 au 30/04, Toulindac et Penboc'h du 01/10 au 31/05 → la fiche peut citer cette source.
 - Lac de Sylans : Montagnes du Jura (organisme du massif) liste Sylans parmi les lacs à baignade interdite en permanence ; l'encadré de la fiche parle seulement de « guides non officiels » → reformuler avec cette source.
 - Pont d'Arc (plages Amont et Aval) : Auvergne-Rhône-Alpes Tourisme et Via Ardèche « interdites aux chiens du 15/06 au 15/09 de 9h à 20h » vs fiche et communauté de communes (pendant la surveillance, 2/07-30/08, 12h30-18h30) → trancher.
+
+### Lots 042-044 (01/12/2026 au soir)
+- lac-de-champos-saint-donat : le site du domaine annonce l'ouverture 2027 (22 mai - 31 août 2027) ; la fiche parle encore des dates 2026, à mettre à jour.
+- lac-zone-loisirs-arrou-28 : la fiche Val de Loire FR dit « animaux non autorisés pendant la visite (sauf chiens guides) », la version EN « bienvenus » ; phrase de la fiche « l'office ne dit rien sur les animaux » à revoir.
+- lac-montmeillan-montelimar : « sanitaires » d'après le PLU de l'Agglo, pas la page de la base.
+- lac-etang-des-landes-lussat : la réserve annonce la fermeture de l'observatoire du Grand Affût, vérifier si la fiche en parle.
+- etang-jemaye : ministère de la Santé (2024) « site non équipé de toilettes ni de douches », rien écrit sur les sanitaires.
