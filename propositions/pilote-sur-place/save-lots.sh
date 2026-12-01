@@ -12,7 +12,7 @@ for n in "$@"; do
 done
 [ -z "$files" ] && { echo "rien à enregistrer"; exit 0; }
 bad=0
-for f in $files; do python3 -c "import yaml,sys;yaml.safe_load(open(sys.argv[1]).read().split('---')[1])" "$f" 2>/dev/null || { echo "YAML KO $f"; bad=1; }; done
+for f in $files; do node propositions/pilote-sur-place/yamlcheck.mjs "$f" >/dev/null || { echo "YAML KO $f"; bad=1; }; done
 [ $bad = 1 ] && exit 1
 git add $files && git commit -q -m "Sur place : lots $* [skip netlify]
 
