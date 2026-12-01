@@ -25,3 +25,4 @@
 - Damgan : office « accessible aux chiens du 15/09 au 13/06 » (3 plages) ; la fiche dit l'arrêté 2026-0068 illisible → ajouter la date de l'office dans l'encadré.
 - Golfe du Morbihan rive nord : golfedumorbihan.bzh confirme Locmiquel (Larmor-Baden) autorisé du 01/10 au 30/04, Toulindac et Penboc'h du 01/10 au 31/05 → la fiche peut citer cette source.
 - Lac de Sylans : Montagnes du Jura (organisme du massif) liste Sylans parmi les lacs à baignade interdite en permanence ; l'encadré de la fiche parle seulement de « guides non officiels » → reformuler avec cette source.
+- Pont d'Arc (plages Amont et Aval) : Auvergne-Rhône-Alpes Tourisme et Via Ardèche « interdites aux chiens du 15/06 au 15/09 de 9h à 20h » vs fiche et communauté de communes (pendant la surveillance, 2/07-30/08, 12h30-18h30) → trancher.
