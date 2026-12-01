@@ -16,3 +16,4 @@
 - Marseillan (le Pous) : zone chiens 50 m (mairie, suivie par la fiche) vs 100 m (Tourisme Hérault, office Archipel de Thau).
 - Agde Tamarissière : un arrêté A_AP_2026_0188 du 03/07/2026 (cité par un site tiers) donnerait une saison du 14/05 au 20/09, contre 25/05-12/09 dans la fiche (office) → lire l'arrêté.
 - Plage de Verdon-sur-Mer (Saint-Nicolas) : Médoc Atlantique affiche « fermeture temporaire » de la plage surveillée, sans date → à contrôler.
+- Lac de Pétichet (plage du Miradou) : presse 2026 (Dauphiné, actu.fr, ICI) annonce un parking payant 1 €/h jusqu'à 19 h ; l'office dit « parkings gratuits » → relire quand la mairie publie.
