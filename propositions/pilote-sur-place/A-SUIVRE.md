@@ -10,3 +10,6 @@
 - Sword Beach (Colleville-Montgomery) : office « animaux non acceptés » (règle déjà « incertain »).
 - Villers-sur-Mer : horaires de la règle chiens divergents (10h/19h vs 9h/20h ; mairie 9h/20h).
 - Les Portes-en-Ré (Trousse-Chemise) : fiche office « chiens autorisés du 1/10 au 31/05, avant 9h et après 19h » ; 3e variante horaire face à 9h-20h (office) et 10h-19h30 (arrêté) : à arbitrer.
+- Grève du Valais (Saint-Brieuc) : l'office écrit « baignade interdite et animaux non autorisés sur la plage jusqu'au 31 décembre 2026 » ; la fiche dit « date de fin non publiée » → mettre à jour (et reformuler après le 31/12/2026).
+- Lerret (Kerlouan) : profil de baignade du ministère « animaux interdits », baignade interdite depuis 2016 ; l'office cite Lerret comme exception estivale pour les chiens (doute ajouté dans l'encadré, regleChien incertain) → appel mairie 02 98 83 93 13 possible.
+- plage-dronne-lisle : position à recaler (fiche 45.3987, 0.6039 ; Dordogne Périgord Tourisme 45.2805778, 0.53833343, ~14 km).
