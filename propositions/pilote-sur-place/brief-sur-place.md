@@ -33,3 +33,6 @@ Pour chaque fiche : `slug | trouvé : parking/ombre/eau/sanitaires/accès (liste
 Si `src/en/fiches/<slug>-en.njk` existe, reporte les MÊMES faits dans la fiche EN : ligne `label: "On site"` (icon "i-parking"), traduction fidèle (dates au format « 15 June »), phrase du corps traduite si tu en as ajouté une, source « read on JJ/MM/AAAA ». Vérifie le YAML de chaque fichier modifié : `python3 -c "import yaml,sys;yaml.safe_load(open(sys.argv[1]).read().split('---')[1])" FICHIER`.
 ## Lacs et points d'eau
 Mêmes infos (parking, ombre, eau potable, toilettes, accès, baignade surveillée), sources : commune, office de tourisme, base de loisirs, syndicat du lac, EDF (barrages), département.
+
+## Rappel important
+N'écris JAMAIS dans la fiche ce qui manque (« non publié », « non précisé », « non décrit », « non trouvé par les sources ») : omets simplement l'information absente. Une ligne « Sur place » ne contient que des faits trouvés.
