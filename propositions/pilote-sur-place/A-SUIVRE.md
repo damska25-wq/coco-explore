@@ -19,3 +19,5 @@
 - Lac de Pétichet (plage du Miradou) : presse 2026 (Dauphiné, actu.fr, ICI) annonce un parking payant 1 €/h jusqu'à 19 h ; l'office dit « parkings gratuits » → relire quand la mairie publie.
 - Seignosse : la mairie écrit « animaux non autorisés dans la zone réglementée » et Seignosse Tourisme (Penon, Casernes) « animaux : non » ; la fiche retient interdiction 11h-19h du 01/06 au 30/09 → revérifier.
 - Île-Plage de Saint-Aignan : CRT Val de Loire « baignade autorisée et surveillée juillet-août » vs presse « baignade interdite jusqu'à nouvel ordre » (déjà dans la fiche) → vérifier auprès de la mairie.
+- La Trinité-sur-Mer (Kervillen) : office « les chiens ne sont pas admis » vs mairie (secteur Poulbert-Kervillen avant 10h et après 19h).
+- Sarzeau (Landrezac, Penvins, Roaliguen) : Golfe du Morbihan Vannes Tourisme « chiens autorisés du 16/09 au 14/06 » vs fiche (arrêté 2016 : basse mer, 3 m de l'eau).
