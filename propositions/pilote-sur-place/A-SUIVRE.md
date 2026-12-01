@@ -21,3 +21,6 @@
 - Île-Plage de Saint-Aignan : CRT Val de Loire « baignade autorisée et surveillée juillet-août » vs presse « baignade interdite jusqu'à nouvel ordre » (déjà dans la fiche) → vérifier auprès de la mairie.
 - La Trinité-sur-Mer (Kervillen) : office « les chiens ne sont pas admis » vs mairie (secteur Poulbert-Kervillen avant 10h et après 19h).
 - Sarzeau (Landrezac, Penvins, Roaliguen) : Golfe du Morbihan Vannes Tourisme « chiens autorisés du 16/09 au 14/06 » vs fiche (arrêté 2016 : basse mer, 3 m de l'eau).
+- Mané Gwen (Plouharnel) : office « sable fin » vs fiche (galets et algues, sources non officielles).
+- Damgan : office « accessible aux chiens du 15/09 au 13/06 » (3 plages) ; la fiche dit l'arrêté 2026-0068 illisible → ajouter la date de l'office dans l'encadré.
+- Golfe du Morbihan rive nord : golfedumorbihan.bzh confirme Locmiquel (Larmor-Baden) autorisé du 01/10 au 30/04, Toulindac et Penboc'h du 01/10 au 31/05 → la fiche peut citer cette source.
