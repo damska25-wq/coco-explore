@@ -33,3 +33,7 @@
 - lac-montmeillan-montelimar : « sanitaires » d'après le PLU de l'Agglo, pas la page de la base.
 - lac-etang-des-landes-lussat : la réserve annonce la fermeture de l'observatoire du Grand Affût, vérifier si la fiche en parle.
 - etang-jemaye : ministère de la Santé (2024) « site non équipé de toilettes ni de douches », rien écrit sur les sanitaires.
+
+### Lots 045-047
+- lac-tolla-2a : arrêté municipal n° 09/2023 (camping, bivouac, feux, stationnement des véhicules d'hébergement interdits sur toute la commune) absent de la fiche : à décider.
+- lac-base-loisirs-cantefrene : Gironde Tourisme écrit « barbecue strictement interdit », la ligne « Le site » parle de barbecues (Sud Ouest, 2017) : à corriger.
