@@ -18,3 +18,4 @@
 - Plage de Verdon-sur-Mer (Saint-Nicolas) : Médoc Atlantique affiche « fermeture temporaire » de la plage surveillée, sans date → à contrôler.
 - Lac de Pétichet (plage du Miradou) : presse 2026 (Dauphiné, actu.fr, ICI) annonce un parking payant 1 €/h jusqu'à 19 h ; l'office dit « parkings gratuits » → relire quand la mairie publie.
 - Seignosse : la mairie écrit « animaux non autorisés dans la zone réglementée » et Seignosse Tourisme (Penon, Casernes) « animaux : non » ; la fiche retient interdiction 11h-19h du 01/06 au 30/09 → revérifier.
+- Île-Plage de Saint-Aignan : CRT Val de Loire « baignade autorisée et surveillée juillet-août » vs presse « baignade interdite jusqu'à nouvel ordre » (déjà dans la fiche) → vérifier auprès de la mairie.
