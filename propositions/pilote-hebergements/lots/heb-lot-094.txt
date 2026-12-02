@@ -1,0 +1,10 @@
+hotel-ibis-styles-brive-la-gaillarde
+hotel-ibis-styles-carcassonne-la-cite
+hotel-ibis-styles-dijon-nord-valmy
+hotel-ibis-styles-la-rochelle-centre
+hotel-ibis-styles-porto-vecchio-2a
+hotel-ibis-styles-prevessin-geneve-aeroport
+hotel-ibis-styles-saint-gilles-croix-de-vie
+hotel-ibis-styles-saumur-gare-centre-49
+hotel-ibis-styles-strasbourg-centre-gare-67
+hotel-ibis-styles-strasbourg-centre-petite-france-67

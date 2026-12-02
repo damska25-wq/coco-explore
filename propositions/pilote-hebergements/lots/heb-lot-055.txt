@@ -1,0 +1,10 @@
+bb-hotel-chartres-oceane-28
+bb-hotel-dreux-centre-28
+bb-hotel-dreux-nord-28
+bb-hotel-evreux-27
+bb-hotel-lisieux-parc-expo-14
+bb-hotel-lyon-grand-stade-meyzieu
+bb-hotel-montargis-amilly-45
+bb-hotel-orleans-saint-jean-de-braye-45
+bb-hotel-poitiers-3-futuroscope-chasseneuil-du-poitou
+bb-hotel-quimper-sud-benodet

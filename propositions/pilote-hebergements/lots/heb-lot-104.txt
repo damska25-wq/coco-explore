@@ -1,0 +1,10 @@
+ibis-styles-le-puy-en-velay
+ibis-styles-lyon-villeurbanne-parc-de-la-tete-dor
+ibis-styles-montargis-arboria-pannes-45
+ibis-styles-moulins-centre
+ibis-styles-quiberon-centre-56
+ibis-styles-rouen-centre-rive-gauche-76
+ibis-styles-toulouse-blagnac
+ibis-vitre-centre-35
+kyriad-bourges-sud-18
+kyriad-clermont-sud-pardieu

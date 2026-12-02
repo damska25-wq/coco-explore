@@ -1,0 +1,10 @@
+hotel-ibis-vesoul
+hotel-kyriad-belfort-centre-gare
+hotel-kyriad-bourgoin-jallieu
+hotel-kyriad-issoudun-36
+hotel-kyriad-lannion-perros-guirec-22
+hotel-kyriad-limoges-centre-gare-atrium
+hotel-kyriad-nevers-centre
+hotel-kyriad-niort
+hotel-kyriad-nuits-saint-georges
+hotel-kyriad-pontarlier

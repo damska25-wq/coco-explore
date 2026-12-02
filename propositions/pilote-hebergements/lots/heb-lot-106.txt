@@ -1,0 +1,10 @@
+logis-hotel-la-peyrade-cajarc
+logis-hotel-le-bilboquet-le-puy-en-velay
+logis-hotel-restaurant-du-parc-cransac
+logis-hotel-restaurant-les-pasteliers-lavaur
+logis-hotel-saint-joseph-sancoins-18
+logis-hotel-tribunal-mortagne-au-perche-61
+logis-hotel-victor-hugo-saint-cere
+logis-hotel-voyageurs-malzieu-ville
+logis-latitude-ouest-locronan
+logis-puits-dore-richelieu-37

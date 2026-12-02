@@ -1,0 +1,10 @@
+hotel-ibis-budget-amberieu-en-bugey
+hotel-ibis-budget-besancon-centre-gare
+hotel-ibis-budget-pontarlier
+hotel-ibis-budget-vienne-sud
+hotel-ibis-chateauroux-36
+hotel-ibis-colmar-centre-68
+hotel-ibis-dijon-centre-clemenceau
+hotel-ibis-dijon-gare
+hotel-ibis-dijon-sud-perrigny-les-dijon
+hotel-ibis-montauban

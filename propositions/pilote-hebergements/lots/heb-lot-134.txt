@@ -1,0 +1,10 @@
+hebergement-antibes
+hebergement-appart-hotel-eugenie-louhans
+hebergement-appart-hotel-quimper
+hebergement-appart-lido-gerardmer-88
+hebergement-appartcity-bois-darcy-78
+hebergement-appartcity-lille-euralille-59
+hebergement-appartcity-lille-grand-palais-59
+hebergement-appartcity-mulhouse-68
+hebergement-appartcity-nantes-centre-44
+hebergement-appartcity-reims-51
