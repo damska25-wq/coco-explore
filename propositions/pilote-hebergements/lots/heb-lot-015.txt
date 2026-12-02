@@ -8,3 +8,5 @@ camping-lac-saint-pardoux-freaudour
 camping-lac-varennes-marcon-72
 camping-lac-viam-viam
 camping-le-beaulieu-puilboreau
+camping-huttopia-font-romeu
+camping-ile-aux-cygnes-le-bourget-du-lac
