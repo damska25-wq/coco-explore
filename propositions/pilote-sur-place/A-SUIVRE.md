@@ -65,3 +65,4 @@
 - lac-du-laouzas-nages : Destination Haut-Languedoc, fiche « Plage du Laouzas » « animaux acceptés : oui », fiche de la base « non » ; divergence ajoutée à l'aside, à arbitrer.
 - lac-de-parisot : fiche Cirkwi de l'office « stationnement payant obligatoire ; entrées payantes en juillet-août », contredit « accès gratuit hors saison » : à vérifier.
 - lac-bois-le-roi-77 : règlement 15/01/2026 ouverture 7h-21h, la fiche disait 6h-21h (dans l'encadré).
+- ouveze-vaison-entrechaux : l'office décrit l'aire du Pont Saint-Michel (Entrechaux, pique-nique ombragé, toilettes sèches, parking gratuit) ; lien avec le « Pont Romain » de la fiche non prouvé, non ajouté.
