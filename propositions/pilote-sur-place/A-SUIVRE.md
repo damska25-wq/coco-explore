@@ -58,3 +58,5 @@
 - lac-saint-andre-grand-lac : fiches office « Paddle et chiens interdits » contre « animaux acceptés en laisse » ; fiche dit laisse ; à vérifier auprès de la mairie.
 - bord-lac-leman-publier : l'office parle de baignade des chiens autorisée au parc Maxima, la ville interdit les chiens sur grèves et plages du 15/06 au 15/09 ; non ajouté.
 - lac-mouriscot-biarritz / lac-laroin / lac-de-vinca : accessibilité PMR divergente, non écrite.
+- lac-du-bourget : l'office confirme la plage pour chiens de Mémard, alors que l'aside dit encore que la page Grand Lac ne la cite pas : aside à retoucher.
+- lac-de-saint-guerin : tour complet impossible (arrêté municipal sur la rive gauche selon le guide 2026 de l'office), « À vérifier » reformulé.
