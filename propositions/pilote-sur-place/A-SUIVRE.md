@@ -52,3 +52,9 @@
 - belle-ile-en-mer-traversee-plages-56 : tarif chien BreizhGo Océane 6,70 € A/R cité d'après la page de l'office (peut-être ancienne), à vérifier sur breizhgo.bzh.
 - ile-de-groix-plages-56 : surveillance 1er juillet - 31 août selon groix.fr et l'office, la fiche disait 6 juillet ; divergence dans l'encadré, à trancher.
 - lac-de-matemale : dépliant 2023 de la communauté de communes « Sur site, tenez votre chien en laisse » (règle officielle possible) ; tarif parking 4 € (CC) contre 2 € (OT, page ancienne).
+
+### Lots 058-062
+- lac-du-mont-cenis : arrêté préfectoral de navigation (copie sur savoiepeche.com) interdisant baignade et plongée sur la retenue ; absent de la fiche, à relire sur une source préfectorale.
+- lac-saint-andre-grand-lac : fiches office « Paddle et chiens interdits » contre « animaux acceptés en laisse » ; fiche dit laisse ; à vérifier auprès de la mairie.
+- bord-lac-leman-publier : l'office parle de baignade des chiens autorisée au parc Maxima, la ville interdit les chiens sur grèves et plages du 15/06 au 15/09 ; non ajouté.
+- lac-mouriscot-biarritz / lac-laroin / lac-de-vinca : accessibilité PMR divergente, non écrite.
