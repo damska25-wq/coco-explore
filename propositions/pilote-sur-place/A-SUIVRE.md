@@ -60,3 +60,8 @@
 - lac-mouriscot-biarritz / lac-laroin / lac-de-vinca : accessibilité PMR divergente, non écrite.
 - lac-du-bourget : l'office confirme la plage pour chiens de Mémard, alors que l'aside dit encore que la page Grand Lac ne la cite pas : aside à retoucher.
 - lac-de-saint-guerin : tour complet impossible (arrêté municipal sur la rive gauche selon le guide 2026 de l'office), « À vérifier » reformulé.
+
+### Lots 063-065
+- lac-du-laouzas-nages : Destination Haut-Languedoc, fiche « Plage du Laouzas » « animaux acceptés : oui », fiche de la base « non » ; divergence ajoutée à l'aside, à arbitrer.
+- lac-de-parisot : fiche Cirkwi de l'office « stationnement payant obligatoire ; entrées payantes en juillet-août », contredit « accès gratuit hors saison » : à vérifier.
+- lac-bois-le-roi-77 : règlement 15/01/2026 ouverture 7h-21h, la fiche disait 6h-21h (dans l'encadré).
