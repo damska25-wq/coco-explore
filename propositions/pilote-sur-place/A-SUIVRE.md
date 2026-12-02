@@ -51,3 +51,4 @@
 - lac-du-tolerme : accessibilité PMR divergente sur le site de la commune (FAQ « pas aménagé » / sentier « en grande partie »), seulement « poussette » écrit.
 - belle-ile-en-mer-traversee-plages-56 : tarif chien BreizhGo Océane 6,70 € A/R cité d'après la page de l'office (peut-être ancienne), à vérifier sur breizhgo.bzh.
 - ile-de-groix-plages-56 : surveillance 1er juillet - 31 août selon groix.fr et l'office, la fiche disait 6 juillet ; divergence dans l'encadré, à trancher.
+- lac-de-matemale : dépliant 2023 de la communauté de communes « Sur site, tenez votre chien en laisse » (règle officielle possible) ; tarif parking 4 € (CC) contre 2 € (OT, page ancienne).
