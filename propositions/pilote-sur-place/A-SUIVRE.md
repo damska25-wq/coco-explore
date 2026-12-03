@@ -66,3 +66,9 @@
 - lac-de-parisot : fiche Cirkwi de l'office « stationnement payant obligatoire ; entrées payantes en juillet-août », contredit « accès gratuit hors saison » : à vérifier.
 - lac-bois-le-roi-77 : règlement 15/01/2026 ouverture 7h-21h, la fiche disait 6h-21h (dans l'encadré).
 - ouveze-vaison-entrechaux : l'office décrit l'aire du Pont Saint-Michel (Entrechaux, pique-nique ombragé, toilettes sèches, parking gratuit) ; lien avec le « Pont Romain » de la fiche non prouvé, non ajouté.
+
+## Hébergements, lots 304-305 (03/12/2026)
+- domaine-la-chaumiere-honfleur-14 : CGV du site donnent « 1542 route de Trouville, Vassouy », la fiche dit « Route du Littoral, Vasouy ». Adresse non modifiée.
+- domaine-du-plec-salaunes : site officiel suspendu le 03/12 ; 2,50 €/jour au camping à reconfirmer.
+- cote-thalasso-banyuls : fermé du 29/11 au 17/12/2026 selon l'office ; 22 €/nuit de la brochure 2026 retiré du titre, à revoir avec la brochure 2027.
+- chez-judy-gite-chambres-hotes-pelussin : « Animal 12 € » sans unité nette, retiré du titre.
