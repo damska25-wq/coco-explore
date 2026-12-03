@@ -72,3 +72,6 @@
 - domaine-du-plec-salaunes : site officiel suspendu le 03/12 ; 2,50 €/jour au camping à reconfirmer.
 - cote-thalasso-banyuls : fermé du 29/11 au 17/12/2026 selon l'office ; 22 €/nuit de la brochure 2026 retiré du titre, à revoir avec la brochure 2027.
 - chez-judy-gite-chambres-hotes-pelussin : « Animal 12 € » sans unité nette, retiré du titre.
+- gite-cle-des-champs-vivoin-72 (lot 308) : aucune source officielle trouvée (seulement annuaires), titre neutre ; candidat à suppression avec 301 si l'utilisateur le décide.
+- gite-chemin-de-lesquiron-samatan (lot 308) : 12 €/animal/nuit lu dans une copie de 2025 de la page Gîtes de France, retiré du titre.
+- gite-clos-du-buisson-saint-aubin-sur-gaillon-27 (lot 308) : Normandie Tourisme dit « sans supplément » et « 10 € » sur la même page.
