@@ -75,3 +75,6 @@
 - gite-cle-des-champs-vivoin-72 (lot 308) : aucune source officielle trouvée (seulement annuaires), titre neutre ; candidat à suppression avec 301 si l'utilisateur le décide.
 - gite-chemin-de-lesquiron-samatan (lot 308) : 12 €/animal/nuit lu dans une copie de 2025 de la page Gîtes de France, retiré du titre.
 - gite-clos-du-buisson-saint-aubin-sur-gaillon-27 (lot 308) : Normandie Tourisme dit « sans supplément » et « 10 € » sur la même page.
+- gite-la-toue-de-loire-chaumont-sur-loire-41 (lot 310) : sources officielles contradictoires (office « acceptés », liste Gîtes de France 41 et FAQ Val de Loire « non autorisés ») ; titre « accueil des chiens à confirmer ».
+- gite-le-cap-fecamp-76 (lot 310) : forfait 25 €/séjour sous un intertitre « Tarifs 2025 », offices « à partir de 25 € » ; retiré du titre.
+- gite-la-chapelle-mille-etangs (lot 310) : 7 €/jour (Haute-Saône Tourisme) contre 8 €/jour (Bourgogne Tourisme).
