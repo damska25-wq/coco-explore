@@ -78,3 +78,4 @@
 - gite-la-toue-de-loire-chaumont-sur-loire-41 (lot 310) : sources officielles contradictoires (office « acceptés », liste Gîtes de France 41 et FAQ Val de Loire « non autorisés ») ; titre « accueil des chiens à confirmer ».
 - gite-le-cap-fecamp-76 (lot 310) : forfait 25 €/séjour sous un intertitre « Tarifs 2025 », offices « à partir de 25 € » ; retiré du titre.
 - gite-la-chapelle-mille-etangs (lot 310) : 7 €/jour (Haute-Saône Tourisme) contre 8 €/jour (Bourgogne Tourisme).
+- gite-le-saule-barentin-76 (lot 311) : promotion de 248 € jusqu'au 17/12/2026 à retirer ensuite ; contradiction « non limité » / « 1 animal max » sur la fiche Gîtes de France.
