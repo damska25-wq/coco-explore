@@ -9,3 +9,4 @@ Projet Coco Explore (guide pour voyager avec son chien), repo /home/user/coco-ex
 - VIE PRIVÉE : jamais de nom de famille, de portable personnel ni d'adresse de domicile d'un particulier (propriétaire de gîte) ; un prénom publié par la personne est accepté ; si tu en trouves, retire-les et signale-le.
 - Vérifie chaque fichier modifié avec `node propositions/pilote-sur-place/yamlcheck.mjs FICHIER` (depuis /home/user/coco-explore).
 - Termine par le rapport du brief (très court).
+- Fichiers de travail temporaires : seulement dans un dossier propre à toi, /tmp/claude-0/agent-<premier slug de ta liste>/ (d'autres agents travaillent en parallèle). Préfère l'outil Edit aux scripts.
