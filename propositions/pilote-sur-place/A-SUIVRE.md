@@ -84,3 +84,4 @@
 - Lot 330 (03-04/12) : recherche web bloquée (limite Parallel Search), seulement nettoyage + 2 portables de particuliers retirés (Houdan, Beaumont-en-Beine) ; à refaire (lots/A-REFAIRE.txt). Canivotte Saint-Mars : infos chiens d'EmmèneTonChien à remplacer.
 - hebergement-haubette-meurville-10 (lot 333) : l'office Aube Champagne affiche « Fermé temporairement » ; à vérifier.
 - Hôtel La Baignoire (Lacanau, 04/12) : le site parle d'un « petit supplément » sans montant ; 15 € seulement selon Médoc Atlantique Tourisme, retiré du titre. À relire avant d'y remettre un chiffre.
+- Hôtel L'Européen (Tarbes, 04/12) : site de l'hôtel « animaux non admis dans les chambres », office « animaux acceptés » → titre « accueil des chiens à confirmer ». Passer en « chiens non acceptés » si l'hôtel confirme.
