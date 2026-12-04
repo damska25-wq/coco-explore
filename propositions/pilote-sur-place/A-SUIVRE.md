@@ -80,3 +80,4 @@
 - gite-la-chapelle-mille-etangs (lot 310) : 7 €/jour (Haute-Saône Tourisme) contre 8 €/jour (Bourgogne Tourisme).
 - gite-le-saule-barentin-76 (lot 311) : promotion de 248 € jusqu'au 17/12/2026 à retirer ensuite ; contradiction « non limité » / « 1 animal max » sur la fiche Gîtes de France.
 - hebergement-alpes-hotel-du-pralong-courchevel (lot 316) : site 90 €/animal/nuit contre office « à partir de 50 € » ; titre sans supplément. hebergement-anova-montgenevre : CGV 15 €/nuit contre grille 15 €/jour, retiré du titre. hebergement-antibes : fiche regroupée sans source d'établissement, à reprendre hôtel par hôtel.
+- hebergement-domaine-bas-chitray-menil-53 et hebergement-domaine-bellevue-neufmoutiers-77 (lot 326) : 2 chiens max, catégorisés refusés reposent encore sur EmmèneTonChien (Qualidog), à retirer ou confirmer.
