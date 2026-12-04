@@ -79,3 +79,4 @@
 - gite-le-cap-fecamp-76 (lot 310) : forfait 25 €/séjour sous un intertitre « Tarifs 2025 », offices « à partir de 25 € » ; retiré du titre.
 - gite-la-chapelle-mille-etangs (lot 310) : 7 €/jour (Haute-Saône Tourisme) contre 8 €/jour (Bourgogne Tourisme).
 - gite-le-saule-barentin-76 (lot 311) : promotion de 248 € jusqu'au 17/12/2026 à retirer ensuite ; contradiction « non limité » / « 1 animal max » sur la fiche Gîtes de France.
+- hebergement-alpes-hotel-du-pralong-courchevel (lot 316) : site 90 €/animal/nuit contre office « à partir de 50 € » ; titre sans supplément. hebergement-anova-montgenevre : CGV 15 €/nuit contre grille 15 €/jour, retiré du titre. hebergement-antibes : fiche regroupée sans source d'établissement, à reprendre hôtel par hôtel.
