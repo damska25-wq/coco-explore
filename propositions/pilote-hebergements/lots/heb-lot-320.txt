@@ -1,7 +1,3 @@
-hebergement-bb-selestat-67
-hebergement-bb-verdun-sud-55
-hebergement-bb-villepinte-93
-hebergement-bb-vitry-94
 hebergement-beatus-cambrai-59
 hebergement-beau-soleil-lavandou
 hebergement-becassier-annot

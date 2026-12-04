@@ -6,5 +6,3 @@ hotel-barriere-golf-deauville-14
 hotel-barriere-le-normandy-deauville-14
 hotel-barriere-le-royal-deauville-14
 hotel-base-camp-lodge-bourg-saint-maurice
-hotel-bb-albi
-hotel-bb-chateaufarine-besancon
