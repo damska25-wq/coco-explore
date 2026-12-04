@@ -525,7 +525,8 @@ export default function (eleventyConfig) {
       // le bout de phrase qui contient le mot, jusqu'au séparateur suivant.
       .replace(/(?:\s*[—–:,]\s*|^|(?<=[.;!]\s))[^—–:,;.()]*\b(?:confiance|confidence)\b[^—–;.]*(?:\([^()]*\))?[^—–;.()]*[.;]?/gi, "")
       .replace(/\(\s*\)/g, "")
-      .replace(/\s+([.,;])/g, "$1")
+      .replace(/\s+([.,])/g, "$1")
+      .replace(/(?<!&#?\w+)\s*;\s*/g, " ; ")
       .replace(/^[\s.,;—–-]+|[\s,;—–-]+$/g, "")
       .trim();
   // Téléphone et adresse postale pour le JSON-LD des établissements, seulement quand
