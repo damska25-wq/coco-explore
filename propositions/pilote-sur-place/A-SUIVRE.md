@@ -83,3 +83,4 @@
 - hebergement-domaine-bas-chitray-menil-53 et hebergement-domaine-bellevue-neufmoutiers-77 (lot 326) : 2 chiens max, catégorisés refusés reposent encore sur EmmèneTonChien (Qualidog), à retirer ou confirmer.
 - Lot 330 (03-04/12) : recherche web bloquée (limite Parallel Search), seulement nettoyage + 2 portables de particuliers retirés (Houdan, Beaumont-en-Beine) ; à refaire (lots/A-REFAIRE.txt). Canivotte Saint-Mars : infos chiens d'EmmèneTonChien à remplacer.
 - hebergement-haubette-meurville-10 (lot 333) : l'office Aube Champagne affiche « Fermé temporairement » ; à vérifier.
+- Hôtel La Baignoire (Lacanau, 04/12) : le site parle d'un « petit supplément » sans montant ; 15 € seulement selon Médoc Atlantique Tourisme, retiré du titre. À relire avant d'y remettre un chiffre.
