@@ -1,0 +1,50 @@
+# Coco Explore
+
+> Guide gratuit, en français, pour voyager et sortir avec son chien partout en France : les 101 départements (métropole et outre-mer : Guadeloupe, Martinique, Guyane, La Réunion, Mayotte), plus de 11 000 fiches. Chaque fiche dit si les chiens sont acceptés et à quelles conditions, d'après des sources officielles (site de l'établissement, mairie, arrêté municipal, office de tourisme, gestionnaire du site), avec la date de lecture des sources et les points encore incertains signalés.
+
+Catégories : plages, balades, lacs, hébergements, restaurants, vétérinaires (dont urgences), toiletteurs, dogwash (stations de lavage pour chien en libre-service), pension canine et garde de chien, éducation canine et clubs canins, parcs canins, activités avec son chien.
+
+Le site a commencé dans le Var (Provence-Alpes-Côte d'Azur) et couvre aujourd'hui toute la France. Il est indépendant, gratuit pour les visiteurs, sans publicité sur les fiches.
+
+## Pages principales
+
+- [Accueil](https://cocoexplore.com/) : recherche par ville, carte, guides et accès aux 101 départements
+- [Autour de moi](https://cocoexplore.com/autour-de-moi) : les adresses les plus proches de sa position, par catégorie
+- [Notre méthode](https://cocoexplore.com/notre-methode) : comment chaque fiche est vérifiée et sourcée
+- [Questions fréquentes](https://cocoexplore.com/faq)
+- [À propos](https://cocoexplore.com/a-propos)
+
+## Catégories (toute la France, puis par département)
+
+- [Plages où les chiens sont acceptés](https://cocoexplore.com/plage-chien)
+- [Balades avec son chien](https://cocoexplore.com/balade-chien)
+- [Lacs avec son chien](https://cocoexplore.com/lac-chien)
+- [Hébergements qui acceptent les chiens](https://cocoexplore.com/hebergement-chien)
+- [Restaurants qui acceptent les chiens](https://cocoexplore.com/restaurant-chien)
+- [Vétérinaires](https://cocoexplore.com/veterinaire-chien)
+- [Dogwash](https://cocoexplore.com/dogwash-chien)
+- [Toiletteurs](https://cocoexplore.com/toiletteur-chien)
+- [Pension canine et garde de chien](https://cocoexplore.com/garde-pension-chien)
+- [Éducation canine et clubs canins](https://cocoexplore.com/education-canine)
+- [Parcs canins](https://cocoexplore.com/parc-canin)
+
+Pages département : https://cocoexplore.com/departement-<nom> (exemple : [Var](https://cocoexplore.com/departement-var)). Pages ville (environ 240 villes) : https://cocoexplore.com/<ville>-avec-son-chien (exemples : [Nice](https://cocoexplore.com/nice-avec-son-chien), [Bordeaux](https://cocoexplore.com/bordeaux-avec-son-chien), [Annecy](https://cocoexplore.com/annecy-avec-son-chien)).
+
+## Guides pratiques
+
+- [Tous les guides](https://cocoexplore.com/guides)
+- [Règles des plages pour les chiens](https://cocoexplore.com/guide-regles-plages-chien)
+- [Voyager en train avec son chien](https://cocoexplore.com/guide-train-chien)
+- [Voyager en avion avec son chien](https://cocoexplore.com/guide-avion-chien)
+- [Prendre le ferry avec son chien](https://cocoexplore.com/guide-ferry-chien)
+- [Voyager en voiture avec son chien](https://cocoexplore.com/guide-voiture-chien)
+- [Partir à l'étranger avec son chien](https://cocoexplore.com/guide-voyage-etranger-chien)
+- [Randonnée : règles pour les chiens](https://cocoexplore.com/guide-randonnee-regles-chien)
+- [Urgence vétérinaire en vacances](https://cocoexplore.com/guide-urgence-veterinaire-chien)
+- [Faire garder son chien pendant les vacances](https://cocoexplore.com/guide-garde-chien-vacances)
+- [Check-list des vacances avec son chien](https://cocoexplore.com/guide-checklist-vacances-chien)
+
+## Optional
+
+- [Version anglaise (partielle)](https://cocoexplore.com/en/)
+- [Plan du site (sitemap)](https://cocoexplore.com/sitemap.xml)
