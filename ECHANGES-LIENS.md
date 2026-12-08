@@ -182,3 +182,8 @@ Statut : `envoyé` · `réponse` · `lien reçu` · `refus`. Textes dans `propos
 - **Réponses envoyées le 16/11/2026** (après la mise en ligne de 15 h 39) : La Maison Plûme, Domaine Arleblanc, Camping de l'Océan (Kerhostin), Pôle Canin (Cestas), Debbie et les chiens (mot de remerciement).
 
 - **Envoyés le 20/11/2026** (après la mise en ligne du 20/11) : réponses au Camping La Grande Tortue, à Poppy's Dogs et au Dogwash Mende ; séries 9 (n° 108-117, sauf 115) et 10 (n° 118-127). 125 demandes de liens envoyées au total (105 au 18/11, n° 115 le 19/11, 19 le 20/11).
+
+## Offices de tourisme (proposition de lien / partenariat)
+
+- **Envoyés le 08/12/2026** par l'utilisateur (mails dans `propositions/liens-entrants/A-COPIER-2026-12-08.md`) : offices de tourisme de Sainte-Maxime (contact@sainte-maxime.com), Cogolin (cogolin@golfe-sainttropez-tourisme.fr), Saint-Tropez (info@sainttropeztourisme.com), Ramatuelle (office@ramatuelle-tourisme.com), Gassin (accueil@gassin.eu). Demande : un lien vers la page ville (ou la page du Var) depuis leur site, ou une autre forme de collaboration. En attente de réponse. Point à éclaircir si Ramatuelle répond : Pampelonne, « hors zones de baignade » sur notre fiche contre « toutes les plages en laisse » dans leur FAQ.
+- **Deuxième série préparée le 08/12/2026** (même fichier, pas encore envoyée) : Grimaud, Bandol, Provence Méditerranée (Hyères et Toulon), Le Lavandou, Bormes-les-Mimosas, Cavalaire-sur-Mer, La Croix-Valmer, Saint-Raphaël, Fréjus.
