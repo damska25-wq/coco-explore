@@ -8,7 +8,7 @@ But : ajouter à chaque fiche de balade les infos pratiques utiles au propriéta
 - **Ombre** : forêt, pinède, sentier exposé (seulement si la source le dit).
 - **Eau** : point d'eau potable, fontaine, ruisseau ou rivière où le chien peut boire ou se baigner ; sinon « prévoir de l'eau » seulement si la source le conseille.
 - **Terrain** : sentier rocailleux, chemin large, goudron, passages délicats (échelles, rochers) gênants pour un chien.
-- **Règles chiens** : laisse obligatoire, troupeaux et patous, zones interdites (réserve, cœur de parc national, nidification), fermetures des massifs l'été (risque incendie, arrêté préfectoral du Var : accès aux massifs réglementé du 21 juin au 20 septembre selon le niveau de risque, carte quotidienne), chasse.
+- **Règles chiens** : laisse obligatoire, troupeaux et patous, zones interdites (réserve, cœur de parc national, nidification), fermetures des massifs l'été pour risque incendie (arrêté préfectoral du département concerné, par ex. Var, Bouches-du-Rhône, Alpes-Maritimes, Vaucluse, Hérault, Gard, Corse : accès réglementé l'été selon le niveau de risque), chasse.
 
 ## Sources acceptées
 Office de tourisme (fiche de la balade), commune, Conservatoire du littoral, Parc national de Port-Cros, Département du Var (randonnées, Espaces naturels sensibles), ONF, préfecture du Var, Fédération française de randonnée (topos officiels). **Pas** d'annuaires, d'avis, de blogs, de Visorando/AllTrails (sauf si l'office de tourisme y renvoie lui-même) ni de Google Maps. Si les sources divergent, le dire une seule fois dans l'encadré « À vérifier ».
