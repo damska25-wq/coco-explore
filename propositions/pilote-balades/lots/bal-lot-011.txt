@@ -1,0 +1,10 @@
+src/fiches/balade-tour-fort-des-tetes-briancon.njk
+src/fiches/ecrins.njk
+src/fiches/torrent-du-rabioux-chateauroux-les-alpes.njk
+src/fiches/activite-safari-peaugres.njk
+src/fiches/balade-bois-chateau-cheze-cheylard.njk
+src/fiches/balade-bords-rhone-serrieres.njk
+src/fiches/balade-corniches-eyrieux.njk
+src/fiches/balade-dolce-via-cheylard-saint-agreve.njk
+src/fiches/balade-dolce-via.njk
+src/fiches/balade-foret-bauzon-mazan-abbaye.njk

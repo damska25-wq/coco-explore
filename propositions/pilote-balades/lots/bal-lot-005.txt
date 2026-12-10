@@ -1,0 +1,10 @@
+src/fiches/saint-jeannet-baou.njk
+src/fiches/sentier-tire-poil-antibes.njk
+src/fiches/activite-aire-canine-domaine-de-la-tour-la-ciotat.njk
+src/fiches/balade-alpilles-caume.njk
+src/fiches/balade-belvedere-en-vau-cassis.njk
+src/fiches/balade-camargue-digue-mer.njk
+src/fiches/balade-cap-canaille-semaphore-route-des-cretes-cassis.njk
+src/fiches/balade-circuit-littoral-vitrolles-marettes.njk
+src/fiches/balade-corniche-kennedy-marseille-7e-13.njk
+src/fiches/balade-defens-eyguieres-tour-des-opies.njk

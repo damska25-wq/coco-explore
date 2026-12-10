@@ -1,0 +1,10 @@
+src/fiches/balade-cirque-salazie-hell-bourg-974.njk
+src/fiches/balade-foret-bebour-belouve-974.njk
+src/fiches/balade-jardin-etat-saint-denis-974.njk
+src/fiches/balade-pas-bellecombe-formica-leo-974.njk
+src/fiches/balade-piton-des-neiges-974.njk
+src/fiches/balade-roche-ecrite-plaine-chicots-974.njk
+src/fiches/balade-sentier-providence-saint-denis-974.njk
+src/fiches/balade-chiens-errants-mayotte-976.njk
+src/fiches/balade-ilot-mbouzi-976.njk
+src/fiches/balade-pointe-mahabou-mamoudzou-976.njk

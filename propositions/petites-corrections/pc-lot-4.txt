@@ -1,0 +1,13 @@
+- gite-clos-du-buisson-saint-aubin-sur-gaillon-27 (lot 308) : Normandie Tourisme dit « sans supplément » et « 10 € » sur la même page.
+- gite-la-toue-de-loire-chaumont-sur-loire-41 (lot 310) : sources officielles contradictoires (office « acceptés », liste Gîtes de France 41 et FAQ Val de Loire « non autorisés ») ; titre « accueil des chiens à confirmer ».
+- gite-le-cap-fecamp-76 (lot 310) : forfait 25 €/séjour sous un intertitre « Tarifs 2025 », offices « à partir de 25 € » ; retiré du titre.
+- gite-la-chapelle-mille-etangs (lot 310) : 7 €/jour (Haute-Saône Tourisme) contre 8 €/jour (Bourgogne Tourisme).
+- gite-le-saule-barentin-76 (lot 311) : promotion de 248 € jusqu'au 17/12/2026 à retirer ensuite ; contradiction « non limité » / « 1 animal max » sur la fiche Gîtes de France.
+- hebergement-alpes-hotel-du-pralong-courchevel (lot 316) : site 90 €/animal/nuit contre office « à partir de 50 € » ; titre sans supplément. hebergement-anova-montgenevre : CGV 15 €/nuit contre grille 15 €/jour, retiré du titre. hebergement-antibes : fiche regroupée sans source d'établissement, à reprendre hôtel par hôtel.
+- hebergement-domaine-bas-chitray-menil-53 et hebergement-domaine-bellevue-neufmoutiers-77 (lot 326) : 2 chiens max, catégorisés refusés reposent encore sur EmmèneTonChien (Qualidog), à retirer ou confirmer.
+- Lot 330 (03-04/12) : recherche web bloquée (limite Parallel Search), seulement nettoyage + 2 portables de particuliers retirés (Houdan, Beaumont-en-Beine) ; à refaire (lots/A-REFAIRE.txt). Canivotte Saint-Mars : infos chiens d'EmmèneTonChien à remplacer.
+- hebergement-haubette-meurville-10 (lot 333) : l'office Aube Champagne affiche « Fermé temporairement » ; à vérifier.
+- Hôtel La Baignoire (Lacanau, 04/12) : le site parle d'un « petit supplément » sans montant ; 15 € seulement selon Médoc Atlantique Tourisme, retiré du titre. À relire avant d'y remettre un chiffre.
+- Hôtel L'Européen (Tarbes, 04/12) : site de l'hôtel « animaux non admis dans les chambres », office « animaux acceptés » → titre « accueil des chiens à confirmer ». Passer en « chiens non acceptés » si l'hôtel confirme.
+- Hôtel One Loft (Obernai, 04/12) : accueil du site « animaux acceptés, 5 € », CGL art. 15 « animaux non admis dans les lieux loués » → titre « à confirmer ».
+- Villa Camille (Banyuls, 04/12) : FAQ de l'hôtel « animaux acceptés (pas dans l'espace bien-être) », office (01/12/2026) « Animaux non acceptés » → titre « à confirmer ». Hôtel Versailles (Villefranche) : accueil « animaux acceptés », fiche chambre double sup. vue mer « non admis », doute dans la fiche.

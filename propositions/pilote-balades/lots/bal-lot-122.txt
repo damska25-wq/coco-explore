@@ -1,0 +1,10 @@
+src/fiches/balade-foret-domaniale-mouliere.njk
+src/fiches/balade-foret-domaniale-vouille-saint-hilaire.njk
+src/fiches/balade-parc-blossac-poitiers.njk
+src/fiches/balade-parc-cremault-bonneuil-matours.njk
+src/fiches/balade-parc-pres-mignons-poitiers.njk
+src/fiches/balade-parc-saint-cyr-beaumont-saint-cyr.njk
+src/fiches/balade-sentier-berges-clain-poitiers.njk
+src/fiches/balade-site-de-la-manu-chatellerault-86.njk
+src/fiches/balade-voie-verte-sylvain-chavanel-chatellerault-loudun.njk
+src/fiches/balade-voie-verte-vallees-v94.njk

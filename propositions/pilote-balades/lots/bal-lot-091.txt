@@ -1,0 +1,10 @@
+src/fiches/balade-vosges-nord-niederbronn-67.njk
+src/fiches/balade-berges-doller-mulhouse-68.njk
+src/fiches/balade-champ-de-mars-colmar-68.njk
+src/fiches/balade-grand-ballon-markstein-68.njk
+src/fiches/balade-lac-blanc-lac-noir-orbey-68.njk
+src/fiches/balade-lac-kruth-wildenstein-68.njk
+src/fiches/balade-lac-truites-soultzeren-68.njk
+src/fiches/balade-parc-a-sculptures-william-wyler-mulhouse-68.njk
+src/fiches/balade-parc-chateau-deau-colmar-68.njk
+src/fiches/balade-parc-steinbach-mulhouse-68.njk

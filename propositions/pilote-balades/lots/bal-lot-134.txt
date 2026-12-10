@@ -1,0 +1,10 @@
+src/fiches/balade-parc-themericourt-95.njk
+src/fiches/balade-patte-oie-gonesse-95.njk
+src/fiches/balade-vexin-francais-95.njk
+src/fiches/balade-3eme-chute-carbet-971.njk
+src/fiches/balade-grands-fonds-971.njk
+src/fiches/balade-soufriere-chutes-carbet-971.njk
+src/fiches/balade-montagne-pelee-972.njk
+src/fiches/balade-presquile-caravelle-972.njk
+src/fiches/balade-savane-fort-de-france-972.njk
+src/fiches/balade-sentier-grand-riviere-972.njk

@@ -1,0 +1,10 @@
+src/fiches/balade-jardin-raymond-vi-toulouse-31.njk
+src/fiches/balade-jardin-royal-toulouse-31.njk
+src/fiches/balade-parc-chateau-lareole-31.njk
+src/fiches/balade-parc-maourine-toulouse-31.njk
+src/fiches/balade-superbagneres-par-la-cremaillere-luchon.njk
+src/fiches/balade-toulouse-garonne-caniparcs.njk
+src/fiches/gr861-via-garona-cazeres.njk
+src/fiches/lac-doo-comminges.njk
+src/fiches/village-gaulois-rieux-volvestre.njk
+src/fiches/au-bord-de-ladour-riscle.njk

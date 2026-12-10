@@ -1,0 +1,10 @@
+src/fiches/balade-trois-chapelles-digne.njk
+src/fiches/balade-cascade-fontcouverte-nevache.njk
+src/fiches/balade-croix-de-toulouse-briancon.njk
+src/fiches/balade-fort-des-salettes-briancon.njk
+src/fiches/balade-lac-de-roue-arvieux.njk
+src/fiches/balade-lac-lavoir-vallee-etroite-nevache.njk
+src/fiches/balade-lac-miroir-ceillac.njk
+src/fiches/balade-parc-de-la-pepiniere-gap.njk
+src/fiches/balade-pierre-arnoux-savines-le-lac.njk
+src/fiches/balade-plan-deau-embrun.njk

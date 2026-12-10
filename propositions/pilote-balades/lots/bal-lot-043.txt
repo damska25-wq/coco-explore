@@ -1,0 +1,10 @@
+src/fiches/balade-parc-mauresque-arcachon.njk
+src/fiches/balade-sentier-littoral-andernos.njk
+src/fiches/balade-voie-verte-roger-lapebie-creon.njk
+src/fiches/berges-garonne-bordeaux.njk
+src/fiches/dune-du-pilat.njk
+src/fiches/parc-aux-angeliques-bordeaux.njk
+src/fiches/parc-berges-garonne-bordeaux.njk
+src/fiches/parc-bordelais-bordeaux.njk
+src/fiches/parc-jardin-public-bordeaux.njk
+src/fiches/parc-majolan-blanquefort.njk

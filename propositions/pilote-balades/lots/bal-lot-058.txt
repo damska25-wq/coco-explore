@@ -1,0 +1,10 @@
+src/fiches/balade-circuit-sainte-marie-pornic-44.njk
+src/fiches/balade-cote-sauvage-sentier-douaniers-croisic-44.njk
+src/fiches/balade-foret-domaniale-gavre-44.njk
+src/fiches/balade-foret-escoublac-la-baule-44.njk
+src/fiches/balade-ile-versailles-nantes-44.njk
+src/fiches/balade-jardin-plantes-nantes-44.njk
+src/fiches/balade-marais-salants-guerande-44.njk
+src/fiches/balade-parc-des-dryades-la-baule-44.njk
+src/fiches/balade-parc-gaudiniere-nantes-44.njk
+src/fiches/balade-parc-grand-blottereau-nantes-44.njk

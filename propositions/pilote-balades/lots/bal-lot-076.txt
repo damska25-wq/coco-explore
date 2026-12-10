@@ -1,0 +1,10 @@
+src/fiches/balade-tour-lac-settons-58.njk
+src/fiches/balade-ver-vert-nevers-58.njk
+src/fiches/balade-bocage-sains-du-nord-59.njk
+src/fiches/balade-bords-escaut-cambrai-59.njk
+src/fiches/balade-foret-mormal-59.njk
+src/fiches/balade-jardin-olieux-lille-59.njk
+src/fiches/balade-jardin-vauban-lille-59.njk
+src/fiches/balade-parc-barbieux-roubaix-59.njk
+src/fiches/balade-parc-citadelle-lille-59.njk
+src/fiches/balade-parc-dondaines-lille-59.njk

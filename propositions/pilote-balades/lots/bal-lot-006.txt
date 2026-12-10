@@ -1,0 +1,10 @@
+src/fiches/balade-garlaban-aubagne.njk
+src/fiches/balade-gr2013-la-fare-les-oliviers-velaux.njk
+src/fiches/balade-jardin-de-la-ville-la-ciotat.njk
+src/fiches/balade-parc-du-mugel-la-ciotat.njk
+src/fiches/balade-parc-henri-fabre-marseille-8e-13.njk
+src/fiches/balade-parc-pastre-marseille-8e-13.njk
+src/fiches/balade-port-miou-port-pin-cassis.njk
+src/fiches/balade-sainte-victoire.njk
+src/fiches/balade-sentier-patrimoine-saint-chamas.njk
+src/fiches/balade-voie-douce-patrick-bore-la-ciotat.njk

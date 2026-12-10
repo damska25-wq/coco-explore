@@ -1,0 +1,10 @@
+src/fiches/balade-parc-montjoly-chamalieres-63.njk
+src/fiches/cretes-sancy-gr30-63.njk
+src/fiches/gorges-durolle-thiers-63.njk
+src/fiches/gorges-enval.njk
+src/fiches/gorges-sioule-meandre-queuille.njk
+src/fiches/parc-bargoin-chamalieres-63.njk
+src/fiches/parc-fenestre-bourboule.njk
+src/fiches/parc-montjuzet-clermont-ferrand.njk
+src/fiches/plateau-de-gergovie.njk
+src/fiches/puy-sancy-ascension-63.njk

@@ -1,0 +1,10 @@
+src/fiches/balade-coulee-verte-sud-parisien-92.njk
+src/fiches/balade-foret-fausses-reposes-92.njk
+src/fiches/balade-foret-meudon-chaville-92.njk
+src/fiches/balade-ile-jatte-92.njk
+src/fiches/balade-ile-saint-germain-92.njk
+src/fiches/balade-mont-valerien-suresnes-92.njk
+src/fiches/balade-parc-chanteraines-92.njk
+src/fiches/balade-parc-frederic-pic-92.njk
+src/fiches/balade-parc-saint-cloud-92.njk
+src/fiches/balade-parc-sceaux-92.njk

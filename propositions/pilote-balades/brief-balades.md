@@ -30,3 +30,4 @@ Office de tourisme (fiche de la balade), commune, Conservatoire du littoral, Par
 
 ## Rapport (réponse finale)
 Pour chaque fiche : `slug | trouvé : parcours/parking/ombre/eau/terrain/règles | source(s) URL | doute éventuel`. Puis le total de fiches enrichies.
+- Sources : quand l'outil ne donne pas de date de copie, écrire « lu le » + date du jour de la lecture (toujours une mention « lu(e) le JJ/MM/AAAA » dans la carte Sources), en plus de la date de mise à jour de la page si elle est affichée.

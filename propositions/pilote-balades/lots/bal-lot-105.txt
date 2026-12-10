@@ -1,0 +1,10 @@
+src/fiches/caniparc-batignolles-paris-17.njk
+src/fiches/caniparc-boulevard-serurier-paris-19.njk
+src/fiches/caniparc-mail-pierre-desproges-paris-11.njk
+src/fiches/caniparc-quai-jemmapes-paris-10.njk
+src/fiches/caniparc-quai-saint-bernard-paris-5.njk
+src/fiches/champ-de-mars-paris-7.njk
+src/fiches/coulee-verte-rene-dumont-paris-12.njk
+src/fiches/jardin-luxembourg-paris-6.njk
+src/fiches/jardin-nelson-mandela-paris-1.njk
+src/fiches/jardin-tuileries-paris-1.njk

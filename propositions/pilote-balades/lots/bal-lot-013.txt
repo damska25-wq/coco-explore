@@ -1,0 +1,10 @@
+src/fiches/balade-plateau-rocroi-08.njk
+src/fiches/balade-promenade-george-sand-revin-08.njk
+src/fiches/balade-voie-verte-semoy-08.njk
+src/fiches/activite-plateau-de-beille.njk
+src/fiches/balade-3-jasses-campels-ax-3-domaines-09.njk
+src/fiches/balade-castella-de-labarre-foix-09.njk
+src/fiches/balade-chateau-de-montsegur-09.njk
+src/fiches/balade-dans-massat-09.njk
+src/fiches/balade-hauteurs-de-saint-girons-09.njk
+src/fiches/balade-pic-de-montgailhard-09.njk

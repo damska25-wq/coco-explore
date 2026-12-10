@@ -1,0 +1,10 @@
+src/fiches/activite-balade-ton-chien-vendee-85.njk
+src/fiches/balade-arboretum-grande-pointe-sables-olonne-85.njk
+src/fiches/balade-arbres-remarquables-roche-sur-yon-85.njk
+src/fiches/balade-bois-de-la-chaise-noirmoutier-85.njk
+src/fiches/balade-embarcadere-petit-port-sauvage-maillezais-85.njk
+src/fiches/balade-embarcadere-venise-verte-mazeau-85.njk
+src/fiches/balade-foret-domaniale-olonne-85.njk
+src/fiches/balade-foret-domaniale-pays-de-monts-85.njk
+src/fiches/balade-foret-mervent-vouvant-lac-mervent-85.njk
+src/fiches/balade-gachere-brem-sur-mer-85.njk

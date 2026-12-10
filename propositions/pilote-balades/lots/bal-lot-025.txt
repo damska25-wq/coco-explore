@@ -1,0 +1,10 @@
+src/fiches/balade-remparts-bourges-18.njk
+src/fiches/balade-rocade-verte-bourges-18.njk
+src/fiches/activite-jardins-colette-varetz.njk
+src/fiches/activite-sentier-beaulieu-sur-dordogne.njk
+src/fiches/balade-boucle-lac-pontcharal-vigeois.njk
+src/fiches/balade-boucle-mont-bessou-millevaches.njk
+src/fiches/balade-meyssac-curemonte-branceilles.njk
+src/fiches/balade-parc-guierle-brive.njk
+src/fiches/balade-parc-perrieres-brive.njk
+src/fiches/balade-ronde-lac-sechemailles-meymac.njk

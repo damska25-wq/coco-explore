@@ -1,0 +1,10 @@
+src/fiches/balade-parc-national-forets-21.njk
+src/fiches/activite-jardins-kerdalo-tredarzec-22.njk
+src/fiches/balade-cap-erquy-gr34-erquy-22.njk
+src/fiches/balade-cap-frehel-fort-la-latte-22.njk
+src/fiches/balade-circuit-ilot-saint-michel-erquy-22.njk
+src/fiches/balade-circuit-lanruen-erquy-22.njk
+src/fiches/balade-circuit-leguer-lannion-22.njk
+src/fiches/balade-circuit-plages-sauvages-lacs-bleus-erquy-22.njk
+src/fiches/balade-entre-terre-et-mer-ploumanach-perros-guirec-22.njk
+src/fiches/balade-forets-avaugour-hunaudaye-22.njk

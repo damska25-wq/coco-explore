@@ -1,0 +1,10 @@
+src/fiches/balade-jardins-jean-marie-pelt-metz-57.njk
+src/fiches/balade-lac-mittersheim-57.njk
+src/fiches/balade-parc-napoleon-thionville-57.njk
+src/fiches/activite-maison-parc-morvan-saint-brisson-58.njk
+src/fiches/balade-bec-allier-gimouille-58.njk
+src/fiches/balade-cascade-dragne-villapourcon-58.njk
+src/fiches/balade-echelle-16-ecluses-sardy-58.njk
+src/fiches/balade-etang-taureau-saint-brisson-58.njk
+src/fiches/balade-parc-roger-salengro-nevers-58.njk
+src/fiches/balade-parc-rosa-bonheur-nevers-58.njk

@@ -1,0 +1,10 @@
+src/fiches/balade-parc-du-vent-dunkerque-59.njk
+src/fiches/balade-parc-heron-villeneuve-dascq-59.njk
+src/fiches/balade-parc-matisse-lille-59.njk
+src/fiches/balade-bords-oise-creil-60.njk
+src/fiches/balade-etangs-commelles-60.njk
+src/fiches/balade-etangs-gouvieux-60.njk
+src/fiches/balade-foret-chantilly-60.njk
+src/fiches/balade-foret-compiegne-60.njk
+src/fiches/balade-foret-ermenonville-60.njk
+src/fiches/balade-foret-halatte-60.njk

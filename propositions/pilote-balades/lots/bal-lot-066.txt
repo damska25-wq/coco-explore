@@ -1,0 +1,10 @@
+src/fiches/balade-jardin-christian-dior-granville-50.njk
+src/fiches/balade-parc-emmanuel-liais-cherbourg-en-cotentin-50.njk
+src/fiches/balade-pointe-de-la-hague-nez-de-jobourg-50.njk
+src/fiches/dunes-hatainville-50.njk
+src/fiches/balade-canal-chalons-51.njk
+src/fiches/balade-coulee-verte-reims-sillery-51.njk
+src/fiches/balade-domaine-coolus-chalons-51.njk
+src/fiches/balade-foret-verzy-51.njk
+src/fiches/balade-jard-anglais-chalons-51.njk
+src/fiches/balade-lac-der-giffaumont-51.njk

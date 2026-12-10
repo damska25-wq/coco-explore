@@ -1,0 +1,10 @@
+src/fiches/balade-etangs-villeny-41.njk
+src/fiches/balade-foret-blois-41.njk
+src/fiches/balade-foret-boulogne-41.njk
+src/fiches/balade-foret-russy-41.njk
+src/fiches/balade-montoire-lavardin-41.njk
+src/fiches/balade-parc-arrou-pinconniere-blois.njk
+src/fiches/balade-parc-chateau-vendome-41.njk
+src/fiches/balade-parc-ronsard-vendome-41.njk
+src/fiches/parc-mees-chaussee-saint-victor-41.njk
+src/fiches/balade-bois-avaize-saint-etienne-42.njk

@@ -1,0 +1,10 @@
+src/fiches/balade-foret-domaniale-touquet-62.njk
+src/fiches/balade-parc-canin-grandes-prairies-arras-62.njk
+src/fiches/balade-promenade-remparts-montreuil-sur-mer-62.njk
+src/fiches/balade-reserve-platier-oye-oye-plage-62.njk
+src/fiches/balade-sentier-dunaire-garennes-baie-authie-berck-62.njk
+src/fiches/balade-sentier-plaine-dunaire-mare-anse-berck-62.njk
+src/fiches/activite-vulcania-saint-ours-les-roches.njk
+src/fiches/balade-bords-allier-cournon-auvergne-63.njk
+src/fiches/balade-foret-comte-salledes-63.njk
+src/fiches/balade-jardin-lecoq-clermont-ferrand.njk

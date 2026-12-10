@@ -1,0 +1,10 @@
+src/fiches/balade-chemin-halage-bords-sarthe-le-mans-72.njk
+src/fiches/balade-chemin-halage-sable-solesmes-72.njk
+src/fiches/balade-foret-alencon-perseigne-61.njk
+src/fiches/balade-foret-domaniale-berce-jupilles-72.njk
+src/fiches/balade-foret-domaniale-perseigne-neufchatel-72.njk
+src/fiches/balade-foret-pinede-mulsanne-72.njk
+src/fiches/balade-foret-vibraye-72.njk
+src/fiches/balade-grand-etang-sille-le-guillaume-72.njk
+src/fiches/balade-lac-malicorne-sur-sarthe-72.njk
+src/fiches/balade-meandres-sarthe-alpes-mancelles-72.njk

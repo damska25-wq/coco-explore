@@ -1,0 +1,10 @@
+src/fiches/balade-bords-loire-saumur-ile-offard-49.njk
+src/fiches/balade-bords-maine-angers-49.njk
+src/fiches/balade-chateau-breze-49.njk
+src/fiches/balade-chateau-plessis-bourre-ecuille-49.njk
+src/fiches/balade-foret-chandelais-bauge-en-anjou-49.njk
+src/fiches/balade-ile-saint-aubin-angers-49.njk
+src/fiches/balade-jardin-du-mail-cholet-49.njk
+src/fiches/balade-jardin-mail-angers-49.njk
+src/fiches/balade-jardin-plantes-angers-49.njk
+src/fiches/balade-lac-de-maine-angers-49.njk

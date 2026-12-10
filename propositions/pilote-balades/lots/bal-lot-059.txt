@@ -1,0 +1,10 @@
+src/fiches/balade-parc-naturel-beaulieu-nantes-44.njk
+src/fiches/balade-parc-oblates-nantes-44.njk
+src/fiches/balade-parc-proce-nantes-44.njk
+src/fiches/balade-bords-de-loire-gien-45.njk
+src/fiches/balade-canal-orleans-chemin-halage-45.njk
+src/fiches/balade-canal-pont-canal-briare-45.njk
+src/fiches/balade-combleux-45.njk
+src/fiches/balade-etang-chateau-bellegarde-45.njk
+src/fiches/balade-fil-de-loeuf-pithiviers-45.njk
+src/fiches/balade-foret-domaniale-montargis-45.njk

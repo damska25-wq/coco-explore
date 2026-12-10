@@ -1,0 +1,10 @@
+src/fiches/lac-tour-eguzon-36.njk
+src/fiches/maison-parc-brenne-36.njk
+src/fiches/parc-belle-isle-chateauroux-36.njk
+src/fiches/reserve-masse-foucault-brenne-36.njk
+src/fiches/reserve-naturelle-cherine-36.njk
+src/fiches/voie-verte-chenet-saint-gaultier-36.njk
+src/fiches/activite-chateau-bourdaisiere-montlouis-sur-loire-37.njk
+src/fiches/balade-bois-moutonnerie-amboise-37.njk
+src/fiches/balade-etang-varenne-sous-chandon-amboise-37.njk
+src/fiches/balade-foret-chinon-37.njk

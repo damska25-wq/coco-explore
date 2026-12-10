@@ -1,0 +1,10 @@
+src/fiches/balade-bastille-grenoble-38.njk
+src/fiches/balade-bois-chambaran-saint-pierre-de-bressieux.njk
+src/fiches/balade-boucle-cremieu.njk
+src/fiches/balade-cascade-muzelle-venosc-les-deux-alpes.njk
+src/fiches/balade-chamrousse-1750-lac-des-vallons-chamrousse.njk
+src/fiches/balade-chemin-des-mules-saint-pierre-entremont-38.njk
+src/fiches/balade-circuit-dioux-saint-hilaire-du-touvet.njk
+src/fiches/balade-col-mille-martyrs-miribel-echelles.njk
+src/fiches/balade-croix-des-cochettes-bilieu.njk
+src/fiches/balade-digue-romanche-bourg-d-oisans.njk

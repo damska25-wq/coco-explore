@@ -1,0 +1,10 @@
+src/fiches/activite-parc-accrobranche-aventures-haute-loire-saint-paulien.njk
+src/fiches/activite-parc-accrobranche-family-aventure-la-seauve-sur-semene.njk
+src/fiches/balade-mont-denise-espaly-43.njk
+src/fiches/balade-pr673-prelude-saint-jacques-puy-en-velay-43.njk
+src/fiches/balade-pr695-reliades-puy-en-velay-43.njk
+src/fiches/balade-via-fluvia-lavoute-yssingeaux-43.njk
+src/fiches/balade-voie-verte-velay-puy-en-velay-43.njk
+src/fiches/balade-anse-sud-pornic-44.njk
+src/fiches/balade-bords-erdre-nantes-44.njk
+src/fiches/balade-circuit-des-pecheries-pornic-44.njk

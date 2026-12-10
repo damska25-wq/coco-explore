@@ -1,0 +1,10 @@
+src/fiches/balade-gr34-paimpol-beauport-22.njk
+src/fiches/balade-kerligonan-traou-leguer-lannion-22.njk
+src/fiches/balade-pointe-de-guilben-paimpol-22.njk
+src/fiches/balade-rance-dinan-lehon-22.njk
+src/fiches/balade-saint-brieuc-ville-et-vallees-22.njk
+src/fiches/balade-sentier-des-douaniers-ploumanach-perros-guirec-22.njk
+src/fiches/balade-sentier-emile-orain-lannion-22.njk
+src/fiches/balade-treguier-port-centre-historique-22.njk
+src/fiches/balade-vallee-de-gouedic-saint-brieuc-22.njk
+src/fiches/balade-vallee-des-traouiero-perros-guirec-22.njk

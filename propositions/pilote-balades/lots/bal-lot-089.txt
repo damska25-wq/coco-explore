@@ -1,0 +1,10 @@
+src/fiches/balade-parc-de-la-prade-saint-cyprien-66.njk
+src/fiches/balade-parc-valmy-argeles.njk
+src/fiches/balade-sentier-littoral-racou-collioure-argeles.njk
+src/fiches/balade-serrat-d-en-vaquer-perpignan-66.njk
+src/fiches/balade-tour-madeloc-collioure.njk
+src/fiches/balade-tour-massane-argeles.njk
+src/fiches/cascade-des-anglais-vernet-les-bains.njk
+src/fiches/col-de-louillat-laroque-des-alberes.njk
+src/fiches/piscine-du-mondony-arles-sur-tech.njk
+src/fiches/saint-martin-du-canigou.njk

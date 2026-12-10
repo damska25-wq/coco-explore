@@ -1,0 +1,10 @@
+src/fiches/balade-lac-retournemer-xonrupt-88.njk
+src/fiches/balade-lacs-folie-contrexeville-88.njk
+src/fiches/balade-parc-chateau-epinal-88.njk
+src/fiches/balade-parc-cours-epinal-88.njk
+src/fiches/balade-roche-des-bioques-grouvelin-gerardmer-88.njk
+src/fiches/balade-saut-des-cuves-gerardmer-88.njk
+src/fiches/activite-parc-boutissaint-treigny-89.njk
+src/fiches/balade-coulee-verte-auxerre-89.njk
+src/fiches/balade-etang-grand-patis-champlay-89.njk
+src/fiches/balade-etangs-puisaye-saint-sauveur-89.njk

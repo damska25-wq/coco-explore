@@ -1,0 +1,10 @@
+src/fiches/balade-promenade-lais-de-mer-deauville-14.njk
+src/fiches/balade-promenade-marcel-proust-cabourg-14.njk
+src/fiches/balade-promenade-savignac-trouville-14.njk
+src/fiches/balade-suisse-normande-gorges-orne-14.njk
+src/fiches/balade-vallee-des-jardins-caen-14.njk
+src/fiches/activite-plomb-cantal-sentier-burons.njk
+src/fiches/balade-font-de-cere-lioran-15.njk
+src/fiches/balade-gorges-pas-de-cere-cascade-conche-15.njk
+src/fiches/balade-grange-rouge-condat-15.njk
+src/fiches/balade-puy-courny-aurillac.njk

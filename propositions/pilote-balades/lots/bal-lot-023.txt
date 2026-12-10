@@ -1,0 +1,10 @@
+src/fiches/activite-parc-canin-villeneuve-les-salines-la-rochelle.njk
+src/fiches/balade-bois-trousse-chemise-portes-en-re.njk
+src/fiches/balade-bords-charente-rochefort-martrou.njk
+src/fiches/balade-bords-charente-saintes.njk
+src/fiches/balade-canal-marans-dompierre-sur-mer.njk
+src/fiches/balade-corderie-royale-rochefort.njk
+src/fiches/balade-foret-coubre-tremblade.njk
+src/fiches/balade-lac-metairie-royan.njk
+src/fiches/balade-marais-de-tasdon-la-rochelle.njk
+src/fiches/balade-parc-charruyer-la-rochelle.njk

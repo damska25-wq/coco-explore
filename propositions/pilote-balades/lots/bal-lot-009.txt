@@ -1,0 +1,10 @@
+src/fiches/balade-gorges-sioule-chouvigny.njk
+src/fiches/balade-lac-allier-vichy.njk
+src/fiches/balade-voie-verte-canal-berry.njk
+src/fiches/balade-boucle-bachelard-ubaye.njk
+src/fiches/balade-cretes-de-lure.njk
+src/fiches/balade-point-sublime-rougon.njk
+src/fiches/balade-regles-chiens-moustiers-sainte-marie.njk
+src/fiches/balade-route-des-cretes-verdon.njk
+src/fiches/balade-sentier-treguier-moustiers-sainte-marie.njk
+src/fiches/balade-tour-du-village-claux-moustiers-sainte-marie.njk

@@ -1,0 +1,10 @@
+src/fiches/balade-parc-beauregard-villeneuve-94.njk
+src/fiches/balade-parc-conflans-charenton-94.njk
+src/fiches/balade-parc-interdepartemental-sports-94.njk
+src/fiches/balade-parc-lilas-vitry-94.njk
+src/fiches/balade-parc-morbras-sucy-94.njk
+src/fiches/balade-parc-plateau-champigny-94.njk
+src/fiches/balade-parc-tremblay-champigny-94.njk
+src/fiches/balade-plaine-bordes-chennevieres-94.njk
+src/fiches/balade-quai-bry-sur-marne-94.njk
+src/fiches/balade-abbaye-royaumont-asnieres-oise-95.njk

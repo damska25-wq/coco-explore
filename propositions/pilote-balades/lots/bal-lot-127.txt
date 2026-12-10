@@ -1,0 +1,10 @@
+src/fiches/balade-foret-salbert-belfort-90.njk
+src/fiches/balade-sentier-minier-giromagny-90.njk
+src/fiches/balade-vallee-savoureuse-lepuix-90.njk
+src/fiches/etang-forges-belfort-90.njk
+src/fiches/balade-bois-saint-eutrope-91.njk
+src/fiches/balade-bords-seine-corbeil-91.njk
+src/fiches/balade-coulee-verte-sud-parisien-91.njk
+src/fiches/balade-domaine-chamarande-91.njk
+src/fiches/balade-domaine-courances-91.njk
+src/fiches/balade-domaine-mereville-91.njk

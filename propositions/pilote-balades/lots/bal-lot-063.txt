@@ -1,0 +1,10 @@
+src/fiches/col-des-abeilles.njk
+src/fiches/corniches-de-l-hospitalet-vebron.njk
+src/fiches/florac-source-du-pecher.njk
+src/fiches/gorges-du-bramont.njk
+src/fiches/lac-de-charpal.njk
+src/fiches/moure-de-la-gardille-sources-allier.njk
+src/fiches/pic-de-finiels-mont-lozere.njk
+src/fiches/roc-de-peyre.njk
+src/fiches/sabot-de-malepeyre.njk
+src/fiches/balade-base-loisirs-longuenee-en-anjou-49.njk

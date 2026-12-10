@@ -1,0 +1,10 @@
+src/fiches/balade-remparts-langres-52.njk
+src/fiches/balade-viaduc-chaumont-52.njk
+src/fiches/balade-autour-du-genest-53.njk
+src/fiches/balade-base-loisirs-chesnaie-saint-denis-du-maine-53.njk
+src/fiches/balade-base-loisirs-gue-de-selle-mezangers-53.njk
+src/fiches/balade-base-loisirs-haie-traversaine-53.njk
+src/fiches/balade-base-loisirs-saint-cenere-saulges-53.njk
+src/fiches/balade-bois-huisserie-53.njk
+src/fiches/balade-boucle-mezanges-chevaigne-du-maine-53.njk
+src/fiches/balade-chemin-halage-mayenne-laval-53.njk

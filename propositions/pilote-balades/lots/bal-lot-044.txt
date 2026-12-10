@@ -1,0 +1,10 @@
+src/fiches/parc-mandavit-gradignan.njk
+src/fiches/parc-riviere-bordeaux.njk
+src/fiches/balade-castellas-montpeyroux-34.njk
+src/fiches/balade-chemin-hannibal-belarga-34.njk
+src/fiches/balade-falaises-volcaniques-cap-d-agde.njk
+src/fiches/balade-fenestrettes-cirque-infernet-saint-guilhem-34.njk
+src/fiches/balade-fontaines-lavoirs-popian-34.njk
+src/fiches/balade-foret-pierres-blanches-mont-saint-clair-sete.njk
+src/fiches/balade-gorges-herault-saint-guilhem-34.njk
+src/fiches/balade-massif-gardiole-herault-34.njk

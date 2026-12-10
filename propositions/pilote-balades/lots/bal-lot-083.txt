@@ -1,0 +1,10 @@
+src/fiches/puy-vache-lassolas-63.njk
+src/fiches/roches-tuiliere-sanadoire.njk
+src/fiches/balade-berges-gave-pau-billere.njk
+src/fiches/balade-boulevard-des-pyrenees-pau.njk
+src/fiches/balade-canisites-biarritz.njk
+src/fiches/balade-chemin-chien-en-liberte-mouriscot-biarritz.njk
+src/fiches/balade-chemin-mature-etsaut.njk
+src/fiches/balade-circuit-orcun-le-poey-bedous.njk
+src/fiches/balade-col-aubisque-eaux-bonnes.njk
+src/fiches/balade-corniche-basque-hendaye-socoa-64.njk

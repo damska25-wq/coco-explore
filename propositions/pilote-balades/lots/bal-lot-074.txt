@@ -1,0 +1,10 @@
+src/fiches/balade-tour-lac-au-duc-ploermel-56.njk
+src/fiches/balade-vilaine-la-roche-bernard-56.njk
+src/fiches/balade-bords-moselle-montigny-les-metz-57.njk
+src/fiches/balade-chemin-ronde-citadelle-bitche-57.njk
+src/fiches/balade-cheneau-lac-symphonie-metz-57.njk
+src/fiches/balade-esplanade-plan-eau-metz-57.njk
+src/fiches/balade-etang-eveque-sarrebourg-57.njk
+src/fiches/balade-etang-hanau-philippsbourg-57.njk
+src/fiches/balade-etang-stock-rhodes-57.njk
+src/fiches/balade-foret-saint-avold-oderfang-57.njk

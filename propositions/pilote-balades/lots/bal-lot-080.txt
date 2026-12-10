@@ -1,0 +1,10 @@
+src/fiches/balade-parc-animalier-ecouves-61.njk
+src/fiches/balade-parcs-jardins-alencon-61.njk
+src/fiches/balade-roche-oetre-gorges-rouvre-61.njk
+src/fiches/balade-base-11-19-terrils-loos-en-gohelle-62.njk
+src/fiches/balade-cap-blanc-nez-escalles-62.njk
+src/fiches/balade-cap-gris-nez-audinghen-62.njk
+src/fiches/balade-citadelle-arras-62.njk
+src/fiches/balade-cran-poulet-oeufs-audinghen-62.njk
+src/fiches/balade-crique-crevasse-equihen-plage-62.njk
+src/fiches/balade-crique-ningles-portel-62.njk

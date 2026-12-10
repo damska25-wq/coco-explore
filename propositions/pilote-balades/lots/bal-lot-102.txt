@@ -1,0 +1,10 @@
+src/fiches/balade-petit-balcon-nord-argentiere-les-bois-chamonix.njk
+src/fiches/balade-petit-balcon-sud-argentiere-les-tines-chamonix.njk
+src/fiches/balade-rives-lac-paquier-annecy.njk
+src/fiches/balade-sentier-du-granit-chamonix.njk
+src/fiches/balade-sentier-du-renard-morzine.njk
+src/fiches/balade-sentier-tetras-lyre-megeve.njk
+src/fiches/balade-tete-du-danay-la-clusaz.njk
+src/fiches/balade-voie-verte-lac-annecy.njk
+src/fiches/plateau-de-beauregard-croix-fry-chien.njk
+src/fiches/plateau-glieres-sentier-maquisards-chien.njk

@@ -1,0 +1,10 @@
+src/fiches/balade-foret-othe-89.njk
+src/fiches/balade-joigny-fil-yonne-89.njk
+src/fiches/balade-parc-arbre-sec-auxerre-89.njk
+src/fiches/balade-parc-moulin-tan-sens-89.njk
+src/fiches/balade-voie-verte-auxerre-vincelles-89.njk
+src/fiches/activite-ballon-alsace-sentiers-giromagny-90.njk
+src/fiches/activite-cascade-saut-truite-lepuix-90.njk
+src/fiches/activite-coulee-verte-canal-haute-saone-essert-90.njk
+src/fiches/activite-parc-douce-belfort-90.njk
+src/fiches/balade-coulee-verte-canal-belfort-montbeliard-90.njk

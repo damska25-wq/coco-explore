@@ -1,0 +1,10 @@
+src/fiches/balade-base-loisirs-adillons-nature-luche-thouarsais.njk
+src/fiches/balade-boucle-gue-de-rolland-saint-loup-lamaire.njk
+src/fiches/balade-boucle-magne-sevre.njk
+src/fiches/balade-circuit-grandes-mottines-vanneau-irleau.njk
+src/fiches/balade-circuit-lavoirs-saint-martin-les-melle.njk
+src/fiches/balade-coulee-verte-bressuire-79.njk
+src/fiches/balade-etang-prieure-saint-martin-verruyes.njk
+src/fiches/balade-foret-domaniale-chize.njk
+src/fiches/balade-jardin-des-plantes-niort.njk
+src/fiches/balade-jardins-de-la-breche-niort.njk

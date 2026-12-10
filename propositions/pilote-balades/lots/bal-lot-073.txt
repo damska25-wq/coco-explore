@@ -1,0 +1,10 @@
+src/fiches/balade-domaine-suscinio-sarzeau-56.njk
+src/fiches/balade-etang-au-duc-vannes-56.njk
+src/fiches/balade-jardins-remparts-garenne-vannes-56.njk
+src/fiches/balade-marais-du-duer-sarzeau-56.njk
+src/fiches/balade-parc-bois-du-chateau-lorient-56.njk
+src/fiches/balade-petit-mont-fogeo-arzon-56.njk
+src/fiches/balade-pointe-du-conguel-quiberon-56.njk
+src/fiches/balade-presqu-ile-conleau-vannes-56.njk
+src/fiches/balade-promenade-kermelo-rives-du-ter-lorient-56.njk
+src/fiches/balade-rives-du-scorff-lorient-56.njk

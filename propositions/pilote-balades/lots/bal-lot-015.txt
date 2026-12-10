@@ -1,0 +1,10 @@
+src/fiches/balade-jardin-du-rocher-troyes-10.njk
+src/fiches/balade-jardin-vallee-suisse-troyes-10.njk
+src/fiches/balade-lac-orient-mesnil-saint-pere-10.njk
+src/fiches/balade-parc-des-deux-rives-troyes-10.njk
+src/fiches/balade-parc-des-moulins-troyes-10.njk
+src/fiches/balade-parc-des-vassaules-troyes-10.njk
+src/fiches/balade-sentiers-pnr-foret-orient-10.njk
+src/fiches/balade-velovoie-lacs-10.njk
+src/fiches/balade-vignes-cote-sainte-germaine-bar-sur-aube-10.njk
+src/fiches/balade-vignes-ricey-bas-riceys-10.njk

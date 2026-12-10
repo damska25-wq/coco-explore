@@ -1,0 +1,10 @@
+src/fiches/balade-cirque-de-saint-meme.njk
+src/fiches/balade-croix-du-nivolet-la-feclaz.njk
+src/fiches/balade-gorges-de-la-balme-yenne.njk
+src/fiches/balade-lac-du-lou-les-menuires-73.njk
+src/fiches/balade-lac-ouillette-hiver-val-disere.njk
+src/fiches/balade-lac-vallee-de-larc-arc-2000-hiver.njk
+src/fiches/balade-parc-buisson-rond-chambery.njk
+src/fiches/balade-parc-de-letincelle-chambery.njk
+src/fiches/balade-parc-des-monts-chambery.njk
+src/fiches/balade-parc-du-talweg-chambery.njk

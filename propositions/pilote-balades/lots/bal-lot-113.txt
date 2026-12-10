@@ -1,0 +1,10 @@
+src/fiches/balade-lac-cebron-saint-loup-lamaire.njk
+src/fiches/balade-marais-sauvage-saint-hilaire-la-palud.njk
+src/fiches/balade-parc-pre-leroy-niort.njk
+src/fiches/balade-plan-eau-cherveux-saint-christophe.njk
+src/fiches/balade-puits-enfer-exireuil.njk
+src/fiches/balade-quais-sevre-niortaise-coulon.njk
+src/fiches/balade-velideale-parthenay-bressuire.njk
+src/fiches/balade-velofrancette-thouars-parthenay-niort.njk
+src/fiches/balade-voie-verte-bressuire-nueil-les-aubiers.njk
+src/fiches/balade-boucle-crotoy-marais-maye-80.njk

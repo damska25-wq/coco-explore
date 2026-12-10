@@ -1,0 +1,10 @@
+src/fiches/voie-verte-saint-affrique-vabres-labbaye.njk
+src/fiches/activite-bateau-aventura-honfleur-14.njk
+src/fiches/activite-jardin-du-tripot-honfleur-14.njk
+src/fiches/activite-voie-verte-caen-thury-harcourt-14.njk
+src/fiches/activite-voie-verte-vallee-de-la-vie-14.njk
+src/fiches/activite-will-to-go-park-lenault-14.njk
+src/fiches/balade-canal-caen-mer-14.njk
+src/fiches/balade-cote-de-grace-honfleur-14.njk
+src/fiches/balade-dunes-pointe-de-cabourg-14.njk
+src/fiches/balade-foret-cerisy-14.njk

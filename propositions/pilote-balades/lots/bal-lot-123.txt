@@ -1,0 +1,10 @@
+src/fiches/activite-parc-mas-jambost-limoges.njk
+src/fiches/balade-bois-de-la-bastide-limoges.njk
+src/fiches/balade-bords-vienne-limoges.njk
+src/fiches/balade-boucle-lac-saint-pardoux.njk
+src/fiches/balade-boucle-saint-leonard-de-noblat.njk
+src/fiches/balade-chemin-moulins-bellac.njk
+src/fiches/balade-gorges-vienne-eymoutiers.njk
+src/fiches/balade-monts-ambazac-pierre-branlante.njk
+src/fiches/balade-site-corot-saint-junien.njk
+src/fiches/balade-voie-verte-bords-vienne-limoges-saint-leonard.njk

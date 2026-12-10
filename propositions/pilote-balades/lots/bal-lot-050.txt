@@ -1,0 +1,10 @@
+src/fiches/balade-ile-de-tours-cunette-chinon-37.njk
+src/fiches/balade-ile-dor-amboise-37.njk
+src/fiches/balade-jardin-botanique-tours-37.njk
+src/fiches/balade-parc-gloriette-tours-37.njk
+src/fiches/balade-quais-loire-tours-37.njk
+src/fiches/jardin-viantaises-beaulieu-les-loches-37.njk
+src/fiches/activite-jardin-des-plantes-grenoble.njk
+src/fiches/activite-jardin-fontaines-petrifiantes.njk
+src/fiches/activite-parc-ile-amour-meylan.njk
+src/fiches/activite-parc-paul-mistral-grenoble.njk

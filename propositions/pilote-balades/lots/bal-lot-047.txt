@@ -1,0 +1,10 @@
+src/fiches/balade-parc-maurepas-rennes-35.njk
+src/fiches/balade-parc-port-breton-dinard-35.njk
+src/fiches/balade-pointe-du-grouin-cancale-35.njk
+src/fiches/balade-pointe-malouine-dinard-35.njk
+src/fiches/balade-sentier-des-douaniers-cancale-35.njk
+src/fiches/canal-ille-et-rance-rennes-betton-35.njk
+src/fiches/chemins-halage-redon-35.njk
+src/fiches/foret-domaniale-fougeres-35.njk
+src/fiches/foret-domaniale-rennes-liffre-35.njk
+src/fiches/parc-gayeulles-rennes-35.njk

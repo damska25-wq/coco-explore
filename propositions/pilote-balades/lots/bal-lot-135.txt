@@ -1,0 +1,10 @@
+src/fiches/balade-iles-salut-973.njk
+src/fiches/balade-montagne-kaw-973.njk
+src/fiches/balade-place-palmistes-973.njk
+src/fiches/balade-rage-chauves-souris-973.njk
+src/fiches/balade-reserve-amana-973.njk
+src/fiches/balade-sentier-rorota-973.njk
+src/fiches/balade-sentier-vidal-mondelice-973.njk
+src/fiches/balade-barachois-saint-denis-974.njk
+src/fiches/balade-cirque-cilaos-974.njk
+src/fiches/balade-cirque-mafate-974.njk

@@ -1,0 +1,10 @@
+src/fiches/balade-sentier-ecluse-gachere-sables-olonne-85.njk
+src/fiches/balade-sur-les-traces-des-jacobsen-noirmoutier-85.njk
+src/fiches/balade-village-du-vieil-noirmoutier-85.njk
+src/fiches/activite-bateau-jehan-martin-chatellerault.njk
+src/fiches/activite-jardin-tiers-etat-poitiers.njk
+src/fiches/activite-parc-blossac-poitiers.njk
+src/fiches/activite-parc-de-la-belle-magne.njk
+src/fiches/activite-parc-floral-roseraie-poitiers.njk
+src/fiches/activite-parc-urbain-saint-eloi-poitiers.njk
+src/fiches/balade-bois-saint-pierre-smarves.njk

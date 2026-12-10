@@ -1,0 +1,10 @@
+src/fiches/chemin-halage-bouzies.njk
+src/fiches/circuit-ouysse-alzou-gouffre-cabouy.njk
+src/fiches/cirque-cascade-autoire.njk
+src/fiches/gorges-alzou-moulin-du-saut.njk
+src/fiches/igue-planagreze-lacs-saint-namphaise.njk
+src/fiches/les-cambous-sousceyrac.njk
+src/fiches/puy-issolud-vayrac.njk
+src/fiches/rocamadour-remparts-chien.njk
+src/fiches/activite-parc-royal-garenne-nerac.njk
+src/fiches/activite-port-buzet-sur-baise.njk

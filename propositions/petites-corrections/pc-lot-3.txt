@@ -1,0 +1,15 @@
+- lac-saint-andre-grand-lac : fiches office « Paddle et chiens interdits » contre « animaux acceptés en laisse » ; fiche dit laisse ; à vérifier auprès de la mairie.
+- bord-lac-leman-publier : l'office parle de baignade des chiens autorisée au parc Maxima, la ville interdit les chiens sur grèves et plages du 15/06 au 15/09 ; non ajouté.
+- lac-mouriscot-biarritz / lac-laroin / lac-de-vinca : accessibilité PMR divergente, non écrite.
+- lac-du-bourget : l'office confirme la plage pour chiens de Mémard, alors que l'aside dit encore que la page Grand Lac ne la cite pas : aside à retoucher.
+- lac-de-saint-guerin : tour complet impossible (arrêté municipal sur la rive gauche selon le guide 2026 de l'office), « À vérifier » reformulé.
+- lac-du-laouzas-nages : Destination Haut-Languedoc, fiche « Plage du Laouzas » « animaux acceptés : oui », fiche de la base « non » ; divergence ajoutée à l'aside, à arbitrer.
+- lac-de-parisot : fiche Cirkwi de l'office « stationnement payant obligatoire ; entrées payantes en juillet-août », contredit « accès gratuit hors saison » : à vérifier.
+- lac-bois-le-roi-77 : règlement 15/01/2026 ouverture 7h-21h, la fiche disait 6h-21h (dans l'encadré).
+- ouveze-vaison-entrechaux : l'office décrit l'aire du Pont Saint-Michel (Entrechaux, pique-nique ombragé, toilettes sèches, parking gratuit) ; lien avec le « Pont Romain » de la fiche non prouvé, non ajouté.
+- domaine-la-chaumiere-honfleur-14 : CGV du site donnent « 1542 route de Trouville, Vassouy », la fiche dit « Route du Littoral, Vasouy ». Adresse non modifiée.
+- domaine-du-plec-salaunes : site officiel suspendu le 03/12 ; 2,50 €/jour au camping à reconfirmer.
+- cote-thalasso-banyuls : fermé du 29/11 au 17/12/2026 selon l'office ; 22 €/nuit de la brochure 2026 retiré du titre, à revoir avec la brochure 2027.
+- chez-judy-gite-chambres-hotes-pelussin : « Animal 12 € » sans unité nette, retiré du titre.
+- gite-cle-des-champs-vivoin-72 (lot 308) : aucune source officielle trouvée (seulement annuaires), titre neutre ; candidat à suppression avec 301 si l'utilisateur le décide.
+- gite-chemin-de-lesquiron-samatan (lot 308) : 12 €/animal/nuit lu dans une copie de 2025 de la page Gîtes de France, retiré du titre.

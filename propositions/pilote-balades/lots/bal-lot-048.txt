@@ -1,0 +1,10 @@
+src/fiches/parc-thabor-rennes-35.njk
+src/fiches/remparts-gr34-saint-malo-35.njk
+src/fiches/balade-berges-creuse-argenton-36.njk
+src/fiches/balade-bords-indre-la-chatre-36.njk
+src/fiches/balade-confluent-gargilesse-36.njk
+src/fiches/balade-foret-chateauroux-36.njk
+src/fiches/balade-marais-issoudun-36.njk
+src/fiches/balade-parc-flore-brazier-issoudun-36.njk
+src/fiches/balade-prairie-saint-gildas-36.njk
+src/fiches/bord-indre-ribaloche-chatillon-sur-indre-36.njk

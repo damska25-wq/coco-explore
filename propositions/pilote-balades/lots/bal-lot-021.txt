@@ -1,0 +1,10 @@
+src/fiches/balade-roche-grande-allanche-15.njk
+src/fiches/balade-rocher-mule-las-clauzades-raulhac-15.njk
+src/fiches/balade-saint-simon-resinie-15.njk
+src/fiches/activite-caniparc16-suaux.njk
+src/fiches/activite-ile-aux-vaches-angouleme.njk
+src/fiches/balade-base-canoe-roches-bleues-confolens.njk
+src/fiches/balade-bois-chateau-la-rochefoucauld.njk
+src/fiches/balade-bords-charente-angouleme.njk
+src/fiches/balade-bords-charente-jarnac-bourg-charente.njk
+src/fiches/balade-chemin-halage-cognac.njk

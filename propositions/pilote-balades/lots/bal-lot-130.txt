@@ -1,0 +1,10 @@
+src/fiches/balade-butte-pinson-93.njk
+src/fiches/balade-canal-ourcq-93.njk
+src/fiches/balade-foret-bondy-93.njk
+src/fiches/balade-foret-poudrerie-93.njk
+src/fiches/balade-fosse-maussoin-93.njk
+src/fiches/balade-grand-parc-docks-93.njk
+src/fiches/balade-haute-ile-93.njk
+src/fiches/balade-parc-beaumonts-93.njk
+src/fiches/balade-parc-georges-valbon-93.njk
+src/fiches/balade-parc-ile-saint-denis-93.njk

@@ -1,0 +1,10 @@
+src/fiches/balade-facettes-mont-aiguille-chichilianne.njk
+src/fiches/balade-ferraret-venosc-les-deux-alpes.njk
+src/fiches/balade-foret-noire-chapelle-merlas.njk
+src/fiches/balade-gorges-du-guiers-vif.njk
+src/fiches/balade-jardin-hoche-grenoble-38.njk
+src/fiches/balade-meharie-tour-la-mure.njk
+src/fiches/balade-parc-champs-elysees-bachelard-grenoble-38.njk
+src/fiches/balade-plateau-larina-hieres-sur-amby.njk
+src/fiches/balade-porte-romaine-de-bons-les-deux-alpes.njk
+src/fiches/reserve-hauts-de-chartreuse.njk

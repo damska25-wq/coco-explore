@@ -1,0 +1,10 @@
+src/fiches/balade-berges-sarthe-fuie-des-vignes-alencon-61.njk
+src/fiches/balade-etang-herse-perche-61.njk
+src/fiches/balade-etangs-ermitage-champsecret-61.njk
+src/fiches/balade-ferte-plage-ferte-mace-61.njk
+src/fiches/balade-foret-bourse-61.njk
+src/fiches/balade-foret-ecouves-61.njk
+src/fiches/balade-foret-gouffern-61.njk
+src/fiches/balade-forges-varennes-nocherie-domfront-61.njk
+src/fiches/balade-lac-bagnoles-de-lorne-61.njk
+src/fiches/balade-lac-rabodanges-61.njk

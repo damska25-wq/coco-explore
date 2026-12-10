@@ -1,0 +1,15 @@
+- Plage de Verdon-sur-Mer (Saint-Nicolas) : Médoc Atlantique affiche « fermeture temporaire » de la plage surveillée, sans date → à contrôler.
+- Lac de Pétichet (plage du Miradou) : presse 2026 (Dauphiné, actu.fr, ICI) annonce un parking payant 1 €/h jusqu'à 19 h ; l'office dit « parkings gratuits » → relire quand la mairie publie.
+- Seignosse : la mairie écrit « animaux non autorisés dans la zone réglementée » et Seignosse Tourisme (Penon, Casernes) « animaux : non » ; la fiche retient interdiction 11h-19h du 01/06 au 30/09 → revérifier.
+- Île-Plage de Saint-Aignan : CRT Val de Loire « baignade autorisée et surveillée juillet-août » vs presse « baignade interdite jusqu'à nouvel ordre » (déjà dans la fiche) → vérifier auprès de la mairie.
+- La Trinité-sur-Mer (Kervillen) : office « les chiens ne sont pas admis » vs mairie (secteur Poulbert-Kervillen avant 10h et après 19h).
+- Sarzeau (Landrezac, Penvins, Roaliguen) : Golfe du Morbihan Vannes Tourisme « chiens autorisés du 16/09 au 14/06 » vs fiche (arrêté 2016 : basse mer, 3 m de l'eau).
+- Mané Gwen (Plouharnel) : office « sable fin » vs fiche (galets et algues, sources non officielles).
+- Damgan : office « accessible aux chiens du 15/09 au 13/06 » (3 plages) ; la fiche dit l'arrêté 2026-0068 illisible → ajouter la date de l'office dans l'encadré.
+- Golfe du Morbihan rive nord : golfedumorbihan.bzh confirme Locmiquel (Larmor-Baden) autorisé du 01/10 au 30/04, Toulindac et Penboc'h du 01/10 au 31/05 → la fiche peut citer cette source.
+- Lac de Sylans : Montagnes du Jura (organisme du massif) liste Sylans parmi les lacs à baignade interdite en permanence ; l'encadré de la fiche parle seulement de « guides non officiels » → reformuler avec cette source.
+- Pont d'Arc (plages Amont et Aval) : Auvergne-Rhône-Alpes Tourisme et Via Ardèche « interdites aux chiens du 15/06 au 15/09 de 9h à 20h » vs fiche et communauté de communes (pendant la surveillance, 2/07-30/08, 12h30-18h30) → trancher.
+- lac-de-champos-saint-donat : le site du domaine annonce l'ouverture 2027 (22 mai - 31 août 2027) ; la fiche parle encore des dates 2026, à mettre à jour.
+- lac-zone-loisirs-arrou-28 : la fiche Val de Loire FR dit « animaux non autorisés pendant la visite (sauf chiens guides) », la version EN « bienvenus » ; phrase de la fiche « l'office ne dit rien sur les animaux » à revoir.
+- lac-montmeillan-montelimar : « sanitaires » d'après le PLU de l'Agglo, pas la page de la base.
+- lac-etang-des-landes-lussat : la réserve annonce la fermeture de l'observatoire du Grand Affût, vérifier si la fiche en parle.

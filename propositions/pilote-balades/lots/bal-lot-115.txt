@@ -1,0 +1,10 @@
+src/fiches/balade-pointe-hourdel-cayeux-sur-mer-80.njk
+src/fiches/balade-samara-chaussee-tirancourt-80.njk
+src/fiches/balade-sentier-du-littoral-crotoy-80.njk
+src/fiches/balade-berges-du-tarn-albi-81.njk
+src/fiches/cascade-du-paradis-castres.njk
+src/fiches/cascade-saut-de-la-truite-burlats.njk
+src/fiches/chaos-du-sidobre.njk
+src/fiches/lac-des-auzerals-rabastens.njk
+src/fiches/parc-canin-square-lamothe-albi.njk
+src/fiches/parc-de-gourjade-castres.njk

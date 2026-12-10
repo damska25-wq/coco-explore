@@ -1,0 +1,10 @@
+src/fiches/balade-domaine-abbadia-hendaye-64.njk
+src/fiches/balade-foret-du-pignada-anglet.njk
+src/fiches/balade-foret-iraty-larrau.njk
+src/fiches/balade-gorges-holzarte-larrau.njk
+src/fiches/balade-hedas-pau.njk
+src/fiches/balade-parc-beaumont-pau.njk
+src/fiches/balade-parc-chateau-pau.njk
+src/fiches/balade-parc-ducontenia-saint-jean-de-luz.njk
+src/fiches/balade-parc-mazon-biarritz.njk
+src/fiches/balade-pointe-sainte-barbe-saint-jean-de-luz.njk

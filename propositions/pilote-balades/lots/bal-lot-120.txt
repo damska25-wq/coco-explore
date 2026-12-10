@@ -1,0 +1,10 @@
+src/fiches/balade-jardin-mitterrand-compagnons-roche-sur-yon-85.njk
+src/fiches/balade-lac-apremont-85.njk
+src/fiches/balade-lac-jaunay-85.njk
+src/fiches/balade-marais-sallertaine-85.njk
+src/fiches/balade-parcs-rivoli-alluchon-roche-sur-yon-85.njk
+src/fiches/balade-port-collet-bouin-85.njk
+src/fiches/balade-remblai-port-sables-olonne-85.njk
+src/fiches/balade-roses-tremieres-noirmoutier-85.njk
+src/fiches/balade-secteur-sud-plage-mouettes-saint-hilaire-de-riez-85.njk
+src/fiches/balade-sentier-douaniers-ile-yeu-85.njk

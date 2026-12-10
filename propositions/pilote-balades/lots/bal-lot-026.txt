@@ -1,0 +1,10 @@
+src/fiches/balade-tourbiere-longeyroux-meymac.njk
+src/fiches/balade-voie-verte-correze.njk
+src/fiches/activite-chateau-barbirey.njk
+src/fiches/activite-jardin-arquebuse-dijon.njk
+src/fiches/activite-jardin-clos-du-roy-chenove.njk
+src/fiches/activite-parc-buffon-montbard.njk
+src/fiches/balade-combe-lavaux-jean-roland-gevrey-chambertin-21.njk
+src/fiches/balade-combe-serpent-dijon-21.njk
+src/fiches/balade-parc-bouzaise-beaune-21.njk
+src/fiches/balade-parc-colombiere-dijon-21.njk
