@@ -1,0 +1,10 @@
+src/fiches/balade-belle-barbe-pont-perthus-saint-raphael.njk
+src/fiches/balade-berge-caramy-brignoles.njk
+src/fiches/balade-cabasson-estagnol.njk
+src/fiches/balade-cap-camarat-ramatuelle.njk
+src/fiches/balade-cap-dramont-saint-raphael.njk
+src/fiches/balade-cap-taillat-ramatuelle.njk
+src/fiches/balade-domaine-foncin-dattier-cavalaire.njk
+src/fiches/balade-etangs-villepey-frejus.njk
+src/fiches/balade-faviere-cap-blanc.njk
+src/fiches/balade-giens.njk

@@ -1,0 +1,10 @@
+src/fiches/balade-grimaud-port-grimaud-sentier.njk
+src/fiches/balade-lavandou-fossette.njk
+src/fiches/balade-mont-faron.njk
+src/fiches/balade-parc-saint-bernard-hyeres.njk
+src/fiches/balade-pic-escale-lentisques-saint-raphael.njk
+src/fiches/balade-promenade-bord-de-plage-lavandou.njk
+src/fiches/balade-sentier-belvedere-gros-cerveau-sanary.njk
+src/fiches/balade-sentier-deffend-sainte-maxime.njk
+src/fiches/balade-vallon-gaillarde-roquebrune-sur-argens.njk
+src/fiches/balade-vallon-pont-des-fees-grimaud.njk
