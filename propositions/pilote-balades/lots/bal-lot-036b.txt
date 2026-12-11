@@ -1,0 +1,3 @@
+src/fiches/balade-centre-ville-canisites-quimper.njk
+src/fiches/balade-gr34-baie-morlaix-29.njk
+src/fiches/balade-monts-arree-roch-trevezel-29.njk
