@@ -14,3 +14,4 @@
 - Damgan : mairie 02 97 41 10 19, dates exactes de l'arrêté 2026-0068.
 - Arrou (zone de loisirs) : mairie 02 37 97 02 13, chiens acceptés ou non.
 - Larmor-Baden : mairie, dates de son secteur.
+- Base de loisirs de la Haie-Traversaine (Mayenne, 02 43 04 92 42) : le portail officiel écrit « Chiens tenus en laisse, sauf plage et lac » ; la fiche le lit comme « chiens non admis sur la plage et dans le lac ». À confirmer : interdits sur la plage, ou dispensés de laisse ? (relevé le 11/12/2026)
