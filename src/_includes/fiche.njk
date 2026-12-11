@@ -164,7 +164,9 @@ extraScripts: |
 
 {%- if lang != "en" %}
 <section class="wrap fiche-report callout">
-  <p><strong>Une information a changé ?</strong> Fermeture, nouvelle règle pour les chiens, horaires ou tarifs : <a href="mailto:contact@cocoexplore.com?subject={{ reportSubject | urlencode }}&amp;body={{ reportBody | urlencode }}" data-track="signaler-erreur">signale-la en un clic</a>, la fiche sera vérifiée et corrigée.</p>
+  {%- set closedSubject = "Établissement fermé ? — " + h1 %}
+  {%- set closedBody = "Bonjour,\n\nIl me semble que ce lieu est fermé (définitivement ou pour une longue période) :\n« " + h1 + " »\nhttps://cocoexplore.com/" + (permalinkPath | cleanUrl) + "\n\nCe que j'ai constaté (panneau, site, appel, date) :\n[décris ici]\n\nMerci !" %}
+  <p><strong>Une information a changé ?</strong> Fermeture, nouvelle règle pour les chiens, horaires ou tarifs : <a href="mailto:contact@cocoexplore.com?subject={{ reportSubject | urlencode }}&amp;body={{ reportBody | urlencode }}" data-track="signaler-erreur">signale-la en un clic</a>, la fiche sera vérifiée et corrigée. <a href="mailto:contact@cocoexplore.com?subject={{ closedSubject | urlencode }}&amp;body={{ closedBody | urlencode }}" data-track="signaler-ferme">Cet établissement est fermé ?</a></p>
 </section>
 {%- endif %}
 
