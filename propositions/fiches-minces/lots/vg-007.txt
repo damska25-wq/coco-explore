@@ -8,3 +8,4 @@ src/fiches/veterinaire-petit-bontemps-78.njk
 src/fiches/dogsitter-les-canins-dabord-saint-martin-de-seignanx.njk
 src/fiches/veterinaire-13e-ligne-nevers.njk
 src/fiches/dogsitter-callia-arras-62.njk
+src/fiches/veterinaire-flers-bourg-villeneuve-dascq-59.njk
