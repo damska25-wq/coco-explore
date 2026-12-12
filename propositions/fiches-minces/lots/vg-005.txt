@@ -1,0 +1,10 @@
+src/fiches/veterinaire-trichet-saverdun.njk
+src/fiches/veterinaire-pointe-d-andey-bonneville.njk
+src/fiches/veterinaire-iunovet-menton.njk
+src/fiches/veterinaire-rostagnat-chaize-retournac.njk
+src/fiches/veterinaire-vetpole-chef-boutonne.njk
+src/fiches/dogsitter-maelle-fontenay-94.njk
+src/fiches/veterinaire-trois-valets-mussidan.njk
+src/fiches/veterinaire-viavet-kaysersberg-68.njk
+src/fiches/veterinaire-bazile-montbrison.njk
+src/fiches/veterinaire-lauch-guebwiller-68.njk

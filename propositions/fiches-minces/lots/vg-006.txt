@@ -1,0 +1,10 @@
+src/fiches/veterinaire-platanes-digoin.njk
+src/fiches/veterinaire-pochez-elbeuf-76.njk
+src/fiches/dogsitter-bruno-noisy-grand-93.njk
+src/fiches/veterinaire-givry.njk
+src/fiches/veterinaire-iles-granville-50.njk
+src/fiches/veterinaire-islandais-paimpol-22.njk
+src/fiches/dogsitter-garde-allonne-60.njk
+src/fiches/veterinaire-armancon-tonnerre.njk
+src/fiches/veterinaire-vetpole-lezay.njk
+src/fiches/veterinaire-croix-blanche-tonnerre.njk
