@@ -11,10 +11,22 @@ layout: base.njk
   <p>Un seul bouton pour voir les adresses les plus proches de toi dans chaque catégorie : plages, balades, hébergements, restaurants, vétérinaires, parcs canins, dogwash et pensions. Ta position reste sur ton téléphone : le calcul des distances se fait dans ton navigateur, rien n'est envoyé à un serveur.</p>
   <div class="nearby-box" id="autour-box">
     <button type="button" class="map-filter map-filter-all" id="autour-btn">Me localiser</button>
+    <div class="autour-filtres" id="autour-filtres" hidden>
+      <label>Distance :
+        <select id="autour-rayon">
+          <option value="0">les plus proches</option>
+          <option value="5">moins de 5 km</option>
+          <option value="10">moins de 10 km</option>
+          <option value="25">moins de 25 km</option>
+          <option value="50">moins de 50 km</option>
+        </select>
+      </label>
+      <label><input type="checkbox" id="autour-confirme"> Accueil du chien confirmé seulement</label>
+    </div>
     <p class="nearby-status" id="autour-status" role="status"></p>
   </div>
   <div id="autour-results"></div>
-  <p class="nearby-status">Distances à vol d'oiseau ; quelques lieux sont placés au centre de leur commune quand l'adresse exacte n'est pas publiée. Vérifie toujours la fiche (règles, horaires, saison) avant de partir.</p>
+  <p class="nearby-status">Distances à vol d'oiseau ; quelques lieux sont placés au centre de leur commune quand l'adresse exacte n'est pas publiée. « Accueil du chien confirmé » écarte les restaurants et hébergements dont l'accueil des chiens n'est pas établi par une source officielle, ainsi que les plages et lacs interdits ou à la règle incertaine. Vérifie toujours la fiche (règles, horaires, saison) avant de partir.</p>
 </section>
 <script src="/geoloc.js" defer></script>
 <script src="/autour.js" defer></script>

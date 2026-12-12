@@ -3,7 +3,10 @@
 // des pages catégorie (chargés un par un, seulement après le clic) ; le calcul
 // des distances se fait dans le navigateur, la position n'est envoyée nulle part.
 (function () {
-  var PER_CAT = 3;
+  var PER_CAT = 3;      // sans rayon : les 3 plus proches
+  var MAX_RAYON = 10;   // avec rayon : 10 au plus par catégorie
+  var DATA = [];        // [{cat, lieux}] chargés une seule fois
+  var POS = null;
   var CATS = [
     { slug: "plage-chien", label: "Plages" },
     { slug: "balade-chien", label: "Balades" },
@@ -24,11 +27,20 @@
     document.head.appendChild(s);
   }
 
-  function section(cat, lieux, pos) {
+  function opts() {
+    var r = document.getElementById("autour-rayon");
+    var c = document.getElementById("autour-confirme");
+    return { rayon: r ? parseInt(r.value, 10) || 0 : 0, confirme: !!(c && c.checked) };
+  }
+
+  function section(cat, all, o) {
     var G = window.CocoGeoloc;
-    lieux = lieux.filter(function (l) { return typeof l.a === "number" && typeof l.o === "number"; });
-    lieux.forEach(function (l) { l.km = G.distanceKm(pos.lat, pos.lng, l.a, l.o); });
-    lieux.sort(function (x, y) { return x.km - y.km; });
+    var lieux = all.filter(function (l) {
+      if (o.confirme && l.s) return false;
+      if (o.rayon && l.km > o.rayon) return false;
+      return true;
+    });
+    lieux = lieux.slice(0, o.rayon ? MAX_RAYON : PER_CAT);
     var wrap = document.createElement("div");
     wrap.className = "nearby-box";
     var h = document.createElement("h2");
@@ -36,7 +48,13 @@
     wrap.appendChild(h);
     var ol = document.createElement("ol");
     ol.className = "nearby-list";
-    lieux.slice(0, PER_CAT).forEach(function (l) {
+    if (!lieux.length) {
+      var none = document.createElement("p");
+      none.className = "nearby-status";
+      none.textContent = o.rayon ? "Aucune adresse à moins de " + o.rayon + " km." : "Aucune adresse.";
+      wrap.appendChild(none);
+    }
+    lieux.forEach(function (l) {
       var li = document.createElement("li");
       var a = document.createElement("a");
       a.href = l.u;
@@ -66,17 +84,37 @@
     return wrap;
   }
 
-  function run(pos) {
+  function render() {
     var out = document.getElementById("autour-results");
-    var status = document.getElementById("autour-status");
     out.innerHTML = "";
+    var o = opts();
+    DATA.forEach(function (d) { out.appendChild(section(d.cat, d.lieux, o)); });
+  }
+
+  function run(pos) {
+    var G = window.CocoGeoloc;
+    var status = document.getElementById("autour-status");
+    POS = pos;
+    DATA = [];
+    document.getElementById("autour-results").innerHTML = "";
     var i = 0;
     status.textContent = "Recherche des adresses proches…";
     (function next() {
-      if (i >= CATS.length) { status.textContent = "Voici les adresses les plus proches de toi."; return; }
+      if (i >= CATS.length) {
+        status.textContent = "Voici les adresses les plus proches de toi.";
+        var f = document.getElementById("autour-filtres");
+        if (f) f.hidden = false;
+        return;
+      }
       var cat = CATS[i++];
       loadCat(cat.slug, function (lieux) {
-        if (lieux.length) out.appendChild(section(cat, lieux, pos));
+        lieux = lieux.filter(function (l) { return typeof l.a === "number" && typeof l.o === "number"; });
+        lieux.forEach(function (l) { l.km = G.distanceKm(pos.lat, pos.lng, l.a, l.o); });
+        lieux.sort(function (x, y) { return x.km - y.km; });
+        if (lieux.length) {
+          DATA.push({ cat: cat, lieux: lieux });
+          document.getElementById("autour-results").appendChild(section(cat, lieux, opts()));
+        }
         next();
       });
     })();
@@ -89,6 +127,10 @@
     btn.addEventListener("click", function () {
       status.textContent = "Localisation en cours…";
       window.CocoGeoloc.request(run, function (msg) { status.textContent = msg; });
+    });
+    ["autour-rayon", "autour-confirme"].forEach(function (id) {
+      var el = document.getElementById(id);
+      if (el) el.addEventListener("change", function () { if (DATA.length) render(); });
     });
     var stored = window.CocoGeoloc.getStored();
     if (stored) run(stored);

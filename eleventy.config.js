@@ -438,6 +438,16 @@ export default function (eleventyConfig) {
     if (/chien|animaux|animal|toutou|dog/.test(t)) return "ok";
     return "neutre";
   };
+  // Statut compact pour les fichiers /nearby-*.js (page « Autour de moi »,
+  // case « accueil du chien confirmé ») : "" si confirmé, "r" si refus ou
+  // interdiction, "n" si non établi (12/12/2026).
+  eleventyConfig.addFilter("nearbyStatus", (f) => {
+    const r = (f.data && f.data.regleChien) || "";
+    if (r === "interdit") return "r";
+    if (r === "incertain") return "n";
+    const st = dogStatusOf(f);
+    return st === "refus" ? "r" : st === "neutre" ? "n" : "";
+  });
   eleventyConfig.addFilter("dogStatusIs", (fiches, statuses) =>
     (fiches || []).filter((f) => [].concat(statuses).includes(dogStatusOf(f)))
   );
