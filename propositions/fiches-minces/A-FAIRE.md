@@ -5,9 +5,9 @@
 - Consigne des agents : `prompt.txt` (remplacer LOT par le nom du lot), brief `brief.md`.
 
 ## Décisions à prendre (avec l'utilisateur)
-- **Suppression avec 301 proposée (fermeture prouvée par l'annuaire des entreprises)** :
-  - `veterinaire-piffre-beaucourt…` (fermé selon l'Insee le 30/06/2014, SIRET 452 132 608 00020) → 301 vers /veterinaire-territoire-de-belfort ;
-  - `veterinaire-petit-bontemps-78` (établissement fermé le 30/04/2016, société radiée en 2019) → 301 vers la page vétérinaire des Yvelines (clinique Les Sablons, autre fiche, à ~900 m).
+- **Supprimées le 12/12/2026 (accord de l'utilisateur, fermeture prouvée par l'annuaire des entreprises ; à ne pas recréer)** :
+  - `veterinaire-piffre-beaucourt…` (fermé selon l'Insee le 30/06/2014, SIRET 452 132 608 00020) → 301 vers /veterinaire-chien-territoire-de-belfort ;
+  - `veterinaire-petit-bontemps-78` (établissement fermé le 30/04/2016, société radiée en 2019) → 301 vers /veterinaire-chien-yvelines (clinique Les Sablons, autre fiche, à ~900 m).
 - **Mal localisée** : `dogsitter-les-canins-dabord-saint-martin-de-seignanx` : activité à Toulouse selon son site ; supprimer avec 301 ou transformer en fiche toulousaine.
 - **Fermetures signalées sans preuve officielle (garder, doute affiché)** : Mon Véto Vire, Retournac, Flers Bourg (Villeneuve-d'Ascq, Google « définitivement fermé »).
 - **Lieux à vérifier** : Aux P'tits Soins (Charlieu, peut-être Briennon), Chez Sandra (Gray, peut-être Battrans), Style Dog Pau (adresse peut-être de domicile).
