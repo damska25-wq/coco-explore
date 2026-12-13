@@ -1,0 +1,189 @@
+<title>Étude de cas Coco Explore</title>
+<meta name="claude:search" content="Étude de cas d'un guide en ligne pour voyager avec son chien, construit en six mois par une seule personne avec des assistants IA. La page présente les chiffres clés, la chaîne de production en cinq étapes, les méthodes de vérification, les résultats Google et les services proposés. Sorte de portfolio ou de page projet pour freelance.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work, document à lire, montré à des clients potentiels
+   IDEA un dossier de projet d'agence : conclusion d'abord, puis la chaîne de fabrication
+   PICTURE la chaîne de production en 5 stations (recherche → mise en ligne), un lot de fiches qui la traverse
+   COLOUR blanc, encre #1d1a17, terracotta de la marque #BE5B3B, bleu mer #2f6f8f en soutien
+   TYPE Outfit 600 + Inter
+   LAYOUT laptop : titre + 4 chiffres en haut, chaîne pleine largeur dessous ; téléphone : titre, chiffres, chaîne verticale */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#161413);--ink:light-dark(#1d1a17,#f1ece7);--soft:light-dark(#5d554f,#b9b0a8);--line:light-dark(#e6e0da,#34302c);--accent:light-dark(#be5b3b,#e58a68);--sea:light-dark(#2f6f8f,#7fb6d1);--band:light-dark(#f8ece6,#2a1f1a);--panel:light-dark(#faf8f6,#1e1b19)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1120px;margin:0 auto}
+h1,h2,h3{font-family:Outfit,Inter,sans-serif;letter-spacing:-.02em;line-height:1.1;margin:0}
+h1{font-size:clamp(32px,5vw,50px);font-weight:600;max-width:20ch}
+h2{font-size:clamp(24px,3vw,32px);font-weight:600;margin-bottom:14px}
+h3{font-size:19px;font-weight:600;margin-bottom:6px}
+p{margin:0 0 12px;max-width:68ch}
+.lede{font-size:18px;color:var(--soft);margin-top:14px}
+.hero{background:var(--band);margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + clamp(32px,5vw,64px))}
+.top{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.fig-n{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.fig-n b{display:block;font:600 clamp(28px,3.4vw,38px)/1 Outfit,sans-serif;color:var(--accent);white-space:nowrap}
+.fig-n span{font-size:14px;color:var(--soft)}
+.chain{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;margin-top:clamp(24px,3vw,36px);position:relative}
+.st{position:relative;padding:58px 14px 0 0}
+.st::before{content:"";position:absolute;left:0;right:0;top:22px;height:6px;background:var(--accent);opacity:.25}
+.st:first-child::before{left:22px}.st:last-child::before{right:auto;width:22px}
+.dot{position:absolute;left:0;top:6px;width:38px;height:38px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;font:600 17px Outfit,sans-serif}
+.st:last-child .dot{background:var(--sea)}
+.st h3{font-size:17px}
+.st p{font-size:14.5px;color:var(--soft);margin:0}
+.lot{position:absolute;top:12px;left:0;height:26px;padding:0 10px;border-radius:13px;background:var(--ink);color:var(--bg);font:600 12.5px/26px Inter,sans-serif;white-space:nowrap;animation:go 9s ease-in-out infinite}
+@keyframes go{0%{left:0}20%{left:20%}40%{left:40%}60%{left:60%}80%,100%{left:calc(80% + 30px)}}
+@media(prefers-reduced-motion:reduce){.lot{animation:none;left:calc(80% + 30px)}}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px}
+.card p{font-size:15px;margin:0}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:start}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;font-size:14px;color:var(--soft)}
+td.n{white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:600}
+.curve{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;align-items:end;height:220px;margin:10px 0 8px}
+.bar{display:flex;flex-direction:column;justify-content:flex-end;height:100%}
+.bar i{display:block;background:var(--sea);border-radius:6px 6px 0 0;min-height:4px}
+.bar.lo i{background:var(--accent)}
+.bar b{font:600 22px Outfit,sans-serif;white-space:nowrap}
+.bar span{font-size:13px;color:var(--soft)}
+.note{font-size:13.5px;color:var(--soft)}
+ul{margin:0;padding-left:20px}li{margin-bottom:6px;max-width:66ch}
+.cta{background:var(--ink);color:var(--bg)}
+.cta p{color:color-mix(in srgb,var(--bg) 78%,transparent)}
+.cta a{color:var(--bg);font-weight:600}
+@media(max-width:860px){.top{grid-template-columns:1fr}.cols{grid-template-columns:1fr}.two{grid-template-columns:1fr}}
+@media(max-width:700px){.chain{grid-template-columns:1fr}.st{padding:0 0 22px 56px;min-height:64px}.st::before{left:16px;right:auto;top:0;bottom:0;width:6px;height:auto}.st:first-child::before{top:22px;left:16px}.st:last-child::before{display:none}.lot{display:none}}
+</style>
+
+<section class="band hero">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <h1>Un guide national de 11 800 fiches vérifiées, construit seul avec l'IA en six mois</h1>
+        <p class="lede">Coco Explore (cocoexplore.com) aide les propriétaires de chiens à trouver où partir en vacances et en balade avec leur compagnon, partout en France. Je l'ai conçu et je le fais vivre seul depuis juin 2026, en pilotant des assistants IA avec une règle stricte : chaque information vient d'une source officielle, datée.</p>
+      </div>
+      <div class="figs">
+        <div class="fig-n"><b>11 800</b><span>fiches en français, 222 en anglais</span></div>
+        <div class="fig-n"><b>101</b><span>départements, outre-mer compris</span></div>
+        <div class="fig-n"><b>13 365</b><span>pages publiées, contrôlées à chaque mise en ligne</span></div>
+        <div class="fig-n"><b>1 seul</b><span>créateur, sans équipe ni budget publicitaire</span></div>
+      </div>
+    </div>
+
+    <div class="chain" aria-label="Chaîne de production en cinq étapes">
+      <div class="lot">Lot de 10 fiches</div>
+      <div class="st"><div class="dot">1</div><h3>Lister</h3><p>Le site est découpé en lots de 10 fiches, classés par priorité (fiches les plus minces, zones les plus visitées).</p></div>
+      <div class="st"><div class="dot">2</div><h3>Rechercher</h3><p>Trois assistants IA travaillent en parallèle, chacun sur son lot, avec une consigne écrite : sources officielles seulement.</p></div>
+      <div class="st"><div class="dot">3</div><h3>Vérifier</h3><p>Les doutes restent visibles sur la fiche. Les points ambigus partent en question écrite à la mairie ou à l'office de tourisme.</p></div>
+      <div class="st"><div class="dot">4</div><h3>Contrôler</h3><p>Scripts automatiques : doublons, photos réutilisées, dates passées, vie privée, pages perdues. Un échec bloque tout.</p></div>
+      <div class="st"><div class="dot">5</div><h3>Publier</h3><p>Une mise en ligne par jour au plus, pour maîtriser les coûts d'hébergement. Alerte sur mon téléphone si elle échoue.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>Le problème de départ</h2>
+    <p>Partir avec un chien, c'est passer des heures à chercher quelle plage l'accepte l'été, quel hôtel ne le refusera pas à l'arrivée, où trouver un vétérinaire de garde loin de chez soi. Les informations existent, mais elles sont éparpillées entre les arrêtés municipaux, les sites des établissements et les offices de tourisme, et souvent contradictoires.</p>
+    <p>L'objectif : tout rassembler sur une seule fiche par lieu, avec la règle qui s'applique au chien, la source lue et sa date.</p>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <h2>Ce que j'ai mis en place</h2>
+    <div class="cols">
+      <div class="card"><h3>Une méthode de vérification</h3><p>Rien n'est inventé. Chaque fiche cite ses sources avec la date de lecture. Quand deux sources officielles se contredisent, la fiche le dit une fois et garde la règle la plus prudente.</p></div>
+      <div class="card"><h3>Des chantiers pilotés par lots</h3><p>Avant chaque chantier, un pilote de 20 fiches mesure le rendement. Exemple : 3 balades sur 4 enrichies d'infos pratiques, donc chantier lancé ; hôtels de chaîne trop pauvres, donc abandonnés.</p></div>
+      <div class="card"><h3>Des garde-fous automatiques</h3><p>La publication échoue d'elle-même si une page disparaît du plan du site, si une photo est en double ou si un texte interne s'est glissé dans une fiche. La version précédente reste en ligne.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap two">
+    <div>
+      <h2>Les grands chantiers</h2>
+      <div class="scroll">
+        <table>
+          <thead><tr><th>Chantier</th><th>Volume</th><th>Apport</th></tr></thead>
+          <tbody>
+            <tr><td>Infos pratiques des plages et lacs</td><td class="n">677 fiches</td><td>Parking, accès, saison, environ 8 sur 10 enrichies</td></tr>
+            <tr><td>Conditions d'accueil des hébergements</td><td class="n">1 150 fiches</td><td>Taille du chien, supplément, chien seul, zones interdites</td></tr>
+            <tr><td>Infos pratiques des balades</td><td class="n">740 fiches</td><td>Distance, durée, terrain, parking, travaux</td></tr>
+            <tr><td>Clubs d'éducation canine</td><td class="n">70 clubs</td><td>Ajoutés en une soirée, après vérification</td></tr>
+            <tr><td>Stations de lavage pour chiens</td><td class="n">42 fiches</td><td>Confirmées par téléphone auprès des magasins</td></tr>
+            <tr><td>Audit vie privée</td><td class="n">545 fiches</td><td>Adresses et portables de particuliers retirés</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <div>
+      <h2>Le travail avec les sources</h2>
+      <p>40 offices de tourisme contactés par mail en décembre. Les demandes de lien ont peu marché, mais les questions précises, oui : plusieurs offices ont confirmé ou corrigé une règle par écrit, et leurs réponses sont citées comme sources.</p>
+      <ul>
+        <li>La Croix-Valmer : horaires d'été des chiens sur les plages, enfin tranchés.</li>
+        <li>Antibes : deux erreurs signalées, corrigées dans la journée.</li>
+        <li>Lac d'Annecy : baignade des chiens interdite dans tout le lac, une information absente des autres sites.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="background:var(--panel)">
+  <div class="wrap two">
+    <div>
+      <h2>Une chute Google, et une méthode pour remonter</h2>
+      <p>Le 30 octobre 2026, une mise à jour de Google a fait chuter la visibilité du site du jour au lendemain. Plutôt que de supprimer des pages, j'ai choisi d'améliorer l'existant, fiche par fiche, et de mesurer chaque semaine dans la Search Console.</p>
+      <p>Début décembre, les impressions repartent à la hausse. La remontée est encore loin du niveau d'avant ; elle se confirme ou non dans les semaines qui viennent.</p>
+      <p class="note">J'ai aussi déclaré le site à Bing et ajouté un fichier de présentation pour les assistants IA, qui envoient déjà une partie des visites.</p>
+    </div>
+    <div>
+      <div class="curve" aria-label="Impressions Google par jour">
+        <div class="bar"><b>~6 500</b><i style="height:100%"></i><span>par jour, fin octobre</span></div>
+        <div class="bar lo"><b>~60</b><i style="height:1%"></i><span>par jour, après la chute</span></div>
+        <div class="bar"><b>~410</b><i style="height:6.3%"></i><span>le 7 décembre, plus haut depuis</span></div>
+      </div>
+      <p class="note">Impressions Google par jour, d'après la Search Console (valeurs arrondies).</p>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap two">
+    <div>
+      <h2>Outils utilisés</h2>
+      <ul>
+        <li>Assistants IA (Claude Code) pour la recherche, la rédaction et les scripts de contrôle</li>
+        <li>Eleventy (site statique) et Netlify (hébergement, fonctions)</li>
+        <li>Google Search Console, Bing Webmaster Tools, Google Analytics</li>
+        <li>Awin (affiliation) et partenariat éditorial mensuel avec une marque d'alimentation pour chiens</li>
+        <li>Notifications sur téléphone pour les avis à modérer et les mises en ligne bloquées</li>
+      </ul>
+    </div>
+    <div>
+      <h2>Ce que j'en retiens</h2>
+      <ul>
+        <li>L'IA va vite, mais c'est la méthode qui fait la qualité : consignes écrites, petits lots, contrôles automatiques.</li>
+        <li>Tester sur 20 éléments avant d'en traiter 2 000 évite de gaspiller du temps et du budget.</li>
+        <li>Une question précise obtient une réponse ; une demande générale, rarement.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band cta">
+  <div class="wrap">
+    <h2>Ce que je peux faire pour vous</h2>
+    <p>Rassembler et vérifier des informations à grande échelle, créer et faire vivre un site de contenu, mettre en place des automatisations avec l'IA pour gagner du temps sur les tâches répétitives : recherche, fiches, mails, contrôles.</p>
+    <p>Damien · <a href="https://cocoexplore.com">cocoexplore.com</a> · contact@cocoexplore.com</p>
+  </div>
+</section>
