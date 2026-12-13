@@ -1424,7 +1424,7 @@
     ]
   },
   "etretat-avec-son-chien": {
-    "html": "<p>À Étretat, l'arrêté municipal n° 180/2025 du 28 avril 2025, publié par la mairie, interdit l'accès aux plages en pleine largeur sur tout le linéaire communal, sauf au droit de la digue-promenade, pour cause d'éboulements : la <a href=\"/fiche-plage-etretat-76\">plage de galets</a> n'est donc pas accessible. Les chiens sont admis en laisse sur la digue-promenade d'après notre fiche (arrêté n° 218/2022, non relu en ligne).</p><p>Le même arrêté interdit l'accès à la chambre des Demoiselles, à la descente au Chaudron et aux tunnels traversant les pointes des falaises (dont celui du Trou-à-l'Homme), et le cheminement sur les plateaux hauts des falaises avec une distance de sécurité d'au moins 5 mètres depuis la rupture de pente. L'infraction est une contravention de 2e classe.</p>",
+    "html": "<p>À Étretat, l'arrêté municipal n° 180/2025 du 28 avril 2025, publié par la mairie, interdit l'accès aux plages en pleine largeur sur tout le linéaire communal, sauf au droit de la digue-promenade, pour cause d'éboulements : la <a href=\"/fiche-plage-etretat-76\">plage de galets</a> n'est donc pas accessible. Pour les chiens, l'arrêté municipal n° 218/2022 du 25 avril 2022 (article 16) s'applique toute l'année : laisse obligatoire sur la digue-promenade, accès à la plage et à la zone de baignade interdit. La brochure « Plages autorisées aux chiens » de l'office de tourisme Le Havre Étretat Normandie dit la même chose.</p><p>Le même arrêté interdit l'accès à la chambre des Demoiselles, à la descente au Chaudron et aux tunnels traversant les pointes des falaises (dont celui du Trou-à-l'Homme), et le cheminement sur les plateaux hauts des falaises avec une distance de sécurité d'au moins 5 mètres depuis la rupture de pente. L'infraction est une contravention de 2e classe.</p>",
     "sources": [
       {
         "label": "Mairie d'Étretat : arrêté municipal de promenade n° 180/2025",
@@ -1433,6 +1433,14 @@
       {
         "label": "Arrêté n° 180/2025 (PDF)",
         "url": "https://etretat.fr/download/2418/?tmstv=1745920471"
+      },
+      {
+        "label": "Ville d'Étretat : arrêté n° 218/2022, article 16 (PDF)",
+        "url": "https://canitourismenormandie.com/wp-content/uploads/2024/05/Arrete-Plage-Etretat-2022.pdf"
+      },
+      {
+        "label": "Office de tourisme Le Havre Étretat Normandie : Plages autorisées aux chiens",
+        "url": "https://www.lehavre-etretat-tourisme.com/uploads/2024/07/Plages-autorisees-aux-chiens-saison-2024.pdf"
       }
     ]
   },
