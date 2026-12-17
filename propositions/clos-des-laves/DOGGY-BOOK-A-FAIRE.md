@@ -18,3 +18,7 @@ Méthode :
 3. Vérifier chaque adresse sur une source officielle (site de l'établissement, mairie, office de tourisme). Le Doggy-Book seul ne suffit pas.
 4. Créer les fiches en mode SIRENE (brief `propositions/nouvelles-fiches/BRIEF.md`), par petits lots, en commençant par le Puy-de-Dôme.
 5. Les photos : Unsplash d'illustration ou, si un établissement en fournit, ses propres photos créditées.
+
+Pistes ajoutées le 17/12/2026 (guide « Heures d'été » Puy-de-Dôme 2026, page « Des vacances qui ont du flair », relayé par Doggybain) :
+- Domaine de Sauvat, Boudes : œno-balades et dégustations, chiens bienvenus (sauvat-vins.com) ; aucune fiche, à vérifier sur le site du domaine.
+- Toutou Sancy : offre du massif du Sancy (guidespavinsancy.fr, sancy.com), activités pour chiens les lundis de l'été ; déjà cité dans 5 fiches, à voir pour une fiche dédiée.
