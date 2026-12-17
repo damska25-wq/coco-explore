@@ -84,3 +84,7 @@ Pages périmées ou sans mention des animaux : Le Kernest, Le Lac (Carnac), Camp
 ## Lot 018 : 3 boutons sur 20
 Boutons : Flower Pont du Tarn (Florac, même adresse), Huttopia Saumur (même adresse), Seasonova Les Plages de la Loire (Rochefort-sur-Loire, 2 sur 4).
 Écartés : Domaine du Lac de Néguenou, Le Tivoli (Mende), Domaine du Buisson (pages sans mention des animaux) ; Camping du Lac (Morangies, autre nom), Château de Lez-Eaux (page à Saint-Aubin-des-Préaux), Ciela Village de la Liez (autre nom) ; absents : La Taillade, Les Cerisiers, Couderc, Gorges du Tarn, Les Grenettes, Moredena, La Morinière, Les Bosquets, Les Mouettes, Le Marais, La Cornée du Der.
+
+## Lot 020 : 3 boutons sur 20
+Boutons : La Faloise (Angicourt, même adresse), Monaco Parc (Longny-au-Perche), Camping du Perche Bellêmois (Bellême, même adresse).
+Écarté : La Vée (Bagnoles-de-l'Orne, page périmée, saison 2023). Absents : Le Tindio, Port Sable, Lac Vert, Les Bains (Saint-Honoré), Carpodrome de la Fougeraie, Chalets des Settons, Les Genêts du Morvan, Le Grand Cerf, Pont Picot, Domaine Gui Biches, Clos Normand (Couterne), Forest View, La Fouquerie, Guéramé, La Noë, Rouvre.
