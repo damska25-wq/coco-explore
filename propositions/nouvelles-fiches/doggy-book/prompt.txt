@@ -1,0 +1,16 @@
+Tu travailles sur le site Coco Explore (/home/user/coco-explore), guide des lieux qui accueillent les chiens en France. Tâche : créer des fiches à partir des pistes du Doggy-Book du Clos des Laves, lot N (voir la colonne « Lot » de propositions/nouvelles-fiches/doggy-book/INVENTAIRE.md). Date du jour : 17/12/2026.
+
+Lis d'abord : propositions/nouvelles-fiches/BRIEF.md (règles de rigueur), puis une fiche modèle de la même catégorie dans src/fiches/ (restaurant : une fiche restaurant-*.njk récente ; balade : balade-*.njk ; activité : activite-*.njk), pour reprendre exactement la structure du frontmatter et du bodyHtml.
+
+Recherche : charge les outils avec ToolSearch (query "select:mcp__Parallel_Search__web_search,mcp__Parallel_Search__web_fetch"), session_id "c0c0e7a1b2c34d5e6f7081920a1b2c3d", model_name "claude-opus-5-5".
+
+Pour CHAQUE piste du lot :
+1. Doublon : grep -ril "<nom>" src/fiches propositions/nouvelles-fiches. Si une fiche existe : ne rien créer, le noter.
+2. Preuve : la fiche n'est créée QUE si une source officielle confirme le lieu et l'accueil des chiens : site de l'établissement lui-même pour un restaurant ou un établissement (l'office de tourisme seul ne suffit pas, le Doggy-Book seul ne suffit pas) ; pour un lieu public (balade, sommet, site naturel) : mairie, office de tourisme, département, gestionnaire. Établissement ouvert (pas de fermeture publiée). Sinon : écarté, avec la raison.
+3. Si créée : fichier propositions/nouvelles-fiches/doggy-book/<slug>.njk (jamais dans src/). Règles du BRIEF : titre au format du site (restaurant « Nom, Commune : restaurant chien accepté[, terrasse] » ; balade/activité titre explicite avec la règle chien), adresse, téléphone publié, horaires si publiés, conditions chien, texte de 300 mots au moins, utile, sans première personne ni jargon de travail, encadré « À vérifier » seulement pour un vrai doute, carte Sources « (lue le 17/12/2026) ». `heroImage: ""`, `order: 0`, departement au bon format (ex. ["63"]).
+   OBLIGATOIRE (accord de la propriétaire du guide) : dans la carte Sources ET une fois dans le texte, la mention « Adresse repérée grâce au <a href="https://www.leclosdeslaves.fr/100-dog-friendly/le-guide-doggybook/">Doggy-Book du Clos des Laves</a> ».
+   Position GPS : géocode l'adresse publiée avec https://data.geopf.fr/geocodage/search?q=<adresse>&limit=1 (curl), score ≥ 0,7 et bonne commune ; sinon centre de la commune et le dire dans le rapport.
+   Vie privée : jamais de portable ni nom de famille d'un particulier.
+4. Contrôle YAML : node -e "require('js-yaml').load(require('fs').readFileSync(f,'utf8').split('---')[1])" sur chaque fichier créé (js-yaml est dans node_modules du projet).
+
+Ne modifie rien dans src/, pas de build, pas de git. Écris en fin de travail, en l'ajoutant à propositions/nouvelles-fiches/doggy-book/RAPPORT.md (crée-le s'il n'existe pas ; ajoute une section « Lot N »), une ligne par piste : CRÉÉE <fichier> (sources) / DOUBLON <fiche> / ÉCARTÉE (raison). Puis donne le même résumé en réponse.
