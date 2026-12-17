@@ -113,3 +113,7 @@ Chiens sur emplacement seulement selon notre fiche : Camping de la Seine (Jumiè
 ## Lot 026 : 2 boutons sur 20
 Boutons : Le Plô (Le Bez, 2 sur 6, même adresse), Tikayan Le Méditerranée (Hyères, nom cité par notre fiche, même adresse).
 Pages sans mention des animaux ou périmées : Yelloh Le Ridin, Le Pessac, La Bonnette, Les Étangs (Garganvillar), Les Mimosas (Le Lavandou). Absents : Moulin de Julien, Gourjade, Clos de la Lère, Montaigu Plage, Roussel, Val de Garonne, Bonporteau, Cavalaire, Correns, Oasis du Verdon, La Pinède (Six-Fours), L'Artaudois. Pas un camping : aire de Bonne Terrasse.
+
+## Lot 029 : 2 boutons sur 19
+Boutons : Le Petit Trianon de Saint-Ustre (Ingrandes), Parc des Roches (Saint-Chéron, La Petite Beauce).
+Chiens sur emplacement seulement selon notre fiche : Les Cattiaux. Pages sans mention des animaux ou périmées : Lac de Saint-Pardoux, Les Deux Îles, Les Granges Bas, La Cascade (Tonnerre), Étang des Forges, Lac de la Seigneurie. Absents : Yelloh L'Orée (Les Sables), Le Chillou, La Fontaine (Chauvigny), Le Rivage Civraisien, Écrin Nature, Haut des Bluches, Domaine du Château (Épinal), Bois Guillaume, municipal de Joigny, Bois de la Justice.
