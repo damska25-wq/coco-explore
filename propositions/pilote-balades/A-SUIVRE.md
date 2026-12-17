@@ -1,0 +1,4 @@
+# Balades : points à suivre
+- 17/12/2026 (lot 077) balade-parc-du-vent-dunkerque-59 et plage de Malo : la page ville-dunkerque.fr « Malo-les-Bains : la plus belle plage du Nord » dit chiens interdits sur le sable du 1er avril au 31 octobre, zone autorisée en face du Parc du Vent, laisse sur la digue toute l'année ; l'arrêté 2015/3026 cité par la fiche interdit la plage toute l'année sauf au droit de la digue du Vent. Troisième document, va dans le sens de la carte de l'office. Question précise possible à la Ville / office de Dunkerque.
+- 17/12/2026 (lot 077) Compiègne Mont Collet 4,8 km / 1 h 20 (office) contre 4,9 km / 1 h 45 (geotrek du même office) ; Ermenonville : ancien PDF PNR 8 km, geotrek 6,9 km retenu.
+- 17/12/2026 (lot 079) Lac de Rabodanges : Orne Tourisme classe le site de pêche « Animaux acceptés », la fiche dit qu'aucune règle chien n'est publiée (non modifié).
