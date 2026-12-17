@@ -55,3 +55,7 @@ Animaux non acceptés : U Libecciu (Calvi). Page sans mention des animaux : Les 
 Boutons : Atlantic Club Montalivet, Le Californie Plage (Vias, 4 sur 7), Le Castellas (Sète), Domaine La Yole (Valras-Plage), Aloa Vacances L'Étoile de Mer (Sérignan, même adresse), Mas des Lavandes (Sérignan ; avenue Edgar Faure chez Camping and Co, route de Valras-Plage chez nous, nom unique dans la commune).
 Retiré après contrôle : Méditerranée Plage (Vias), page placée à La Kabylie et dont le texte parle de Portiragnes-Plage.
 Écartés : Le Néri (page périmée, saison 2025), Maeva Lacs d'Armagnac (nom différent), Camping de la Clape et Les Roches (Agde, rien sur les animaux) ; absents : Soleil du Gers, Airotel Océan, Ker Helen, Talaris, Domaine du Plec, Le Lac (Lacanau), Club Lac du Salagou, Garden (La Grande-Motte), Mas de la Plage.
+
+## Lot 013 : 3 boutons sur 20
+Boutons : Montpellier Plage (Palavas, 7 sur 30), La Ville Huchet (Saint-Malo, saison 2026 affichée, pas encore de disponibilités 2027), Les Chambons (Argenton-sur-Creuse).
+Animaux non acceptés : Cité d'Aleth (Saint-Malo). Page sans mention des animaux : Sérignan Plage (Yelloh, nom différent), Les Chevrets. Absents : Les Peupliers (Salagou), Balcon de la Baie, Bois Pastel, Domaine de l'Aumône, municipal de Fougères, Notre-Dame du Verger, Port Blanc (Dinard), Ferme de la Caroire, Les Chênes, Île d'Avant, lac de Nugiras, Parc de la Brenne, Les Taupeaux. Pas un camping : château d'Ars.
