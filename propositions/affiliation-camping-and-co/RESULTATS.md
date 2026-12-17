@@ -72,3 +72,7 @@ Animaux non acceptés : Siblu La Plage (Mimizan), Les Oyats (Seignosse). Page sa
 ## Lot 016 : 4 boutons sur 20
 Boutons : Huttopia Lac d'Aureilhan (notre fiche porte déjà ce nom, même adresse), Huttopia Les Châteaux (Bracieux), La Grande Tortue (Candé-sur-Beuvron), Le Lignon (Le Chambon-sur-Lignon).
 Pages périmées ou sans mention des animaux : Romanée Les Cochards (saison 2025), Château des Marais, Au Cœur de Vendôme, La Fontaine (Guérande). Absents : Les Sablères, Soustons Village, Grande Sologne, Les Saules, Bellevue (Muides), Val de Blois, Bel Époque, L'Orée du Lac, La Seuge, Bel Air (Pornichet), Port Chéri. Pas un camping : pension Camping 4 Pattes.
+
+## Lot 017 : 7 boutons sur 20
+Boutons : Les Bois du Bardelet (Poilly-lez-Gien), Seasonova L'Étang des Bois (Vieilles-Maisons-sur-Joudry, même adresse), Seasonova L'Étang de la Vallée (Combreux, 4 sur 8), Le Valenty (Soturac), Sites et Paysages Le Ventoulou (Thégra, même adresse), Les Bois de Prayssac (même adresse), Les Trois Sources (Sousceyrac, même adresse).
+Pages périmées ou sans mention des animaux : Le Jardin de Sully, La Bourgnatelle (dates 2021), La Garrigue, Le Séquoia (page « Les Pins »), Padimadour. Homonyme : Les Catalpas. Absents : Slow Village Pornic, Camping de la Forêt (Montargis), L'Isle aux Moulins, Val de Flux, Le Petit Bois (Leyme), Le Cabri, municipal de Casteljaloux.
