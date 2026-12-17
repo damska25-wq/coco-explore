@@ -21,3 +21,7 @@ Retiré après contrôle : Sandaya La Franqui (Camping and Co l'appelle « Domai
 Boutons : Camping de Ceyreste (8 sur 9), Pausado Les Tamaris (Martigues ; les deux noms confirmés par notre fiche et le site officiel).
 Page sans mention des animaux (à revoir à la main, peut-être chargée en JavaScript) : Le Fanal (Isigny-sur-Mer), L'Échappée Verte (Pleaux), Les Rives du Lac (Cantalès).
 Homonymes : Les Cigales (Cassis), Les Prairies de la Mer (Ouistreham ; la page Camping and Co est à Grimaud) ; absents : La Roquette, Marius, Monplaisir, La Sauge, Les Chevaliers, Camping de la Plage (Houlgate), Le Traspy, Le Joncal, municipal de Pont-d'Ouilly, Couffour, Domaine du Lac (Cantalès), Lastioulles, Lacapelle-Viescamp.
+
+## Lot 005 : 3 boutons sur 20
+Boutons : Camping des Ribières (Confolens), Deux Plages et Océan (Châtelaillon-Plage), Au Val de Loire en Ré (Le Bois-Plage).
+Animaux non acceptés selon Camping and Co : Bois de la Chasse (Semussac). Page sans mention des animaux : Val Saint-Jean (Mauriac ; seulement cité dans un texte général sur l'Auvergne), La Cailletière (Dolus), La Perroche Plage (page « Les Flots Atlantique »), Le Dauphin (Saint-Georges-de-Didonne). Absents ou homonymes : L'Ombrade, Prés Verts, Sérendipité, VicNature, Camping de la Rivière, Les Flots (aire de camping-cars), Deux Plages (Saint-Palais), L'Île Blanche, Tour des Prises, Le Beaulieu, Le Relax, Les Loges.

@@ -14,6 +14,7 @@ reservation:
 5. Si le camping de Camping and Co porte un autre nom que celui de notre fiche (changement de nom), ÉCARTE-le, même dans la même commune, sauf si notre fiche ou le site officiel du camping confirme les deux noms.
 6. Ne JAMAIS inventer une URL : seulement une URL vue dans les résultats ou lue.
 
+Contrôle YAML éventuel : node propositions/pilote-sur-place/yamlcheck.mjs <fichiers> (pas scratchpad/yamlcheck.mjs).
 Règles : outil Edit seulement sur les fiches du lot ; pas de build, pas de git, pas d'autre fichier. Si une fiche n'est pas un camping (chambre d'hôtes, hôtel…), passe-la.
 
 Rapport final, une ligne par fiche :
