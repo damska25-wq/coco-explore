@@ -11,3 +11,8 @@ Boutons : Les Routes de Provence (Forcalquier, 10 sur 11), Tikayan Saint-Clair (
 ## Lot 002 : 4 boutons sur 20
 Boutons : Green Park (Cagnes-sur-Mer), La Provençale (Mandelieu), Mazet Plage (Berrias-et-Casteljau), Sites et Paysages Le Petit Bois (Ruoms).
 Écartés : page sans mention des animaux : Camping de l'Ardèche (Salavas), Les Jardins (Privas), Le Mas Sud Ardèche ; homonymes : Les Cigales (Mandelieu), Yelloh La Plaine (Ruoms), Parc Saint-Sauvayre (Vagnas) ; absents : Gorges du Loup, Paoute, La Vieille Ferme, Domaine des Chênes, Le Castelas, Arleblanc, Jossoin, Les Bateaux (Revin), Mont Olympe ; hebergement-cannes n'est pas un camping.
+
+## Lot 003 : 9 boutons sur 20
+Boutons : Les Naïades (08), Le Haut-Salat (Seix), Parc de Paletès (Saint-Girons), Camping du Lac (Foix), Barberousse (Gruissan, même adresse route de l'Ayrolle), Canoë Gorges du Tarn (Rivière-sur-Tarn), Les Calquières (Sévérac, 6 sur 11), Les Prades (Mostuéjouls, 2 sur 7), Les Bois Flottés (Salin-de-Giraud).
+Retiré après contrôle : Sandaya La Franqui (Camping and Co l'appelle « Domaine Presqu'île de la Franqui », Sandaya « Domaine la Franqui », aucune disponibilité affichée : identité non certaine).
+Écartés : La Brise (Saintes-Maries, rien sur les animaux) ; homonyme : 4 Saisons (Oust) ; absents : Rapides de Phade, Le Couledous, lac d'Amance, lac d'Orient, Escale Occitane, LVL Gruissan, Rives des Corbières, Val de Saures.
