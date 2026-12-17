@@ -11,7 +11,8 @@ reservation:
   partenaire: "Camping and Co"
   url: "https://fr.camping-and-co.com/camping-..."
    (l'URL exacte de la page du camping, sans paramètres). Ne rien changer d'autre dans la fiche. Vérifie qu'il n'existe pas déjà une clé `reservation:`.
-5. Si le camping de Camping and Co porte un autre nom que celui de notre fiche (changement de nom), ÉCARTE-le, même dans la même commune, sauf si notre fiche ou le site officiel du camping confirme les deux noms.
+5. Si la page Camping and Co n'affiche que des dates anciennes (2023, 2024) et aucune disponibilité, écarte-la (page périmée).
+5 bis. Si le camping de Camping and Co porte un autre nom que celui de notre fiche (changement de nom), ÉCARTE-le, même dans la même commune, sauf si notre fiche ou le site officiel du camping confirme les deux noms.
 6. Ne JAMAIS inventer une URL : seulement une URL vue dans les résultats ou lue.
 
 Contrôle YAML éventuel : node propositions/pilote-sur-place/yamlcheck.mjs <fichiers> (pas scratchpad/yamlcheck.mjs).

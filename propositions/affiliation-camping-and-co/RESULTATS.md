@@ -46,3 +46,7 @@ Page sans mention des animaux : Le Panoramic (Telgruc), Benista (Porticcio), L'O
 Boutons : Olva (Sartène, même adresse), Pitrera Village (Porto-Vecchio), U Sommalu (Casaglione), Dolce Vita (Calvi), Kalliste (Saint-Florent), Marina d'Erba Rossa (Ghisonaccia), Merendella (San-Nicolao), San Damiano (Biguglia ; un chien par hébergement), U Casone (Ghisonaccia).
 Retiré après contrôle : La Pinède (Calvi), page Camping and Co restée aux dates 2023, sans disponibilités.
 Page sans mention des animaux : Torraccia (Cargèse), Marina d'Aléria. Absents : Le Mandriale, Les Couchants, Les Îlots d'Or, Pertamina, A Stella, Alivi di a Restonica, La Clé des Champs, Le Restonica.
+
+## Lot 011 : 5 boutons sur 20
+Boutons : L'Abri de Camargue (Le Grau-du-Roi, même adresse), La Sousta (Remoulins, même adresse), Les Plans (Mialet, même adresse), Sites et Paysages Le Moulin (Martres-Tolosane), Huttopia Lac de l'Uby (Cazaubon, même adresse).
+Animaux non acceptés : U Libecciu (Calvi). Page sans mention des animaux : Les Jardins de Tivoli, L'Espiguette, Le Castiès. Absents : U Stazzu, Bon Séjour, Castel Rose, L'Arche, Les Genêts d'Or, La Coquille, Les Libellules, Yelloh Petite Camargue et Les Petits Camarguais, Chemin Vert, Pradelongue.
