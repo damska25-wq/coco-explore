@@ -47,3 +47,5 @@ Déjà en ligne (pas de nouvelle fiche) : lac Pavin, château de Murol, plateau 
 | 4 | Le Resto d'Épicure | sommet du Puy-de-Dôme | restaurant | |
 
 Résultat par piste : dans `doggy-book/RAPPORT.md` (créée / écartée et pourquoi).
+
+Piste ajoutée (lot 2, 17/12/2026) : hôtel du restaurant Origines (Le Broc), dont le site dit accepter les chiens (panier et gamelles fournis) ; supplément de 35 € par animal selon l'office : fiche hébergement possible (lot 4).
