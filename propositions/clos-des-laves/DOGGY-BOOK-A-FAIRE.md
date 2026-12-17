@@ -22,3 +22,7 @@ Méthode :
 Pistes ajoutées le 17/12/2026 (guide « Heures d'été » Puy-de-Dôme 2026, page « Des vacances qui ont du flair », relayé par Doggybain) :
 - Domaine de Sauvat, Boudes : œno-balades et dégustations, chiens bienvenus (sauvat-vins.com) ; aucune fiche, à vérifier sur le site du domaine.
 - Toutou Sancy : offre du massif du Sancy (guidespavinsancy.fr, sancy.com), activités pour chiens les lundis de l'été ; déjà cité dans 5 fiches, à voir pour une fiche dédiée.
+
+## Accord d'Anne (mail du 17/12/2026)
+« Pas de souci pour votre suggestion de collaboration autour de mon doggy-book en incluant bien à chaque fois un lien vers mon site. » → sur chaque fiche créée grâce au Doggy-Book : mention « Adresse repérée grâce au Doggy-Book du Clos des Laves » avec un lien vers https://www.leclosdeslaves.fr/100-dog-friendly/le-guide-doggybook/ (dans le texte ou la carte Sources), en plus des sources officielles qui prouvent l'information.
+Même mail : correction demandée sur les urgences vétérinaires → Clinique vétérinaire des Prés (Issoire), astreinte de l'équipe nuit, dimanche et jours fériés, 04 73 55 14 02 : fiche passée en « urgences 24h/24 » le 17/12 (site de la clinique : astreinte assurée par les vétérinaires de l'équipe hors horaires).
