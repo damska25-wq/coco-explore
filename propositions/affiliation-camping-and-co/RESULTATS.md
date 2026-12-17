@@ -25,3 +25,7 @@ Homonymes : Les Cigales (Cassis), Les Prairies de la Mer (Ouistreham ; la page C
 ## Lot 005 : 3 boutons sur 20
 Boutons : Camping des Ribières (Confolens), Deux Plages et Océan (Châtelaillon-Plage), Au Val de Loire en Ré (Le Bois-Plage).
 Animaux non acceptés selon Camping and Co : Bois de la Chasse (Semussac). Page sans mention des animaux : Val Saint-Jean (Mauriac ; seulement cité dans un texte général sur l'Auvergne), La Cailletière (Dolus), La Perroche Plage (page « Les Flots Atlantique »), Le Dauphin (Saint-Georges-de-Didonne). Absents ou homonymes : L'Ombrade, Prés Verts, Sérendipité, VicNature, Camping de la Rivière, Les Flots (aire de camping-cars), Deux Plages (Saint-Palais), L'Île Blanche, Tour des Prises, Le Beaulieu, Le Relax, Les Loges.
+
+## Lot 006 : 5 boutons sur 20
+Boutons : Aloa Vacances Oléron Loisirs (même adresse), Saintes Grandes Rives, St-Tro'Park, Sunêlia Château du Gibanel (Argentat), Les Hautes Grées (Erquy, même adresse rue Saint-Michel).
+Animaux non acceptés : Siblu Mer et Soleil (Oléron). Page sans mention des animaux : Canal de Berry, Au Soleil d'Oc, Lac de Panthier, Les Sapins de Corrèze, Aux Portes des Mille Sources, Terracamps Bourges et Saulieu. Absents : Les Sables (Aytré), Rémondeau, Le Rayonnement, Sidiailles, lac de Viam, lac de Pont, Rigoly.
