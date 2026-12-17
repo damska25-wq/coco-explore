@@ -133,6 +133,64 @@
     return out;
   }
 
+  // « Vouliez-vous dire… ? » : quand rien ne correspond, on cherche les noms
+  // qui s'en rapprochent le plus (fautes de frappe, dictée vocale mal comprise).
+  // Comparaison phonétique simplifiée du français, puis distance d'édition
+  // entre les mots tapés et un morceau du titre ou de la commune.
+  function phon(w) {
+    w = w.replace(/eau/g, "o").replace(/au/g, "o").replace(/ph/g, "f").replace(/[cs]h/g, "x")
+      .replace(/qu/g, "k").replace(/ck/g, "k").replace(/c(?=[eiy])/g, "s").replace(/c/g, "k")
+      .replace(/g(?=[eiy])/g, "j").replace(/[aeé]i/g, "e").replace(/y/g, "i").replace(/h/g, "")
+      .replace(/w/g, "v").replace(/z/g, "s").replace(/(.)\1+/g, "$1");
+    var t = w.replace(/[esdtx]+$/, "");
+    return t.length >= 2 ? t : w;
+  }
+  function compact(str) {
+    return normalize(str).replace(/[^a-z0-9]+/g, " ").split(" ").filter(function (w) {
+      return w && STOP.indexOf(w) === -1;
+    }).map(phon).join("");
+  }
+  // Distance entre q et le meilleur morceau de t (début et fin de t libres).
+  function partialDist(q, t) {
+    var prev = [], cur = [], i, j, best;
+    for (i = 0; i <= q.length; i++) prev[i] = i;
+    best = prev[q.length];
+    for (j = 1; j <= t.length; j++) {
+      cur = [0];
+      for (i = 1; i <= q.length; i++) {
+        cur[i] = Math.min(prev[i] + 1, cur[i - 1] + 1, prev[i - 1] + (q[i - 1] === t[j - 1] ? 0 : 1));
+      }
+      if (cur[q.length] < best) best = cur[q.length];
+      prev = cur;
+    }
+    return best;
+  }
+  var suggestPool = null;
+  function suggest(query, noCat) {
+    // Mot de catégorie tapé (« toiletteur marseile ») : on corrige seulement
+    // le lieu et on garde la catégorie demandée.
+    var p = parse(query, true);
+    var cats = noCat ? [] : p.cats;
+    var q = cats.length ? p.place.map(phon).join("") : compact(query);
+    if (q.length < 4) return cats.length ? suggest(query, true) : [];
+    if (!suggestPool) {
+      suggestPool = pages.concat(lieux).map(function (l) {
+        return { l: l, t: compact(l.titre), p: compact(l.lieu) };
+      });
+    }
+    var maxDist = q.length >= 8 ? 2 : 1;
+    var found = [];
+    suggestPool.forEach(function (c) {
+      if (cats.length && !(c.l.catId && cats.indexOf(c.l.catId) !== -1)) return;
+      if (Math.abs(c.t.length - q.length) > q.length * 3 && Math.abs(c.p.length - q.length) > q.length * 3) return;
+      var d = Math.min(partialDist(q, c.t), partialDist(q, c.p));
+      if (d <= maxDist) found.push({ l: c.l, d: d });
+    });
+    found.sort(function (a, b) { return (a.d - b.d) || (a.l.titre.length - b.l.titre.length); });
+    if (!found.length && cats.length) return suggest(query, true);
+    return found.slice(0, 4).map(function (f) { return f.l; });
+  }
+
   function render(matches, query) {
     results.innerHTML = "";
     if (!query.trim()) {
@@ -140,12 +198,13 @@
       return;
     }
     if (!matches.length) {
+      matches = suggest(query);
       var empty = document.createElement("div");
       empty.className = "sr-empty";
-      empty.textContent = "Aucun résultat pour « " + query + " ».";
+      empty.textContent = matches.length ? "Aucun résultat exact pour « " + query + " ». Vouliez-vous dire :" : "Aucun résultat pour « " + query + " ».";
       results.appendChild(empty);
       results.hidden = false;
-      return;
+      if (!matches.length) return;
     }
     matches.forEach(function (l) {
       var a = document.createElement("a");
@@ -187,6 +246,7 @@
   form.addEventListener("submit", function (e) {
     e.preventDefault();
     var matches = search(input.value);
+    if (!matches.length) matches = suggest(input.value);
     if (matches.length) {
       window.location.href = matches[0].slug;
     }
