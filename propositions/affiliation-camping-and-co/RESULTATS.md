@@ -80,3 +80,7 @@ Pages périmées ou sans mention des animaux : Le Jardin de Sully, La Bourgnatel
 ## Lot 019 : 3 boutons sur 20 (2 fiches pour le même camping)
 Boutons : La Grande Métairie de Kermario (Carnac), sur deux fiches qui décrivent le même camping (camping-domaine-kermario-carnac-56 et camping-grande-metairie-carnac-56, même adresse route de Kerlescan) : DOUBLON à soumettre à l'utilisateur ; Landrezac Plage (Sarzeau, même adresse).
 Pages périmées ou sans mention des animaux : Le Kernest, Le Lac (Carnac), Camping de l'Océan (Belle-Île), Sandaya Carnac. Absents : Yelloh Champagne (Éclaron), Pontmain, Les Breuils, Nonsard, La Baie (La Trinité), Goviro, Grand Air (Cadu), La Source (Sauzon), Mar Atlantis, L'Oasis, Océan Kerhostin, La Plage (Damgan), VVF Pontivy.
+
+## Lot 018 : 3 boutons sur 20
+Boutons : Flower Pont du Tarn (Florac, même adresse), Huttopia Saumur (même adresse), Seasonova Les Plages de la Loire (Rochefort-sur-Loire, 2 sur 4).
+Écartés : Domaine du Lac de Néguenou, Le Tivoli (Mende), Domaine du Buisson (pages sans mention des animaux) ; Camping du Lac (Morangies, autre nom), Château de Lez-Eaux (page à Saint-Aubin-des-Préaux), Ciela Village de la Liez (autre nom) ; absents : La Taillade, Les Cerisiers, Couderc, Gorges du Tarn, Les Grenettes, Moredena, La Morinière, Les Bosquets, Les Mouettes, Le Marais, La Cornée du Der.
