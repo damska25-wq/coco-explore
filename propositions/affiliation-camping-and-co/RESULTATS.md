@@ -117,3 +117,11 @@ Pages sans mention des animaux ou périmées : Yelloh Le Ridin, Le Pessac, La Bo
 ## Lot 029 : 2 boutons sur 19
 Boutons : Le Petit Trianon de Saint-Ustre (Ingrandes), Parc des Roches (Saint-Chéron, La Petite Beauce).
 Chiens sur emplacement seulement selon notre fiche : Les Cattiaux. Pages sans mention des animaux ou périmées : Lac de Saint-Pardoux, Les Deux Îles, Les Granges Bas, La Cascade (Tonnerre), Étang des Forges, Lac de la Seigneurie. Absents : Yelloh L'Orée (Les Sables), Le Chillou, La Fontaine (Chauvigny), Le Rivage Civraisien, Écrin Nature, Haut des Bluches, Domaine du Château (Épinal), Bois Guillaume, municipal de Joigny, Bois de la Justice.
+
+## Lot 027 : 3 boutons sur 20
+Boutons : Les Dauphins / Le Sorba (Saint-Cyr-sur-Mer ; notre fiche cite les deux noms, même adresse 609 chemin de Sorba : point laissé en suspens au pilote, résolu), Les Hautes Prairies (Lourmarin, même adresse), Pausado Le Luberon (Apt, même adresse, groupe cité par notre fiche).
+Écartés : Olbia (chiens sur emplacement seulement), Siblu Le Montourey (animaux non acceptés), Le Dramont, La Cerise, Le Garrigon (pages sans mention des animaux), Terracamps du Pont d'Avignon et Treflio La Sorguette (autres noms, pages périmées) ; absents : La Pascalinette, Le Golfe (Cogolin), Mauvallon 2, L'Art de Vivre, Soleil de Provence, Les Sources (Gordes), Le Carpe Diem. Pas des campings : pages multi-campings (Le Lavandou, Saint-Raphaël), restaurant Nonna.
+
+## Lot 028 : 4 boutons sur 20
+Boutons : Au Bois des Biches (Saint-Hilaire-de-Riez, même adresse), Les Alouettes (Bretignolles), Huttopia Noirmoutier (même adresse), Les Violettes (La Faute-sur-Mer, même adresse).
+Écartés : La Bolée d'Air (1 sur 7, sous 15 %), Siblu Bois Masson (animaux non admis), Siblu Bois Dormant (rien sur les animaux, réservation avec chien par téléphone seulement), Domaine des Chênes Blancs, Bois Soleil, Le Grand Pré, Cottage Fleuri, Les Cyprès, Sea Green, Plage des Tonnelles, Port Moricq (pages sans saison actuelle ou sans mention des animaux) ; La Parée Chalons (homonyme) ; absents : Europa, municipal de l'Île d'Yeu, Le Sableau. Pas un camping : page Vaucluse.
