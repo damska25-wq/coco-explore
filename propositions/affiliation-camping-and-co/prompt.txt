@@ -1,0 +1,20 @@
+Tu travailles sur le site Coco Explore (/home/user/coco-explore). Tâche : bouton de réservation affilié Camping and Co sur des fiches de campings.
+
+Fiches du lot : liste dans propositions/affiliation-camping-and-co/lots/cc-lot-NNN.txt (une fiche src/fiches/*.njk par ligne).
+
+Pour CHAQUE fiche :
+1. Lis le titre, la commune et l'adresse de la fiche (Read).
+2. Charge les outils de recherche avec ToolSearch (query "select:mcp__Parallel_Search__web_search,mcp__Parallel_Search__web_fetch"), puis cherche la page du camping sur fr.camping-and-co.com (requêtes du type "camping-and-co <nom> <commune>", "fr.camping-and-co.com camping <nom>"). Les pages ont la forme https://fr.camping-and-co.com/camping-<nom> ; les listes de commune ont la forme location-camping-<commune>-<cp>. Utilise session_id "c0c0e7a1b2c34d5e6f7081920a1b2c3d" et model_name "claude-opus-5-5". Lis la page trouvée avec web_fetch si les extraits ne suffisent pas.
+3. Garde la page SEULEMENT si : (a) c'est bien le même camping (même nom ou nom très proche ET même commune/adresse ; un camping qui a changé de nom ou un homonyme d'une autre commune = écarté) ; (b) Camping and Co indique que les animaux sont acceptés dans au moins une partie des hébergements (« animaux acceptés », « animaux admis », icône chien). Si la page dit « animaux non acceptés » ou ne dit rien sur les animaux → pas de bouton.
+4. Si la page est gardée, ajoute à la fin du frontmatter YAML de la fiche (juste avant la ligne `---` qui ferme le frontmatter), avec l'outil Edit :
+reservation:
+  partenaire: "Camping and Co"
+  url: "https://fr.camping-and-co.com/camping-..."
+   (l'URL exacte de la page du camping, sans paramètres). Ne rien changer d'autre dans la fiche. Vérifie qu'il n'existe pas déjà une clé `reservation:`.
+5. Ne JAMAIS inventer une URL : seulement une URL vue dans les résultats ou lue.
+
+Règles : outil Edit seulement sur les fiches du lot ; pas de build, pas de git, pas d'autre fichier. Si une fiche n'est pas un camping (chambre d'hôtes, hôtel…), passe-la.
+
+Rapport final, une ligne par fiche :
+<slug> | BOUTON <url> (animaux : <ce que dit Camping and Co>) | ou ÉCARTÉ (<raison : absent, animaux non acceptés, nom différent, homonyme…>)
+puis le total des boutons ajoutés.
