@@ -93,3 +93,7 @@ Boutons : La Faloise (Angicourt, même adresse), Monaco Parc (Longny-au-Perche),
 Bouton : La Grappe Fleurie (Fleurie, même adresse).
 Retiré après contrôle : Seasonova Vesoul (2 locations sur 11 avec animaux chez Camping and Co, alors que le camping lui-même n'admet les chiens que sur emplacement, pas en mobil-home ni en chalet : bouton trompeur).
 Pages périmées ou sans mention des animaux : Parc de la Fecht, Château de l'Épervière, Terracamps de Matour (saison 2025), Pont de Bourgogne (saison 2024). Absents : Vallon de l'Ehn, Fort Falabraque, Kaysersberg, Pierre de Coubertin, Riquewihr, Trois Châteaux, Champlitte, La Colombière, La Pierre, Le Miellin, Longue Rive, Le Bon Endroit, La Chevrette, Hameau des Champs.
+
+## Lot 021 : 3 boutons sur 20
+Boutons : La Forêt (Stella-Plage, 1 sur 5, même adresse), Huttopia Royat (même adresse), Bela Basque (Anglet, même adresse).
+Écartés : Lac d'Aydat (numéro de rue différent, rien sur les animaux), Maeva Des Gaves (Laruns, nom différent ; 4 sur 11, à réexaminer si l'appartenance à Maeva est confirmée), Harrobia (adresse différente), Oyam (page périmée), Yelloh Berrua (aucune disponibilité), Du Loup et La Bergerie (homonymes) ; absents : Les Argousiers, La Source (Wissant), Paradis Belle Dune, Les Dômes, La Serrette, Domaine du Marais, Larrouleta, Lauzart, Ur-Onea, Atlantica.
