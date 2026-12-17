@@ -29,3 +29,7 @@ Animaux non acceptés selon Camping and Co : Bois de la Chasse (Semussac). Page 
 ## Lot 006 : 5 boutons sur 20
 Boutons : Aloa Vacances Oléron Loisirs (même adresse), Saintes Grandes Rives, St-Tro'Park, Sunêlia Château du Gibanel (Argentat), Les Hautes Grées (Erquy, même adresse rue Saint-Michel).
 Animaux non acceptés : Siblu Mer et Soleil (Oléron). Page sans mention des animaux : Canal de Berry, Au Soleil d'Oc, Lac de Panthier, Les Sapins de Corrèze, Aux Portes des Mille Sources, Terracamps Bourges et Saulieu. Absents : Les Sables (Aytré), Rémondeau, Le Rayonnement, Sidiailles, lac de Viam, lac de Pont, Rigoly.
+
+## Lot 007 : 1 bouton sur 20
+Bouton : Soleil Plage (Vitrac, même adresse route de la Plage de Caudon).
+Page sans mention des animaux : Bellevue (Erquy), Château de Poinsouze, Le Bournat. Absents : La Vallée, Les Roches, Saint-Michel (Erquy), Les Deux Rives (Lannion), Cap Fréhel, Point de Vue, Goareva, Creuse Nature, Les Combes, Ferme de Vassivière, Les Ouches, La Semnadisse, Brin d'Amour, La Bouysse. Pas des campings : chambre d'hôtes Domaine de la Couture, étang de la Ramade.
