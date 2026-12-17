@@ -1152,4 +1152,5 @@ a.brand:hover .paw { transform: rotate(-8deg) scale(1.08); }
 .fiche-resa { margin-top: 18px; margin-bottom: 6px; }
 .fiche-resa-btn { display: inline-block; background: var(--terracotta); color: #fff; text-decoration: none; padding: 11px 18px; border-radius: 6px; font-weight: 600; }
 .fiche-resa-btn:hover, .fiche-resa-btn:focus-visible { background: var(--terracotta-deep); color: #fff; }
+.fiche-resa-alt { display: inline-block; margin-left: 14px; color: var(--terracotta-deep); font-weight: 600; }
 .fiche-resa-note { margin: 8px 0 0; font-size: 0.85rem; color: rgba(var(--ink), 0.7); max-width: 60ch; }
