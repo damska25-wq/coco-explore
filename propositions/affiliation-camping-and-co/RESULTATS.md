@@ -76,3 +76,7 @@ Pages périmées ou sans mention des animaux : Romanée Les Cochards (saison 202
 ## Lot 017 : 7 boutons sur 20
 Boutons : Les Bois du Bardelet (Poilly-lez-Gien), Seasonova L'Étang des Bois (Vieilles-Maisons-sur-Joudry, même adresse), Seasonova L'Étang de la Vallée (Combreux, 4 sur 8), Le Valenty (Soturac), Sites et Paysages Le Ventoulou (Thégra, même adresse), Les Bois de Prayssac (même adresse), Les Trois Sources (Sousceyrac, même adresse).
 Pages périmées ou sans mention des animaux : Le Jardin de Sully, La Bourgnatelle (dates 2021), La Garrigue, Le Séquoia (page « Les Pins »), Padimadour. Homonyme : Les Catalpas. Absents : Slow Village Pornic, Camping de la Forêt (Montargis), L'Isle aux Moulins, Val de Flux, Le Petit Bois (Leyme), Le Cabri, municipal de Casteljaloux.
+
+## Lot 019 : 3 boutons sur 20 (2 fiches pour le même camping)
+Boutons : La Grande Métairie de Kermario (Carnac), sur deux fiches qui décrivent le même camping (camping-domaine-kermario-carnac-56 et camping-grande-metairie-carnac-56, même adresse route de Kerlescan) : DOUBLON à soumettre à l'utilisateur ; Landrezac Plage (Sarzeau, même adresse).
+Pages périmées ou sans mention des animaux : Le Kernest, Le Lac (Carnac), Camping de l'Océan (Belle-Île), Sandaya Carnac. Absents : Yelloh Champagne (Éclaron), Pontmain, Les Breuils, Nonsard, La Baie (La Trinité), Goviro, Grand Air (Cadu), La Source (Sauzon), Mar Atlantis, L'Oasis, Océan Kerhostin, La Plage (Damgan), VVF Pontivy.
