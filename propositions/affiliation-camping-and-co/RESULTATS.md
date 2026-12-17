@@ -59,3 +59,10 @@ Retiré après contrôle : Méditerranée Plage (Vias), page placée à La Kabyl
 ## Lot 013 : 3 boutons sur 20
 Boutons : Montpellier Plage (Palavas, 7 sur 30), La Ville Huchet (Saint-Malo, saison 2026 affichée, pas encore de disponibilités 2027), Les Chambons (Argenton-sur-Creuse).
 Animaux non acceptés : Cité d'Aleth (Saint-Malo). Page sans mention des animaux : Sérignan Plage (Yelloh, nom différent), Les Chevrets. Absents : Les Peupliers (Salagou), Balcon de la Baie, Bois Pastel, Domaine de l'Aumône, municipal de Fougères, Notre-Dame du Verger, Port Blanc (Dinard), Ferme de la Caroire, Les Chênes, Île d'Avant, lac de Nugiras, Parc de la Brenne, Les Taupeaux. Pas un camping : château d'Ars.
+
+## Lot 014 : en cours au moment de cet ajout.
+
+## Lot 015 : 4 boutons sur 20
+Boutons : L'Arbre d'Or (Parentis, même adresse), Campéole Plage Sud (Biscarrosse, même adresse), La Maïade (Mimizan, même adresse), Lou Pignada (Ondres, même adresse).
+Retirés après contrôle (moins de 15 % des locations acceptent les animaux, bouton trompeur pour un propriétaire de chien) : Le Vieux Port (Messanges, 1 sur 19) et, dans le lot 008, Les Pommiers Pays d'Auge (2 sur 20).
+Animaux non acceptés : Siblu La Plage (Mimizan), Les Oyats (Seignosse). Page sans mention des animaux : La Petite Montagne, L'Étang Blanc, La Civelle, Le Saint-Martin, Lou Puntaou. Absents : Le Martinet, Trélachaume, Le Pasquier, Jobel, Landisland, Les Cigales (Moliets), Les Maritimes, Maguide.
