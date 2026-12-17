@@ -101,3 +101,7 @@ Boutons : La Forêt (Stella-Plage, 1 sur 5, même adresse), Huttopia Royat (mêm
 ## Lot 022 : 5 boutons sur 20
 Boutons : Homair Le Sainte-Marie, Sunêlia Le Méditerranée (Argelès, même adresse), Les Dunes (Torreilles, même adresse), Sunêlia Ma Prairie (Canet, même adresse), Sunêlia Les Pins (Argelès ; notre fiche n'a pas d'adresse, nom unique dans la commune).
 Animaux non acceptés : Club Le Littoral (Argelès), Le Brasilia (Canet), Siblu Mar Estang. Pages sans mention des animaux : Les Craoues, Pyrénées Natura, Huttopia Font-Romeu, Les Criques de Porteils. Homonymes : Cala Gogo (Espagne), Les Amandiers (Gard). Absents : Le Lavedan, Les Frênes, Val d'Aure, Le Pré Catalan, Les Pingouins, lac d'Erstein.
+
+## Lot 024 : 3 boutons sur 20
+Boutons : Le Reclus (Séez, même adresse), Seasonova De la Forêt (Sillé-le-Guillaume, 1 sur 3, même adresse), Family's Camping Le Savoy (Challes-les-Eaux, même adresse).
+Pages sans mention des animaux : Village des Meuniers, Lac de Varennes, Huttopia Vanoise, Huttopia Bourg-Saint-Maurice, L'Idéal. Homonyme : Le Lac Bleu (Doussard). « Absents » À REVÉRIFIER (l'outil de recherche a atteint sa limite pendant le lot) : Tournus, Domaine du Houssay, Septentrion, Val de Sarthe, Sierroz, Île aux Cygnes, Le Pêcheur, Peupliers du Lac, Le Crêtoux, Clos Don Jean, Les Rives du Lac (Sévrier).
