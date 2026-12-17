@@ -159,6 +159,13 @@ extraScripts: |
     {%- endif %}
   </div>
 </section>
+{%- if reservation and reservation.url and lang != "en" %}
+{#- Bouton de réservation affilié : hébergements seulement (décision du 07/12/2026), programme Camping and Co (Awin 13348) -#}
+<section class="wrap fiche-resa">
+  <a class="fiche-resa-btn" href="https://www.awin1.com/cread.php?awinmid={{ reservation.awinmid or 13348 }}&amp;awinaffid=3122486&amp;ued={{ reservation.url | urlencode }}" target="_blank" rel="sponsored nofollow noopener" data-track="reservation-affiliee">Voir les disponibilités sur {{ reservation.partenaire or "Camping and Co" }} ↗</a>
+  <p class="fiche-resa-note">Lien affilié : si tu réserves par ce lien, Coco Explore reçoit une petite commission, sans surcoût pour toi. L'accueil du chien peut dépendre du type de location : vérifie-le avant de réserver.</p>
+</section>
+{%- endif %}
 
 {{ bodyHtml | safe }}
 
