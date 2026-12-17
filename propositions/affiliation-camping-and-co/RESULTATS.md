@@ -109,3 +109,7 @@ Pages sans mention des animaux : Village des Meuniers, Lac de Varennes, Huttopia
 ## Lot 025 : 3 boutons sur 20
 Boutons : Sunêlia L'Aiguille Creuse (Les Loges, même adresse), Flower La Chênaie (Yport, même adresse), Le Martin Pêcheur (Magné, même adresse).
 Chiens sur emplacement seulement selon notre fiche : Camping de la Seine (Jumièges), Etennemare, Les Mouettes (Veules). Pages sans mention des animaux ou périmées : Sandaya La Nublière, Flower Vitamin, Les Aubépines ; autre nom : Sandaya Maisons-Laffitte (« Camping International »). « Absents » À REVÉRIFIER (limite de l'outil de recherche) : Les Goélands, Le Colombier (Dieppe), municipal d'Étretat, Clos Imbert, Ferme aux Ânesses, Le Lidon, Le Panier Fleuri, Arçais, Les 3 Sablières, Le Walric.
+
+## Lot 026 : 2 boutons sur 20
+Boutons : Le Plô (Le Bez, 2 sur 6, même adresse), Tikayan Le Méditerranée (Hyères, nom cité par notre fiche, même adresse).
+Pages sans mention des animaux ou périmées : Yelloh Le Ridin, Le Pessac, La Bonnette, Les Étangs (Garganvillar), Les Mimosas (Le Lavandou). Absents : Moulin de Julien, Gourjade, Clos de la Lère, Montaigu Plage, Roussel, Val de Garonne, Bonporteau, Cavalaire, Correns, Oasis du Verdon, La Pinède (Six-Fours), L'Artaudois. Pas un camping : aire de Bonne Terrasse.
