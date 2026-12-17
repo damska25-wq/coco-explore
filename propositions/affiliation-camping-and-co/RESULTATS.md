@@ -33,3 +33,7 @@ Animaux non acceptés : Siblu Mer et Soleil (Oléron). Page sans mention des ani
 ## Lot 007 : 1 bouton sur 20
 Bouton : Soleil Plage (Vitrac, même adresse route de la Plage de Caudon).
 Page sans mention des animaux : Bellevue (Erquy), Château de Poinsouze, Le Bournat. Absents : La Vallée, Les Roches, Saint-Michel (Erquy), Les Deux Rives (Lannion), Cap Fréhel, Point de Vue, Goareva, Creuse Nature, Les Combes, Ferme de Vassivière, Les Ouches, La Semnadisse, Brin d'Amour, La Bouysse. Pas des campings : chambre d'hôtes Domaine de la Couture, étang de la Ramade.
+
+## Lot 008 : 5 boutons sur 20
+Boutons : La Fage (La Chapelle-Aubareil), La Sagne (Vitrac), Le Mas de Sireuil (Les Eyzies), Romanée Les Grottes de Roffy (Sainte-Nathalène), Ushuaïa Villages Les Pommiers Pays d'Auge (Saint-Sylvestre-de-Cormeilles ; animaux dans 2 hébergements sur 20 seulement, la mention du bouton invite à vérifier le type de location).
+Animaux non acceptés : Le Pont de Mazerat. Page sans mention des animaux : Le Rocher de la Cave, Les Pialades, Les Bois du Châtelas, Domaine de la Gautière. Absents : Le Montant, Bleuvert, La Saline, lac de Remoray, Saint-Point, Île Blanc, Campeure, Clos Normand, Les Escales, Bords d'Eure.
