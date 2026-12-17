@@ -125,6 +125,34 @@ if (expired.length) {
   if (expired.length > 20) console.warn(`  … et ${expired.length - 20} autres.`);
 }
 
+// Redirections : une page qui existe ne doit pas être redirigée ailleurs
+// (règle forcée « 301! » qui la masque), et aucune boucle de redirection.
+if (existsSync("_site/_redirects")) {
+  const rules = new Map();
+  for (const line of readFileSync("_site/_redirects", "utf8").split("\n")) {
+    const p = line.trim().split(/\s+/);
+    if (p.length < 2 || !p[0].startsWith("/")) continue;
+    if (!rules.has(p[0])) rules.set(p[0], p[1]);
+  }
+  const bare = (u) => u.split("#")[0].split("?")[0].replace(/\.html$/, "");
+  for (const [src, dst] of rules) {
+    if (!/^\//.test(dst)) continue;
+    const page = bare(src);
+    if (page !== "/" && page !== "/index" && existsSync(`_site${page}.html`) && bare(dst) !== page)
+      errors.push(`Redirection ${src} → ${dst} : la page ${page} existe et serait masquée.`);
+    // « /x.html → /x » n'est qu'un retrait du suffixe : on suit la règle de /x.
+    const seen = new Set([bare(src)]);
+    let prev = bare(src), cur = dst;
+    for (let i = 0; i < 10 && cur && /^\//.test(cur); i++) {
+      const b = bare(cur);
+      if (b === prev) { cur = cur.includes(".html") ? undefined : rules.get(b); prev = b; if (cur && bare(cur) === b) break; continue; }
+      if (seen.has(b)) { errors.push(`Boucle de redirection depuis ${src}.`); break; }
+      seen.add(b); prev = b;
+      cur = rules.get(b) || rules.get(b + ".html");
+    }
+  }
+}
+
 if (errors.length) {
   console.error(`\n✖ Contrôle du site : ${errors.length} problème(s), mise en ligne bloquée.\n`);
   for (const e of errors.slice(0, 50)) console.error("  - " + e);
