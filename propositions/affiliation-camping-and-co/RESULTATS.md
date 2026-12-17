@@ -68,3 +68,7 @@ Page sans mention des animaux ou sans saison : Le Calatrin, Le Vercors (Autrans)
 Boutons : L'Arbre d'Or (Parentis, même adresse), Campéole Plage Sud (Biscarrosse, même adresse), La Maïade (Mimizan, même adresse), Lou Pignada (Ondres, même adresse).
 Retirés après contrôle (moins de 15 % des locations acceptent les animaux, bouton trompeur pour un propriétaire de chien) : Le Vieux Port (Messanges, 1 sur 19) et, dans le lot 008, Les Pommiers Pays d'Auge (2 sur 20).
 Animaux non acceptés : Siblu La Plage (Mimizan), Les Oyats (Seignosse). Page sans mention des animaux : La Petite Montagne, L'Étang Blanc, La Civelle, Le Saint-Martin, Lou Puntaou. Absents : Le Martinet, Trélachaume, Le Pasquier, Jobel, Landisland, Les Cigales (Moliets), Les Maritimes, Maguide.
+
+## Lot 016 : 4 boutons sur 20
+Boutons : Huttopia Lac d'Aureilhan (notre fiche porte déjà ce nom, même adresse), Huttopia Les Châteaux (Bracieux), La Grande Tortue (Candé-sur-Beuvron), Le Lignon (Le Chambon-sur-Lignon).
+Pages périmées ou sans mention des animaux : Romanée Les Cochards (saison 2025), Château des Marais, Au Cœur de Vendôme, La Fontaine (Guérande). Absents : Les Sablères, Soustons Village, Grande Sologne, Les Saules, Bellevue (Muides), Val de Blois, Bel Époque, L'Orée du Lac, La Seuge, Bel Air (Pornichet), Port Chéri. Pas un camping : pension Camping 4 Pattes.
