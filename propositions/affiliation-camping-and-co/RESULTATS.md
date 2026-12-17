@@ -88,3 +88,8 @@ Boutons : Flower Pont du Tarn (Florac, même adresse), Huttopia Saumur (même ad
 ## Lot 020 : 3 boutons sur 20
 Boutons : La Faloise (Angicourt, même adresse), Monaco Parc (Longny-au-Perche), Camping du Perche Bellêmois (Bellême, même adresse).
 Écarté : La Vée (Bagnoles-de-l'Orne, page périmée, saison 2023). Absents : Le Tindio, Port Sable, Lac Vert, Les Bains (Saint-Honoré), Carpodrome de la Fougeraie, Chalets des Settons, Les Genêts du Morvan, Le Grand Cerf, Pont Picot, Domaine Gui Biches, Clos Normand (Couterne), Forest View, La Fouquerie, Guéramé, La Noë, Rouvre.
+
+## Lot 023 : 1 bouton sur 20
+Bouton : La Grappe Fleurie (Fleurie, même adresse).
+Retiré après contrôle : Seasonova Vesoul (2 locations sur 11 avec animaux chez Camping and Co, alors que le camping lui-même n'admet les chiens que sur emplacement, pas en mobil-home ni en chalet : bouton trompeur).
+Pages périmées ou sans mention des animaux : Parc de la Fecht, Château de l'Épervière, Terracamps de Matour (saison 2025), Pont de Bourgogne (saison 2024). Absents : Vallon de l'Ehn, Fort Falabraque, Kaysersberg, Pierre de Coubertin, Riquewihr, Trois Châteaux, Champlitte, La Colombière, La Pierre, Le Miellin, Longue Rive, Le Bon Endroit, La Chevrette, Hameau des Champs.
