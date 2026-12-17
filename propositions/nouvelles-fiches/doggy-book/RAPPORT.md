@@ -26,3 +26,33 @@
 - ÉCARTÉE Phil à Fromages (Issoire) : devenu La Tomagerie (fromagerie / bar à fromages, nouveau propriétaire en 2026), aucune source chiens.
 - ÉCARTÉE Le Français (Issoire) : pas de site propre trouvé (Facebook seulement) ; « animaux acceptés » seulement chez l'office.
 - ÉCARTÉE L'Atelier Yssoirien (Issoire) : fermé définitivement le 21/09/2025.
+
+## Lots 3 et 4 (restaurants de Clermont-Ferrand et alentours, Haute-Loire, Cantal, Sancy, Royat ; hôtel Origines ; lu le 17/12/2026)
+Règle appliquée : un restaurant n'est créé que si son propre site mentionne les chiens. Pour tous les restaurants ci-dessous, le site propre (accueil, carte, contact, extraits lus) est muet ; « animaux acceptés » ne figure que chez les offices de tourisme, Michelin, Gault&Millau, annuaires ou le Doggy-Book. Aucun doublon dans src/fiches ni propositions pour ces établissements.
+- CRÉÉE hebergement-hotel-origines-le-broc-63.njk (site de l'hôtel, pages Hôtel et Chambres panoramiques : « Accueil pour chien (panier, gamelles gravées et kit de nourriture) », FAQ : « Accueil des chiens (panier et gamelles fournis) » ; office d'Issoire et Puy-de-Dôme Tourisme : animaux acceptés, propres et calmes, 35 €). Titre sans supplément : les 35 € ne figurent que chez l'office, sans unité (dit dans la fiche et l'encadré). GPS Géoplateforme « Rue du Clos de la Chaux 63500 Le Broc », score 0,94, commune correcte (point de la rue, pas du bâtiment). Pas de numéro de portable, `order: 0`, `heroImage: ""`, YAML vérifié.
+- ÉCARTÉE Yo and Co (Clermont-Ferrand) : site yoandco.net muet sur les chiens.
+- ÉCARTÉE Le 1513 (Clermont-Ferrand) : site le1513.com muet.
+- ÉCARTÉE Le Bistrot d'à côté (Clermont-Ferrand) : site muet (« animaux acceptés partout » chez Michelin seulement).
+- ÉCARTÉE L'Apicius (Clermont-Ferrand) : refus officiel, le site écrit « Les animaux ne sont pas acceptés au sein du restaurant ».
+- ÉCARTÉE L'Ostal (Clermont-Ferrand) : site muet.
+- ÉCARTÉE Restaurant Anatole (Clermont-Ferrand) : site muet ; portable en 06 publié par l'établissement, de toute façon pas de preuve chiens.
+- ÉCARTÉE L'Artière (Ceyrat) : site muet ; divergence entre office (acceptés) et un annuaire (non acceptés).
+- ÉCARTÉE En attendant Louise (Ménétrol, pas Riom) : site muet.
+- ÉCARTÉE Le Tour de Cou (Lezoux) : site muet.
+- ÉCARTÉE L'Auberge du Pont (Pont-du-Château) : site muet.
+- ÉCARTÉE Le Duguesclin (Clermont-Ferrand) : site muet.
+- ÉCARTÉE (Doggy-Book, hors lots) Le Pré (Durtol) : Puy-de-Dôme Tourisme « chiens interdits », Michelin « non admis ».
+- ÉCARTÉE La Flèche d'Argent (Royat) : site de l'hôtel Princesse Flore muet sur le restaurant ; « animaux acceptés » chez l'office (supplément 15 € côté hôtel seulement chez l'office). Hôtel Princesse Flore non demandé, à envisager seulement si son site mentionne les animaux.
+- ÉCARTÉE La Belle Meunière (Royat) : site muet (page restaurant) ; « animaux acceptés » chez l'office seulement.
+- ÉCARTÉE Restaurant Serge Vieira (Chaudes-Aigues) : site muet ; « animaux acceptés » chez l'office et Michelin ; hôtel Sodade déjà en ligne (`hotel-sodade-chaudes-aigues`).
+- ÉCARTÉE Le Gourmet et Glouton (Chaudes-Aigues) : site muet ; « animaux acceptés » chez l'office seulement.
+- ÉCARTÉE L'Impulsif (Châtel-Guyon) : site muet ; seule la FAQ de la plateforme de coffrets cadeaux (secretbox) dit « accepte les animaux de compagnie, sous réserve » et LesRestos indique « chiens non admis » : source contradictoire, pas de preuve claire.
+- ÉCARTÉE Le Mistral (Brioude) : site lemistralbrioude.fr muet ; office : « petits animaux tenus en laisse » (seulement chez l'office).
+- ÉCARTÉE Le 1150 (Vieille-Brioude) : pas de mention sur ce qui a été lu du site ; office : « chiens tenus en laisse s'ils sont silencieux » (office seul).
+- ÉCARTÉE Le Bistrot de la Tour (Blesle) : pas de site propre (Facebook sans mention) ; « animaux acceptés » chez les offices.
+- ÉCARTÉE L'Auberge du Bougnat (Saint-Victor-la-Rivière) : site aubergedubougnat.com (accueil, restaurant) muet ; « tenus en laisse et signalé à la réservation » chez l'office seulement. Établissement aussi hôtel (Logis) : chambres non vérifiées sur le site propre, à reprendre si besoin.
+- ÉCARTÉE Brasserie du Lac Pavin (Besse) : site restaurant-lac-pavin.fr non lu avec mention ; offices : animaux acceptés (la fiche lac-pavin existe déjà).
+- ÉCARTÉE Restaurant du Village Auvergnat (Orcines) : site restaurant-orcines.fr muet.
+- ÉCARTÉE Auberge du Taraffet (Picherande) : site gite-auberge-le-taraffet.fr non lu avec mention ; « animaux acceptés » chez les offices seulement.
+- ÉCARTÉE Le Resto d'Épicure (sommet du Puy de Dôme) : pas de source propre lue (non approfondi).
+Bilan lots 3 et 4 : 1 fiche créée, 0 doublon, le reste écarté faute de preuve sur le site propre de l'établissement.
