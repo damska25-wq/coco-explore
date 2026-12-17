@@ -37,3 +37,7 @@ Page sans mention des animaux : Bellevue (Erquy), Château de Poinsouze, Le Bour
 ## Lot 008 : 5 boutons sur 20
 Boutons : La Fage (La Chapelle-Aubareil), La Sagne (Vitrac), Le Mas de Sireuil (Les Eyzies), Romanée Les Grottes de Roffy (Sainte-Nathalène), Ushuaïa Villages Les Pommiers Pays d'Auge (Saint-Sylvestre-de-Cormeilles ; animaux dans 2 hébergements sur 20 seulement, la mention du bouton invite à vérifier le type de location).
 Animaux non acceptés : Le Pont de Mazerat. Page sans mention des animaux : Le Rocher de la Cave, Les Pialades, Les Bois du Châtelas, Domaine de la Gautière. Absents : Le Montant, Bleuvert, La Saline, lac de Remoray, Saint-Point, Île Blanc, Campeure, Clos Normand, Les Escales, Bords d'Eure.
+
+## Lot 009 : 5 boutons sur 20
+Boutons : Huttopia Senonches (étang de Badouleau), La Pointe de Roscoff, Flower Cap Finistère (Penmarch, même adresse), Acqua e Sole (Conca, même adresse), Kévano Plage (Pianottoli ; 1 animal par hébergement, moins de 35 kg).
+Page sans mention des animaux : Le Panoramic (Telgruc), Benista (Porticcio), L'Oso (Porto-Vecchio). Absents : Les Îlots Saint-Val, municipal de Châteaudun, Gwel Kaer, Le Cabellou, Les Pieds dans l'eau, Pors Péron, Presqu'île de Crozon, Toul ar Ster, Les Sables Blancs, Huttopia Douarnenez, Barbicaja, La Vetta.
