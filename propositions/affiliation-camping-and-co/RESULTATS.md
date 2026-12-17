@@ -105,3 +105,7 @@ Animaux non acceptés : Club Le Littoral (Argelès), Le Brasilia (Canet), Siblu 
 ## Lot 024 : 3 boutons sur 20
 Boutons : Le Reclus (Séez, même adresse), Seasonova De la Forêt (Sillé-le-Guillaume, 1 sur 3, même adresse), Family's Camping Le Savoy (Challes-les-Eaux, même adresse).
 Pages sans mention des animaux : Village des Meuniers, Lac de Varennes, Huttopia Vanoise, Huttopia Bourg-Saint-Maurice, L'Idéal. Homonyme : Le Lac Bleu (Doussard). « Absents » À REVÉRIFIER (l'outil de recherche a atteint sa limite pendant le lot) : Tournus, Domaine du Houssay, Septentrion, Val de Sarthe, Sierroz, Île aux Cygnes, Le Pêcheur, Peupliers du Lac, Le Crêtoux, Clos Don Jean, Les Rives du Lac (Sévrier).
+
+## Lot 025 : 3 boutons sur 20
+Boutons : Sunêlia L'Aiguille Creuse (Les Loges, même adresse), Flower La Chênaie (Yport, même adresse), Le Martin Pêcheur (Magné, même adresse).
+Chiens sur emplacement seulement selon notre fiche : Camping de la Seine (Jumièges), Etennemare, Les Mouettes (Veules). Pages sans mention des animaux ou périmées : Sandaya La Nublière, Flower Vitamin, Les Aubépines ; autre nom : Sandaya Maisons-Laffitte (« Camping International »). « Absents » À REVÉRIFIER (limite de l'outil de recherche) : Les Goélands, Le Colombier (Dieppe), municipal d'Étretat, Clos Imbert, Ferme aux Ânesses, Le Lidon, Le Panier Fleuri, Arçais, Les 3 Sablières, Le Walric.
