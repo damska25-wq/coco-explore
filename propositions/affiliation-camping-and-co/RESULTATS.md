@@ -50,3 +50,8 @@ Page sans mention des animaux : Torraccia (Cargèse), Marina d'Aléria. Absents 
 ## Lot 011 : 5 boutons sur 20
 Boutons : L'Abri de Camargue (Le Grau-du-Roi, même adresse), La Sousta (Remoulins, même adresse), Les Plans (Mialet, même adresse), Sites et Paysages Le Moulin (Martres-Tolosane), Huttopia Lac de l'Uby (Cazaubon, même adresse).
 Animaux non acceptés : U Libecciu (Calvi). Page sans mention des animaux : Les Jardins de Tivoli, L'Espiguette, Le Castiès. Absents : U Stazzu, Bon Séjour, Castel Rose, L'Arche, Les Genêts d'Or, La Coquille, Les Libellules, Yelloh Petite Camargue et Les Petits Camarguais, Chemin Vert, Pradelongue.
+
+## Lot 012 : 6 boutons sur 20
+Boutons : Atlantic Club Montalivet, Le Californie Plage (Vias, 4 sur 7), Le Castellas (Sète), Domaine La Yole (Valras-Plage), Aloa Vacances L'Étoile de Mer (Sérignan, même adresse), Mas des Lavandes (Sérignan ; avenue Edgar Faure chez Camping and Co, route de Valras-Plage chez nous, nom unique dans la commune).
+Retiré après contrôle : Méditerranée Plage (Vias), page placée à La Kabylie et dont le texte parle de Portiragnes-Plage.
+Écartés : Le Néri (page périmée, saison 2025), Maeva Lacs d'Armagnac (nom différent), Camping de la Clape et Les Roches (Agde, rien sur les animaux) ; absents : Soleil du Gers, Airotel Océan, Ker Helen, Talaris, Domaine du Plec, Le Lac (Lacanau), Club Lac du Salagou, Garden (La Grande-Motte), Mas de la Plage.
