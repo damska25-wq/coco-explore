@@ -41,3 +41,8 @@ Animaux non acceptés : Le Pont de Mazerat. Page sans mention des animaux : Le R
 ## Lot 009 : 5 boutons sur 20
 Boutons : Huttopia Senonches (étang de Badouleau), La Pointe de Roscoff, Flower Cap Finistère (Penmarch, même adresse), Acqua e Sole (Conca, même adresse), Kévano Plage (Pianottoli ; 1 animal par hébergement, moins de 35 kg).
 Page sans mention des animaux : Le Panoramic (Telgruc), Benista (Porticcio), L'Oso (Porto-Vecchio). Absents : Les Îlots Saint-Val, municipal de Châteaudun, Gwel Kaer, Le Cabellou, Les Pieds dans l'eau, Pors Péron, Presqu'île de Crozon, Toul ar Ster, Les Sables Blancs, Huttopia Douarnenez, Barbicaja, La Vetta.
+
+## Lot 010 : 9 boutons sur 20
+Boutons : Olva (Sartène, même adresse), Pitrera Village (Porto-Vecchio), U Sommalu (Casaglione), Dolce Vita (Calvi), Kalliste (Saint-Florent), Marina d'Erba Rossa (Ghisonaccia), Merendella (San-Nicolao), San Damiano (Biguglia ; un chien par hébergement), U Casone (Ghisonaccia).
+Retiré après contrôle : La Pinède (Calvi), page Camping and Co restée aux dates 2023, sans disponibilités.
+Page sans mention des animaux : Torraccia (Cargèse), Marina d'Aléria. Absents : Le Mandriale, Les Couchants, Les Îlots d'Or, Pertamina, A Stella, Alivi di a Restonica, La Clé des Champs, Le Restonica.
