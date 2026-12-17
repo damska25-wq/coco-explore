@@ -97,3 +97,7 @@ Pages périmées ou sans mention des animaux : Parc de la Fecht, Château de l'�
 ## Lot 021 : 3 boutons sur 20
 Boutons : La Forêt (Stella-Plage, 1 sur 5, même adresse), Huttopia Royat (même adresse), Bela Basque (Anglet, même adresse).
 Écartés : Lac d'Aydat (numéro de rue différent, rien sur les animaux), Maeva Des Gaves (Laruns, nom différent ; 4 sur 11, à réexaminer si l'appartenance à Maeva est confirmée), Harrobia (adresse différente), Oyam (page périmée), Yelloh Berrua (aucune disponibilité), Du Loup et La Bergerie (homonymes) ; absents : Les Argousiers, La Source (Wissant), Paradis Belle Dune, Les Dômes, La Serrette, Domaine du Marais, Larrouleta, Lauzart, Ur-Onea, Atlantica.
+
+## Lot 022 : 5 boutons sur 20
+Boutons : Homair Le Sainte-Marie, Sunêlia Le Méditerranée (Argelès, même adresse), Les Dunes (Torreilles, même adresse), Sunêlia Ma Prairie (Canet, même adresse), Sunêlia Les Pins (Argelès ; notre fiche n'a pas d'adresse, nom unique dans la commune).
+Animaux non acceptés : Club Le Littoral (Argelès), Le Brasilia (Canet), Siblu Mar Estang. Pages sans mention des animaux : Les Craoues, Pyrénées Natura, Huttopia Font-Romeu, Les Criques de Porteils. Homonymes : Cala Gogo (Espagne), Les Amandiers (Gard). Absents : Le Lavedan, Les Frênes, Val d'Aure, Le Pré Catalan, Les Pingouins, lac d'Erstein.
