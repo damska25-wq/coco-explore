@@ -16,3 +16,8 @@ Boutons : Green Park (Cagnes-sur-Mer), La Provençale (Mandelieu), Mazet Plage (
 Boutons : Les Naïades (08), Le Haut-Salat (Seix), Parc de Paletès (Saint-Girons), Camping du Lac (Foix), Barberousse (Gruissan, même adresse route de l'Ayrolle), Canoë Gorges du Tarn (Rivière-sur-Tarn), Les Calquières (Sévérac, 6 sur 11), Les Prades (Mostuéjouls, 2 sur 7), Les Bois Flottés (Salin-de-Giraud).
 Retiré après contrôle : Sandaya La Franqui (Camping and Co l'appelle « Domaine Presqu'île de la Franqui », Sandaya « Domaine la Franqui », aucune disponibilité affichée : identité non certaine).
 Écartés : La Brise (Saintes-Maries, rien sur les animaux) ; homonyme : 4 Saisons (Oust) ; absents : Rapides de Phade, Le Couledous, lac d'Amance, lac d'Orient, Escale Occitane, LVL Gruissan, Rives des Corbières, Val de Saures.
+
+## Lot 004 : 2 boutons sur 20
+Boutons : Camping de Ceyreste (8 sur 9), Pausado Les Tamaris (Martigues ; les deux noms confirmés par notre fiche et le site officiel).
+Page sans mention des animaux (à revoir à la main, peut-être chargée en JavaScript) : Le Fanal (Isigny-sur-Mer), L'Échappée Verte (Pleaux), Les Rives du Lac (Cantalès).
+Homonymes : Les Cigales (Cassis), Les Prairies de la Mer (Ouistreham ; la page Camping and Co est à Grimaud) ; absents : La Roquette, Marius, Monplaisir, La Sauge, Les Chevaliers, Camping de la Plage (Houlgate), Le Traspy, Le Joncal, municipal de Pont-d'Ouilly, Couffour, Domaine du Lac (Cantalès), Lastioulles, Lacapelle-Viescamp.
