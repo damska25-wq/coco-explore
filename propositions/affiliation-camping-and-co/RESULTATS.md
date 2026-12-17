@@ -60,7 +60,9 @@ Retiré après contrôle : Méditerranée Plage (Vias), page placée à La Kabyl
 Boutons : Montpellier Plage (Palavas, 7 sur 30), La Ville Huchet (Saint-Malo, saison 2026 affichée, pas encore de disponibilités 2027), Les Chambons (Argenton-sur-Creuse).
 Animaux non acceptés : Cité d'Aleth (Saint-Malo). Page sans mention des animaux : Sérignan Plage (Yelloh, nom différent), Les Chevrets. Absents : Les Peupliers (Salagou), Balcon de la Baie, Bois Pastel, Domaine de l'Aumône, municipal de Fougères, Notre-Dame du Verger, Port Blanc (Dinard), Ferme de la Caroire, Les Chênes, Île d'Avant, lac de Nugiras, Parc de la Brenne, Les Taupeaux. Pas un camping : château d'Ars.
 
-## Lot 014 : en cours au moment de cet ajout.
+## Lot 014 : 6 boutons sur 20
+Boutons : La Citadelle (Loches), Les Castels Parc de Fierbois, Flower À la Rencontre du Soleil (Bourg-d'Oisans), Ciela Village Le Colporteur (Bourg-d'Oisans ; 11 sur 11, réservations 2027 pas encore ouvertes), Domaine des 3 Lacs du Soleil (Trept), Le Fayolan (Clairvaux-les-Lacs, 4 sur 10).
+Page sans mention des animaux ou sans saison : Le Calatrin, Le Vercors (Autrans), La Pergola. Absents : Bords de Claise, Île Auger, Île d'Or, Bellevue (Montferrat), La Plage (Treffort), Le Bois de Cornage, Le Coin Tranquille, municipal de Saint-Marcellin, Domaine de la Fraite, Le Surchauffant, La Grisière.
 
 ## Lot 015 : 4 boutons sur 20
 Boutons : L'Arbre d'Or (Parentis, même adresse), Campéole Plage Sud (Biscarrosse, même adresse), La Maïade (Mimizan, même adresse), Lou Pignada (Ondres, même adresse).
