@@ -26,7 +26,7 @@ Votre camping y a sa page, gratuitement : https://cocoexplore.com/fiche-XXXX
 
 J'ai repris les informations de votre site, notamment [DÉTAIL PRÉCIS : le supplément de 3 € par nuit / l'accès à la rivière / la plage pour chiens]. Si quelque chose n'est plus à jour, dites-le-moi et je corrige.
 
-Et si l'envie vous en dit, un petit lien vers votre page depuis votre site aiderait d'autres propriétaires de chiens à vous trouver.
+Si vous le souhaitez, un lien vers votre page depuis votre site aiderait aussi d'autres propriétaires de chiens à vous trouver.
 
 Merci et bonne journée,
 Damien
