@@ -1,0 +1,20 @@
+# Chantier national « zones faibles » (18/12/2026) — fiches stockées hors site
+
+Demande de l'utilisateur : nouvelles fiches dans les départements et catégories les moins alimentés, renseignées au maximum (« Sur place », sources officielles, terminées du premier coup), stockées, pas en ligne.
+
+## Fiches prêtes (55)
+- Balades : 18-58-03 (4), 30-28-55 (7), 43-01-70-90 (8), 47-19-23 (8), 50-11-2B (5), outre-mer (3 : Le Tampon, Anse-Bertrand, Matoury)
+- Lacs : lacs-ouest (7 : Vendée, Maine-et-Loire, Charente), lacs-est (5 : Somme, Bas-Rhin, Yonne)
+- Sites à visiter (règle chiens du site du lieu lui-même) : sites (8 : Aisne, Yvelines, Aube, Tarn, Gers, Tarn-et-Garonne)
+Chaque fiche : ligne et section « Sur place », carte Sources datée, au plus 2 points « À vérifier ». Passe de finition faite sur toutes.
+
+## Mises de côté (`a-revoir/`)
+Nièvre (Guérigny, Raveau : pas de règle chiens), Pays Viking/cap Lévi, Radule, Scala di Santa Regina (sources trop minces), étang de la Mutche (chemin de rive non réglé, position faible), forêt de l'Étang-Salé et trace des Jésuites (pas de règle, trop de manques).
+
+## Avant publication
+- Photos (heroImage, ogImage) et `order` à attribuer ; publication par petits lots quand Google ira mieux.
+- Relire dates et tarifs (plusieurs pages lues en copie de cache, dates « copie du … »).
+- Positions approximatives signalées : Notre-Dame de la Paix (974), Mont Grand Matoury (973), Grande Vigie (971, calée hors source officielle), Tricherie (lieu-dit).
+- Lien interne Brumath → Reichstett : publier les deux ensemble.
+- Sans source officielle de règle chiens (titres neutres) : Mas Chaban, Stenay (2), Galamus, Cubserviès, Glacières, Dolmayrac, Sept Peux, Ambrus, Lascrozes, Palisse.
+- Corrections relevées pour le site en ligne : aucune à faire (Barneville-Carteret et Maintenon déjà justes).
