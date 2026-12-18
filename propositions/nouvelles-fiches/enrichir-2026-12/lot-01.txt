@@ -1,0 +1,10 @@
+propositions/nouvelles-fiches/balades-sud-2026-12/05/balade-clot-clavary-chorges-05.njk
+propositions/nouvelles-fiches/balades-sud-2026-12/05/balade-croix-saint-philippe-ancelle-05.njk
+propositions/nouvelles-fiches/balades-sud-2026-12/05/balade-gorges-de-la-meouge-barret-sur-meouge-05.njk
+propositions/nouvelles-fiches/balades-sud-2026-12/05/balade-sentier-dominique-villars-le-noyer-05.njk
+propositions/nouvelles-fiches/balades-sud-2026-12/05/balade-subeyranne-saint-bonnet-en-champsaur-05.njk
+propositions/nouvelles-fiches/balades-sud-2026-12/06/balade-boucle-cagnourine-tende-06.njk
+propositions/nouvelles-fiches/balades-sud-2026-12/06/balade-boucle-mont-agaisen-sospel-06.njk
+propositions/nouvelles-fiches/balades-sud-2026-12/06/balade-boucle-peiremont-saorge-06.njk
+propositions/nouvelles-fiches/balades-sud-2026-12/06/balade-circuit-aux-parets-caussols-06.njk
+propositions/nouvelles-fiches/balades-sud-2026-12/06/balade-circuit-haut-montet-caussols-06.njk

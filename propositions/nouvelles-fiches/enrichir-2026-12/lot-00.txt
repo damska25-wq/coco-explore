@@ -1,0 +1,10 @@
+propositions/nouvelles-fiches/balades-sud-2026-12/04/balade-cascade-de-la-lance-colmars-04.njk
+propositions/nouvelles-fiches/balades-sud-2026-12/04/balade-citadelle-entrevaux-04.njk
+propositions/nouvelles-fiches/balades-sud-2026-12/04/balade-mere-des-fontaines-forcalquier-04.njk
+propositions/nouvelles-fiches/balades-sud-2026-12/04/balade-penitents-des-mees-les-mees-04.njk
+propositions/nouvelles-fiches/balades-sud-2026-12/04/balade-sentier-botanique-molard-sisteron-04.njk
+propositions/nouvelles-fiches/balades-sud-2026-12/04/balade-sentier-des-gres-annot-04.njk
+propositions/nouvelles-fiches/balades-sud-2026-12/04/balade-sentier-du-lauzon-montlaux-04.njk
+propositions/nouvelles-fiches/balades-sud-2026-12/05/balade-bords-du-buech-aspres-sur-buech-05.njk
+propositions/nouvelles-fiches/balades-sud-2026-12/05/balade-boucle-de-la-mure-baratier-05.njk
+propositions/nouvelles-fiches/balades-sud-2026-12/05/balade-cascade-de-razis-crevoux-05.njk

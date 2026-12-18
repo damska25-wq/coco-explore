@@ -1,0 +1,7 @@
+propositions/nouvelles-fiches/test-stables-2026-12/collobrieres/balade-chartreuse-verne-collobrieres-83.njk
+propositions/nouvelles-fiches/test-stables-2026-12/collobrieres/balade-notre-dame-des-anges-collobrieres-83.njk
+propositions/nouvelles-fiches/test-stables-2026-12/collobrieres/balade-sentier-botanique-collobrieres-83.njk
+propositions/nouvelles-fiches/test-stables-2026-12/marne-ardennes/activite-chateau-fort-sedan-08.njk
+propositions/nouvelles-fiches/test-stables-2026-12/marne-ardennes/activite-parc-canin-pierre-mendes-france-reims-51.njk
+propositions/nouvelles-fiches/test-stables-2026-12/marne-ardennes/balade-voie-verte-trans-ardennes-08.njk
+propositions/nouvelles-fiches/test-stables-2026-12/marne-ardennes/lac-etang-samaritaine-buzancy-08.njk

@@ -1,0 +1,10 @@
+propositions/nouvelles-fiches/test-stables-2026-12/aisne-allier/balade-arboretum-vervins-02.njk
+propositions/nouvelles-fiches/test-stables-2026-12/aisne-allier/balade-jardin-wilson-montlucon-03.njk
+propositions/nouvelles-fiches/test-stables-2026-12/aisne-allier/balade-parc-saint-crepin-soissons-02.njk
+propositions/nouvelles-fiches/test-stables-2026-12/aisne-allier/balade-parc-saint-jean-montlucon-03.njk
+propositions/nouvelles-fiches/test-stables-2026-12/aisne-allier/balade-parc-villa-louviere-montlucon-03.njk
+propositions/nouvelles-fiches/test-stables-2026-12/aube-hautemarne-meuse/activite-parc-canin-cani-liberte-moulins-troyes-10.njk
+propositions/nouvelles-fiches/test-stables-2026-12/aube-hautemarne-meuse/activite-parc-canin-jard-saint-dizier-52.njk
+propositions/nouvelles-fiches/test-stables-2026-12/aube-hautemarne-meuse/balade-jardin-hauts-clos-troyes-10.njk
+propositions/nouvelles-fiches/test-stables-2026-12/aube-hautemarne-meuse/balade-parc-henri-terre-troyes-10.njk
+propositions/nouvelles-fiches/test-stables-2026-12/aube-hautemarne-meuse/balade-parc-la-fontaine-troyes-10.njk

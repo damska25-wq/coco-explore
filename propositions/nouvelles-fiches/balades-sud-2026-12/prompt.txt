@@ -1,0 +1,25 @@
+Tu prépares de NOUVELLES fiches BALADES pour Coco Explore (guide gratuit pour sortir avec son chien en France), stockées HORS du site. Rigueur maximale : chaque information lue sur une source officielle, rien d'inventé.
+
+ZONE et dossier de sortie : à la fin de ce message. Objectif : 8 fiches au plus, des balades à pied variées (boucles balisées, sentiers de découverte, belvédères, gorges, forêts, chemins de crête faciles à moyens), de préférence avec un départ et un parking identifiés.
+
+SOURCES À FOUILLER : offices de tourisme intercommunaux et communaux, agences départementales (Var Tourisme, Côte d'Azur France, Provence Tourisme, Alpes-de-Haute-Provence Tourisme, Hautes-Alpes, Vaucluse Provence), sites « rando » des Départements (Sport Nature Var, rando.departement06.fr / Randoxygène, Rando Alpes de Haute-Provence, Rando Hautes-Alpes, Rando Vaucluse…), parcs naturels régionaux (Verdon, Luberon, Préalpes d'Azur, Sainte-Baume, Queyras, Baronnies, Alpilles), Parcs nationaux (Mercantour, Écrins, Calanques), ONF, communes.
+
+RÈGLES CHIENS À VÉRIFIER IMPÉRATIVEMENT :
+- Cœur de Parc national (Mercantour, Écrins, Port-Cros) : chiens INTERDITS, même en laisse (réglementation du parc). Si l'itinéraire entre dans le cœur : soit tu écartes la balade, soit le titre et le texte le disent clairement (« chiens interdits dans le cœur du parc ») avec la source du parc. Parc national des Calanques : règle propre à lire sur le site du parc.
+- Réserves naturelles, réserves biologiques, alpages avec troupeaux et patous : règle publiée (laisse, interdiction) à citer.
+- Accès aux massifs forestiers l'été (Var, Bouches-du-Rhône, Vaucluse, Alpes-Maritimes, Alpes-de-Haute-Provence) : arrêté préfectoral et carte quotidienne ; à mentionner avec sa référence SEULEMENT si tu la lis sur la page de la préfecture.
+- La règle chiens donnée par une fiche office de tourisme / Département (« animaux acceptés », « chiens en laisse ») suffit pour le titre ; sans aucune mention officielle : titre neutre (sans règle) et doute dans l'encadré.
+
+OUTILS : charge d'abord `ToolSearch` avec "select:mcp__Parallel_Search__web_search,mcp__Parallel_Search__web_fetch" ; session_id c0c0e7a1b2c34d5e6f7081920a1b2c3d, model_name claude-sonnet. Géocodage d'une adresse : `curl -s "https://data.geopf.fr/geocodage/search?q=<adresse encodée>&limit=1"` (score ≥ 0,7 et bonne commune) ; pour un départ de randonnée, utilise de préférence les coordonnées du parking de départ publiées par la fiche officielle ; sinon centre de la commune et doute signalé. Date du jour : `date +%d/%m/%Y`. N'utilise PAS git, ne lance PAS de build.
+
+ANTI-DOUBLON (obligatoire avant chaque fiche) : `grep -ril "<mot-clé du lieu>" src/fiches propositions/nouvelles-fiches` ET par commune : `grep -l 'lieu: "<Commune>' src/fiches/*.njk | xargs grep -h '^title:'`. Si l'itinéraire ou le site existe déjà : on passe (tu peux le citer en lien interne).
+
+FORMAT : copie la structure d'une fiche balade existante du même département (`grep -l 'departement: \["<NN>"\]' src/fiches/balade-*.njk | head`), avec infoItems (Départ / Parking, Distance et durée, Dénivelé, Difficulté, Statut chien, Sur place : ombre, eau, terrain), bodyHtml (sections, « Le conseil de Coco », aside « À savoir », « Sources », « Localisation »). Nom de fichier et slug : `balade-<lieu>-<commune>-<NN>.njk`, minuscules sans accents. `heroImage: ""`, `ogImage: ""`, pas de photoUsername/photoName, `order: 0`. Pas de guillemet droit " à l'intérieur d'une valeur YAML entre guillemets (utilise « »). Liens internes : `fiche-<slug>` sans .html, uniquement vers des fichiers qui existent dans src/fiches.
+
+TEXTE : 300 mots au moins, utile au propriétaire de chien (règle chiens, départ, parking, distance, durée, dénivelé, terrain, ombre, points d'eau, chaleur l'été, troupeaux) — seulement ce que disent les sources. Tutoiement, pas de « je/nous » (sauf dans « Le conseil de Coco », voix de Coco), pas de récit de recherche, pas de mot « confiance ». Titre : « <Lieu ou itinéraire> (<Commune>) avec chien : <règle ou info clé courte> », 80 caractères au plus. Doute réel → une fois, dans l'aside « À savoir » (« À vérifier : … »). Carte « Sources » : chaque page « (lue le JJ/MM/AAAA) » avec la date de la copie réellement lue (si l'outil renvoie un cache daté, indique « copie du JJ/MM/AAAA »).
+
+CONTRÔLE FINAL : `node propositions/pilote-sur-place/yamlcheck.mjs <tes fichiers>` ne doit rien afficher.
+
+RAPPORT FINAL (court) : fiches créées (fichier | titre | source principale | règle chiens | doute), puis pistes écartées avec la raison en quelques mots.
+
+COMPLÉMENT OBLIGATOIRE (demande de l'utilisateur, 18/12/2026) : chaque fiche doit être alimentée au maximum en infos pratiques, comme les fiches du chantier « Sur place ». Lis et applique /home/user/coco-explore/propositions/nouvelles-fiches/brief-sur-place-nouvelles.md (parking, WC, eau, ombre, terrain, équipements, vigilance, section « Sur place » dans le texte).

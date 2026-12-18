@@ -1,0 +1,10 @@
+propositions/nouvelles-fiches/balades-sud-2026-12/06/balade-fontan-saorge-fontan-06.njk
+propositions/nouvelles-fiches/balades-sud-2026-12/06/balade-plateau-caussols-caussols-06.njk
+propositions/nouvelles-fiches/balades-sud-2026-12/06/balade-plateau-cavillore-gourdon-06.njk
+propositions/nouvelles-fiches/balades-sud-2026-12/83/balade-bories-seillans-83.njk
+propositions/nouvelles-fiches/balades-sud-2026-12/83/balade-boucle-du-defens-bauduen-83.njk
+propositions/nouvelles-fiches/balades-sud-2026-12/83/balade-boucle-les-salles-aiguines-les-salles-sur-verdon-83.njk
+propositions/nouvelles-fiches/balades-sud-2026-12/83/balade-boucle-villecroze-tourtour-villecroze-83.njk
+propositions/nouvelles-fiches/balades-sud-2026-12/83/balade-cascade-de-paysages-villecroze-83.njk
+propositions/nouvelles-fiches/balades-sud-2026-12/83/balade-pont-de-carajuan-trigance-83.njk
+propositions/nouvelles-fiches/balades-sud-2026-12/83/balade-sentier-des-grottes-aups-83.njk
