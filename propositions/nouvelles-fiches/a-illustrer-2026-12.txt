@@ -196,3 +196,12 @@ propositions/nouvelles-fiches/france-2026-12/21-39-26-71-25/balade-sentier-eclus
 propositions/nouvelles-fiches/france-2026-12/21-39-26-71-25/balade-sentier-guepier-foret-chaux-etrepigney-39.njk
 propositions/nouvelles-fiches/france-2026-12/21-39-26-71-25/balade-sentier-roche-eau-chatillon-en-diois-26.njk
 propositions/nouvelles-fiches/france-2026-12/21-39-26-71-25/balade-teppes-de-mont-cortevaix-71.njk
+propositions/nouvelles-fiches/france-2026-12/58-89-32-47-24-08/balade-boucles-cure-arcy-sur-cure-89.njk
+propositions/nouvelles-fiches/france-2026-12/58-89-32-47-24-08/balade-ens-rieucourt-pinderes-47.njk
+propositions/nouvelles-fiches/france-2026-12/58-89-32-47-24-08/balade-foret-armagnac-monlezun-32.njk
+propositions/nouvelles-fiches/france-2026-12/58-89-32-47-24-08/balade-grands-pres-saint-agnan-58.njk
+propositions/nouvelles-fiches/france-2026-12/58-89-32-47-24-08/balade-marais-vanneau-saints-en-puisaye-89.njk
+propositions/nouvelles-fiches/france-2026-12/58-89-32-47-24-08/balade-prairies-montour-brassy-58.njk
+propositions/nouvelles-fiches/france-2026-12/58-89-32-47-24-08/balade-sentier-ferme-parcot-echourgnac-24.njk
+propositions/nouvelles-fiches/france-2026-12/58-89-32-47-24-08/balade-sentier-linette-boult-aux-bois-08.njk
+propositions/nouvelles-fiches/france-2026-12/58-89-32-47-24-08/balade-voie-verte-armagnac-condom-32.njk
