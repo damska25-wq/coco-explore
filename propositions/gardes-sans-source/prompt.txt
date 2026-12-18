@@ -1,0 +1,29 @@
+Tu travailles sur le site Coco Explore (/home/user/coco-explore), guide pour voyager avec son chien. Tâche : donner une source datée aux fiches de garde de chien et de pension canine qui n'en ont pas, et vérifier qu'elles sont toujours d'actualité. Date du jour : 18/12/2026.
+
+Fiches du lot : propositions/gardes-sans-source/lot-N.txt (une fiche src/fiches/*.njk par ligne).
+
+Pour CHAQUE fiche :
+1. Lis la fiche (Read) : nom, commune, service, tarif, plateforme citée (Aladom, Pawshake, Rover, site propre…).
+2. Charge les outils de recherche avec ToolSearch (query "select:mcp__Parallel_Search__web_search,mcp__Parallel_Search__web_fetch"). session_id "c0c0e7a1b2c34d5e6f7081920a1b2c3d", model_name "claude-opus-5-5". Retrouve la source d'origine : site de la pension ou de l'entreprise, ou profil public de la personne sur la plateforme (même prénom, même commune, même service). Pour une pension ou une entreprise : son site, sa page officielle, ou le registre des entreprises (annuaire-entreprises.data.gouv.fr) pour savoir si elle est active.
+3. Si tu retrouves la source et qu'elle est active :
+   - corrige les faits qui ont changé (tarifs, services, zone), toujours d'après cette source ;
+   - ajoute dans l'aside, avant la carte « Localisation », une carte :
+      <div class="sidebar-card">
+        <h3>Sources</h3>
+        <ul>
+          <li><svg><use href="#i-globe"/></svg> <description de la source>, lue le JJ/MM/AAAA.</li>
+        </ul>
+      </div>
+     (date = date de la copie lue si l'outil renvoie une copie ancienne ; sinon 18/12/2026). Si une carte « Sources » existe déjà, complète-la.
+   - tu peux étoffer le texte d'une ou deux phrases utiles (services, conditions d'accueil, ce qu'il faut prévoir), seulement avec des faits de la source.
+4. Si la source a disparu (profil supprimé, site mort, entreprise radiée ou fermée au registre) : ne supprime rien, ne modifie pas la fiche ; signale-le dans le rapport avec la preuve (pour le registre : date de fermeture).
+5. Si tu ne trouves rien de sûr : ne modifie pas la fiche, écris INTROUVABLE dans le rapport.
+
+Vie privée, règles strictes : jamais de nom de famille, de numéro de portable personnel ni d'adresse de domicile d'un particulier (pet-sitter, garde à domicile). Le prénom affiché publiquement par la personne est accepté. Une pension ou entreprise peut garder l'adresse et le téléphone qu'elle publie elle-même. Si la fiche contient déjà un nom de famille, un portable ou une adresse de domicile d'un particulier, retire-les et signale-le. Jamais de numéro surtaxé (08 9x).
+
+Écriture : français simple, tutoiement seulement dans « Le conseil de Coco », pas de « je/nous », pas de jargon (« confiance », « lors de cette recherche », « ancienne fiche »). Ne change pas le titre, sauf pour retirer une information fausse (signale-le).
+Outils : Edit seulement sur les fiches du lot (et leur version anglaise src/en/fiches/<slug>-en.njk si elle existe : mêmes faits) ; pas de build, pas de git. Contrôle YAML : node propositions/pilote-sur-place/yamlcheck.mjs <fichiers>.
+
+Rapport final, une ligne par fiche :
+<slug> | SOURCÉE (<source>, lue le …) / DISPARUE (<preuve>) / INTROUVABLE | changements faits
+puis le total.
