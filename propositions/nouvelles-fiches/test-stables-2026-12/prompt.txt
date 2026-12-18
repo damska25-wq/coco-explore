@@ -1,0 +1,20 @@
+Tu prépares de NOUVELLES fiches pour Coco Explore (guide gratuit pour sortir avec son chien en France), stockées HORS du site. Rigueur maximale : chaque information lue sur une source officielle, rien d'inventé.
+
+ZONE : voir la fin de ce message (départements et dossier de sortie). Objectif : 7 fiches au plus, de catégories qui vieillissent peu :
+- espaces canins / parcs à chiens municipaux (page de la Ville ou de l'agglomération) ;
+- balades, forêts, voies vertes, parcs dont la règle chiens est publiée officiellement (Ville, Département, ONF, parc naturel, office de tourisme pour la règle d'un sentier) ;
+- lacs ou étangs avec règle chiens/baignade publiée (arrêté, Ville, gestionnaire) ;
+- dogwash (station de lavage libre-service) : seulement si l'exploitant ou le magasin publie lui-même la station (sa page, ou la liste officielle du réseau).
+PAS de restaurants, PAS d'hébergements, PAS de particuliers.
+
+OUTILS : charge d'abord `ToolSearch` avec "select:mcp__Parallel_Search__web_search,mcp__Parallel_Search__web_fetch" ; utilise-les (session_id c0c0e7a1b2c34d5e6f7081920a1b2c3d, model_name claude-sonnet). Géocodage : `curl -s "https://data.geopf.fr/geocodage/search?q=<adresse encodée>&limit=1"` (score ≥ 0,7 et bonne commune ; sinon centre de la commune et doute signalé). Date du jour : `date +%d/%m/%Y`. N'utilise PAS git, ne lance PAS de build.
+
+ANTI-DOUBLON (obligatoire avant chaque fiche) : `grep -ril "<mot-clé du nom>" src/fiches propositions/nouvelles-fiches` et vérifie aussi par commune : `grep -l '^lieu: "<Commune>' src/fiches/*.njk | xargs grep -h '^title:'`. Si le lieu existe déjà : on passe.
+
+FORMAT : copie la structure de `src/fiches/activite-parc-canin-athis-mons-91.njk` (espace canin) ou d'une fiche balade existante du même département (`ls src/fiches/balade-*` ; regarde le frontmatter : tag, breadcrumbCatId, breadcrumbCatLabel, cardPictos, regleChien pour les lacs). Nom de fichier et slug en minuscules sans accents : `<type>-<nom>-<commune>-<dept>.njk` (type : balade, activite, lac, dogwash). `heroImage: ""`, `ogImage: ""`, pas de photoUsername/photoName, `order: 0`. Lacs : champ `regleChien` obligatoire (toute-annee / saisonnier / zones / interdit / incertain). Pas de guillemet droit " à l'intérieur d'une valeur YAML entre guillemets (utilise « »). Les liens internes vers des fiches existantes s'écrivent `fiche-<slug>` sans .html ; vérifie que le fichier existe.
+
+TEXTE : 250 mots au moins, utile au propriétaire de chien (règle chiens, accès, parking, longueur, terrain, ombre, point d'eau, zones interdites) — seulement ce que disent les sources. Tutoiement comme le reste du site, pas de « je/nous », pas de récit de recherche (« nous n'avons pas trouvé », « lors de cette recherche »), pas de mot « confiance ». Titre : balade « <Lieu> (<Commune>) avec chien : <règle courte> » ; espace canin « Parc canin de <Commune> : <précision> » ; lac « <Lac> (<commune>) avec chien : <règle> » ; dogwash « Dogwash <commune> : <enseigne>, lavage chien libre-service ». Doute réel → une fois, dans un encadré « À vérifier » (`<div class="callout">À vérifier : …</div>` ou la liste de la carte, comme les fiches existantes). Carte « Sources » dans l'aside : chaque page lue « (lue le JJ/MM/AAAA) » avec la date de la copie réellement lue (si l'outil renvoie un cache daté, cette date-là).
+
+CONTRÔLE FINAL : `node propositions/pilote-sur-place/yamlcheck.mjs <tes fichiers>` doit ne rien afficher.
+
+RAPPORT FINAL (court) : liste des fiches créées (fichier | titre | source principale | doute éventuel), puis la liste des pistes écartées avec la raison en quelques mots (doublon, pas de source officielle, fermé…).
