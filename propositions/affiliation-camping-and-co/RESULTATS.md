@@ -125,3 +125,8 @@ Boutons : Les Dauphins / Le Sorba (Saint-Cyr-sur-Mer ; notre fiche cite les deux
 ## Lot 028 : 4 boutons sur 20
 Boutons : Au Bois des Biches (Saint-Hilaire-de-Riez, même adresse), Les Alouettes (Bretignolles), Huttopia Noirmoutier (même adresse), Les Violettes (La Faute-sur-Mer, même adresse).
 Écartés : La Bolée d'Air (1 sur 7, sous 15 %), Siblu Bois Masson (animaux non admis), Siblu Bois Dormant (rien sur les animaux, réservation avec chien par téléphone seulement), Domaine des Chênes Blancs, Bois Soleil, Le Grand Pré, Cottage Fleuri, Les Cyprès, Sea Green, Plage des Tonnelles, Port Moricq (pages sans saison actuelle ou sans mention des animaux) ; La Parée Chalons (homonyme) ; absents : Europa, municipal de l'Île d'Yeu, Le Sableau. Pas un camping : page Vaucluse.
+
+## Revérification des « absents » des lots 024 et 025 (18/12/2026) : 2 boutons sur 34
+Bouton : Lac des Varennes (Marçon ; 9 hébergements sur 11 avec animaux selon Camping and Co).
+Bouton aussi : Camping de la Seine (Jumièges ; 6 locations sur 8 avec animaux selon Camping and Co). Le résumé de notre fiche disait à tort « sur emplacements uniquement », contredit par son propre texte (supplément en locatif, la plupart des appartements acceptent les animaux) : résumé corrigé le 18/12.
+Pages trouvées mais sans mention des animaux ou périmées : Village des Meuniers, Huttopia Vanoise, Huttopia Bourg-Saint-Maurice, L'Idéal, Sandaya La Nublière, Flower Vitamin, Seasonova Les Mouettes, Les Aubépines. Autre nom : Sandaya Maisons-Laffitte (« Camping International »). Les autres sont vraiment absents de Camping and Co.

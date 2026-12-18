@@ -1,0 +1,29 @@
+Tu travailles sur le site Coco Explore (/home/user/coco-explore), guide pour voyager avec son chien. Tâche : compléter les fiches de vétérinaires avec ce qu'il faut savoir EN CAS D'URGENCE (nuit, week-end, jours fériés), d'après le site de la clinique elle-même. Date du jour : 18/12/2026.
+
+Fiches du lot : propositions/pilote-veterinaires/lots/vet-lot-NNN.txt (une fiche src/fiches/*.njk par ligne).
+
+Pour CHAQUE fiche :
+1. Lis la fiche (Read). Note le site web (siteWeb), les horaires, le texte existant.
+2. Charge les outils de recherche avec ToolSearch (query "select:mcp__Parallel_Search__web_search,mcp__Parallel_Search__web_fetch"). session_id "c0c0e7a1b2c34d5e6f7081920a1b2c3d", model_name "claude-opus-5-5". Lis le site de la clinique (pages accueil, contact, urgences, horaires). Source acceptée : le site de la clinique ou de son groupe (Univet, Mon Véto, etc.). Annuaires (PagesJaunes, Doctolib, vetofrance…) : seulement pour signaler une divergence, jamais comme seule source.
+3. Relève ce que la clinique dit pour les urgences : la clinique assure-t-elle elle-même les urgences (sur place ou vétérinaire d'astreinte de la clinique) ? Renvoie-t-elle vers une autre clinique, une garde partagée, un service d'appels externe (ex. 3115, 09 70 24 70 24, 04 89 88 34 34) ? Urgences réservées aux clients ? Horaires de cette garde ?
+4. Ajoute dans infoItems, juste après la ligne « Téléphone », une ligne :
+  - icon: "i-alert"
+    label: "Urgences"
+    value: "<texte court et factuel>"
+   RÈGLES STRICTES pour value (elle pilote un badge automatique « Urgences 24h/24 ») :
+   - N'écris « 24h/24 » ou « 7j/7 » QUE si le site de la clinique annonce un service d'urgence assuré par la clinique elle-même, en permanence (sur place ou astreinte de ses propres vétérinaires). Exemple : "Urgences 24h/24 et 7j/7 assurées par la clinique (vétérinaire d'astreinte), au 04 xx xx xx xx".
+   - Dans TOUS les autres cas, n'écris jamais « 24h/24 », « 24/24 » ni « 7j/7 ». Exemples : "Hors horaires d'ouverture, la clinique renvoie vers <nom>, <commune>, au 04 …" ; "Hors horaires, numéro d'urgences indiqué par la clinique : 09 70 24 70 24 (service externe)" ; "Urgences pendant les heures d'ouverture ; la nuit et le week-end, garde partagée entre cliniques du secteur (numéro sur le répondeur)" ; "Urgences réservées aux clients de la clinique, selon son site".
+   - Si le site ne dit rien sur les urgences : n'ajoute PAS de ligne Urgences ; note-le dans le rapport.
+   - Jamais de numéro surtaxé (08 9x) : s'il n'y a que ça, écris "numéro d'urgence surtaxé indiqué par la clinique (non repris)".
+5. Dans bodyHtml, section « Ce qu'il faut savoir avant d'y aller », ajoute ou complète UN paragraphe <p> qui explique la conduite à tenir en cas d'urgence selon la clinique (mêmes faits que la ligne Urgences, sans « 24h/24 » si le badge n'est pas justifié). Pas de doublon si le texte le dit déjà : alors complète seulement ce qui manque. Si tu as d'autres infos utiles lues sur le site (horaires à jour, NAC, parking, accès), tu peux corriger les horaires ou ajouter une phrase, toujours sourcé.
+6. Dans la carte « Sources » de l'aside (sidebar-card avec h3 Sources), ajoute ou mets à jour la ligne du site de la clinique : « Site de la clinique (<page>), lu le 18/12/2026 ». Si une source contredit (annuaire), dis le doute UNE fois dans l'encadré « À vérifier avant de venir ».
+7. Titre : ne le change PAS, sauf si tu as ajouté un vrai 24h/24 conforme à la règle : alors le titre peut finir par ", urgences 24h/24" (format « Nom, Commune : horaires, téléphone, urgences 24h/24 », raccourcir « téléphone » en « tél. » si le titre dépasse 70 caractères). Inversement, si le titre dit déjà « urgences 24h/24 » sans que le site le justifie, retire-le et signale-le.
+8. Si une fiche anglaise existe (src/en/fiches/<slug>-en.njk), ajoute-y les mêmes faits en anglais (label "Emergencies", même règle stricte « 24/7 » : n'écris "24/7" que si la clinique assure elle-même le service ; le badge EN suit la même logique).
+9. Si la clinique semble fermée ou a déménagé (site officiel, registre), ne supprime rien : signale-le dans le rapport.
+
+Écriture : français simple, tutoiement dans « Le conseil de Coco » seulement, pas de « je/nous », pas de jargon (« confiance », « lors de cette recherche »). Jamais de nom de famille de particulier ; les noms de vétérinaires affichés par la clinique sur son site sont acceptés.
+Outils : Edit seulement sur les fiches du lot (FR et EN) ; pas de build, pas de git. Contrôle YAML possible : node propositions/pilote-sur-place/yamlcheck.mjs <fichiers>.
+
+Rapport final, une ligne par fiche :
+<slug> | AJOUTÉ (<résumé de la ligne Urgences>) / RIEN (site muet sur les urgences) / DOUTE (<…>) | badge 24h/24 : oui/non | source lue
+puis le total.

@@ -1,0 +1,10 @@
+src/fiches/veterinaire-cabinet-thalassa-sanary.njk
+src/fiches/veterinaire-clinique-des-mimosas-bormes-les-mimosas.njk
+src/fiches/veterinaire-clinique-du-rivet-sainte-maxime.njk
+src/fiches/veterinaire-clinique-lavandes-six-fours.njk
+src/fiches/veterinaire-clinique-palmiers-sanary.njk
+src/fiches/veterinaire-corniche-toulon-83.njk
+src/fiches/veterinaire-emeraude-saint-aygulf-frejus.njk
+src/fiches/veterinaire-font-pre-toulon.njk
+src/fiches/veterinaire-holos-bios-six-fours.njk
+src/fiches/veterinaire-iles-dor.njk

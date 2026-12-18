@@ -1,0 +1,10 @@
+src/fiches/veterinaire-jackowski.njk
+src/fiches/veterinaire-lion-sollies-pont.njk
+src/fiches/veterinaire-mary-draguignan.njk
+src/fiches/veterinaire-olbia-hyeres.njk
+src/fiches/veterinaire-oustalet-saint-raphael.njk
+src/fiches/veterinaire-peninsula-gassin.njk
+src/fiches/veterinaire-schneider-grimaud.njk
+src/fiches/veterinaire-tison.njk
+src/fiches/veterinaire-univet-cerceron-saint-raphael.njk
+src/fiches/veterinaire-univet-saint-raphael.njk

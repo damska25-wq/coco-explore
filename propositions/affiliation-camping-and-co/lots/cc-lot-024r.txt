@@ -1,0 +1,17 @@
+src/fiches/camping-tournus.njk
+src/fiches/camping-village-meuniers-dompierre-les-ormes.njk
+src/fiches/camping-domaine-du-houssay-spay-72.njk
+src/fiches/camping-lac-varennes-marcon-72.njk
+src/fiches/camping-septentrion-brulon-72.njk
+src/fiches/camping-val-de-sarthe-beaumont-sur-sarthe-72.njk
+src/fiches/camping-du-sierroz-aix-les-bains.njk
+src/fiches/camping-huttopia-vanoise-bozel.njk
+src/fiches/camping-ile-aux-cygnes-le-bourget-du-lac.njk
+src/fiches/camping-le-pecheur-aix-les-bains.njk
+src/fiches/camping-les-peupliers-du-lac-chindrieux.njk
+src/fiches/huttopia-bourg-saint-maurice.njk
+src/fiches/camping-le-clos-don-jean-menthon-saint-bernard.njk
+src/fiches/camping-le-cretoux-saint-jorioz.njk
+src/fiches/camping-le-lac-bleu-doussard.njk
+src/fiches/camping-les-rives-du-lac-sevrier.njk
+src/fiches/camping-lideal-lathuile.njk
