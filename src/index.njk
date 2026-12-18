@@ -212,6 +212,36 @@ extraScripts: |
   <div class="fiche-grid" id="mes-favoris-grid"></div>
 </section>
 
+<section class="wrap install-section" id="installer">
+  <div class="install-box">
+    <h2>Installe Coco Explore sur ton téléphone</h2>
+    <p>Une icône sur ton écran d'accueil, et le guide s'ouvre en plein écran, comme une application. Gratuit, sans compte et sans passer par un magasin d'applications.</p>
+    <button type="button" id="install-btn" class="install-btn" hidden>Installer Coco Explore</button>
+    <ul class="install-steps">
+      <li><strong>iPhone (Safari)</strong> : touche le bouton Partager <span aria-hidden="true">⬆</span>, puis «&nbsp;Sur l'écran d'accueil&nbsp;».</li>
+      <li><strong>Android (Chrome)</strong> : touche le menu ⋮, puis «&nbsp;Installer l'application&nbsp;» ou «&nbsp;Ajouter à l'écran d'accueil&nbsp;».</li>
+    </ul>
+  </div>
+</section>
+<script>
+(function () {
+  var sec = document.getElementById('installer');
+  if (!sec) return;
+  // Déjà ouvert depuis l'icône installée : rien à proposer.
+  if ((window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || window.navigator.standalone) { sec.hidden = true; return; }
+  var btn = document.getElementById('install-btn'), deferred = null;
+  window.addEventListener('beforeinstallprompt', function (e) {
+    e.preventDefault(); deferred = e; btn.hidden = false;
+  });
+  btn.addEventListener('click', function () {
+    if (!deferred) return;
+    deferred.prompt();
+    deferred.userChoice.then(function () { deferred = null; btn.hidden = true; });
+  });
+  window.addEventListener('appinstalled', function () { sec.hidden = true; });
+})();
+</script>
+
 <section class="wrap share-section">
   <div class="share-box">
     <div>

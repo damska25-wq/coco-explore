@@ -1097,6 +1097,15 @@ a.brand:hover .paw { transform: rotate(-8deg) scale(1.08); }
 .share-box p { color: rgba(255,253,248,0.82); margin: 0; max-width: 52ch; }
 .share-box .share-site { margin-top: 0; }
 
+.install-section { padding-top: 8px; padding-bottom: 8px; }
+.install-box { background: var(--surface-soft); border: 1px solid rgba(var(--ink),0.1); border-radius: 18px; padding: 24px 24px 18px; }
+.install-box h2 { font-size: 1.25rem; margin: 0 0 6px; color: var(--heading); }
+.install-box p { margin: 0 0 12px; max-width: 60ch; }
+.install-box .install-btn { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 18px; margin-bottom: 12px; border: 0; border-radius: 999px; background: var(--terracotta); color: var(--blanc); font: 700 0.9rem var(--sans); cursor: pointer; }
+.install-box .install-btn:hover { background: var(--terracotta-deep); }
+.install-steps { margin: 0; padding-left: 1.1em; font-size: 0.95rem; }
+.install-steps li { margin: 4px 0; }
+
 .dept-urgence { margin-top: 14px; font-size: 0.95rem; }
 .dept-urgence a:last-child { display: inline-block; margin-left: 4px; font-weight: 600; }
 
