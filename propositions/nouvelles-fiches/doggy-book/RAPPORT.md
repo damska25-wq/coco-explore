@@ -56,3 +56,42 @@ Règle appliquée : un restaurant n'est créé que si son propre site mentionne 
 - ÉCARTÉE Auberge du Taraffet (Picherande) : site gite-auberge-le-taraffet.fr non lu avec mention ; « animaux acceptés » chez les offices seulement.
 - ÉCARTÉE Le Resto d'Épicure (sommet du Puy de Dôme) : pas de source propre lue (non approfondi).
 Bilan lots 3 et 4 : 1 fiche créée, 0 doublon, le reste écarté faute de preuve sur le site propre de l'établissement.
+
+## Lot 5 (reprises du 18/12, lu le 18/12/2026)
+Règle appliquée : fiche créée seulement si le site propre de l'établissement (ou son gestionnaire) dit lui-même quelque chose sur les chiens. Aucune fiche créée ; aucun doublon à signaler.
+- ÉCARTÉE Brasserie du Lac Pavin (Besse-et-Saint-Anastaise) : restaurant-lac-pavin.fr lu en entier (accueil, lac Pavin, menu, contact, mentions légales) : aucune mention des chiens ; « animaux acceptés » seulement chez les offices. Numéro des mentions légales surtaxé (08 91), jamais à publier. La fiche du lac Pavin existe déjà.
+- ÉCARTÉE Auberge du Taraffet (Picherande) : gite-auberge-le-taraffet.fr lu (accueil, restaurant, gîtes et chambres, contact) : muet sur les chiens, pour le restaurant comme pour le gîte d'étape.
+- ÉCARTÉE Le Resto d'Épicure (sommet du puy de Dôme) : chezepicure.fr lu (page « Restauration du Puy-de-Dôme »). La seule phrase sur les chiens est un avis client reproduit sur la page (« Les chiens sont acceptés mais… »), pas une déclaration de l'établissement. Puy-de-Dôme Tourisme : animaux acceptés, laisse obligatoire sur tout le sommet (office seul ; règle de laisse déjà couverte par les fiches du sommet). Fermé pour l'hiver, réouverture le 9 avril 2027. À reprendre si la page affiche une règle propre.
+- ÉCARTÉE Le 1150 (Vieille-Brioude) : le1150.com lu en entier (accueil, restaurant, gîtes et suites, maison de Louis, maison de Nine, suite Blanche, chambres Ernest et Capucine, mariages, contact) : aucune mention des chiens. « Animaux acceptés / chiens tenus en laisse s'ils sont silencieux » seulement chez Auvergne-Rhône-Alpes Tourisme, l'office de Brioude, My Haute-Loire et ABC Salles. Restaurant en saison seulement (mars à novembre selon les pages).
+- ÉCARTÉE Auberge du Bougnat (Saint-Victor-la-Rivière) : accueil, chambres (3 types de chambres et tarifs), page chambre double, restaurant et contact lus : aucune mention des animaux, ni pour l'hôtel Logis ni pour le restaurant. Pas de fiche hébergement.
+- ÉCARTÉE Hôtel Princesse Flore (Royat) : princesse-flore-hotel.com lu (accueil, hôtel et chambres, venue, Royat, restaurant La Flèche d'Argent) : aucune mention des animaux. Hôtel fermé du 4 au 14/01/2027. Pas de fiche hébergement.
+- ÉCARTÉE Château de Montmorin : site des Amis du château (accueil, tarifs, ressources) muet sur les chiens ; ouvert du 1er juillet au 31 août seulement, visite guidée obligatoire. Rien de nouveau depuis le Lot 1.
+- ÉCARTÉE Minéralexpo (La Bourboule) : mineralexpo.fr toujours injoignable (erreur de connexion) ; pas de page officielle de l'établissement.
+Bilan Lot 5 : 0 créée, 0 doublon, 8 écartées (aucune mention chez l'établissement lui-même).
+
+## Lot 6 (pistes oubliées), 18/12/2026
+
+Méthode : relecture intégrale (full_content) du guide et de ses 5 sous-pages (randonnées, restaurants, visites-musées-châteaux, partenaires, dogwash), comparaison avec INVENTAIRE.md, RAPPORT.md, `src/fiches` et `propositions/nouvelles-fiches`. Pages « partenaires » : la section « groupes de balades canines » est vide (titre sans contenu).
+
+Nouvelles pistes trouvées (absentes de l'inventaire) :
+- balades : circuit des 5 villages (Saint-Cirgues, Meilhaud, Ronzières, Tourzel, Saint-Vincent) ; sentiers du gîte (chemins agricoles de Chidrac, passerelle sur la Couze Pavin, chemin de Saint-Vincent) ; parc du château de Saint-Cirgues
+- visites : château de Busséol, château de Parentignat
+- vétérinaires : Clinique Kennedy, Clinique des Dômes (Issoire)
+- restaurants : Le Clos (Chidrac), Le Chapeau rouge, L'Art-Koze (Montpeyroux), Chez Marthe (Condat-lès-Montboissier), Auberge de la Loue (Vodable)
+- hors périmètre : Dogwash d'Issoire (déjà en ligne), Coco Explore (lui-même)
+
+Résultat par piste :
+- CRÉÉE `balade-cinq-villages-les-deux-rives-63.njk` (Conseil départemental du Puy-de-Dôme via Puy-de-Dôme Tourisme, office Auvergne Pays d'Issoire, Cirkwi : « chiens autorisés, laisse obligatoire, troupeaux et chiens de protection » ; point de départ officiel 45.551232, 3.142418)
+- CRÉÉE `activite-chateau-parentignat-63.njk` (site officiel parentignat.com : jardins chiens en laisse, intérieur petits chiens portés, grands à se relayer ; office et Puy-de-Dôme Tourisme concordants ; GPS office 45.532737, 3.291439, Géoplateforme 0,95 à 130 m ; le site officiel affiche encore la saison 2026, l'office publie 2027 : doute dit dans l'encadré)
+- CRÉÉE `veterinaire-kennedy-issoire.njk` (site officiel : horaires, téléphone, espèces ; GPS Géoplateforme 0,83 ; pas d'urgences publiées, pas de badge)
+- CRÉÉE `veterinaire-des-domes-le-broc.njk` (site officiel : adresse actuelle 24 bis rue du Chapeau rouge, Le Broc, et non plus 76 rue du 8 mai à Issoire comme dans le Doggy-Book et les annuaires ; horaires du samedi divergents sur le site, dits ; tarifs 2025 publiés ; garde non décrite, libellé « Urgences (selon l'établissement) », pas de badge ; position au centre du Le Broc faute de géocodage précis, score 0,58 pour l'impasse du Chapeau Rouge, à contrôler)
+- ÉCARTÉE Château de Busséol : « animaux acceptés, tenus en laisse » seulement chez Puy-de-Dôme Tourisme / Clermont Auvergne Volcans et annuaires ; château privé sans site propre lu (la mairie et la Route des châteaux ne parlent pas des chiens) ; à créer si le propriétaire publie la règle (tél. 04 73 69 00 84)
+- ÉCARTÉE L'Art-Koze (Montpeyroux) : « chiens en terrasse uniquement, attachés » chez l'office et Puy-de-Dôme Tourisme ; son site (page de commande en ligne) non lu avec mention
+- ÉCARTÉE Chez Marthe (Condat-lès-Montboissier) : « chiens sous surveillance » / « animaux acceptés » chez Puy-de-Dôme Tourisme et le réseau Bistrots de Pays ; chezmarthe.fr muet
+- ÉCARTÉE Auberge de la Loue (Vodable) : aubergedelaloue.fr muet
+- ÉCARTÉE Le Chapeau rouge : nom de la zone commerciale, pas d'établissement identifiable
+- ÉCARTÉE Le Clos (Chidrac) : seulement une page Facebook, pas de source propre exploitable
+- NON TRAITÉES (sans source officielle exploitable, pas des établissements) : chemins agricoles de Chidrac, passerelle de la Couze Pavin, chemin de Saint-Vincent (« nos chemins de balade », non balisés, aucune règle officielle) ; parc du château de Saint-Cirgues (château en rénovation, pas de règle publiée)
+- DOUBLON/déjà traités : Rendez-vous des Artistes / Minéralexpo, Montmorin, La Récré d'Heaven (voir lots précédents)
+
+Bilan lot 6 : 4 fiches créées, 0 doublon, 5 écartées + 4 non traitées. `heroImage: ""`, `order: 0`, YAML vérifié (js-yaml), aucun portable ni nom de famille, mention du Doggy-Book deux fois par fiche (texte et Sources). Liens internes vérifiés : fiche du gîte, puy d'Ysson, grottes du Cornadore, Hôtel Origines, Doggybain Issoire, Clinique des Prés.
