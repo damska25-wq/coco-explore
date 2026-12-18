@@ -2,12 +2,13 @@
 
 Demande de l'utilisateur : nouvelles fiches dans les départements et catégories les moins alimentés, renseignées au maximum (« Sur place », sources officielles, terminées du premier coup), stockées, pas en ligne.
 
-## Fiches prêtes (77)
+## Fiches prêtes (92)
 - Balades : 18-58-03 (4), 30-28-55 (7), 43-01-70-90 (8), 47-19-23 (8), 50-11-2B (5), outre-mer (3 : Le Tampon, Anse-Bertrand, Matoury)
 - Lacs : lacs-ouest (7 : Vendée, Maine-et-Loire, Charente), lacs-est (5 : Somme, Bas-Rhin, Yonne)
 - Sites à visiter (règle chiens du site du lieu lui-même) : sites (8 : Aisne, Yvelines, Aube, Tarn, Gers, Tarn-et-Garonne)
 - Vague du soir : lacs-3 (5 : Meurthe-et-Moselle, Val-de-Marne, Oise), 21-39-26-71-25 (10 balades), 15-42-37-51-52-70 (7 balades).
-- Toutes les fiches stockées (198) ont photo vérifiée et `order` (105626-105823) ; essai de construction du 18/12 OK (aucun lien cassé, aucune page perdue).
+- Vague suivante : 58-89-32-47-24-08 (9 balades), 2B-43-50-01 (6 balades ; Algajola et Casenove en `a-revoir/` : sources officielles contradictoires sur les chiens).
+- Toutes les fiches stockées (213) ont photo vérifiée et `order` (105626-105838) ; essai de construction du 18/12 OK (aucun lien cassé, aucune page perdue).
 Chaque fiche : ligne et section « Sur place », carte Sources datée, au plus 2 points « À vérifier ». Passe de finition faite sur toutes.
 
 ## Mises de côté (`a-revoir/`)

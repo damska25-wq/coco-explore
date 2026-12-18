@@ -205,3 +205,9 @@ propositions/nouvelles-fiches/france-2026-12/58-89-32-47-24-08/balade-prairies-m
 propositions/nouvelles-fiches/france-2026-12/58-89-32-47-24-08/balade-sentier-ferme-parcot-echourgnac-24.njk
 propositions/nouvelles-fiches/france-2026-12/58-89-32-47-24-08/balade-sentier-linette-boult-aux-bois-08.njk
 propositions/nouvelles-fiches/france-2026-12/58-89-32-47-24-08/balade-voie-verte-armagnac-condom-32.njk
+propositions/nouvelles-fiches/france-2026-12/2B-43-50-01/balade-etang-lecheres-saint-paul-de-varax-01.njk
+propositions/nouvelles-fiches/france-2026-12/2B-43-50-01/balade-mont-de-doville-sentier-decouverte-doville-50.njk
+propositions/nouvelles-fiches/france-2026-12/2B-43-50-01/balade-saut-du-chien-aurec-sur-loire-43.njk
+propositions/nouvelles-fiches/france-2026-12/2B-43-50-01/balade-tour-mont-bar-allegre-43.njk
+propositions/nouvelles-fiches/france-2026-12/2B-43-50-01/balade-trois-cascades-brenod-01.njk
+propositions/nouvelles-fiches/france-2026-12/2B-43-50-01/balade-vallee-du-lude-falaises-carolles-50.njk
