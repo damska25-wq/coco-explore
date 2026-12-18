@@ -174,3 +174,8 @@ propositions/nouvelles-fiches/test-stables-2026-12/marne-ardennes/activite-chate
 propositions/nouvelles-fiches/test-stables-2026-12/marne-ardennes/activite-parc-canin-pierre-mendes-france-reims-51.njk
 propositions/nouvelles-fiches/test-stables-2026-12/marne-ardennes/balade-voie-verte-trans-ardennes-08.njk
 propositions/nouvelles-fiches/test-stables-2026-12/marne-ardennes/lac-etang-samaritaine-buzancy-08.njk
+propositions/nouvelles-fiches/france-2026-12/lacs-3/lac-base-loisirs-favieres-54.njk
+propositions/nouvelles-fiches/france-2026-12/lacs-3/lac-base-loisirs-saint-leu-desserent-60.njk
+propositions/nouvelles-fiches/france-2026-12/lacs-3/lac-parc-plage-bleue-valenton-94.njk
+propositions/nouvelles-fiches/france-2026-12/lacs-3/lac-plage-des-2-rives-nancy-tomblaine-54.njk
+propositions/nouvelles-fiches/france-2026-12/lacs-3/lac-plan-eau-sangsue-val-de-briey-54.njk
