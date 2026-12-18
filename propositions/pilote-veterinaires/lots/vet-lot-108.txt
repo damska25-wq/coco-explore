@@ -1,0 +1,10 @@
+src/fiches/veterinaire-vet-o-cais-frejus.njk
+src/fiches/veterinaire-vetartis-cogolin.njk
+src/fiches/veterinaire-vetea-saintes.njk
+src/fiches/veterinaire-veterinarium-beaune.njk
+src/fiches/veterinaire-veto16-angouleme.njk
+src/fiches/veterinaire-vetoadomicile-pau-64.njk
+src/fiches/veterinaire-vetochamnord-chambery.njk
+src/fiches/veterinaire-vetorris-sury-le-comtal.njk
+src/fiches/veterinaire-vetosud-narbonne.njk
+src/fiches/veterinaire-vetwish-six-fours.njk

@@ -1,0 +1,10 @@
+src/fiches/veterinaire-guth-bernard-selestat-67.njk
+src/fiches/veterinaire-hegal-zabal-hendaye.njk
+src/fiches/veterinaire-izovet-saint-jean-dangely.njk
+src/fiches/veterinaire-jasmins-vence.njk
+src/fiches/veterinaire-kerzourat-saint-pol-de-leon.njk
+src/fiches/veterinaire-la-marseillane-marseillan.njk
+src/fiches/veterinaire-laita-quimperle.njk
+src/fiches/veterinaire-le-100-beauvais-60.njk
+src/fiches/veterinaire-legris-mirebeau.njk
+src/fiches/veterinaire-les-alouettes-montceau-les-mines.njk

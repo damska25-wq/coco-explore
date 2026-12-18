@@ -1,0 +1,10 @@
+src/fiches/veterinaire-parc-berthault-ajaccio-2a.njk
+src/fiches/veterinaire-parc-villeneuve-la-guyard.njk
+src/fiches/veterinaire-parmelan-pringy-annecy.njk
+src/fiches/veterinaire-pave-blanc-clamart-92.njk
+src/fiches/veterinaire-pays-de-brive-brive-la-gaillarde.njk
+src/fiches/veterinaire-pompignane-montpellier.njk
+src/fiches/veterinaire-pontlieue-le-mans-72.njk
+src/fiches/veterinaire-primovet-chenove.njk
+src/fiches/veterinaire-providence-saint-denis-974.njk
+src/fiches/veterinaire-rancevet-dinard-35.njk

@@ -1,0 +1,10 @@
+src/fiches/veterinaire-du-port-grande-motte.njk
+src/fiches/veterinaire-du-roc-chatellerault.njk
+src/fiches/veterinaire-du-valier-saint-girons.njk
+src/fiches/veterinaire-ecotays-combourg-35.njk
+src/fiches/veterinaire-embruns-sables-olonne-85.njk
+src/fiches/veterinaire-endoume-marseille.njk
+src/fiches/veterinaire-famin-jourdain-herblay-95.njk
+src/fiches/veterinaire-fontbonne-molsheim-67.njk
+src/fiches/veterinaire-giron-jallu-vibraye-72.njk
+src/fiches/veterinaire-glycines-orleans-45.njk

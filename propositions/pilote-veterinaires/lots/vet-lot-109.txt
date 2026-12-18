@@ -1,0 +1,3 @@
+src/fiches/veterinaire-village-valbonne.njk
+src/fiches/veterinaire-vplus-cergy-95.njk
+src/fiches/veterinaire-wout-la-souterraine.njk

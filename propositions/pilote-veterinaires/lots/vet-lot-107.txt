@@ -1,0 +1,10 @@
+src/fiches/veterinaire-univet-compiegne-sablons-60.njk
+src/fiches/veterinaire-univet-mayrale-narbonne.njk
+src/fiches/veterinaire-univet-peronne-animara-80.njk
+src/fiches/veterinaire-univet-roumagoua-la-ciotat.njk
+src/fiches/veterinaire-univet-saint-jean-cagnes-sur-mer.njk
+src/fiches/veterinaire-urgences-besancon.njk
+src/fiches/veterinaire-urgences-orleans-saran-45.njk
+src/fiches/veterinaire-urgvet-rochecorbon-37.njk
+src/fiches/veterinaire-uvdelta-saint-laurent-du-var.njk
+src/fiches/veterinaire-val-dadou-graulhet.njk

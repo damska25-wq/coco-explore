@@ -1,0 +1,10 @@
+src/fiches/veterinaire-renolyes-poisy.njk
+src/fiches/veterinaire-republique-quimper.njk
+src/fiches/veterinaire-romains-strasbourg-67.njk
+src/fiches/veterinaire-sables-verts-jaunay-marigny.njk
+src/fiches/veterinaire-saint-jean-chalons-51.njk
+src/fiches/veterinaire-saint-michel-evreux-27.njk
+src/fiches/veterinaire-saint-roch-albi-81.njk
+src/fiches/veterinaire-saint-thomas-reims-51.njk
+src/fiches/veterinaire-salvavet-carcassonne.njk
+src/fiches/veterinaire-scp-loing-charny.njk

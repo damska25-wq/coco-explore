@@ -1,0 +1,10 @@
+src/fiches/veterinaire-servel-lannion-22.njk
+src/fiches/veterinaire-seuil-de-caux-barentin-76.njk
+src/fiches/veterinaire-sille-le-guillaume-72.njk
+src/fiches/veterinaire-sorgue-isle-sur-la-sorgue.njk
+src/fiches/veterinaire-tourainevet-rochecorbon-37.njk
+src/fiches/veterinaire-tournette-meythet-annecy.njk
+src/fiches/veterinaire-trion-lyon.njk
+src/fiches/veterinaire-univet-abbeville-vauban-80.njk
+src/fiches/veterinaire-univet-beaumont-sur-sarthe-72.njk
+src/fiches/veterinaire-univet-chene-saint-cere.njk
