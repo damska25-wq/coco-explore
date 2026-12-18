@@ -27,3 +27,6 @@ Outils : Edit seulement sur les fiches du lot (FR et EN) ; pas de build, pas de 
 Rapport final, une ligne par fiche :
 <slug> | AJOUTÉ (<résumé de la ligne Urgences>) / RIEN (site muet sur les urgences) / DOUTE (<…>) | badge 24h/24 : oui/non | source lue
 puis le total.
+
+Ajout du 18/12 : si la fiche a déjà une autre ligne sur la garde (« Garde », « Hors horaires », « En dehors des horaires », « Nuits et jours fériés », « En cas d'urgence »…), remplace-la par la ligne « Urgences » au lieu d'en garder deux. Pour les dates de lecture, mets la date de la copie lue si l'outil renvoie une copie ancienne.
+Badge 24h/24 : ne le pose pas si la seule source qui l'annonce est une copie de plus de 6 mois, ou si la clinique a changé de groupe depuis (le site du nouveau groupe doit le confirmer).
