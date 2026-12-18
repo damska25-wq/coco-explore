@@ -1,0 +1,10 @@
+src/fiches/veterinaire-du-plessis-lanester-56.njk
+src/fiches/veterinaire-du-port-grande-motte.njk
+src/fiches/veterinaire-du-roc-chatellerault.njk
+src/fiches/veterinaire-du-valier-saint-girons.njk
+src/fiches/veterinaire-ducroux-montreuil-93.njk
+src/fiches/veterinaire-ecotays-combourg-35.njk
+src/fiches/veterinaire-embruns-sables-olonne-85.njk
+src/fiches/veterinaire-endoume-marseille.njk
+src/fiches/veterinaire-entreprise-sauxillanges.njk
+src/fiches/veterinaire-europe-maurs.njk

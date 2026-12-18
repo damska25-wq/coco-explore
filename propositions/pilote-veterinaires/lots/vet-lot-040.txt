@@ -1,0 +1,10 @@
+src/fiches/veterinaire-urgences-besancon.njk
+src/fiches/veterinaire-urgences-orleans-saran-45.njk
+src/fiches/veterinaire-urgvet-rochecorbon-37.njk
+src/fiches/veterinaire-uvdelta-saint-laurent-du-var.njk
+src/fiches/veterinaire-vacheron-saint-pierre-972.njk
+src/fiches/veterinaire-val-arve-reignier-esery.njk
+src/fiches/veterinaire-val-dadou-graulhet.njk
+src/fiches/veterinaire-val-de-rhins-amplepuis.njk
+src/fiches/veterinaire-val-de-sevre-saint-maixent-lecole.njk
+src/fiches/veterinaire-val-en-vet-montbron.njk

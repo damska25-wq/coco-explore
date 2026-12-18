@@ -1,0 +1,10 @@
+src/fiches/veterinaire-gabriel-saint-pierre-corps-37.njk
+src/fiches/veterinaire-gabriela-chirila-saint-paulien.njk
+src/fiches/veterinaire-gachet-paris-2.njk
+src/fiches/veterinaire-gadolet-la-rochefoucauld.njk
+src/fiches/veterinaire-galets-cayeux-sur-mer-80.njk
+src/fiches/veterinaire-gardon-macon.njk
+src/fiches/veterinaire-garennes-nexon.njk
+src/fiches/veterinaire-gatti-ajaccio-2a.njk
+src/fiches/veterinaire-gaube-lamentin-972.njk
+src/fiches/veterinaire-ghesquiere-martigne-sur-mayenne-53.njk

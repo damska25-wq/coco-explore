@@ -1,0 +1,10 @@
+src/fiches/veterinaire-des-tilleuls-beaumont.njk
+src/fiches/veterinaire-desrousseaux-le-passage-d-agen.njk
+src/fiches/veterinaire-deux-rocs-le-puy-en-velay.njk
+src/fiches/veterinaire-drouaise-chartres-28.njk
+src/fiches/veterinaire-du-lac-sevrier.njk
+src/fiches/veterinaire-du-leguer-lannion-22.njk
+src/fiches/veterinaire-du-mas-pamiers.njk
+src/fiches/veterinaire-du-moulin-eyguieres.njk
+src/fiches/veterinaire-du-palais-annecy.njk
+src/fiches/veterinaire-du-parc-bar-sur-aube-10.njk

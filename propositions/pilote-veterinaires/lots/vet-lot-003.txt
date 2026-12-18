@@ -1,0 +1,10 @@
+src/fiches/veterinaire-agora-agde.njk
+src/fiches/veterinaire-aigle-saint-sulpice-sur-risle-61.njk
+src/fiches/veterinaire-alfortville-94.njk
+src/fiches/veterinaire-alienor-aquitaine-royan.njk
+src/fiches/veterinaire-alizes-sables-olonne-85.njk
+src/fiches/veterinaire-alliance-sud-saint-pierre-974.njk
+src/fiches/veterinaire-alouettes-brioude.njk
+src/fiches/veterinaire-alpins-grenoble.njk
+src/fiches/veterinaire-altagna-ajaccio-2a.njk
+src/fiches/veterinaire-ancien-pont-chauvigny.njk

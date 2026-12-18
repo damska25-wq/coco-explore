@@ -1,0 +1,10 @@
+src/fiches/veterinaire-chinon-37.njk
+src/fiches/veterinaire-christian-raybaut-cagnes-sur-mer.njk
+src/fiches/veterinaire-christophe-gard-chantilly-60.njk
+src/fiches/veterinaire-ciotavet-la-ciotat.njk
+src/fiches/veterinaire-citadina-abbatucci-ajaccio-2a.njk
+src/fiches/veterinaire-cite-des-arts-vence.njk
+src/fiches/veterinaire-cizaire-henri-beaune-la-rolande-45.njk
+src/fiches/veterinaire-clair-matin-bourg-en-bresse.njk
+src/fiches/veterinaire-clinique-alouettes-cholet-49.njk
+src/fiches/veterinaire-clinique-creil-60.njk

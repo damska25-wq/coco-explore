@@ -1,0 +1,10 @@
+src/fiches/veterinaire-gilles-ydes.njk
+src/fiches/veterinaire-giron-jallu-vibraye-72.njk
+src/fiches/veterinaire-givry.njk
+src/fiches/veterinaire-gliwa-la-ferte-mace-61.njk
+src/fiches/veterinaire-glycines-orleans-45.njk
+src/fiches/veterinaire-gour-arche-perigueux.njk
+src/fiches/veterinaire-goyon-le-cheylard.njk
+src/fiches/veterinaire-grands-champs-cormenon-41.njk
+src/fiches/veterinaire-gratiane-bouc-bel-air.njk
+src/fiches/veterinaire-grisolles.njk

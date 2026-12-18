@@ -1,0 +1,10 @@
+src/fiches/veterinaire-cabinet-cappe-paris-1.njk
+src/fiches/veterinaire-cabinet-des-pins-juan-les-pins.njk
+src/fiches/veterinaire-cabinet-des-quais-lille-59.njk
+src/fiches/veterinaire-cabinet-la-mothe-saint-heray.njk
+src/fiches/veterinaire-cabinet-miramont-de-guyenne.njk
+src/fiches/veterinaire-cabinet-rade-tourlaville-50.njk
+src/fiches/veterinaire-cabinet-ruffec.njk
+src/fiches/veterinaire-cabinet-saint-valery-sur-somme-80.njk
+src/fiches/veterinaire-cabinet-vignes-sainte-cecile-les-vignes.njk
+src/fiches/veterinaire-campanules-val-cenis.njk

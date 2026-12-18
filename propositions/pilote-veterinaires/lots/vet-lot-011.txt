@@ -1,0 +1,10 @@
+src/fiches/veterinaire-carei-menton.njk
+src/fiches/veterinaire-carlat-saint-ferjeux-besancon.njk
+src/fiches/veterinaire-casalta-ile-rousse-2b.njk
+src/fiches/veterinaire-cassieu-castelnaudary.njk
+src/fiches/veterinaire-castelvet-castelnaudary.njk
+src/fiches/veterinaire-cazabat-arcachon.njk
+src/fiches/veterinaire-centre-nautique-amberieu-en-bugey.njk
+src/fiches/veterinaire-cere-polminhac.njk
+src/fiches/veterinaire-champ-de-foire-argenton-sur-creuse-36.njk
+src/fiches/veterinaire-champ-de-foire-sable-sur-sarthe-72.njk

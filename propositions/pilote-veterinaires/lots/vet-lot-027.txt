@@ -1,0 +1,10 @@
+src/fiches/veterinaire-marcillat-chatellerault.njk
+src/fiches/veterinaire-matour.njk
+src/fiches/veterinaire-maubert-chamalieres.njk
+src/fiches/veterinaire-mauffre-mirebeau-sur-beze.njk
+src/fiches/veterinaire-meluvet-vivonne.njk
+src/fiches/veterinaire-mesples-castera-verduzan.njk
+src/fiches/veterinaire-metivet-paris-8.njk
+src/fiches/veterinaire-michaud-romilly-sur-seine-10.njk
+src/fiches/veterinaire-migennes.njk
+src/fiches/veterinaire-molinel-marcq-en-baroeul-59.njk

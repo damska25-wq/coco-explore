@@ -1,0 +1,10 @@
+src/fiches/veterinaire-clinique-des-boucaniers-berck-62.njk
+src/fiches/veterinaire-clinique-des-remparts-carcassonne.njk
+src/fiches/veterinaire-clinique-du-lac-montreal-la-cluse.njk
+src/fiches/veterinaire-clinique-du-moule-971.njk
+src/fiches/veterinaire-clinique-dunettes-cabourg-14.njk
+src/fiches/veterinaire-clinique-nicea-nice.njk
+src/fiches/veterinaire-clinique-saint-laurent-saint-mamet-la-salvetat.njk
+src/fiches/veterinaire-clinique-saumuroise-saumur-49.njk
+src/fiches/veterinaire-clinique-soissons-02.njk
+src/fiches/veterinaire-clinique-suquet-cannes.njk

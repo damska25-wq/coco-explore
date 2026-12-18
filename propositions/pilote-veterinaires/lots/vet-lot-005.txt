@@ -1,0 +1,10 @@
+src/fiches/veterinaire-archipel-fouesnant.njk
+src/fiches/veterinaire-argos-albi-pastel-81.njk
+src/fiches/veterinaire-argos-anglet-mercure.njk
+src/fiches/veterinaire-argos-guynemer-caen-14.njk
+src/fiches/veterinaire-argos-la-roseraie-angers-49.njk
+src/fiches/veterinaire-argos-nanterre-92.njk
+src/fiches/veterinaire-argos-val-aurence-limoges.njk
+src/fiches/veterinaire-arsenal-rochefort.njk
+src/fiches/veterinaire-artemis-neuve-viriat.njk
+src/fiches/veterinaire-arukavet-arcachon.njk

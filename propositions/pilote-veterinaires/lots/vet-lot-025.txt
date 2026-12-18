@@ -1,0 +1,10 @@
+src/fiches/veterinaire-le-jorance-yssingeaux.njk
+src/fiches/veterinaire-legris-mirebeau.njk
+src/fiches/veterinaire-lehuraux-montargis-45.njk
+src/fiches/veterinaire-lemaire-blaise-montsurs-53.njk
+src/fiches/veterinaire-lemuet-pontoise-95.njk
+src/fiches/veterinaire-les-alouettes-montceau-les-mines.njk
+src/fiches/veterinaire-les-barbarin-chatillon-sur-indre-36.njk
+src/fiches/veterinaire-liberation-malemort-sur-correze.njk
+src/fiches/veterinaire-livenais-chambray-37.njk
+src/fiches/veterinaire-logerot-bauduin-saint-dizier-52.njk

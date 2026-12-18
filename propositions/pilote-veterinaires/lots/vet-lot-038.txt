@@ -1,0 +1,10 @@
+src/fiches/veterinaire-terres-de-millet-aubenas.njk
+src/fiches/veterinaire-tetu-bourges-18.njk
+src/fiches/veterinaire-thiou-annecy.njk
+src/fiches/veterinaire-tourainevet-rochecorbon-37.njk
+src/fiches/veterinaire-tournette-meythet-annecy.njk
+src/fiches/veterinaire-trion-lyon.njk
+src/fiches/veterinaire-trois-marronniers-longvic.njk
+src/fiches/veterinaire-trois-sources-ruelle-sur-touvre.njk
+src/fiches/veterinaire-univet-abbeville-vauban-80.njk
+src/fiches/veterinaire-univet-aixe-sur-vienne.njk

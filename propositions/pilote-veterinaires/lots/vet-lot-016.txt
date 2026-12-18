@@ -1,0 +1,10 @@
+src/fiches/veterinaire-de-la-vallee-megeve.njk
+src/fiches/veterinaire-de-trez-revin-08.njk
+src/fiches/veterinaire-de-vilsain-chateaudun-28.njk
+src/fiches/veterinaire-denis-ladet-la-bourboule.njk
+src/fiches/veterinaire-dent-du-chat-aix-les-bains.njk
+src/fiches/veterinaire-des-faluns-saint-gregoire-35.njk
+src/fiches/veterinaire-des-fontaines-pernes-les-fontaines.njk
+src/fiches/veterinaire-des-moulins-saint-dizier-52.njk
+src/fiches/veterinaire-des-oiseaux-brou-28.njk
+src/fiches/veterinaire-des-plages-ploemeur-56.njk

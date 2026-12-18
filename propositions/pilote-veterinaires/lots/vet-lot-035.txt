@@ -1,0 +1,10 @@
+src/fiches/veterinaire-rivage-pleneuf-val-andre-22.njk
+src/fiches/veterinaire-robien-saint-brieuc-22.njk
+src/fiches/veterinaire-romains-strasbourg-67.njk
+src/fiches/veterinaire-roosevelt-aix-les-bains.njk
+src/fiches/veterinaire-rostagnat-chaize-retournac.njk
+src/fiches/veterinaire-ryst-richard-cherbourg-octeville-50.njk
+src/fiches/veterinaire-sables-verts-jaunay-marigny.njk
+src/fiches/veterinaire-saint-acheul-amiens-80.njk
+src/fiches/veterinaire-saint-aubin-la-ferte-saint-aubin-45.njk
+src/fiches/veterinaire-saint-francois-gaillard.njk

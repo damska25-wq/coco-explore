@@ -1,0 +1,10 @@
+src/fiches/veterinaire-bas-bugey-yenne.njk
+src/fiches/veterinaire-bastide-isle-sur-la-sorgue.njk
+src/fiches/veterinaire-beaublanc-limoges.njk
+src/fiches/veterinaire-beaudouard-bonneville-saint-leu-974.njk
+src/fiches/veterinaire-beaulieu-poitiers.njk
+src/fiches/veterinaire-beauregard-la-motte-servolex.njk
+src/fiches/veterinaire-beauvoir-sur-niort.njk
+src/fiches/veterinaire-bellebas-seigy-41.njk
+src/fiches/veterinaire-bellevue-filvet-montceau-les-mines.njk
+src/fiches/veterinaire-benard-saint-denis-974.njk

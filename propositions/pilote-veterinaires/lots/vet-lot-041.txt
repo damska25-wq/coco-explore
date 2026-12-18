@@ -1,0 +1,10 @@
+src/fiches/veterinaire-val-etion-charleville-08.njk
+src/fiches/veterinaire-valentigney.njk
+src/fiches/veterinaire-vallee-des-vignes-amiens-80.njk
+src/fiches/veterinaire-vallee-ermont-95.njk
+src/fiches/veterinaire-vanteaux-limoges.njk
+src/fiches/veterinaire-varlet-herouville-saint-clair-14.njk
+src/fiches/veterinaire-velcin-kourou-973.njk
+src/fiches/veterinaire-vet-arverne-langeac.njk
+src/fiches/veterinaire-vet-o-cais-frejus.njk
+src/fiches/veterinaire-vet-sante-savigne.njk

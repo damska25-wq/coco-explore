@@ -1,0 +1,10 @@
+src/fiches/veterinaire-atlantic-vet-niort.njk
+src/fiches/veterinaire-atlantique-sables-olonne-85.njk
+src/fiches/veterinaire-atoutvet-dax.njk
+src/fiches/veterinaire-aurazur-salon-de-provence.njk
+src/fiches/veterinaire-auronvet-dun-sur-auron-18.njk
+src/fiches/veterinaire-avenue-laon-reims-51.njk
+src/fiches/veterinaire-avenue-reims-soissons-02.njk
+src/fiches/veterinaire-bacq-lacroix-saint-claude.njk
+src/fiches/veterinaire-bardet-neuilly-92.njk
+src/fiches/veterinaire-barrailla-les-rousses.njk

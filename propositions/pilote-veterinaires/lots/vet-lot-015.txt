@@ -1,0 +1,10 @@
+src/fiches/veterinaire-colonna-eaubonne-95.njk
+src/fiches/veterinaire-comtat-carpentras.njk
+src/fiches/veterinaire-cornouaille-quimper.njk
+src/fiches/veterinaire-cottages-tremblay-93.njk
+src/fiches/veterinaire-coutereel-schott-saint-junien.njk
+src/fiches/veterinaire-cueille-tulle.njk
+src/fiches/veterinaire-dampierre-troyes-10.njk
+src/fiches/veterinaire-darrigade-kourou-973.njk
+src/fiches/veterinaire-de-la-gare-chateaudun-28.njk
+src/fiches/veterinaire-de-la-plage-gray.njk

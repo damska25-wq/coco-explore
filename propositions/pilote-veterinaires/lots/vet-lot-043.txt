@@ -1,0 +1,10 @@
+src/fiches/veterinaire-vetoriva-ouistreham-14.njk
+src/fiches/veterinaire-vetorris-sury-le-comtal.njk
+src/fiches/veterinaire-vetorun-saint-pierre-974.njk
+src/fiches/veterinaire-vetosud-narbonne.njk
+src/fiches/veterinaire-vetovalley-bray-sur-somme-80.njk
+src/fiches/veterinaire-vetpole-melle.njk
+src/fiches/veterinaire-vetwish-six-fours.njk
+src/fiches/veterinaire-victoire-tours-37.njk
+src/fiches/veterinaire-village-valbonne.njk
+src/fiches/veterinaire-vosges-cernay-68.njk

@@ -1,0 +1,10 @@
+src/fiches/veterinaire-izovet-saint-jean-dangely.njk
+src/fiches/veterinaire-jasmins-vence.njk
+src/fiches/veterinaire-jeannerot-morteau.njk
+src/fiches/veterinaire-juliette-besso-paris-5.njk
+src/fiches/veterinaire-jura-bresse-bletterans.njk
+src/fiches/veterinaire-kerzourat-saint-pol-de-leon.njk
+src/fiches/veterinaire-la-foret-chatellerault.njk
+src/fiches/veterinaire-la-marseillane-marseillan.njk
+src/fiches/veterinaire-laita-quimperle.njk
+src/fiches/veterinaire-lalinde.njk

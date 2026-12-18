@@ -1,0 +1,10 @@
+src/fiches/veterinaire-benista-animalia-figari-2a.njk
+src/fiches/veterinaire-besse-rethore-beaulieu-sur-dordogne.njk
+src/fiches/veterinaire-bly-vet-bourbon-lancy.njk
+src/fiches/veterinaire-bois-ailly-ailly-sur-somme-80.njk
+src/fiches/veterinaire-boisserette-challes-les-eaux.njk
+src/fiches/veterinaire-bonnemains-louguet-973.njk
+src/fiches/veterinaire-boogaerts-chiffre-buzancais-36.njk
+src/fiches/veterinaire-bords-de-oise-pont-sainte-maxence-60.njk
+src/fiches/veterinaire-borel-cote-de-nacre-ouistreham-14.njk
+src/fiches/veterinaire-borguet-audincourt.njk

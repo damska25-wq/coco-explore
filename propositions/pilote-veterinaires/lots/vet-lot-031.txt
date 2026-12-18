@@ -1,0 +1,10 @@
+src/fiches/veterinaire-pecher-monistrol-sur-loire.njk
+src/fiches/veterinaire-penthievre-lamballe-22.njk
+src/fiches/veterinaire-petit-laurent-morez.njk
+src/fiches/veterinaire-petit-port-annecy-le-vieux.njk
+src/fiches/veterinaire-phoenix-la-souterraine.njk
+src/fiches/veterinaire-pierre-florence-bolbec-76.njk
+src/fiches/veterinaire-pietrons-mer-41.njk
+src/fiches/veterinaire-plessis-roche-sur-yon-85.njk
+src/fiches/veterinaire-pochez-elbeuf-76.njk
+src/fiches/veterinaire-pompignane-montpellier.njk

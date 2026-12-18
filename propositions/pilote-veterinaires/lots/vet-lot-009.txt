@@ -1,0 +1,10 @@
+src/fiches/veterinaire-boris-michel-mulhouse-68.njk
+src/fiches/veterinaire-bourbons-montlucon.njk
+src/fiches/veterinaire-braye-savigny-sur-braye-41.njk
+src/fiches/veterinaire-bretin-batisse-argentat.njk
+src/fiches/veterinaire-brunerie-valenchon-equeurdreville-50.njk
+src/fiches/veterinaire-brunot-sens.njk
+src/fiches/veterinaire-bucaille-lamastre.njk
+src/fiches/veterinaire-cabinet-albert-80.njk
+src/fiches/veterinaire-cabinet-bellicart-compiegne-60.njk
+src/fiches/veterinaire-cabinet-bienne-saint-claude.njk

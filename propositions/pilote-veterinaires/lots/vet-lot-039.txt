@@ -1,0 +1,10 @@
+src/fiches/veterinaire-univet-beaumont-sur-sarthe-72.njk
+src/fiches/veterinaire-univet-bellevue-autun.njk
+src/fiches/veterinaire-univet-cezallier-allanche.njk
+src/fiches/veterinaire-univet-chene-saint-cere.njk
+src/fiches/veterinaire-univet-compiegne-sablons-60.njk
+src/fiches/veterinaire-univet-mayrale-narbonne.njk
+src/fiches/veterinaire-univet-peronne-animara-80.njk
+src/fiches/veterinaire-univet-roumagoua-la-ciotat.njk
+src/fiches/veterinaire-univet-saint-jean-cagnes-sur-mer.njk
+src/fiches/veterinaire-urgence-67-strasbourg-67.njk

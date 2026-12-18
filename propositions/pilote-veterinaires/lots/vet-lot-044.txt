@@ -1,0 +1,5 @@
+src/fiches/veterinaire-vplus-cergy-95.njk
+src/fiches/veterinaire-vuylsteker-perros-guirec-22.njk
+src/fiches/veterinaire-wout-la-souterraine.njk
+src/fiches/veterinaire-zakine-paris-20.njk
+src/fiches/veterinaire-zucchelli-dun-le-palestel.njk
