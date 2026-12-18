@@ -984,6 +984,21 @@ export default function (eleventyConfig) {
     gitLastModified(inputPath) || new Date().toISOString().slice(0, 10)
   );
 
+  // Date de lecture la plus récente des sources citées dans le texte d'une
+  // fiche ("lues le 14/11/2026", "read on 14/11/2026"), au format YYYY-MM-DD.
+  // Les dates postérieures au jour du build sont ignorées. Renvoie "" si aucune.
+  eleventyConfig.addFilter("latestReadDate", (html) => {
+    if (!html) return "";
+    const today = new Date().toISOString().slice(0, 10);
+    const re = /\b(?:(?:re)?lu(?:e)?s?|consultée?s?|read|consulted|checked)(?: on| le)? (\d{2})\/(\d{2})\/(20\d{2})\b/g;
+    let best = "";
+    for (const m of String(html).matchAll(re)) {
+      const d = `${m[3]}-${m[2]}-${m[1]}`;
+      if (d <= today && d > best && Number(m[2]) <= 12 && Number(m[1]) <= 31) best = d;
+    }
+    return best;
+  });
+
   // "22 octobre 2026" (ou "22 October 2026" pour les fiches anglaises), à
   // partir d'une date YYYY-MM-DD (ex. sortie du filtre lastmod).
   eleventyConfig.addFilter("dateLong", (isoDate, lang) =>
