@@ -29,3 +29,4 @@ Seillans (Forêt Royale, Pierre de Coucou, Deux sommets de la Pigne), Dracénie 
 - 13-b (8) : Alpilles (Tours de Castillon et Défends de Sousteyran à Paradou, moulins de Daudet et aqueduc de Barbegal à Fontvieille, Saint-Rémy, Notre-Dame du Château, Calès, la Vallongue) ; laisse obligatoire dans les Alpilles.
 - 13-c (7) : Sainte-Victoire (Pic des Mouches, Grand Vallon, Oppidum, Tour Keyrié, sentier des vignerons de Puyloubier, boucle du Moulin à Pourrières (83), Notre-Dame de Consolation à Jouques) ; « chien sous votre garde » sur les fiches du Grand Site, laisse sur sa page générale : écart signalé.
 Pistes restantes : Bibémus, Plaideurs, Venturiers, Délubre, Garagaï (Sainte-Victoire) ; Saint-Ser (parking fermé jusqu'à fin février 2027) ; circuits de village de Callian et Seillans ; Bramefan fermé jusqu'au 15/07/2027.
+- Circuits patrimoine de Tourrettes, Montauroux et Bagnols-en-Forêt : gardés (décision de l'utilisateur, 18/12/2026).
