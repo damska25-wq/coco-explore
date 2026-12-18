@@ -23,3 +23,9 @@ Titres neutres (aucune règle chiens officielle) : 12, surtout Vaucluse (6).
 
 ## Pistes pour la suite
 Seillans (Forêt Royale, Pierre de Coucou, Deux sommets de la Pigne), Dracénie (Comps, Salernes, Flayosc, Bargemon : titres neutres), Sentier des Vignes (Châteauroux-les-Alpes), Alpilles (Saint-Rémy, Fontvieille, Paradou), Sainte-Victoire (Bibémus, Pic des Mouches), Coursegoules (sentier sonore).
+
+## Suite du 18/12/2026 au soir (23 fiches de plus, total 84 balades)
+- 83-c (8) : Forêt Royale (Saint-Paul-en-Forêt), Deux sommets de la Pigne (Seillans), sentier des Meules / Pierre du Coucou et La Rouvière (Bagnols-en-Forêt), Grange Vieille (Tanneron), circuits patrimoine de Tourrettes, Montauroux, Bagnols (promenades de village, à garder ou non).
+- 13-b (8) : Alpilles (Tours de Castillon et Défends de Sousteyran à Paradou, moulins de Daudet et aqueduc de Barbegal à Fontvieille, Saint-Rémy, Notre-Dame du Château, Calès, la Vallongue) ; laisse obligatoire dans les Alpilles.
+- 13-c (7) : Sainte-Victoire (Pic des Mouches, Grand Vallon, Oppidum, Tour Keyrié, sentier des vignerons de Puyloubier, boucle du Moulin à Pourrières (83), Notre-Dame de Consolation à Jouques) ; « chien sous votre garde » sur les fiches du Grand Site, laisse sur sa page générale : écart signalé.
+Pistes restantes : Bibémus, Plaideurs, Venturiers, Délubre, Garagaï (Sainte-Victoire) ; Saint-Ser (parking fermé jusqu'à fin février 2027) ; circuits de village de Callian et Seillans ; Bramefan fermé jusqu'au 15/07/2027.
