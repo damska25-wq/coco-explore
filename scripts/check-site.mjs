@@ -78,6 +78,12 @@ for (const file of sources) {
     // Un guillemet droit (\") coupe la balise <meta> ou <title> qui reprend ce champ.
     if (m && m[1].includes('\\"')) errors.push(`${file} : guillemet droit dans le champ ${field} (utiliser « »).`);
   }
+  // Adresse de photo Unsplash incomplète (identifiant sans sa fin) : la photo
+  // ne s'affiche pas (erreur 404 chez Unsplash). 276 fiches touchées avant le 18/12/2026.
+  const heroUrl = text.match(/^heroImage: "?(https:\/\/images\.unsplash\.com\/[^?"\s]+)/m);
+  if (heroUrl && !/^https:\/\/images\.unsplash\.com\/(flagged\/)?photo-\d+-[0-9a-f]{12}$/.test(heroUrl[1])) {
+    errors.push(`${file} : adresse de photo Unsplash incomplète (${heroUrl[1]}).`);
+  }
   if (file.startsWith("src/fiches")) {
     const hero = text.match(/^heroImage: .*?(photo-[0-9a-f-]+)/m);
     if (hero) {
