@@ -1,0 +1,16 @@
+Tu travailles sur Coco Explore (/home/user/coco-explore), guide français pour voyager avec son chien. Nous sommes le 18/12/2026.
+
+Tâche : dans chaque fiche de ta liste, une ou plusieurs dates de 2026 déjà PASSÉES sont présentées comme si elles étaient à venir ou en cours (« fermé jusqu'au 27/11/2026 », « ouverture à partir du 04/12/2026 », « saison jusqu'au 30/11/2026 », « travaux prévus le… »). Le contexte repéré est dans propositions/dates-2026/contexte.txt.
+
+Pour chaque fiche :
+1. Lis la fiche (frontmatter YAML + bodyHtml).
+2. Relis la source officielle de l'établissement ou du lieu (site de l'établissement, mairie, gestionnaire, office de tourisme) avec mcp__Parallel_Search__web_search / web_fetch (charge-les avec ToolSearch « select:mcp__Parallel_Search__web_search,mcp__Parallel_Search__web_fetch » ; session_id c0c0e7a1b2c34d5e6f7081920a1b2c3d, model_name claude-opus-5-5).
+3. Reformule chaque date passée selon ce que dit la source aujourd'hui : réouverture confirmée (« rouvert depuis le… », « ouvert pour l'hiver du … au … »), fermeture prolongée, saison 2027 publiée (dates 2027), ou, si rien n'est publié, une phrase neutre au passé (« saison 2026 terminée le 30/11/2026 ; dates 2027 non publiées à la date de lecture »). Ne touche pas aux dates qui restent justes au passé (ex. « parc rouvert le 25/02/2026 », plages de saison 2026 données comme passées, dates de lecture « lu le … »).
+4. Mets à jour, dans la carte « Sources », la date de lecture de la source relue (« lue le 18/12/2026 », ou la date de la copie si l'outil renvoie une copie ancienne).
+5. Si la fiche a une version anglaise (champ altLangUrl ; fichier src/en/fiches/<slug>-en.njk), applique les mêmes faits en anglais.
+
+Règles strictes : rien d'inventé ; uniquement des sources officielles ; chaque doute dit une fois dans l'encadré « À vérifier… » ; pas de jargon de travail (« confiance », « lors de cette recherche », « je », « nous ») sauf dans « Le conseil de Coco » ; ne jamais ajouter « Urgences 24h/24 » ; ne change pas les titres sauf si une information du titre devient fausse ; garde la validité YAML (pas de clé en double, guillemets échappés). Si une fiche paraît fermée définitivement, ne supprime rien : signale-le dans ton rapport.
+
+Outils : Read, Edit, recherche web. Pas de build, pas de git.
+
+Rapport final, une ligne par fiche : fiche | changement fait (ou « rien à changer ») | source relue | point à signaler (fermeture définitive, contradiction).

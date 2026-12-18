@@ -1,0 +1,15 @@
+src/en/fiches/camping-provencale-mandelieu-en.njk
+src/en/fiches/camping-green-park-cagnes-sur-mer-en.njk
+src/en/fiches/camping-gorges-du-loup-bar-sur-loup-en.njk
+src/en/fiches/camping-cote-mer-mandelieu-en.njk
+src/en/fiches/camping-golfe-saint-tropez-en.njk
+src/en/fiches/camping-mediterranee-hyeres-en.njk
+src/en/fiches/camping-plage-argens-en.njk
+src/en/fiches/plage-cabasson-bormes-les-mimosas-en.njk
+src/en/fiches/veterinaire-croix-rouge-antibes-en.njk
+src/en/fiches/dogwash-avia-entree-cavalaire-en.njk
+src/en/fiches/dogwash-six-fours-les-plages-en.njk
+src/en/fiches/restaurant-place-mougins-en.njk
+src/en/fiches/dogwash-port-hyeres-en.njk
+src/en/fiches/dogwash-toutou-douche-cogolin-en.njk
+src/en/fiches/veterinaire-uvdelta-saint-laurent-du-var-en.njk

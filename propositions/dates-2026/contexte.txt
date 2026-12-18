@@ -1,0 +1,179 @@
+== src/fiches/activite-allee-couverte-kerguntuil-tregastel-22.njk
+   nicipalité suit le dossier avec ces experts et que des informations seront communiquées après leurs analyses. Au 13/11/2026, aucune décision ni changement d'accès 
+== src/fiches/activite-arboretum-pres-culands-meung-sur-loire-45.njk
+   n publiées.</li>           <li><svg><use href="#i-alert"/></svg> Fermé hors saison : jeu-dim 14h-18h du 25/04 au 27/09/2026.</li>           <li><svg><use href="#i-
+== src/fiches/activite-brevent-chamonix.njk
+    sans surcoût"   - icon: "i-clock"     label: "Ouverture"     value: "Fermé du 21/09 au 16/10/2026 ; du 17/10 au 1er/11/2026, uniquement la télécabine de Planpraz (
+== src/fiches/activite-chateau-val-lanobre-15.njk
+    Du 1er juillet au 31 août : tous les jours, 10h-12h30 et 14h-19h. Dernière admission 1h avant la fermeture ; fermeture le 31/10/2026"   - icon: "i-euro"     label: "Tarifs"
+== src/fiches/activite-station-metabief-ete-25.njk
+   c un harnais »"   - icon: "i-clock"     label: "Saison d'été"     value: "Télésiège du Morond ouvert du 01/05 au 27/09/2026 : week-ends et jours fériés en mai, jui
+== src/fiches/activite-telecabine-flegere-chamonix.njk
+    réserve des Aiguilles Rouges : chiens interdits.</li>           <li><svg><use href="#i-clock"/></svg> Fermée jusqu'au 27/11/2026 ; horaires d'hiver ensuite.</li>       
+   ve des Aiguilles Rouges : chiens interdits.</li>           <li><svg><use href="#i-clock"/></svg> Fermée jusqu'au 27/11/2026 ; horaires d'hiver ensuite.</li>       
+== src/fiches/baignade-millau-gourg-de-bades.njk
+   s et Massebiau début août 2026 (arrêté 2026-1052, publié le 05/08/2026), puis une nouvelle interdiction du 29 au 31/08/2026"   - icon: "i-check"     label: "Ombre 
+== src/fiches/balade-cirque-du-lys-ilheou-cauterets.njk
+   label: "Ouverture"     value: "Cirque du Lys fermé à la date de lecture. Domaine de ski : pré-ouverture du 27 au 29/11/2026, ouverture 7j/7 à partir du 04/12/2026 
+   "Cirque du Lys fermé à la date de lecture. Domaine de ski : pré-ouverture du 27 au 29/11/2026, ouverture 7j/7 à partir du 04/12/2026 ; dates d'ouverture d'été non publiées"
+== src/fiches/balade-foret-poudrerie-93.njk
+   tiques anormales, parc fermé en cas d'alerte météo) ; parking : 7h30-17h (porte Burlot, portillon et parking, à partir du 16/11/2026), horaires variables selon la saison"  
+== src/fiches/balade-lac-miroir-ceillac.njk
+   i>           <li><svg><use href="#i-info"/></svg> L'accès au sentier dépend de l'enneigement (ouvert du 01/06 au 01/11/2026 selon l'office de tourisme).</li>      
+== src/fiches/balade-pont-arc-depuis-vallon-07.njk
+     label: "Sur place"     value: "Départ de l'office de tourisme de Vallon (parking payant en saison, du 04/04 au 27/09/2026, premier quart d'heure gratuit) ; senti
+== src/fiches/bar-le-vivier-quiberon-56.njk
+   elles"   - icon: "i-clock"     label: "Ouverture"     value: "Du 01/04 au 30/09/2026 tous les jours, du 01/10 au 22/11/2026 fermé le lundi (office de tourisme) ; M
+== src/fiches/bimbillou-dronne-brantome.njk
+   à partir du 1er octobre 2026, la visite ouvrait à 14h (dernière entrée 17h). La saison 2026 est donc terminée au 19/11/2026 : les dates de 2027 ne sont pas encore 
+== src/fiches/cabane-du-phare-cap-ferret.njk
+   isme seulement : appelle pour confirmer.</li>           <li><svg><use href="#i-clock"/></svg> Saison annoncée jusqu'au 30/11/2026, site affichant « fermé » : réouverture
+   che actuellement « fermé » tous les jours (voir l'encadré) ; l'office de tourisme annonce une saison du 01/02 au 30/11/2026 et n'a pas publié les dates de la suite
+   eulement : appelle pour confirmer.</li>           <li><svg><use href="#i-clock"/></svg> Saison annoncée jusqu'au 30/11/2026, site affichant « fermé » : réouverture
+== src/fiches/camping-domaine-du-petit-lac-moustiers-sainte-marie.njk
+   petitlac.com, pages accueil, services et documents utiles (lues le 13/11/2026) : horaires, ouverture du 01/04 au 01/11/2026, aucune règle chien</li>           <li>
+== src/fiches/camping-jobel-tarnos.njk
+    à confirmer à la réservation.</li>           <li><svg><use href="#i-clock"/></svg> Dates d'ouverture : 14/03 au 01/11/2026 selon l'office de tourisme, « 10 mois s
+== src/fiches/camping-ker-helen-le-teich.njk
+   isée sur le site"   - icon: "i-clock"     label: "Ouverture"     value: "Du 04/04 au 15/10 ; piscine du 01/05 au 30/09/2026, de 10 h à 20 h"   - icon: "i-phone"   
+   vaut la demander au 05 56 66 03 79 avant de réserver.</p>       <p>Pour la piscine chauffée (ouverte du 01/05 au 30/09/2026, de 10 h à 20 h, avec une pataugeoire p
+   e de 8 h 30 à 20 h. Le camping propose un bar-restaurant, des plats à emporter, une épicerie ouverte du 04/07 au 30/08/2026 (de 8 h 15 à 23 h), une laverie, un prê
+== src/fiches/camping-la-citadelle-loches-37.njk
+   maux au maximum par hébergement (conditions générales de vente du groupe Romanée applicables aux réservations à partir du 01/09/2026) et par emplacement ou locatif (FAQ) ; 
+    voiture ou dans un locatif. Les conditions générales de vente du groupe Romanée applicables aux réservations à partir du 01/09/2026 confirment la limite de deux animaux pa
+   i><svg><use href="#i-link"/></svg> Groupe Romanée, conditions générales de vente applicables aux réservations à partir du 01/09/2026, article 7.2 Animaux (grouperomanee.com
+== src/fiches/camping-la-source-sauzon-56.njk
+   on"   - icon: "i-clock"     label: "Ouverture"     value: "Du 28 mars au 27 septembre 2026 pour les locatifs, à partir du 06/04/2026 pour les emplacements (2027 : du 27 mar
+== src/fiches/camping-marina-aleria-2b.njk
+             <li><svg><use href="#i-euro"/></svg> 30 €/semaine/animal hors saison ; 42 €/semaine/animal du 04/07 au 30/08/2026 (tarifs 2026, saison 2027 non publiée).
+== src/fiches/camping-val-dautun-saint-lary-soulan.njk
+   easer: "Camping 3 étoiles à Saint-Lary-Soulan : chiens en laisse (catégories 1 et 2 refusées). Fermé du 11/10 au 17/12/2026." cardPictos:   - "i-check"   - "i-phon
+   phone"     value: "05 62 39 40 31"   - icon: "i-info"     label: "Ouverture"     value: "Ouvert du 19/12/2025 au 10/10/2026 ; fermeture du 11 octobre au 17 décembr
+   our l'hiver (il se présente comme ouvert été comme hiver). Les dates d'ouverture indiquées vont du 19/12/2025 au 10/10/2026. Réception : 9h-12h et 14h30-19h toute 
+== src/fiches/camping-vert-auxois-pouilly-en-auxois-21.njk
+   - icon: "i-calendar"     label: "Ouverture"     value: "Du 02/04 au 25/09/2027 selon Camping and Co (du 03/04 au 27/09/2026 sur le site du camping)" bodyHtml: |   
+== src/fiches/carre-py-hotel-bagneres-de-bigorre.njk
+   ef="#i-info"/></svg> Selon l'office de tourisme Hautes-Pyrénées, l'hôtel était en fermeture annuelle du 01/11 au 03/12/2026 inclus ; confirme les dates d'ouverture
+== src/fiches/cote-thalasso-banyuls.njk
+   rant à confirmer au 04 68 98 36 66.</li>           <li><svg><use href="#i-clock"/></svg> Hôtel fermé du 29/11 au 17/12/2026 : réouverture le 18/12/2026 selon l'off
+== src/fiches/dogsitter-centre-canin-thomas-cormier-saint-amand-50.njk
+   >Les tarifs de la pension ne sont pas détaillés sur la page lue : le site indique seulement « nouveaux tarifs à partir du 01/10/2026 ». Demande la grille en vigueur au mome
+== src/fiches/dogsitter-domaine-auzaire-les-achards-85.njk
+    - icon: "i-clock"     label: "Horaires (sur rendez-vous)"     value: "Fermée pour congés du 15/11/2026 à 19h au 16/12/2026 à 16h, puis du 07/03/2027 au 25/03/2027
+== src/fiches/dogsitter-educ-services-saint-juan.njk
+   on des maîtres 120 €"   - icon: "i-clock"     label: "Fermeture annuelle"     value: "Pension fermée du 14/06 au 08/07/2026 inclus (livraisons de croquettes et ren
+== src/fiches/dogsitter-passion-canine-baie-mahault-971.njk
+   e cette fiche (lundi au vendredi 9h-19h, samedi 9h-13h, dimanche fermé) et une note de 5/5 sur 32 avis Google au 04/11/2026. Les avis décrivent un terrain clôturé 
+== src/fiches/dogsitter-pattes-sablees-saint-brevin-les-pins-44.njk
+   com indique de son côté que l'activité a fermé ses portes, et la fiche Google Maps de l'établissement, à jour au 05/11/2026, la signale comme définitivement fermée
+== src/fiches/dogsitter-you-ski-terre-happy-valloire.njk
+   hiens de catégories 1 et 2 ; la fiche de l'office de tourisme (valloire.net) indique pour la période du 01/09 au 11/12/2026 une ouverture du lundi au vendredi et u
+== src/fiches/four-seasons-resort-megeve.njk
+   tion.</li>           <li><svg><use href="#i-check"/></svg> Ouvert du 16/12/2026 au 28/03/2027 ; fermé du 6/09 au 15/12/2026 selon le site officiel.</li>         </
+== src/fiches/gites-le-creux-fresse.njk
+   par de nouveaux propriétaires néerlandais ; gîtes et chambres d'hôtes ouverts toute l'année, camping du 20/04 au 30/09/2026 ; piscine neuve ; enfants à partir de 1
+== src/fiches/hebergement-aire-camping-car-bonne-terrasse-ramatuelle.njk
+   ock"     label: "Ouverture"     value: "Ouverte 24h/24 jusqu'au 31/12/2026 (la fermeture exceptionnelle du 16 au 29/11/2026 est terminée) ; arrivée et départ entre
+== src/fiches/hebergement-camping-argousiers-oye-plage-62.njk
+   verture : « toute l'année » sur le site du camping, mais 15/02 au 31/12 sur CampingFrance (fermeture du 15/01 au 15/02/2026 signalée) : à confirmer avant de réserv
+== src/fiches/hebergement-camping-atlantica-saint-jean-de-luz.njk
+   s avec supplément (montant dans les CGV), tenus en laisse, carnet de vaccination obligatoire. Ouvert du 27/03 au 28/09/2026." cardPictos:   - "i-leash"   - "i-euro
+   pplément : voir les CGV 2026 du camping.</li>           <li><svg><use href="#i-clock"/></svg> Ouvert du 27/03 au 28/09/2026.</li>         </ul>       </div>       
+== src/fiches/hebergement-camping-bolee-air-saint-vincent-sur-jard-85.njk
+   Accueil Vélo, près de La Vélodyssée. Selon l'office de tourisme Vendée Grand Littoral, il est ouvert du 03/04 au 27/09/2026.</p>        <h2>Ce qu'il faut savoir av
+== src/fiches/hebergement-camping-croix-vieux-pont-berny-riviere-02.njk
+   Berny-Rivière · Tél +33 (0)4 88 80 73 90</li>           <li><svg><use href="#i-clock"/></svg> Ouvert du 27/03 au 01/11/2026</li>         </ul>       </div>       <
+== src/fiches/hebergement-camping-haut-des-bluches-la-bresse-88.njk
+   les, chalets et chambres : chiens et chats acceptés avec supplément, en laisse et jamais seuls. Fermé du 8/11 au 17/12/2026." cardPictos:   - "i-house"   - "i-leas
+    seul sur la parcelle ni dans la location.</li>           <li><svg><use href="#i-clock"/></svg> Fermé du 8/11 au 17/12/2026.</li>         </ul>       </div>       
+== src/fiches/hebergement-camping-kaysersberg-68.njk
+   le"   - icon: "i-clock"     label: "Accueil"     value: "Réception 8h-12h et 14h-19h, tous les jours du 01/04 au 04/10/2026 selon le site du camping (saison 2026 t
+    01/04/2026 ».</p>       <h2>Pratique</h2>       <p>Le site du camping annonce une réception ouverte du 01/04 au 04/10/2026 ; l'office et la Route des Vins parlent
+== src/fiches/hebergement-camping-moredena-morannes-49.njk
+    de la Sarthe à Morannes : animaux en laisse avec carnet de santé, catégories 1-2 interdites. Ouvert du 11/04 au 04/10/2026." ogImage: "https://images.unsplash.com
+== src/fiches/hebergement-camping-parc-roches-saint-cheron-91.njk
+    - icon: "i-alert"     label: "À vérifier avant de réserver"     value: "Camping saisonnier : ouvert du 24/04 au 06/09/2026 (saison terminée) ; prochaine ouverture
+== src/fiches/hebergement-chemin-neuf-greoux-les-bains.njk
+   ype"     value: "Hôtel-restaurant familial de 10 chambres (jusqu'à 18 personnes), non classé, ouvert du 16/02 au 15/12/2026, pas d'arrivées le dimanche"   - icon: 
+== src/fiches/hebergement-chevre-dor-eze.njk
+   ar animal (site officiel).</li>           <li><svg><use href="#i-alert"/></svg> Ouverture saisonnière : 11/04 au 25/10/2026 ; dates 2027 à confirmer.</li>         
+== src/fiches/hebergement-hotel-beau-site-malbuisson-25.njk
+   uisson, au-dessus du lac Saint-Point : chien accepté, 15 € par jour (autres animaux refusés) ; fermé du 15/11 au 13/12/2026." ogImage: "https://images.unsplash.com
+   étoiles de 20 chambres au-dessus du lac Saint-Point : chien accepté (15 € par jour), autres animaux refusés ; réouverture le 14/12/2026." cardPictos:   - "i-leash"   - "i-chec
+== src/fiches/hebergement-hotel-chalet-des-roches-la-bresse-88.njk
+   du chien au restaurant : à demander.</li>           <li><svg><use href="#i-clock"/></svg> Fermé pour travaux, réouverture annoncée à partir du 15/12/2026.</li>         </ul>       </div>       
+   t : à demander.</li>           <li><svg><use href="#i-clock"/></svg> Fermé pour travaux, réouverture annoncée à partir du 15/12/2026.</li>         </ul>       </div>       
+== src/fiches/hebergement-hotel-le-paquis-tignes.njk
+      <h2>À vérifier avant d'y aller</h2>       <p>Les dates d'ouverture du site de l'hôtel (hiver du 28/11/2025 au 30/04/2026, été du 01/07 au 17/08/2026) portent su
+== src/fiches/hebergement-ibis-clermont-ferrand-meridienne.njk
+   ccor, une restauration possible 24h/24 (plats chauds et desserts). Le restaurant La Table d'Antoine a rouvert à partir du 31/08/2026 du lundi au jeudi soir, de 19h à 21h, d
+== src/fiches/hebergement-la-bastide-hyeres.njk
+      <ul>         <li>Chambre double de 69 à 129 € selon l'office de tourisme.</li>         <li>Ouvert du 04/03 au 13/11/2026 (office) ; dates de 2027 non publiées.<
+== src/fiches/hotel-beau-sejour-menthon-saint-bernard.njk
+   du site"   - icon: "i-clock"     label: "Ouverture"     value: "De mi-avril à fin septembre (site) ; du 19/04 au 27/09/2026 selon l'office de tourisme"   - icon: "
+== src/fiches/hotel-de-la-poste-malbuisson.njk
+   llée ? À demander à l'hôtel.</li>           <li><svg><use href="#i-clock"/></svg> Fermeture annuelle annoncée jusqu'au 13/12/2026 : réouverture à confirmer.</li>        
+    À demander à l'hôtel.</li>           <li><svg><use href="#i-clock"/></svg> Fermeture annuelle annoncée jusqu'au 13/12/2026 : réouverture à confirmer.</li>        
+== src/fiches/hotel-le-lac-malbuisson.njk
+    du lac de Saint-Point : chien accepté avec supplément de 15 €/jour, autre animal non accepté. Fermé du 18/10 au 13/12/2026." ogImage: "https://images.unsplash.com
+== src/fiches/hotel-mastroquet-gray.njk
+   h"/></svg> Animaux acceptés selon les offices de tourisme ; chien ou chat gratuit selon la grille de l'hôtel (jusqu'au 30/06/2026) : à confirmer pour ton séjour.</li>   
+== src/fiches/hotel-sainte-foy-conques.njk
+   uprès de l'hôtel (05 65 69 84 03).</li>           <li><svg><use href="#i-alert"/></svg> Hôtel ouvert du 01/05 au 30/09/2026 selon l'office de tourisme : vérifier a
+== src/fiches/hotel-tumulus-carnac-56.njk
+        value: "Périodes d'ouverture publiées par l'office de tourisme de Carnac et Tourisme Bretagne : du 21/02 au 01/11/2026 puis du 15/02 au 01/11/2027 ; nombre ma
+== src/fiches/la-vieille-auberge-ile-de-brehat-22.njk
+   ref="#i-alert"/></svg> Fermeture annoncée au 30 septembre 2025 et hôtel à vendre : aucune réouverture trouvée au 15/11/2026. Appeler avant tout projet.</li>       
+== src/fiches/lac-de-passy-chien.njk
+   ud-ouest (Domancy)"   - icon: "i-parking"     label: "Parking"     value: "3 € la journée en voiture du 27/06 au 30/08/2026, de 10h à 18h (abonnement saison 20 €)"
+== src/fiches/lac-guerledan-22.njk
+   ivage (Caurel)"     value: "Chiens interdits, même tenus en laisse, sur la plage de Beau Rivage du 15/06/2026 au 30/09/2026 ; hors de cette période, ils peuvent êt
+   'information) : « Les chiens, même tenus en laisse, sont interdits sur la plage de Beau Rivage, du 15/06/2026 au 30/09/2026. En dehors de cette période, les chiens
+== src/fiches/parc-etang-chateau-combourg-35.njk
+   en centre-ville, à moins de 5 minutes à pied.</p>        <h2>Saisons, horaires et pause de midi</h2>       <p>Au 15/11/2026, la page « Votre visite » du château an
+== src/fiches/plage-aber-laber-roscoff-29.njk
+            <li><svg><use href="#i-info"/></svg> Ouverture d'une plage aux chiens l'été à l'étude, sans décision au 10/12/2026.</li>           <li><svg><use href="#i-
+== src/fiches/plage-nonza-2b.njk
+    lue le 14/11/2026.</li>           <li><svg><use href="#i-info"/></svg> Aucun arrêté communal trouvé en ligne au 14/11/2026.</li>         </ul>       </div>       
+== src/fiches/restaurant-archivolto-bonifacio-2a.njk
+   u 17 octobre 2026, puis du 1er mai au 16 octobre 2027, du lundi au samedi de 19h à 22h30 (fermé le dimanche). Au 13/11/2026, le restaurant est donc fermé pour la s
+== src/fiches/restaurant-au-vieux-porche-eguisheim-68.njk
+    h-13 h 45 et 19 h-20 h 45, du mercredi au dimanche midi (fermé dimanche soir, lundi et mardi) ; congés du 12 au 25/11/2026, du 15/02 au 10/03/2027 et du 28/06 au 
+== src/fiches/restaurant-auberge-pont-arc-vallon-pont-darc.njk
+   acement (terrasse ou salle) non précisé.</li>           <li><svg><use href="#i-clock"/></svg> Ouvert du 03/04 au 01/11/2026 ; fermeture hebdomadaire à confirmer (m
+== src/fiches/restaurant-blossom-bistrot-vernon-27.njk
+   label: "Horaires"     value: "Fermé mardi et mercredi ; service 12h-14h et 19h-22h, dimanche 12h-20h du 01/04 au 01/11/2026 (Normandie Tourisme) ; le lundi et les 
+== src/fiches/restaurant-colmont-gorron-53.njk
+   label: "Horaires"     value: "Midi du lundi au vendredi, 12 h-14 h (dernier service 13 h 30) ; fermé du 30/07 au 30/08/2026 ; ouvert du 1er janvier au 22 décembre 
+== src/fiches/restaurant-dahut-allos.njk
+   e href="#i-phone"/></svg> 04 92 83 60 18</li>           <li><svg><use href="#i-clock"/></svg> Ouvert du 10/07 au 25/08/2026 et du 12/12/2026 au 04/04/2027 ; fermé 
+== src/fiches/restaurant-esplanade-domme.njk
+   ndi et le mardi ; 12 h 15-13 h 45 et 19 h 15-20 h 45 (site de l'établissement) ; période d'ouverture du 01/04 au 02/11/2026 selon Dordogne Périgord Tourisme, saiso
+    ; salle ou terrasse non précisé.</li>               <li><svg><use href="#i-clock"/></svg> Ouverture du 01/04 au 02/11/2026 : sans doute fermé en ce moment, 2027 n
+== src/fiches/restaurant-grand-puy-seyne-les-alpes.njk
+   08"   - icon: "i-clock"     label: "Horaires"     value: "Saisonniers : tous les jours de 9h à 23h30 du 04/07 au 30/08/2026 ; le samedi 9h-23h30 et le dimanche 9h-
+== src/fiches/restaurant-la-marquise-grignan.njk
+             <li><svg><use href="#i-alert"/></svg> Le registre du commerce signale une fermeture d'établissement au 18/03/2026 pour la SARL La Marquise, alors que le 
+== src/fiches/restaurant-la-table-des-volcans-murat.njk
+   ame, 15300 Murat"   - icon: "i-sun"     label: "Ouverture"     value: "Tous les jours, midi et soir, du 05/06 au 11/11/2026 ; restaurant fermé du 12/11/2026 au 29/
+== src/fiches/restaurant-le-cours-sisteron.njk
+   r l'office de tourisme de Sisteron : laisse obligatoire, muselière selon la race. Dates d'ouverture annoncées jusqu'au 14/11/2026, puis à partir du 15/03/2027 : à confir
+   fice de tourisme de Sisteron : laisse obligatoire, muselière selon la race. Dates d'ouverture annoncées jusqu'au 14/11/2026, puis à partir du 15/03/2027 : à confir
+== src/fiches/restaurant-lucarne-aux-chouettes-villeneuve-sur-yonne.njk
+   'après Bourgogne Tourisme : place du chien non précisée.</li>           <li><svg><use href="#i-alert"/></svg> Ouverture annoncée le 26/08/2026 sur le site du restaurant : horaires à 
+== src/fiches/restaurant-meuh-roche-sur-yon-85.njk
+    "Horaires"     value: "Tous les jours 11h30-14h et 18h30-22h (23h le vendredi et le samedi), site officiel ; réouverture le 20/05/2026 annoncée par le restaurant"   - icon: "
+== src/fiches/restaurant-nautic-beach.njk
+   ce 9h-23h tous les jours, mais une autre rubrique indique 9h-15h, et une fiche touristique limite l'ouverture au 15/11/2026. Appelle avant de venir hors saison.</l
+   site annonce 9h-23h tous les jours, mais une autre rubrique indique 9h-15h, et une fiche touristique limite l'ouverture au 15/11/2026. Appelle avant de venir hors saison.</l
+== src/fiches/restaurant-palme-dor-kaysersberg-68.njk
+   'à 50 personnes.</p>       <h2>Pratique</h2>       <p>Le calendrier de l'office de tourisme annonce, du 01/10 au 26/11/2026, une ouverture le lundi, le mardi et du
+   li>           <li><svg><use href="#i-alert"/></svg> Calendrier de l'office : fermé mercredi et jeudi du 01/10 au 26/11/2026, ouvert tous les jours du 27/11 au 23/1
+== src/fiches/vacanceole-cap-camargue-grau-du-roi.njk
+   rgue au Grau-du-Roi : animaux admis en supplément, 1 par logement, catégories 1 et 2 refusées. Fermée du 2/11 au 17/12/2026." ogImage: "https://images.unsplash.com
+   séjour en plus"   - icon: "i-clock"     label: "Fermeture et réception"     value: "Résidence fermée du 02/11 au 17/12/2026 ; réception 9h-12h et 16h-19h hors ferm
+   maux). Caution 300 €/logement.</li>           <li><svg><use href="#i-alert"/></svg> Résidence fermée du 02/11 au 17/12/2026.</li>         </ul>       </div>       
+== src/fiches/veterinaire-acacias-saran-45.njk
+   </h3>         <ul>           <li><svg><use href="#i-alert"/></svg> Déménagement à Saran (69 rue Marcel Paul), réouverture annoncée le 26/11/2026 ; les pages d'adresse du site affichent
+== src/fiches/village-gaulois-rieux-volvestre.njk
+   tenus en laisse acceptés dans le parc (fiche Tourisme Volvestre, 13/03/2026). Entrée payante, ouvert du 21/02 au 29/11/2026 selon calendrier (village-gaulois.org)"
