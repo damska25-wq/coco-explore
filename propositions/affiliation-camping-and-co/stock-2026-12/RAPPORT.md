@@ -15,3 +15,14 @@ Avant publication :
 - positions reprises de Camping and Co (Vallée des Vignes, Île d'Offard) : à contrôler.
 
 Pistes non examinées (faute de temps) : Les Eden, La Roseraie, Les Paludiers de La Baule (44) ; Les Châteaux de la Loire, Les Granges, La Confluence, Parc des Allais, Orangerie de Beauregard (37) ; Domaine du Poitou, Camping du Futur (86) ; Lac d'Hautibus (79) ; Les Tournesols (53) ; Domaine de la Brêche, Logis de l'Oumois (49) ; Le Maine, Les Pins de la Coubre (17). En réserve sans bouton : Les Lupins (Seppois-le-Bas). Écarté : La Renaudière (Plaine-sur-Mer, détruit par un incendie le 10/07/2026).
+
+## Lot 2 (19/12/2026) : 21 fiches, `order` 105933-105953
+
+- `sud-ouest/` (8, tous avec bouton) : Le Palace (Soulac-sur-Mer), Le Vieux Moulin (Vensac), Le Ruisseau (Bidart), Col d'Ibardin (Urrugne, position Tourisme 64), Le Val d'Ussel (Proissans, GPS du camping), Le Plein Air des Bories (Carsac-Aillac), Les Hirondelles (Loupiac), L'Eau Vive (Carennac : chiens de moins de 10 kg ; bouton gardé, à retirer s'il paraît trompeur).
+- `ouest-2/` (7) : Au Lac d'Hautibus (Argentonnay), L'Eden (La Baule-Escoublac), La Confluence (Savonnières ; page Camping and Co sans disponibilités le 19/12, à revoir avant publication), Les Granges (Luynes, GPS Camping and Co), Le Parc des Allais (Trogues), L'Orangerie de Beauregard (Villedômer), Domaine de la Brèche (Varennes-sur-Loire, SANS bouton : page Camping and Co désactivée).
+- `mediterranee/` (6) : Les Amarines (Cornillon), Huttopia Sud Ardèche (Vagnas), Beau Rivage (Mèze), Les Fauvettes (Anduze), Les Sables d'Or (Agde, chiens de moins de 15 kg), L'Oasis Palavasienne (Lattes, SANS bouton : bouton à vérifier, dates 2027 non visibles).
+- `mediterranee/a-revoir/` : La Coste Rouge (site du camping muet sur les chiens), Bel Été (site bloqué, fiche trop mince), La Falaise (trop mince).
+
+Pistes : Les Pins de la Coubre (Les Mathes, chiens acceptés et Toutou Wash, absent de Camping and Co : fiche sans bouton possible), Huttopia Lac de Carcans, Les Chalets sur la Dordogne, La Sole (Puybrun), Flower Le Périgord, Gorges de l'Hérault, Plage de l'Orb, Carrefour de l'Ardèche.
+
+Total stocké : 51 campings (49 avec bouton).
