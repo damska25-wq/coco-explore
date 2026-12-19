@@ -1,0 +1,34 @@
+Tu travailles sur le site Coco Explore (/home/user/coco-explore), guide pour voyager avec son chien. Tâche : créer environ 10 NOUVELLES fiches (stockées hors du site, publiées plus tard) de campings trouvés sur Camping and Co, en rigueur maximale (aucune information inventée).
+
+Départements de ton lot : voir le message qui t'a lancé.
+
+1. Charge les outils de recherche : ToolSearch query "select:mcp__Parallel_Search__web_search,mcp__Parallel_Search__web_fetch" (session_id "c0c0e7a1b2c34d5e6f7081920a1b2c3d", model_name "claude-sonnet").
+2. Trouve sur fr.camping-and-co.com des campings de ces départements (pages https://fr.camping-and-co.com/camping-<nom>, listes de départements ou de communes). Pour chacun :
+   a. Pas de doublon : `grep -ril "<mot distinctif du nom>" src/fiches propositions` doit ne rien donner pour ce camping (même commune). Sinon, camping suivant.
+   b. Page Camping and Co non périmée (saison 2026 ou 2027) et animaux non refusés dans les locations. Si la page affiche la part d'hébergements avec animaux et qu'elle est d'au moins 15 % : bouton (voir 3). Si elle ne l'affiche pas (fréquent en hiver) : fiche quand même, SANS champ reservation, et note le camping dans le rapport avec « BOUTON À VÉRIFIER » et l'URL Camping and Co. Si moins de 15 % ou animaux refusés : camping suivant. Jamais de bouton si le camping n'accepte les chiens que sur les emplacements.
+   c. Le SITE OFFICIEL DU CAMPING LUI-MÊME (pas Camping and Co, pas un office de tourisme, pas un annuaire) dit explicitement que les chiens / animaux sont acceptés. Lis ses conditions (règlement, CGV, page tarifs, FAQ) : supplément, taille/poids, catégories 1 et 2, nombre, emplacement / locatif, laisse, chien seul. Sinon, camping suivant.
+   d. Établissement ouvert (pas de fermeture définitive ni de liquidation connue).
+   Arrête-toi à 10 fiches retenues (ou quand le département n'a plus de candidat ; note les écartés et pourquoi).
+3. Pour chaque camping retenu, écris le fichier propositions/affiliation-camping-and-co/stock-2026-12/<ton dossier>/camping-<nom-court>-<commune>-<dept>.njk (outil Write), sur le modèle EXACT de src/fiches/camping-2-plages-ocean-chatelaillon-plage.njk (lis-le d'abord ; mêmes champs et même structure bodyHtml), avec :
+   - title : « Camping <Nom>, <Commune> : chien accepté[, supplément N €/nuit] » (supplément seulement net, par nuit, actuel ; titre ≤ 80 caractères sinon supplément retiré du titre) ;
+   - permalinkPath fiche-<slug>.html, slug et avisSlug = <slug>, tag "Hébergement", breadcrumbCatId "hebergements", breadcrumbCatLabel "Hébergements", departement ["NN"], siteWeb = site officiel ;
+   - heroImage: "", ogImage: "", photoUsername: "", photoName: "", order: 0 ;
+   - lat/lng : géocodage de l'adresse publiée par le camping via `curl -s "https://data.geopf.fr/geocodage/search?q=<adresse encodée>&limit=1"` (score ≥ 0,7 et bonne commune ; sinon `type=municipality` sur la commune et le dire dans la fiche : « position approximative, au centre de la commune ») ;
+   - infoItems : Type, Chiens, Supplément, Téléphone (publié par le camping, jamais un 08 9x), Adresse, Ouverture (dates publiées) ;
+   - infoItems AUSSI une ligne « Sur place » (icon i-info : équipements utiles au chien et au maître : piscine et accès des chiens, aire de promenade, bord de lac/rivière, ombre, parking, sanitaires) ET une section <h2>Sur place</h2> dans le texte, seulement ce que disent les sources ;
+   - texte de 400 mots au moins, utile au propriétaire de chien, tiré des sources ; « Le conseil de Coco » (une phrase pratique, voix de Coco à la 1re personne autorisée seulement dans cet encadré) ; encadré « À vérifier » seulement pour un vrai doute (dit une fois) ; carte Sources dans l'aside : chaque page réellement lue « (lue le JJ/MM/AAAA) » avec la vraie date du jour (`date +%d/%m/%Y`) seulement pour une page réellement ouverte ; si l'outil renvoie une copie en cache : « (copie du JJ/MM/AAAA) » ; jamais de date inventée ;
+   - au plus DEUX points « À vérifier » ; au-delà, mets la fiche dans <ton dossier>/a-revoir/ ;
+   - à la fin du frontmatter, SEULEMENT si le bouton est justifié (voir 2b) :
+reservation:
+  partenaire: "Camping and Co"
+  url: "https://fr.camping-and-co.com/camping-..."
+     (URL exacte vue ou lue, jamais inventée).
+   Pas de guillemet droit " à l'intérieur des valeurs YAML (utiliser « »). Pas de première personne hors du conseil de Coco, pas de jargon (« confiance », « lors de cette recherche », « nous »).
+4. Contrôle : node propositions/pilote-sur-place/yamlcheck.mjs <tes fichiers>.
+Règles : n'écris QUE dans ton dossier (et tes fichiers temporaires dans le scratchpad indiqué) ; ne touche pas à src/ ; aucun autre fichier, pas de build, pas de git.
+
+Rapport final, une ligne par camping examiné (indique BOUTON ou BOUTON À VÉRIFIER pour les retenus) :
+<slug ou nom> | RETENU (chiens : …, supplément : …) | ou ÉCARTÉ (raison : déjà sur le site, site muet sur les chiens, animaux non acceptés chez Camping and Co, fermé…)
+puis le total retenu.
+
+Position : si le géocodage donne moins de 0,7, écris la fiche quand même avec la commune, mais signale-le comme l'un des deux doutes.
