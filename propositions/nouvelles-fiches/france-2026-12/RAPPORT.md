@@ -21,3 +21,14 @@ Nièvre (Guérigny, Raveau : pas de règle chiens), Pays Viking/cap Lévi, Radul
 - Lien interne Brumath → Reichstett : publier les deux ensemble.
 - Sans source officielle de règle chiens (titres neutres) : Mas Chaban, Stenay (2), Galamus, Cubserviès, Glacières, Dolmayrac, Sept Peux, Ambrus, Lascrozes, Palisse.
 - Corrections relevées pour le site en ligne : aucune à faire (Barneville-Carteret et Maintenon déjà justes).
+
+## Vague du 19/12/2026 (lacs et sites des départements faibles) : 14 fiches
+
+- **Drôme** : châteaux de Grignan, Suze-la-Rousse, Montélimar (règlement des Châteaux de la Drôme : parc ou terrasse en laisse, intérieur interdit).
+- **Ain** : parc de Bouvent (Bourg-en-Bresse, règlement intérieur : laisse, plage et aires de jeux interdites, catégories 1 et 2 interdites), monastère royal de Brou (chiens interdits dans le monument).
+- **Territoire de Belfort** : caniparcs du fort Hatry et de l'étang des Forges (position approximative).
+- **Vosges, Haut-Rhin** : plan d'eau de Remiremont (interdit en juillet-août), lac du Fischboedle (Metzeral).
+- **Haute-Marne, Marne, Meuse, Hauts-de-Seine** : lac de Charmes (plage interdite), étangs d'Outines (chiens interdits, OFB), étang des Bercettes, étang de Lachaussée (réserve naturelle, laisse), étang de Saint-Cucufa (règles de la forêt de la Malmaison).
+- Photos et `order` 105839-105852 attribués.
+- Mis de côté (`57-88-68/a-revoir/`) : lac de la Plaine (3 doutes, règle de la plage contradictoire). Écartés : Lindre, Hirbach, Gondrexange (Moselle, sources trop minces), lac de la Maix, lac de Millieu, Lalleyriat, étang Bull, lac de la Mouche.
+- **Total des fiches stockées : 227.**

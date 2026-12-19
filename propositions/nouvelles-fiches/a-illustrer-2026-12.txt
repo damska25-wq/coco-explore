@@ -211,3 +211,17 @@ propositions/nouvelles-fiches/france-2026-12/2B-43-50-01/balade-saut-du-chien-au
 propositions/nouvelles-fiches/france-2026-12/2B-43-50-01/balade-tour-mont-bar-allegre-43.njk
 propositions/nouvelles-fiches/france-2026-12/2B-43-50-01/balade-trois-cascades-brenod-01.njk
 propositions/nouvelles-fiches/france-2026-12/2B-43-50-01/balade-vallee-du-lude-falaises-carolles-50.njk
+propositions/nouvelles-fiches/france-2026-12/26-01-90/activite-chateau-grignan-26.njk
+propositions/nouvelles-fiches/france-2026-12/26-01-90/activite-chateau-montelimar-26.njk
+propositions/nouvelles-fiches/france-2026-12/26-01-90/activite-chateau-suze-la-rousse-26.njk
+propositions/nouvelles-fiches/france-2026-12/26-01-90/activite-monastere-royal-brou-bourg-en-bresse-01.njk
+propositions/nouvelles-fiches/france-2026-12/26-01-90/activite-parc-canin-etang-forges-belfort-90.njk
+propositions/nouvelles-fiches/france-2026-12/26-01-90/activite-parc-canin-fort-hatry-belfort-90.njk
+propositions/nouvelles-fiches/france-2026-12/26-01-90/lac-parc-bouvent-bourg-en-bresse-01.njk
+propositions/nouvelles-fiches/france-2026-12/52-51-55-92/lac-charmes-changey-52.njk
+propositions/nouvelles-fiches/france-2026-12/52-51-55-92/lac-etang-bercettes-neuvilly-en-argonne-55.njk
+propositions/nouvelles-fiches/france-2026-12/52-51-55-92/lac-etang-lachaussee-55.njk
+propositions/nouvelles-fiches/france-2026-12/52-51-55-92/lac-etang-saint-cucufa-rueil-malmaison-92.njk
+propositions/nouvelles-fiches/france-2026-12/52-51-55-92/lac-etangs-outines-giffaumont-champaubert-51.njk
+propositions/nouvelles-fiches/france-2026-12/57-88-68/lac-fischboedle-metzeral-68.njk
+propositions/nouvelles-fiches/france-2026-12/57-88-68/lac-plan-eau-remiremont-88.njk

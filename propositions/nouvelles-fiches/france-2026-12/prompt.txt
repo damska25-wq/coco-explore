@@ -43,3 +43,9 @@ EXIGENCE MAXIMALE (rappel de l'utilisateur, 18/12/2026, à appliquer à la lettr
 - Reporte dans la fiche tout ce qui est utile au propriétaire de chien : départ et coordonnées, parking (gratuit/payant, nombre de places), accès en transport, distance, durée, dénivelé, balisage, difficulté, terrain (sol, passages délicats, escaliers, gués), ombre, points d'eau (fontaines, ruisseaux), WC, tables, aires de pique-nique, poubelles, commerces proches, troupeaux, chasse, période conseillée, chaleur, fermetures, règle chiens exacte.
 - Choisis de préférence des lieux pour lesquels une source officielle donne la règle des chiens. Un titre neutre n'est accepté que si tout le reste est complet.
 - Une fiche avec plus de deux points « À vérifier » est à écarter.
+
+DATES ET POSITIONS (rappel du 18/12/2026, erreurs déjà commises) :
+- Jamais de date inventée : « lue le JJ/MM/AAAA » seulement pour une page réellement ouverte ce jour-là (date du jour via `date`) ; si l'outil renvoie une copie en cache, « copie du JJ/MM/AAAA » avec la date de la copie.
+- N'écris jamais qu'un arrêté ou un PDF a été lu si tu ne l'as pas ouvert toi-même.
+- Position : point de départ ou parking publié par la source officielle (coordonnées ou adresse géocodée, score ≥ 0,7, bonne commune). Le centre du village seulement en dernier recours, et alors le doute est dit dans l'aside.
+- Une règle chiens tirée d'un site non officiel (annuaire, commune-mairie.fr, blog) ne compte pas : titre neutre.
