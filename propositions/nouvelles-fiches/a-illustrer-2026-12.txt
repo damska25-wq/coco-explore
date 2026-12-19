@@ -266,3 +266,12 @@ propositions/nouvelles-fiches/gardes-clubs-2026-12/sud-ouest/dogsitter-domaine-d
 propositions/nouvelles-fiches/gardes-clubs-2026-12/sud-ouest/dogsitter-la-villa-d-andrea-saint-antonin-noble-val.njk
 propositions/nouvelles-fiches/gardes-clubs-2026-12/sud-ouest/dogsitter-pension-canine-du-soubirous-cazes-mondenard.njk
 propositions/nouvelles-fiches/gardes-clubs-2026-12/sud-ouest/dogsitter-pension-pas-del-roc-paulhac.njk
+propositions/nouvelles-fiches/gardes-clubs-2026-12/clubs-a/education-club-chien-utilite-commentry-malicorne-03.njk
+propositions/nouvelles-fiches/gardes-clubs-2026-12/clubs-a/education-club-education-canine-moulins-yzeure-avermes-yzeure-03.njk
+propositions/nouvelles-fiches/gardes-clubs-2026-12/clubs-a/education-sport-dressage-canin-saint-pourcinois-saint-pourcain-sur-sioule-03.njk
+propositions/nouvelles-fiches/gardes-clubs-2026-12/clubs-c/education-club-canin-cotois-longechenal-38.njk
+propositions/nouvelles-fiches/gardes-clubs-2026-12/clubs-c/education-club-canin-des-couleurs-vezeronce-curtin-38.njk
+propositions/nouvelles-fiches/gardes-clubs-2026-12/clubs-c/education-club-canin-sous-le-massif-vercusien-veurey-voroize-38.njk
+propositions/nouvelles-fiches/gardes-clubs-2026-12/clubs-c/education-club-cynophile-blaisois-villerbon-41.njk
+propositions/nouvelles-fiches/gardes-clubs-2026-12/clubs-c/education-club-ville-sous-anjou-38.njk
+propositions/nouvelles-fiches/gardes-clubs-2026-12/clubs-c/education-sport-education-canine-vizille-38.njk

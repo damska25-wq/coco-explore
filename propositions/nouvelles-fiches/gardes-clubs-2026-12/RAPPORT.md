@@ -22,3 +22,15 @@ Fermés, à ne pas créer : 4 Pattes Académie (Avreuil, radiée le 31/05/2026),
 Pistes pour plus tard : Au Paradis d'Oliver (Sainte-Maure, adresse non géocodable), Di U Vecchiu (Venaco), Chiens au Vert 66, Pension des Charmes (Estevelles), Sources de la Liane (Boulogne).
 
 Total des fiches stockées hors site : 268.
+
+## Vague de clubs canins (19/12/2026)
+
+9 clubs prêts (photos et `order` 105894-105902) :
+- Allier (3) : Club du chien d'utilité de Commentry (Malicorne), Club d'éducation canine Moulins-Yzeure-Avermes (Yzeure), Sport et dressage canin saint-pourcinois (Saint-Pourçain-sur-Sioule ; fermeture du 21/12/2026 au 08/01/2027 et concours des 10-11/04/2027 à reformuler une fois passés).
+- Isère (5) : Sport Éducation Canine de Vizille, Club canin Sous le Massif Vercusien (Veurey-Voroize ; fermetures des 25/12 et 02/01 à reformuler), Club canin des Couleurs (Vézeronce-Curtin), Éducation canine Ville-sous-Anjou, Club canin Côtois (Longechenal).
+- Loir-et-Cher (1) : Club Cynophile du Blaisois (Villerbon, page de la commune).
+Mis de côté : Amicale canine des Terres Froides (Tullins, 3 doutes) dans `clubs-c/a-revoir/`.
+Rien de nouveau : Orne, Haute-Marne, Marne, Aube, Corse, Paris, Hauts-de-Seine, Seine-Saint-Denis, Nièvre, Creuse, Haute-Loire, Lozère (clubs déjà en ligne, ou Facebook seul, ou adresse de bénévole).
+Pistes : CDDNEP (terrain à Garges-lès-Gonesse, 95, source complète) ; Éducation et Loisirs Canins du Pays de Lapalisse (route du Breuil, Saint-Prix, si le club publie une page).
+
+Total des fiches stockées hors site : 277.
