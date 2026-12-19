@@ -423,3 +423,6 @@ propositions/nouvelles-fiches/caniparcs-villes-2026-12/activite-espace-canin-dou
 propositions/nouvelles-fiches/caniparcs-villes-2026-12/activite-espaces-canins-liberte-angers-49.njk
 propositions/nouvelles-fiches/caniparcs-villes-2026-12/activite-espaces-canins-perpignan-66.njk
 propositions/nouvelles-fiches/caniparcs-villes-2026-12/activite-zones-liberte-grenoble-38.njk
+propositions/nouvelles-fiches/caniparcs-villes-2-2026-12/activite-parc-detente-canin-pratgraussals-albi-81.njk
+propositions/nouvelles-fiches/caniparcs-villes-3-2026-12/activite-aires-d-ebats-mulhouse-68.njk
+propositions/nouvelles-fiches/caniparcs-villes-3-2026-12/activite-parcs-canins-saint-alban-leysse-73.njk
