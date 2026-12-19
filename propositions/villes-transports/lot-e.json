@@ -81,11 +81,15 @@
   },
   "le-mans-avec-son-chien": {
     "reseau": "Setram (tramway et bus)",
-    "html": "<p>Sur tout le réseau Setram, tramway comme bus, les animaux sont interdits, sauf les chiens guides et les petits animaux enfermés.</p><ul><li>Un petit animal doit être dans un panier, un sac ou une cage bien fermés, sans occuper de place assise ni gêner les voyageurs ; il peut être demandé au propriétaire de descendre en cas de gêne.</li><li>Les chiens guides d'aveugles et de malentendants sont admis muselés et tenus en laisse.</li><li>Un grand chien n'est pas prévu par le règlement (version de juillet 2018).</li><li>Il est interdit de laisser un animal seul dans un véhicule sur un parking relais.</li></ul>",
+    "html": "<p>Sur tout le réseau Setram, tramway comme bus, les animaux sont interdits, sauf les chiens guides et les petits animaux enfermés.</p><ul><li>Un petit animal doit être dans un panier, un sac ou une cage bien fermés, sans occuper de place assise ni gêner les voyageurs ; il peut être demandé au propriétaire de descendre en cas de gêne.</li><li>Les chiens guides d'aveugles et de malentendants sont admis muselés et tenus en laisse.</li><li>Un grand chien n'est pas prévu par le règlement : sa version de juillet 2018 est toujours celle que la Setram met en lien sur sa page « Comment voyager ».</li><li>Il est interdit de laisser un animal seul dans un véhicule sur un parking relais.</li></ul>",
     "sources": [
       {
         "label": "Setram — Règlement d'exploitation (version juillet 2018), article 8.1 (extraits de recherche du 19/12/2026)",
         "url": "https://www.setram.fr/upload/Site_version_2024/REGLEMENT-EXPLOITATION-version-juillet-2018.pdf"
+      },
+      {
+        "label": "Setram — Comment voyager (copie du 19/12/2026)",
+        "url": "https://www.setram.fr/fr/PRq-Comment-voyager-3F.html"
       }
     ]
   },

@@ -1,269 +1,269 @@
 {
- "chamrousse": {
-  "nom": "Chamrousse",
-  "commune": "Chamrousse",
-  "departement": "38",
-  "reseau": "Navette station de Chamrousse ; Régie des remontées mécaniques de Chamrousse",
-  "html": "<p>À Chamrousse, ton chien peut circuler à pied entre les pôles de la station, mais l'hiver les remontées mécaniques lui sont fermées.</p><ul><li>Navette de la station (hiver 2026-2027) : chiens tolérés, tenus en laisse et muselés, avec un justificatif d'achat de remontées. La FAQ (copie du 06/10/2026) dit au contraire qu'ils ne sont plus acceptés depuis l'hiver 2020 : demande à l'office de tourisme.</li><li>Hiver : chiens interdits sur les remontées mécaniques (dont la télécabine de la Croix), sur les pistes alpines et le domaine nordique de l'Arselle.</li><li>Hiver : chiens en laisse autorisés sur le sentier piétons et raquettes Pré Gaudet, Clairières et lac Achard, et sur les chemins de liaison entre les pôles de la station.</li><li>Été : chiens en laisse acceptés dans la télécabine de la Croix ; baignade interdite au lac Achard.</li></ul>",
-  "sources": [
-   {
-    "label": "Chamrousse — Navette station hiver (lu le 19/12/2026)",
-    "url": "https://www.chamrousse.com/navette-station-gratuite-hiver.html"
-   },
-   {
-    "label": "Chamrousse — Les chiens sont-ils acceptés dans la station ? (copie du 17/12/2026)",
-    "url": "https://www.chamrousse.com/les-chiens-sont-ils-acceptes-dans-la-station-de-chamrousse.html"
-   },
-   {
-    "label": "Chamrousse — FAQ (copie du 06/10/2026)",
-    "url": "https://www.chamrousse.com/foire-aux-questions-faq-chamrousse.html"
-   }
-  ]
- },
- "villard-de-lans": {
-  "nom": "Villard-de-Lans",
-  "commune": "Villard-de-Lans",
-  "departement": "38",
-  "reseau": "Navettes gratuites de Villard-de-Lans / Corrençon-en-Vercors",
-  "html": "<p>À Villard-de-Lans, l'office de tourisme indique que ton chien est le bienvenu dans plusieurs équipements de la station, à condition de le tenir en laisse.</p><ul><li>Navettes gratuites : chiens autorisés.</li><li>Télécabines : chiens autorisés à la Côte 2000 et au Pré des Preys.</li><li>Domaines nordiques : chiens autorisés sur les pistes piétonnes ; l'office demande de les tenir en laisse et de les empêcher de s'égarer sur les pistes.</li><li>Réserve naturelle des Hauts Plateaux du Vercors : chiens interdits toute l'année, même en laisse.</li></ul>",
-  "sources": [
-   {
-    "label": "Office de tourisme Villard-de-Lans / Corrençon — Comment préparer un séjour en montagne avec son chien ? (copie du 17/12/2026)",
-    "url": "https://www.villarddelans-correnconenvercors.com/sejourner-pratique/pratique/comment-preparer-un-sejour-en-montagne-avec-son-chien"
-   }
-  ]
- },
- "autrans-meaudre": {
-  "nom": "Autrans-Méaudre",
-  "commune": "Autrans-Méaudre-en-Vercors",
-  "departement": "38",
-  "reseau": "Navettes des neiges Autrans-Méaudre",
-  "html": "<p>À Autrans-Méaudre, les navettes de la station sont fermées aux chiens : prévois de te déplacer autrement avec lui.</p><ul><li>Navettes inter-villages et navettes vers le site nordique de Gève et le secteur alpin de la Sure : chiens interdits, selon la station et l'office de tourisme du Vercors.</li><li>La navette inter-villages entre les remontées de Méaudre et le centre nordique d'Autrans est gratuite pour tous, mais la règle sur les chiens est la même.</li><li>Les navettes circulent à partir du samedi 19 décembre 2026.</li><li>Aucune règle sur les chiens n'est publiée pour les remontées mécaniques.</li></ul>",
-  "sources": [
-   {
-    "label": "Station Autrans-Méaudre — Navettes inter-villages (copie du 03/11/2026)",
-    "url": "https://station.autrans-meaudre.fr/fr/navette-des-neige/navettes-inter-villages"
-   },
-   {
-    "label": "Office de tourisme du Vercors — Navettes de la station (lu le 19/12/2026)",
-    "url": "https://www.vercors-experience.com/ski-autrans-meaudre-bus-navettes-station-1-1.html"
-   }
-  ]
- },
- "l-alpe-d-huez": {
-  "nom": "L'Alpe d'Huez",
-  "commune": "Huez",
-  "departement": "38",
-  "reseau": "Navettes Resalp de l'Alpe d'Huez ; SATA Alpe d'Huez Grand Domaine",
-  "html": "<p>À l'Alpe d'Huez, ton chien peut monter dans les navettes et sur certaines remontées, mais l'accès dépend du conducteur.</p><ul><li>Navettes gratuites (exploitant Resalp) : chiens acceptés tenus en laisse et muselés ; ils ne doivent pas occuper une place assise, et l'accès reste à l'appréciation du conducteur.</li><li>Remontées mécaniques : chiens acceptés en laisse sur certaines remontées seulement ; le conducteur peut refuser un chien jugé dangereux ou gênant.</li><li>La liste des remontées concernées est publiée par le domaine skiable dans un document PDF (autorisation d'accès 2026-2027).</li></ul>",
-  "sources": [
-   {
-    "label": "Resalp — Foire aux questions navettes (copie du 16/12/2026)",
-    "url": "https://www.alpedhuez-resalp.com/foire-aux-questions"
-   },
-   {
-    "label": "Alpe d'Huez Grand Domaine — FAQ hiver (copie du 09/12/2026)",
-    "url": "https://skipass.alpedhuez.com/hiver/faq"
-   },
-   {
-    "label": "Alpe d'Huez Grand Domaine — Liste des remontées acceptant les chiens (PDF, non ouvert)",
-    "url": "https://skipass.alpedhuez.com/wp-content/uploads/2026/11/Autorisation-dacces-2026.27.pdf"
-   }
-  ]
- },
- "les-7-laux": {
-  "nom": "Les 7 Laux",
-  "commune": "Prapoutel / Le Pleynet",
-  "departement": "38",
-  "reseau": "Domaine skiable des 7 Laux",
-  "html": "<p>Aux 7 Laux, la seule règle publiée sur les chiens concerne les pistes de ski : ton chien n'y est pas admis.</p><ul><li>Pistes : l'arrêté de réglementation des pistes (commune des Adrets, janvier 2023) interdit l'accès aux chiens, qu'elles soient ouvertes ou fermées. Seuls les chiens d'avalanche en mission ou en entraînement font exception.</li><li>Aucune règle n'est publiée sur les chiens dans les navettes et les remontées mécaniques : renseigne-toi à l'accueil du domaine avant de prendre un forfait piéton.</li></ul>",
-  "sources": [
-   {
-    "label": "Commune des Adrets — Arrêté A2023_006 réglementant les pistes des 7 Laux (copie du 17/12/2026)",
-    "url": "https://www.les7laux.com/app/uploads/les-sept-laux/2023/01/2023-SEM_ReglementationPistes.pdf"
-   }
-  ]
- },
- "les-saisies": {
-  "nom": "Les Saisies",
-  "commune": "Hauteluce",
-  "departement": "73",
-  "reseau": "Remontées mécaniques des Saisies",
-  "html": "<p>Aux Saisies, ton chien peut monter sur les remontées ouvertes aux piétons, selon des règles qui dépendent de l'appareil.</p><ul><li>Télécabine des Rosières : chiens de toutes tailles autorisés, tenus en laisse.</li><li>Télésièges débrayables (hiver) : seuls les petits chiens, transportés dans un sac que tu fournis.</li><li>Été : remontées accessibles avec un petit chien (sac de transport fourni sur place) ou un grand chien (harnais fourni sur place).</li><li>Dans tous les cas, l'accès reste soumis à l'appréciation des agents d'exploitation.</li><li>Réserve naturelle de la tourbière : reste sur les sentiers aménagés, chien en laisse.</li></ul>",
-  "sources": [
-   {
-    "label": "Les Saisies — Je viens avec mon chien (copie du 18/12/2026)",
-    "url": "https://www.lessaisies.com/a-la-carte/je-viens-avec-mon-chien"
-   },
-   {
-    "label": "Les Saisies — Forfaits piétons (copie du 18/12/2026)",
-    "url": "https://skipass.lessaisies.com/fr/forfaitspietons"
-   }
-  ]
- },
- "valloire": {
-  "nom": "Valloire",
-  "commune": "Valloire",
-  "departement": "73",
-  "reseau": "Navettes gratuites de Valloire ; remontées mécaniques de Valloire",
-  "html": "<p>À Valloire, le guide officiel de l'hiver 2026-2027 limite les chiens aux sentiers piétons et aux télécabines.</p><ul><li>Remontées mécaniques : chiens autorisés uniquement sur les sentiers piétons et dans les télécabines, donc pas sur les télésièges ni les téléskis.</li><li>Navettes gratuites (du 12 décembre 2026 au 11 avril 2027) : aucune règle sur les chiens n'est publiée sur la page de l'office de tourisme.</li></ul>",
-  "sources": [
-   {
-    "label": "Valloire Tourisme — Guide hiver 2027, réglementation des remontées (lu le 19/12/2026)",
-    "url": "https://static.valloire.net/app/uploads/2026/11/hiver2027valloire.pdf"
-   },
-   {
-    "label": "Valloire — Navettes / skibus (copie du 13/12/2026)",
-    "url": "https://www.valloire.net/commerces-et-services/navettes-skibus-372288"
-   }
-  ]
- },
- "valmorel": {
-  "nom": "Valmorel",
-  "commune": "Les Avanchers-Valmorel",
-  "departement": "73",
-  "reseau": "Valmobus et Vallée'BUS ; remontées mécaniques de Valmorel",
-  "html": "<p>À Valmorel, ton chien est accepté dans les navettes et sur les remontées ouvertes aux piétons, avec du matériel adapté.</p><ul><li>Navettes : chiens acceptés tenus en laisse ; muselière obligatoire pour les chiens de catégorie 1.</li><li>Remontées mécaniques : chiens autorisés uniquement sur les appareils accessibles aux piétons (télésièges des Lanchettes et du Mottet, télécabines de Pierrafort, Planchamp, Celliers et Combelouvière), avec un harnais ; muselière obligatoire pour les catégories 1 et 2.</li><li>Les chiens sont aussi acceptés sur les remontées l'été, avec harnais.</li></ul>",
-  "sources": [
-   {
-    "label": "Valmorel — Séjourner avec son chien (copie du 07/12/2026)",
-    "url": "https://www.valmorel.com/guide-et-infos-pratiques/sejourner-avec-son-chien-a-valmorel"
-   },
-   {
-    "label": "Valmorel — Navettes (copie du 05/12/2026)",
-    "url": "https://www.valmorel.com/guide-et-infos-pratiques/navettes/"
-   },
-   {
-    "label": "Valmorel — Remontées mécaniques l'été (copie du 07/12/2026)",
-    "url": "https://www.valmorel.com/guide-et-infos-pratiques/remontees-mecaniques-lete"
-   }
-  ]
- },
- "la-rosiere": {
-  "nom": "La Rosière",
-  "commune": "Montvalezan",
-  "departement": "73",
-  "reseau": "Navettes gratuites de La Rosière ; domaine skiable de La Rosière",
-  "html": "<p>À La Rosière, ton chien peut prendre les navettes de la station mais pas les remontées mécaniques.</p><ul><li>Navettes : chiens autorisés, laisse obligatoire et muselière selon la catégorie du chien.</li><li>Télésièges : chiens non admis, quelle que soit leur taille, pour des raisons de sécurité (FAQ de la station).</li><li>Remontées mécaniques en général : le domaine skiable indique que les chiens, même en laisse, n'y sont pas autorisés, sauf chiens de garde des troupeaux et chiens accompagnant des personnes handicapées.</li><li>Randonnée : chiens bienvenus sur les chemins, en laisse.</li></ul>",
-  "sources": [
-   {
-    "label": "La Rosière — Infos pratiques, FAQ (copie du 10/12/2026)",
-    "url": "https://www.larosiere.net/faq"
-   },
-   {
-    "label": "Domaine skiable La Rosière — Piétons et randonnées (copie du 15/05/2026)",
-    "url": "https://www.larosiere.ski/fr/pietons"
-   }
-  ]
- },
- "pralognan-la-vanoise": {
-  "nom": "Pralognan-la-Vanoise",
-  "commune": "Pralognan-la-Vanoise",
-  "departement": "73",
-  "reseau": "Téléphérique du Mont-Bochor",
-  "html": "<p>À Pralognan, ton chien peut monter au Mont-Bochor, mais le cœur du parc national de la Vanoise lui est interdit.</p><ul><li>Téléphérique du Mont-Bochor : chiens acceptés hors du Parc national de la Vanoise ; laisse obligatoire, muselière fortement recommandée, un seul chien par personne, et le personnel peut séparer plusieurs chiens dans différentes cabines.</li><li>Cœur du parc national : chiens interdits aux randonneurs, sauf chiens d'assistance indispensables à une personne handicapée (CMI et certificat exigés), en laisse.</li><li>Aucune règle sur les chiens n'est publiée pour les navettes gratuites de la station.</li></ul>",
-  "sources": [
-   {
-    "label": "Pralognan — Téléphérique du Mont-Bochor (copie du 18/12/2026)",
-    "url": "https://www.pralognan.com/prestataire/telepherique-du-mont-bochor-247068?r=1282"
-   },
-   {
-    "label": "Pralognan — Foire aux questions (copie du 17/12/2026)",
-    "url": "https://www.pralognan.com/infos-pratiques/foire-aux-questions-toutes-les-informations-avant-votre-sejour"
-   }
-  ]
- },
- "aussois": {
-  "nom": "Aussois",
-  "commune": "Aussois",
-  "departement": "73",
-  "reseau": "Navettes A1 et A2 d'Aussois (Haute Maurienne Vanoise)",
-  "html": "<p>À Aussois, ton chien est accepté dans les navettes gratuites d'hiver, avec une règle de muselière selon son poids.</p><ul><li>Navettes A1 (village d'Aussois) et A2 (Aussois et Val Cenis Sardières) : animaux acceptés, sans supplément.</li><li>Les chiens hors panier ou de plus de 10 kg doivent être muselés et tenus en laisse, sous peine de se voir refuser l'accès.</li><li>Aucune règle sur les chiens n'est publiée pour les remontées mécaniques.</li></ul>",
-  "sources": [
-   {
-    "label": "Haute Maurienne Vanoise — Navette A1 Aussois Intramuros (copie du 09/12/2026)",
-    "url": "https://www.valfrejus.com/commerce-et-service/navette-a1-aussois-intramuros-aussois"
-   },
-   {
-    "label": "Haute Maurienne Vanoise — Navette A2 Aussois - Val Cenis Sardières (copie du 11/12/2026)",
-    "url": "https://www.valcenis.com/commerce-et-service/navette-a2-aussois-val-cenis-sardieres-aussois"
-   }
-  ]
- },
- "le-grand-bornand": {
-  "nom": "Le Grand-Bornand",
-  "commune": "Le Grand-Bornand",
-  "departement": "74",
-  "reseau": "Skibus gratuits du Grand-Bornand ; remontées mécaniques du Grand-Bornand",
-  "html": "<p>Au Grand-Bornand, ton chien est admis dans les skibus et, l'été, sur les remontées, mais pas sur les pistes de ski.</p><ul><li>Skibus gratuits : chiens autorisés en laisse ; les gros chiens doivent obligatoirement être muselés.</li><li>Remontées mécaniques l'été : chiens autorisés sur toutes les installations, en laisse ; le personnel décide selon la taille du chien et la fréquentation.</li><li>Pistes de ski alpin : l'arrêté municipal 2024/346 interdit aux piétons et aux chiens d'y accéder. Ce texte est celui de la saison 2024-2025 (valable jusqu'au 13 avril 2025) : renseigne-toi auprès de la mairie pour cet hiver.</li></ul>",
-  "sources": [
-   {
-    "label": "Office de tourisme du Grand-Bornand — Lignes de bus interne (copie du 22/11/2026)",
-    "url": "https://www.legrandbornand.com/sejourner/commerces-et-services/lignes-de-bus-interne-le-grand-bornand-le-grand-bornand-fr-5596160"
-   },
-   {
-    "label": "Office de tourisme du Grand-Bornand — Pass été remontées mécaniques (copie du 10/12/2026)",
-    "url": "https://www.legrandbornand.com/quoi-faire/sports-loisirs-bien-etre/domaine-ete/forfait-ete"
-   },
-   {
-    "label": "Mairie du Grand-Bornand — Arrêté ARR2024/346 pistes de ski alpin (copie du 15/11/2026)",
-    "url": "https://www.mairielegrandbornand.com/wp-content/uploads/2024/12/ARR2024-346-Prescription-de-securite-pistes-Alpin-V-2024-25.pdf"
-   }
-  ]
- },
- "les-gets": {
-  "nom": "Les Gets",
-  "commune": "Les Gets",
-  "departement": "74",
-  "reseau": "Les Gets Bus ; télécabines des Chavannes et du Mont-Chéry",
-  "html": "<p>Aux Gets, ton chien est accepté dans les navettes gratuites et dans deux télécabines, tenu en laisse.</p><ul><li>Les Gets Bus (gratuit) : chiens hors catégorie 1 et hors panier admis tenus en laisse, dans la limite de l'espace disponible ; chiens de catégorie 1 interdits.</li><li>Télécabines des Chavannes et du Mont-Chéry : ouvertes été comme hiver et accessibles avec ton chien, selon la page de réservation de la station.</li><li>Dans la station et sur les sentiers, garde ton chien en laisse.</li></ul>",
-  "sources": [
-   {
-    "label": "Mairie des Gets — Règlement d'exploitation Les Gets Bus (copie du 11/12/2026)",
-    "url": "https://www.lesgets-mairie.fr/lesgetsbus-cgu.aspx"
-   },
-   {
-    "label": "Les Gets Réservation — Séjour Pet Friendly (copie du 15/12/2026)",
-    "url": "https://reservation.lesgets.com/sejour-pet-friendly-1.html"
-   }
-  ]
- },
- "chatel": {
-  "nom": "Châtel",
-  "commune": "Châtel",
-  "departement": "74",
-  "reseau": "Navettes gratuites de Châtel",
-  "html": "<p>À Châtel, ton chien peut prendre les navettes gratuites, en laisse uniquement.</p><ul><li>Navettes de Châtel : animaux acceptés en laisse uniquement, selon l'office de tourisme et la mairie.</li><li>Télécabine de Super-Châtel : la fiche officielle Portes du Soleil mentionne la prestation « animaux acceptés ».</li><li>Aucune règle sur les chiens n'est publiée pour les télésièges.</li></ul>",
-  "sources": [
-   {
-    "label": "Office de tourisme de Châtel — Navettes de Châtel (lu le 19/12/2026)",
-    "url": "https://www.chatel.com/services/navettes-de-chatel-chatel"
-   },
-   {
-    "label": "Mairie de Châtel — Info Bus Village (copie du 04/08/2026)",
-    "url": "https://www.mairie-chatel.com/Chatel-Bus-199"
-   },
-   {
-    "label": "Portes du Soleil — Télécabine de Super Châtel (copie du 09/12/2026)",
-    "url": "https://www.portesdusoleil.com/offres/telecabine-de-super-chatel-chatel-fr-3831736"
-   }
-  ]
- },
- "flaine": {
-  "nom": "Flaine",
-  "commune": "Arâches-la-Frasse",
-  "departement": "74",
-  "reseau": "Navettes gratuites de Flaine (Arv'i Mobilité) ; Grand Massif",
-  "html": "<p>À Flaine, ton chien peut prendre les navettes gratuites, mais l'hiver il n'est pas admis sur le domaine skiable.</p><ul><li>Navettes gratuites (du 12 décembre 2026 au 18 avril 2027) : animaux acceptés, tenus en laisse uniquement.</li><li>Hiver : chien non admis sur le domaine skiable et interdit dans les téléphériques, selon la FAQ de Flaine.</li><li>Balades d'hiver autorisées : promenade dans la station, ou col de Pierre Carrée, accessible en navettes gratuites.</li><li>Randonnée : chien en laisse ; la réserve naturelle de Sixt-Passy est interdite aux chiens.</li></ul>",
-  "sources": [
-   {
-    "label": "Flaine — FAQ (copie du 29/11/2026)",
-    "url": "https://www.flaine.com/faq"
-   },
-   {
-    "label": "Flaine — Arrêt navette 2 Les Portes du Grand Massif (copie du 09/12/2026)",
-    "url": "https://www.flaine.com/fiche/arret-navette-2-les-portes-du-grand-massif"
-   }
-  ]
- }
+  "chamrousse": {
+    "nom": "Chamrousse",
+    "commune": "Chamrousse",
+    "departement": "38",
+    "reseau": "Navette station de Chamrousse ; Régie des remontées mécaniques de Chamrousse",
+    "html": "<p>À Chamrousse, ton chien peut circuler à pied entre les pôles de la station, mais l'hiver les remontées mécaniques lui sont fermées.</p><ul><li>Navette de la station (hiver 2026-2027) : chiens tolérés, tenus en laisse et muselés, avec un justificatif d'achat de remontées. La FAQ (copie du 06/10/2026) dit au contraire qu'ils ne sont plus acceptés depuis l'hiver 2020 : demande à l'office de tourisme.</li><li>Hiver : chiens interdits sur les remontées mécaniques (dont la télécabine de la Croix), sur les pistes alpines et le domaine nordique de l'Arselle.</li><li>Hiver : chiens en laisse autorisés sur le sentier piétons et raquettes Pré Gaudet, Clairières et lac Achard, et sur les chemins de liaison entre les pôles de la station.</li><li>Été : chiens en laisse acceptés dans la télécabine de la Croix ; baignade interdite au lac Achard.</li></ul>",
+    "sources": [
+      {
+        "label": "Chamrousse — Navette station hiver (lu le 19/12/2026)",
+        "url": "https://www.chamrousse.com/navette-station-gratuite-hiver.html"
+      },
+      {
+        "label": "Chamrousse — Les chiens sont-ils acceptés dans la station ? (copie du 17/12/2026)",
+        "url": "https://www.chamrousse.com/les-chiens-sont-ils-acceptes-dans-la-station-de-chamrousse.html"
+      },
+      {
+        "label": "Chamrousse — FAQ (copie du 06/10/2026)",
+        "url": "https://www.chamrousse.com/foire-aux-questions-faq-chamrousse.html"
+      }
+    ]
+  },
+  "villard-de-lans": {
+    "nom": "Villard-de-Lans",
+    "commune": "Villard-de-Lans",
+    "departement": "38",
+    "reseau": "Navettes gratuites de Villard-de-Lans / Corrençon-en-Vercors",
+    "html": "<p>À Villard-de-Lans, l'office de tourisme indique que ton chien est le bienvenu dans plusieurs équipements de la station, à condition de le tenir en laisse.</p><ul><li>Navettes gratuites : chiens autorisés.</li><li>Télécabines : chiens autorisés à la Côte 2000 et au Pré des Preys.</li><li>Domaines nordiques : chiens autorisés sur les pistes piétonnes ; l'office demande de les tenir en laisse et de les empêcher de s'égarer sur les pistes.</li><li>Réserve naturelle des Hauts Plateaux du Vercors : chiens interdits toute l'année, même en laisse.</li></ul>",
+    "sources": [
+      {
+        "label": "Office de tourisme Villard-de-Lans / Corrençon — Comment préparer un séjour en montagne avec son chien ? (copie du 17/12/2026)",
+        "url": "https://www.villarddelans-correnconenvercors.com/sejourner-pratique/pratique/comment-preparer-un-sejour-en-montagne-avec-son-chien"
+      }
+    ]
+  },
+  "autrans-meaudre": {
+    "nom": "Autrans-Méaudre",
+    "commune": "Autrans-Méaudre-en-Vercors",
+    "departement": "38",
+    "reseau": "Navettes des neiges Autrans-Méaudre",
+    "html": "<p>À Autrans-Méaudre, les navettes de la station sont fermées aux chiens : prévois de te déplacer autrement avec lui.</p><ul><li>Navettes inter-villages et navettes vers le site nordique de Gève et le secteur alpin de la Sure : chiens interdits, selon la station et l'office de tourisme du Vercors.</li><li>La navette inter-villages entre les remontées de Méaudre et le centre nordique d'Autrans est gratuite pour tous, mais la règle sur les chiens est la même.</li><li>Les navettes circulent à partir du samedi 19 décembre 2026.</li><li>Aucune règle sur les chiens n'est publiée pour les remontées mécaniques.</li></ul>",
+    "sources": [
+      {
+        "label": "Station Autrans-Méaudre — Navettes inter-villages (copie du 03/11/2026)",
+        "url": "https://station.autrans-meaudre.fr/fr/navette-des-neige/navettes-inter-villages"
+      },
+      {
+        "label": "Office de tourisme du Vercors — Navettes de la station (lu le 19/12/2026)",
+        "url": "https://www.vercors-experience.com/ski-autrans-meaudre-bus-navettes-station-1-1.html"
+      }
+    ]
+  },
+  "l-alpe-d-huez": {
+    "nom": "L'Alpe d'Huez",
+    "commune": "Huez",
+    "departement": "38",
+    "reseau": "Navettes Resalp de l'Alpe d'Huez ; SATA Alpe d'Huez Grand Domaine",
+    "html": "<p>À l'Alpe d'Huez, ton chien peut monter dans les navettes et sur certaines remontées, mais l'accès dépend du conducteur.</p><ul><li>Navettes gratuites (exploitant Resalp) : chiens acceptés tenus en laisse et muselés ; ils ne doivent pas occuper une place assise, et l'accès reste à l'appréciation du conducteur.</li><li>Remontées mécaniques : chiens acceptés en laisse sur certaines remontées seulement ; le conducteur peut refuser un chien jugé dangereux ou gênant.</li><li>La liste des remontées concernées est publiée par le domaine skiable dans un document PDF (autorisation d'accès 2026-2027).</li></ul>",
+    "sources": [
+      {
+        "label": "Resalp — Foire aux questions navettes (copie du 16/12/2026)",
+        "url": "https://www.alpedhuez-resalp.com/foire-aux-questions"
+      },
+      {
+        "label": "Alpe d'Huez Grand Domaine — FAQ hiver (copie du 09/12/2026)",
+        "url": "https://skipass.alpedhuez.com/hiver/faq"
+      },
+      {
+        "label": "Alpe d'Huez Grand Domaine — Liste des remontées acceptant les chiens (PDF, non ouvert)",
+        "url": "https://skipass.alpedhuez.com/wp-content/uploads/2026/11/Autorisation-dacces-2026.27.pdf"
+      }
+    ]
+  },
+  "les-7-laux": {
+    "nom": "Les 7 Laux",
+    "commune": "Prapoutel / Le Pleynet",
+    "departement": "38",
+    "reseau": "Domaine skiable des 7 Laux",
+    "html": "<p>Aux 7 Laux, la seule règle publiée sur les chiens concerne les pistes de ski : ton chien n'y est pas admis.</p><ul><li>Pistes : l'arrêté de réglementation des pistes (commune des Adrets, janvier 2023) interdit l'accès aux chiens, qu'elles soient ouvertes ou fermées. Seuls les chiens d'avalanche en mission ou en entraînement font exception.</li><li>Aucune règle n'est publiée sur les chiens dans les navettes et les remontées mécaniques : renseigne-toi à l'accueil du domaine avant de prendre un forfait piéton.</li></ul>",
+    "sources": [
+      {
+        "label": "Commune des Adrets — Arrêté A2023_006 réglementant les pistes des 7 Laux (copie du 17/12/2026)",
+        "url": "https://www.les7laux.com/app/uploads/les-sept-laux/2023/01/2023-SEM_ReglementationPistes.pdf"
+      }
+    ]
+  },
+  "les-saisies": {
+    "nom": "Les Saisies",
+    "commune": "Hauteluce",
+    "departement": "73",
+    "reseau": "Remontées mécaniques des Saisies",
+    "html": "<p>Aux Saisies, ton chien peut monter sur les remontées ouvertes aux piétons, selon des règles qui dépendent de l'appareil.</p><ul><li>Télécabine des Rosières : chiens de toutes tailles autorisés, tenus en laisse.</li><li>Télésièges débrayables (hiver) : seuls les petits chiens, transportés dans un sac que tu fournis.</li><li>Été : remontées accessibles avec un petit chien (sac de transport fourni sur place) ou un grand chien (harnais fourni sur place).</li><li>Dans tous les cas, l'accès reste soumis à l'appréciation des agents d'exploitation.</li><li>Réserve naturelle de la tourbière : reste sur les sentiers aménagés, chien en laisse.</li></ul>",
+    "sources": [
+      {
+        "label": "Les Saisies — Je viens avec mon chien (copie du 18/12/2026)",
+        "url": "https://www.lessaisies.com/a-la-carte/je-viens-avec-mon-chien"
+      },
+      {
+        "label": "Les Saisies — Forfaits piétons (copie du 18/12/2026)",
+        "url": "https://skipass.lessaisies.com/fr/forfaitspietons"
+      }
+    ]
+  },
+  "valloire": {
+    "nom": "Valloire",
+    "commune": "Valloire",
+    "departement": "73",
+    "reseau": "Navettes gratuites de Valloire ; remontées mécaniques de Valloire",
+    "html": "<p>À Valloire, le guide officiel de l'hiver 2026-2027 limite les chiens aux sentiers piétons et aux télécabines.</p><ul><li>Remontées mécaniques : chiens autorisés uniquement sur les sentiers piétons et dans les télécabines, donc pas sur les télésièges ni les téléskis.</li><li>Navettes gratuites (du 12 décembre 2026 au 11 avril 2027) : aucune règle sur les chiens n'est publiée sur la page de l'office de tourisme.</li></ul>",
+    "sources": [
+      {
+        "label": "Valloire Tourisme — Guide hiver 2027, réglementation des remontées (lu le 19/12/2026)",
+        "url": "https://static.valloire.net/app/uploads/2026/11/hiver2027valloire.pdf"
+      },
+      {
+        "label": "Valloire — Navettes / skibus (copie du 13/12/2026)",
+        "url": "https://www.valloire.net/commerces-et-services/navettes-skibus-372288"
+      }
+    ]
+  },
+  "valmorel": {
+    "nom": "Valmorel",
+    "commune": "Les Avanchers-Valmorel",
+    "departement": "73",
+    "reseau": "Valmobus et Vallée'BUS ; remontées mécaniques de Valmorel",
+    "html": "<p>À Valmorel, ton chien est accepté dans les navettes et sur les remontées ouvertes aux piétons, avec du matériel adapté.</p><ul><li>Navettes : chiens acceptés tenus en laisse ; muselière obligatoire pour les chiens de catégorie 1.</li><li>Remontées mécaniques : chiens autorisés uniquement sur les appareils accessibles aux piétons (télésièges des Lanchettes et du Mottet, télécabines de Pierrafort, Planchamp, Celliers et Combelouvière), avec un harnais ; muselière obligatoire pour les catégories 1 et 2.</li><li>Les chiens sont aussi acceptés sur les remontées l'été, avec harnais.</li></ul>",
+    "sources": [
+      {
+        "label": "Valmorel — Séjourner avec son chien (copie du 07/12/2026)",
+        "url": "https://www.valmorel.com/guide-et-infos-pratiques/sejourner-avec-son-chien-a-valmorel"
+      },
+      {
+        "label": "Valmorel — Navettes (copie du 05/12/2026)",
+        "url": "https://www.valmorel.com/guide-et-infos-pratiques/navettes/"
+      },
+      {
+        "label": "Valmorel — Remontées mécaniques l'été (copie du 07/12/2026)",
+        "url": "https://www.valmorel.com/guide-et-infos-pratiques/remontees-mecaniques-lete"
+      }
+    ]
+  },
+  "la-rosiere": {
+    "nom": "La Rosière",
+    "commune": "Montvalezan",
+    "departement": "73",
+    "reseau": "Navettes gratuites de La Rosière ; domaine skiable de La Rosière",
+    "html": "<p>À La Rosière, ton chien peut prendre les navettes de la station mais pas les remontées mécaniques.</p><ul><li>Navettes : chiens autorisés, laisse obligatoire et muselière selon la catégorie du chien.</li><li>Télésièges : chiens non admis, quelle que soit leur taille, pour des raisons de sécurité (FAQ de la station).</li><li>Remontées mécaniques en général : le domaine skiable indique que les chiens, même en laisse, n'y sont pas autorisés, sauf chiens de garde des troupeaux et chiens accompagnant des personnes handicapées.</li><li>Randonnée : chiens bienvenus sur les chemins, en laisse.</li></ul>",
+    "sources": [
+      {
+        "label": "La Rosière — Infos pratiques, FAQ (copie du 10/12/2026)",
+        "url": "https://www.larosiere.net/faq"
+      },
+      {
+        "label": "Domaine skiable La Rosière — Piétons et randonnées (copie du 15/05/2026)",
+        "url": "https://www.larosiere.ski/fr/pietons"
+      }
+    ]
+  },
+  "pralognan-la-vanoise": {
+    "nom": "Pralognan-la-Vanoise",
+    "commune": "Pralognan-la-Vanoise",
+    "departement": "73",
+    "reseau": "Téléphérique du Mont-Bochor",
+    "html": "<p>À Pralognan, ton chien peut monter au Mont-Bochor, mais le cœur du parc national de la Vanoise lui est interdit.</p><ul><li>Téléphérique du Mont-Bochor : chiens acceptés hors du Parc national de la Vanoise ; laisse obligatoire, muselière fortement recommandée, un seul chien par personne, et le personnel peut séparer plusieurs chiens dans différentes cabines.</li><li>Cœur du parc national : chiens interdits aux randonneurs, sauf chiens d'assistance indispensables à une personne handicapée (CMI et certificat exigés), en laisse.</li><li>Aucune règle sur les chiens n'est publiée pour les navettes gratuites de la station.</li></ul>",
+    "sources": [
+      {
+        "label": "Pralognan — Téléphérique du Mont-Bochor (copie du 18/12/2026)",
+        "url": "https://www.pralognan.com/prestataire/telepherique-du-mont-bochor-247068?r=1282"
+      },
+      {
+        "label": "Pralognan — Foire aux questions (copie du 17/12/2026)",
+        "url": "https://www.pralognan.com/infos-pratiques/foire-aux-questions-toutes-les-informations-avant-votre-sejour"
+      }
+    ]
+  },
+  "aussois": {
+    "nom": "Aussois",
+    "commune": "Aussois",
+    "departement": "73",
+    "reseau": "Navettes A1 et A2 d'Aussois (Haute Maurienne Vanoise)",
+    "html": "<p>À Aussois, ton chien est accepté dans les navettes gratuites d'hiver, avec une règle de muselière selon son poids.</p><ul><li>Navettes A1 (village d'Aussois) et A2 (Aussois et Val Cenis Sardières) : animaux acceptés, sans supplément.</li><li>Les chiens hors panier ou de plus de 10 kg doivent être muselés et tenus en laisse, sous peine de se voir refuser l'accès.</li><li>Aucune règle sur les chiens n'est publiée pour les remontées mécaniques.</li></ul>",
+    "sources": [
+      {
+        "label": "Haute Maurienne Vanoise — Navette A1 Aussois Intramuros (copie du 09/12/2026)",
+        "url": "https://www.valfrejus.com/commerce-et-service/navette-a1-aussois-intramuros-aussois"
+      },
+      {
+        "label": "Haute Maurienne Vanoise — Navette A2 Aussois - Val Cenis Sardières (copie du 11/12/2026)",
+        "url": "https://www.valcenis.com/commerce-et-service/navette-a2-aussois-val-cenis-sardieres-aussois"
+      }
+    ]
+  },
+  "le-grand-bornand": {
+    "nom": "Le Grand-Bornand",
+    "commune": "Le Grand-Bornand",
+    "departement": "74",
+    "reseau": "Skibus gratuits du Grand-Bornand ; remontées mécaniques du Grand-Bornand",
+    "html": "<p>Au Grand-Bornand, ton chien est admis dans les skibus et, l'été, sur les remontées ; l'hiver, il ne peut prendre que la télécabine du Rosay pour rejoindre les restaurants.</p><ul><li>Skibus gratuits : chiens autorisés en laisse ; les gros chiens doivent obligatoirement être muselés.</li><li>Remontées mécaniques l'hiver : chiens interdits sur les installations et sur le domaine skiable, sauf dans la télécabine du Rosay, avec l'accord de l'agent d'embarquement et seulement pour accéder aux restaurants qu'elle dessert.</li><li>Remontées mécaniques l'été : chiens autorisés sur toutes les installations, en laisse ; le personnel décide selon la taille du chien et la fréquentation.</li></ul>",
+    "sources": [
+      {
+        "label": "Office de tourisme du Grand-Bornand — Lignes de bus interne (copie du 22/11/2026)",
+        "url": "https://www.legrandbornand.com/sejourner/commerces-et-services/lignes-de-bus-interne-le-grand-bornand-le-grand-bornand-fr-5596160"
+      },
+      {
+        "label": "Office de tourisme du Grand-Bornand — Pass été remontées mécaniques (copie du 10/12/2026)",
+        "url": "https://www.legrandbornand.com/quoi-faire/sports-loisirs-bien-etre/domaine-ete/forfait-ete"
+      },
+      {
+        "label": "Remontées mécaniques du Grand-Bornand — FAQ (extraits de recherche du 19/12/2026)",
+        "url": "https://pass.legrandbornand.com/fr/faq"
+      }
+    ]
+  },
+  "les-gets": {
+    "nom": "Les Gets",
+    "commune": "Les Gets",
+    "departement": "74",
+    "reseau": "Les Gets Bus ; télécabines des Chavannes et du Mont-Chéry",
+    "html": "<p>Aux Gets, ton chien est accepté dans les navettes gratuites et dans deux télécabines, tenu en laisse.</p><ul><li>Les Gets Bus (gratuit) : chiens hors catégorie 1 et hors panier admis tenus en laisse, dans la limite de l'espace disponible ; chiens de catégorie 1 interdits.</li><li>Télécabines des Chavannes et du Mont-Chéry : ouvertes été comme hiver et accessibles avec ton chien, selon la page de réservation de la station.</li><li>Dans la station et sur les sentiers, garde ton chien en laisse.</li></ul>",
+    "sources": [
+      {
+        "label": "Mairie des Gets — Règlement d'exploitation Les Gets Bus (copie du 11/12/2026)",
+        "url": "https://www.lesgets-mairie.fr/lesgetsbus-cgu.aspx"
+      },
+      {
+        "label": "Les Gets Réservation — Séjour Pet Friendly (copie du 15/12/2026)",
+        "url": "https://reservation.lesgets.com/sejour-pet-friendly-1.html"
+      }
+    ]
+  },
+  "chatel": {
+    "nom": "Châtel",
+    "commune": "Châtel",
+    "departement": "74",
+    "reseau": "Navettes gratuites de Châtel",
+    "html": "<p>À Châtel, ton chien peut prendre les navettes gratuites, en laisse uniquement.</p><ul><li>Navettes de Châtel : animaux acceptés en laisse uniquement, selon l'office de tourisme et la mairie.</li><li>Télécabine de Super-Châtel : la fiche officielle Portes du Soleil mentionne la prestation « animaux acceptés ».</li><li>Aucune règle sur les chiens n'est publiée pour les télésièges.</li></ul>",
+    "sources": [
+      {
+        "label": "Office de tourisme de Châtel — Navettes de Châtel (lu le 19/12/2026)",
+        "url": "https://www.chatel.com/services/navettes-de-chatel-chatel"
+      },
+      {
+        "label": "Mairie de Châtel — Info Bus Village (copie du 04/08/2026)",
+        "url": "https://www.mairie-chatel.com/Chatel-Bus-199"
+      },
+      {
+        "label": "Portes du Soleil — Télécabine de Super Châtel (copie du 09/12/2026)",
+        "url": "https://www.portesdusoleil.com/offres/telecabine-de-super-chatel-chatel-fr-3831736"
+      }
+    ]
+  },
+  "flaine": {
+    "nom": "Flaine",
+    "commune": "Arâches-la-Frasse",
+    "departement": "74",
+    "reseau": "Navettes gratuites de Flaine (Arv'i Mobilité) ; Grand Massif",
+    "html": "<p>À Flaine, ton chien peut prendre les navettes gratuites, mais l'hiver il n'est pas admis sur le domaine skiable.</p><ul><li>Navettes gratuites (du 12 décembre 2026 au 18 avril 2027) : animaux acceptés, tenus en laisse uniquement.</li><li>Hiver : chien non admis sur le domaine skiable et interdit dans les téléphériques, selon la FAQ de Flaine.</li><li>Balades d'hiver autorisées : promenade dans la station, ou col de Pierre Carrée, accessible en navettes gratuites.</li><li>Randonnée : chien en laisse ; la réserve naturelle de Sixt-Passy est interdite aux chiens.</li></ul>",
+    "sources": [
+      {
+        "label": "Flaine — FAQ (copie du 29/11/2026)",
+        "url": "https://www.flaine.com/faq"
+      },
+      {
+        "label": "Flaine — Arrêt navette 2 Les Portes du Grand Massif (copie du 09/12/2026)",
+        "url": "https://www.flaine.com/fiche/arret-navette-2-les-portes-du-grand-massif"
+      }
+    ]
+  }
 }
