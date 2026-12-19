@@ -9,3 +9,16 @@ Consignes : `prompt.txt`. 15 fiches prêtes, stockées hors site, photos et `ord
 - Rien de publiable : Paris, Hauts-de-Seine, Seine-Saint-Denis (pas de pension avec site et locaux ; clubs déjà en ligne), Haute-Saône, Vosges, Hautes-Alpes, Corse-du-Sud (pensions au domicile ou sans adresse, clubs déjà en ligne).
 - Écartés notamment : Di U Vecchiu (Venaco, position incertaine, horaires divergents), FRK9 (pas encore ouvert), Paradis Dog et Willemots (tarifs anciens), Courthézon (site trop mince).
 - Rendement : 15 fiches sur 20 visées ; les pensions avec site propre passent bien, les grandes villes et les zones de montagne très peu.
+
+## 2e vague (19/12/2026) : pensions canines
+
+16 pensions prêtes (photos et `order` 105878-105893 attribués, contrôles YAML et qualité passés) :
+- Centre (5) : Com'Educ (Beauce-la-Romaine), Les Cadioux (Le Controis-en-Sologne), Au Panier Douillet (Saint-Pellerin), AOPEG (Dangeau, position d'après l'office de tourisme), Affection Animale (Villiers-le-Morhier).
+- Sud-Ouest (7) : Domaine de Matepouilh (Tournay), Centre canin du Haut de l'Arize (Gouzens), Domaine de Poumecoste (Cadours), Pas del Roc (Paulhac), Animalia (Salses-le-Château), Pension du Soubirous (Cazes-Mondenard), La Villa d'Andréa (Saint-Antonin-Noble-Val : pension à domicile qui publie elle-même son lieu-dit, gardée selon la règle des pensions).
+- Nord-Est (4) : Domaine de Carency, Auberge canine et féline (Menneville), Clos de la Truffe (Nouvion-sur-Meuse), Village canin des 4 Pattes (Forges-sur-Meuse, adresse contrôlée à la BAN, 0,78).
+
+Rien de publiable dans 02, 54, 10, 18, 36 (pensions à domicile ou Facebook seul).
+Fermés, à ne pas créer : 4 Pattes Académie (Avreuil, radiée le 31/05/2026), Pension de l'Ordivet (Chaillac, fermée), Terriers de la Sauldraie (fermeture définitive) ; FRK9 pas encore ouvert.
+Pistes pour plus tard : Au Paradis d'Oliver (Sainte-Maure, adresse non géocodable), Di U Vecchiu (Venaco), Chiens au Vert 66, Pension des Charmes (Estevelles), Sources de la Liane (Boulogne).
+
+Total des fiches stockées hors site : 268.
