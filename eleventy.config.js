@@ -759,6 +759,30 @@ export default function (eleventyConfig) {
 
   // Bloc « En bref » des pages ville (11/11/2026) : chiffres calculés sur nos
   // fiches de la ville, sans texte ajouté. Une ligne par sujet présent.
+  // Pages ville : espaces où le chien peut courir sans laisse (parcs canins,
+  // zones de liberté), repérés comme pour la page catégorie « parc-canin ».
+  eleventyConfig.addFilter("cityOffLeash", (fiches) => {
+    const cp = categoryPages.find((c) => c.slug === "parc-canin");
+    return cp ? (fiches || []).filter((f) => inCategoryPage(f, cp)) : [];
+  });
+  // Pages ville : plages et plans d'eau groupés par règle (toute l'année,
+  // hors saison, zones), avec la règle courte tirée du titre de la fiche.
+  eleventyConfig.addFilter("cityWaterRules", (fiches) => {
+    const eau = (fiches || []).filter((f) => ["plages", "cote-azur", "lacs"].includes(f.data.breadcrumbCatId));
+    const item = (f) => {
+      const t = String(f.data.title || "");
+      const i = t.indexOf(" avec chien : ");
+      return { name: f.data.cardTitle || f.data.h1 || t, rule: i > -1 ? t.slice(i + 14) : "", url: "/" + String(f.data.permalinkPath || "").replace(/\.html$/, "") };
+    };
+    const groups = [
+      { key: "toute-annee", label: "Chien admis toute l'année" },
+      { key: "saisonnier", label: "Hors saison seulement" },
+      { key: "zones", label: "Sur des zones ou à des horaires limités" },
+    ];
+    return groups
+      .map((g) => ({ ...g, items: eau.filter((f) => f.data.regleChien === g.key).map(item) }))
+      .filter((g) => g.items.length);
+  });
   eleventyConfig.addFilter("cityBrief", function (fiches) {
     const fs = fiches || [];
     const cat = (...ids) => fs.filter((f) => ids.includes(f.data.breadcrumbCatId));

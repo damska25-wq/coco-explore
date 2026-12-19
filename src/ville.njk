@@ -75,6 +75,36 @@ extraHead: |
   {{ essentiel.html | safe }}
   <p class="ville-sources">Sources : {% for s in essentiel.sources %}<a href="{{ s.url }}" target="_blank" rel="noopener">{{ s.label }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>
   {%- endif %}
+  {%- set tr = villesTransports[city.slug] %}
+  {%- if tr %}
+  <h2>Bus, tram, métro avec son chien {{ city.aVille }}</h2>
+  {{ tr.html | safe }}
+  <p class="ville-sources">Réseau {{ tr.reseau }}. Sources : {% for s in tr.sources %}<a href="{{ s.url }}" target="_blank" rel="noopener">{{ s.label }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>
+  {%- endif %}
+  {%- set offl = city.fiches | cityOffLeash %}
+  {%- if offl.length %}
+  <h2>Où le laisser courir sans laisse {{ city.aVille }}</h2>
+  <ul class="ville-besoin">
+    {%- for f in offl %}{% if loop.index0 < 8 %}
+    <li><a href="/{{ f.data.permalinkPath | cleanUrl }}">{{ f.data.cardTitle or f.data.h1 }}</a></li>
+    {%- endif %}{% endfor %}
+  </ul>
+  <p class="ville-sources">{% if offl.length > 8 %}Et {{ offl.length - 8 }} autres plus bas dans la page. {% endif %}Parcs canins et zones de liberté : clôture, eau, horaires et règles d'accès dans chaque fiche. Le ramassage reste obligatoire, même en zone de liberté.</p>
+  {%- endif %}
+  {%- set wr = city.fiches | cityWaterRules %}
+  {%- if wr.length %}
+  <h2>Plages et baignade selon la saison {{ city.aVille }}</h2>
+  {%- for g in wr %}
+  <h3>{{ g.label }}</h3>
+  <ul class="ville-besoin">
+    {%- for it in g.items %}{% if loop.index0 < 8 %}
+    <li><a href="{{ it.url }}">{{ it.name }}</a>{% if it.rule %} : {{ it.rule }}{% endif %}</li>
+    {%- endif %}{% endfor %}
+  </ul>
+  {%- if g.items.length > 8 %}<p class="ville-sources">Et {{ g.items.length - 8 }} autres plus bas dans la page.</p>{% endif %}
+  {%- endfor %}
+  <p class="ville-sources">Règles tirées des arrêtés et des sources citées dans chaque fiche : elles peuvent changer d'une année à l'autre, vérifie la fiche avant d'y aller.</p>
+  {%- endif %}
   {%- set v24 = collections.vet24Fiches | nearestFiche(city.lat0, city.lng0, 60) %}
   {%- set vt = collections.vetFiches | nearestFiche(city.lat0, city.lng0, 30) %}
   {%- set dw = collections.dogwashFiches | nearestFiche(city.lat0, city.lng0, 30) %}

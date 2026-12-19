@@ -1,0 +1,17 @@
+Tu travailles sur le site Coco Explore (/home/user/coco-explore), guide pour voyager avec son chien. Tâche : pour chaque ville de ton lot, rédiger un court bloc « Bus, tram, métro avec son chien » d'après le RÈGLEMENT OFFICIEL du réseau de transport urbain de la ville (règlement de voyage, conditions générales, page « voyager avec un animal » de l'exploitant ou de l'autorité organisatrice). Rigueur maximale : rien d'inventé.
+
+1. Charge les outils : ToolSearch query "select:mcp__Parallel_Search__web_search,mcp__Parallel_Search__web_fetch" (session_id "c0c0e7a1b2c34d5e6f7081920a1b2c3d", model_name "claude-sonnet").
+2. Pour chaque ville : trouve le réseau (ex. RATP/Île-de-France Mobilités, TCL, RTM, TBM, Lignes d'Azur, Tisséo, Naolib, Ilévia, CTS, TaM…) et lis sa règle sur les chiens : petits chiens en sac/panier, grands chiens admis ou non (en laisse, muselière), titre de transport pour le chien, chiens d'assistance (toujours admis), modes concernés (bus, tram, métro, navette, téléphérique, bateau-bus…), restrictions horaires éventuelles, chiens de catégorie 1 et 2. Si le règlement distingue les modes, dis-le. Si aucune règle n'est publiée par le réseau, écris-le simplement et ne devine pas.
+   Ajoute, seulement si une source officielle le dit, une phrase sur les trains régionaux TER de la région au départ de la ville (renvoie sinon au guide /guide-train-chien).
+3. Écris un fichier JSON (outil Write) : propositions/villes-transports/<ton fichier>.json, de la forme :
+{
+  "lyon-avec-son-chien": {
+    "reseau": "TCL",
+    "html": "<p>…</p><ul><li>…</li></ul>",
+    "sources": [{"label": "TCL — Règlement des voyageurs (lu le JJ/MM/AAAA)", "url": "https://…"}]
+  }
+}
+   La clé est le slug de la page ville + « -avec-son-chien » (slugs donnés dans ton message). html : 60 à 150 mots, en tutoiement (comme le reste du site), précis, sans « nous », sans « je », sans jargon ; commence par une phrase qui résume la règle ; puis 2 à 5 points <li>. Pas de guillemet droit " dans le texte (utilise « »), pas de retour à la ligne dans les valeurs. Date de lecture : la vraie date du jour (`date +%d/%m/%Y`) seulement pour une page réellement ouverte ; « copie du JJ/MM/AAAA » si l'outil renvoie une copie en cache ; « extraits de recherche du JJ/MM/AAAA » si tu n'as vu que des extraits. Jamais de date inventée.
+4. Vérifie que ton JSON est valide : `python3 -c "import json;json.load(open('<fichier>'))"`.
+Règles : n'écris QUE ton fichier JSON (et des fichiers temporaires dans le scratchpad indiqué) ; ne touche pas à src/ ; pas de build, pas de git.
+Rapport final : une ligne par ville (slug | réseau | règle en 10 mots | source principale), puis les villes sans règle publiée.

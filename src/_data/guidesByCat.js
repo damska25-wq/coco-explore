@@ -6,10 +6,10 @@ export default {
   plages,
   "cote-azur": plages,
   lacs: [rando, ["guide-chenilles-processionnaires-chien", "Chenilles processionnaires : risques et bons gestes"]],
-  balades: [rando, ["guide-collations-randonnee-chien", "Préparer des collations maison pour la randonnée"]],
+  balades: [rando, ["guide-parcs-nationaux-chien", "Parcs nationaux : où les chiens sont interdits ou tolérés"], ["guide-collations-randonnee-chien", "Préparer des collations maison pour la randonnée"]],
   veterinaires: [["guide-urgence-veterinaire-chien", "Urgence vétérinaire en vacances : trouver un vétérinaire de garde"]],
-  hebergements: [["guide-voiture-chien", "Voyager en voiture avec son chien : règles, installation, chaleur"], ["guide-camping-location-repas-chien", "Camping ou location : garder les repas de son chien au frais"], ["guide-repas-route-chien", "Gérer les repas de son chien sur la route"]],
+  hebergements: [["guide-voiture-chien", "Voyager en voiture avec son chien : règles, installation, chaleur"], ["guide-camping-location-repas-chien", "Camping ou location : garder les repas de son chien au frais"], ["guide-repas-route-chien", "Gérer les repas de son chien sur la route"], ["guide-location-saisonniere-chien", "Location saisonnière avec son chien : quoi demander, quoi vérifier"]],
   dogsitters: [["guide-garde-chien-vacances", "Faire garder son chien pendant les fêtes et les vacances"]],
   restaurants: [["guide-aliments-terroir-chien", "Spécialités du terroir : les aliments à éviter pour son chien"], ["guide-fetes-repas-chien", "Repas de fêtes : les aliments interdits au chien"]],
-  activites: [rando, ["guide-chien-sportif-rations", "Canicross et longues randonnées : adapter les rations de son chien"]],
+  activites: [["guide-visites-chateaux-musees-chien", "Visiter châteaux, musées et jardins avec son chien"], rando, ["guide-chien-sportif-rations", "Canicross et longues randonnées : adapter les rations de son chien"]],
 };
