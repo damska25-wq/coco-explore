@@ -26,3 +26,7 @@ Pistes non examinées (faute de temps) : Les Eden, La Roseraie, Les Paludiers de
 Pistes : Les Pins de la Coubre (Les Mathes, chiens acceptés et Toutou Wash, absent de Camping and Co : fiche sans bouton possible), Huttopia Lac de Carcans, Les Chalets sur la Dordogne, La Sole (Puybrun), Flower Le Périgord, Gorges de l'Hérault, Plage de l'Orb, Carrefour de l'Ardèche.
 
 Total stocké : 51 campings (49 avec bouton).
+
+## Décisions de l'utilisateur (19/12/2026)
+- **L'Eau Vive (Carennac)** : bouton gardé. La limite de moins de 10 kg est écrite dans le titre, la description, l'aperçu, la ligne « Chiens », le texte, l'encadré « Le conseil de Coco » et la carte d'alerte de l'aside.
+- **La Confluence (Savonnières)** : page Camping and Co sans disponibilités le 19/12, probablement à cause de la fermeture d'hiver. À rouvrir fin janvier ou en février, avant la publication : garder le bouton seulement si la page affiche la saison 2027 et la part de locations avec animaux.
