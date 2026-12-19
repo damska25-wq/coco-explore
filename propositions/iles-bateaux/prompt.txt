@@ -1,0 +1,19 @@
+Tu travailles sur le site Coco Explore (/home/user/coco-explore), guide pour voyager avec son chien. Tâche : pour chaque île de ton lot, rédiger un court bloc « traversée en bateau avec son chien » d'après les sources OFFICIELLES : conditions générales de vente, page « animaux », grille tarifaire ou FAQ de chaque compagnie qui assure la traversée régulière (ex. Penn ar Bed, Vedettes de Bréhat, Compagnie Océane, Trans Côte d'Azur, Planaria, RTM, Vedettes Paul Ricard, Fouras-Aix, Jolie France, Vedettes de l'Odet…), et, si une source officielle le dit, la règle pour les chiens SUR l'île (commune, gestionnaire, Conservatoire du littoral, réserve naturelle, parc national). Rigueur maximale : rien d'inventé.
+
+1. Charge les outils : ToolSearch query "select:mcp__Parallel_Search__web_search,mcp__Parallel_Search__web_fetch" (session_id "c0c0e7a1b2c34d5e6f7081920a1b2c3d", model_name "claude-sonnet").
+2. Par île : compagnie(s) et port de départ ; chiens admis ou non à bord ; conditions (laisse, muselière, panier/sac, catégories 1 et 2, place à bord, pont extérieur) ; tarif du chien s'il est publié (avec la saison ou l'année du tarif) ; règle sur l'île si publiée (laisse, plages interdites, réserve interdite). Si une compagnie ne publie rien sur les chiens, dis seulement « aucune règle n'est publiée par la compagnie ».
+3. Écris un fichier JSON (outil Write) : <ton fichier>, de la forme :
+{
+  "ile-de-brehat": {
+    "nom": "Île de Bréhat",
+    "departement": "22",
+    "depart": "Pointe de l'Arcouest (Ploubazlanec)",
+    "html": "<p>…</p><ul><li>…</li></ul>",
+    "sources": [{"label": "Vedettes de Bréhat — Tarifs (lu le JJ/MM/AAAA)", "url": "https://…"}]
+  }
+}
+   html : 70 à 150 mots, tutoiement, précis, sans « nous », sans « je », sans jargon ni récit de recherche (jamais « n'a pas été lu », « trouvé », « dans les pages lues ») ; une phrase qui résume, puis 2 à 5 <li>. Pas de guillemet droit " dans le texte (utilise « »), pas de retour à la ligne dans les valeurs. Date : « lu le JJ/MM/AAAA » (date du jour : `date +%d/%m/%Y`) seulement pour une page réellement ouverte ; « copie du JJ/MM/AAAA » si l'outil renvoie une copie en cache datée ; « extraits de recherche du JJ/MM/AAAA » si tu n'as vu que des extraits. Jamais de date inventée. Tarif d'une saison passée : dis-le (« tarif 2026 »). Jamais un tarif tiré d'un site de réservation tiers ou d'un blog.
+4. Vérifie le JSON : `python3 -c "import json;json.load(open('<fichier>'))"`.
+Île sans aucune règle officielle sur les chiens à bord : ne l'inclus pas, cite-la dans le rapport.
+Règles : n'écris QUE ton fichier JSON (et des fichiers temporaires dans /tmp/claude-0/-home-user-coco-explore/2276161d-c6d9-5b15-ac0a-425e3ef60bb1/scratchpad) ; ne touche pas à src/ ; pas de build, pas de git.
+Rapport final : une ligne par île (slug | compagnie | règle à bord | tarif | règle sur l'île | source principale), puis les îles sans règle.

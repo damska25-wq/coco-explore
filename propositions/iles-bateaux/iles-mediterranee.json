@@ -1,0 +1,114 @@
+{
+ "ile-sainte-marguerite": {
+  "nom": "Île Sainte-Marguerite",
+  "departement": "06",
+  "depart": "Quai Laubeuf, Cannes",
+  "html": "<p>Les chiens sont les bienvenus à bord des navettes qui rejoignent Sainte-Marguerite depuis Cannes, à condition d'être tenus en laisse.</p><ul><li>Trans Côte d'Azur : tous les chiens sont admis sous la responsabilité de leur maître, tenus en laisse, avec une muselière s'ils sont agressifs.</li><li>Riviera Lines : les chiens sont les bienvenus à bord et sur l'île, en laisse.</li><li>Aucun tarif pour le chien n'est publié par les deux compagnies.</li><li>Sur l'île, les compagnies indiquent aussi que les vélos, trottinettes et drones sont interdits.</li></ul>",
+  "sources": [
+   {
+    "label": "Trans Côte d'Azur — Foire aux questions (extraits de recherche du 19/12/2026)",
+    "url": "https://www.trans-cote-azur.com/faq"
+   },
+   {
+    "label": "Riviera Lines — Traversées Cannes – île Sainte-Marguerite (extraits de recherche du 19/12/2026)",
+    "url": "https://www.riviera-lines.com/croisieres/traversees-cannes-ile-sainte-marguerite"
+   }
+  ]
+ },
+ "ile-saint-honorat": {
+  "nom": "Île Saint-Honorat",
+  "departement": "06",
+  "depart": "Quai des îles, Cannes (billetterie Planaria, au fond du parking Laubeuf)",
+  "html": "<p>Planaria, la compagnie qui dessert Saint-Honorat depuis Cannes, accepte les chiens à bord à condition qu'ils soient tenus en laisse.</p><ul><li>La mention figure sur la billetterie de la compagnie et sur sa fiche de l'office de tourisme de Cannes : « Les chiens sont acceptés à condition d'être tenus en laisse ».</li><li>Aucun tarif pour le chien n'est publié (tarif adulte aller-retour 2026 : 19,50 €).</li><li>Planaria ne précise la règle que pour la traversée : aucune règle sur l'île elle-même n'est publiée par la compagnie.</li></ul>",
+  "sources": [
+   {
+    "label": "Planaria — Billetterie îles de Lérins (extraits de recherche du 19/12/2026)",
+    "url": "https://www.cannes-ilesdelerins.com/fr/billetterie/"
+   },
+   {
+    "label": "Cannes Tourisme — fiche Planaria, tarifs 2026 (extraits de recherche du 19/12/2026)",
+    "url": "https://www.cannes-france.com/offres/planaria-traversee-en-bateau-vers-lile-saint-honorat-cannes-fr-3658927"
+   }
+  ]
+ },
+ "iles-du-frioul": {
+  "nom": "Îles du Frioul",
+  "departement": "13",
+  "depart": "Vieux-Port de Marseille (quai de la Fraternité)",
+  "html": "<p>La RTM, qui assure la liaison Vieux-Port – Frioul avec lebateau, admet les animaux domestiques à bord sous conditions.</p><ul><li>Conditions générales de vente : chiens tenus en laisse et muselés si nécessaire, sur les ponts extérieurs, dans la limite des conditions météo ; ils ne doivent ni salir ni gêner les voyageurs.</li><li>Aucun tarif pour le chien n'est publié dans la grille tarifaire.</li><li>Sur l'archipel, l'office de tourisme de Marseille indique que les chiens doivent être tenus en laisse sur l'ensemble du territoire des îles.</li></ul>",
+  "sources": [
+   {
+    "label": "RTM lebateau — Mentions légales et CGV, article 4 (extraits de recherche du 19/12/2026)",
+    "url": "https://www.lebateau-frioul-if.fr/mentions-legales-cgv"
+   },
+   {
+    "label": "Office de tourisme de Marseille — Randonnée au Frioul, île de Ratonneau (extraits de recherche du 19/12/2026)",
+    "url": "https://www.marseille-tourisme.com/decouvrez-marseille/calanques-plages-et-nature/randonnees/randonnee-au-frioul-sur-lile-de-ratonneau-marseille-7eme-fr-4048183"
+   }
+  ]
+ },
+ "ile-du-levant": {
+  "nom": "Île du Levant",
+  "departement": "83",
+  "depart": "Port d'Hyères (TLV-TVM) ou gare maritime du Lavandou (Vedettes Îles d'Or)",
+  "html": "<p>Les deux compagnies qui desservent Le Levant acceptent les chiens gratuitement à bord, tenus en laisse.</p><ul><li>TLV-TVM (depuis Hyères) : passage gratuit ; les chiens de 1re et 2e catégorie doivent être muselés et tenus en laisse par un majeur.</li><li>Vedettes Îles d'Or (depuis Le Lavandou) : chiens tenus en laisse, sans coût supplémentaire.</li><li>Sur l'île, Vedettes Îles d'Or indique : chiens autorisés en laisse, interdits sur la plage des Grottes. La brochure 2026 de TLV-TVM mentionne « chiens autorisés uniquement dans le village et tenus en laisse », sans préciser l'île : confirme auprès de la compagnie.</li></ul>",
+  "sources": [
+   {
+    "label": "TLV-TVM — FAQ (extraits de recherche du 19/12/2026)",
+    "url": "https://www.tlv-tvm.com/contact-faq"
+   },
+   {
+    "label": "TLV-TVM — Guide horaire 2026 (extraits de recherche du 19/12/2026)",
+    "url": "https://www.tlv-tvm.com/wp-content/uploads/2026/02/TLV_-_Guide_Horaire_2026-janvier-V1-1.pdf"
+   },
+   {
+    "label": "Vedettes Îles d'Or — FAQ (extraits de recherche du 19/12/2026)",
+    "url": "https://www.vedettesilesdor.fr/faq"
+   },
+   {
+    "label": "Vedettes Îles d'Or — Île du Levant (extraits de recherche du 19/12/2026)",
+    "url": "https://www.vedettesilesdor.fr/excursions/ile-du-levant"
+   }
+  ]
+ },
+ "ile-des-embiez": {
+  "nom": "Île des Embiez",
+  "departement": "83",
+  "depart": "Port du Brusc (Six-Fours-les-Plages) ; la liaison depuis Sanary était fermée fin 2026",
+  "html": "<p>Les chiens sont admis à bord de la navette de l'île des Embiez, tenus en laisse, et le billet du chien est payant selon la saison.</p><ul><li>Conditions de transport : tous les chiens en laisse, jamais sur les sièges ; chiens de 1re et 2e catégorie muselés et en laisse ; le capitaine peut refuser un animal à risque.</li><li>Tarif chien, billet journée depuis Le Brusc : 5 € en 2026 (moyenne et haute saison) ; gratuit du 1er novembre au 31 décembre 2026.</li><li>Sur l'île, le port demande de tenir son chien en laisse ; l'office de tourisme précise que les catégories 1 et 2 ne sont pas acceptées et que la laisse s'impose aussi sur les plages et pendant la baignade.</li></ul>",
+  "sources": [
+   {
+    "label": "Île des Embiez — Conditions générales de vente et de transport (extraits de recherche du 19/12/2026)",
+    "url": "https://www.iledesembiez.com/conditions-generales-vente/"
+   },
+   {
+    "label": "Île des Embiez — Tarifs de la traversée (extraits de recherche du 19/12/2026)",
+    "url": "https://www.iledesembiez.com/venir/billetterie/tarifs-traversee"
+   },
+   {
+    "label": "Port Saint-Pierre des Embiez — règles d'or (extraits de recherche du 19/12/2026)",
+    "url": "https://www.lesilespaulricard.com/port"
+   },
+   {
+    "label": "Provence-Alpes-Côte d'Azur Tourisme — Plages et criques de l'île des Embiez (extraits de recherche du 19/12/2026)",
+    "url": "https://provence-alpes-cotedazur.com/que-faire/detente-et-loisirs/toutes-les-activites-detente-et-loisirs/les-plages-et-criques-de-lile-des-embiez-six-fours-les-plages-fr-5088356"
+   }
+  ]
+ },
+ "ile-verte-la-ciotat": {
+  "nom": "Île Verte (La Ciotat)",
+  "departement": "13",
+  "depart": "Port-Vieux de La Ciotat (12 quai Général de Gaulle)",
+  "html": "<p>La navette Aquilade, qui relie le Port-Vieux de La Ciotat à l'île Verte en 15 minutes, accepte les chiens à bord comme sur l'île.</p><ul><li>Site de la navette : les animaux sont autorisés sur le bateau et sur l'île ; aucune règle de laisse ni tarif pour le chien n'est publié par la compagnie.</li><li>Office de tourisme de La Ciotat : chiens tenus en laisse sur la navette et le long des sentiers de l'île.</li><li>La navette circule d'avril à octobre ; il n'y a pas de poubelles sur l'île, prévois un sac pour rapporter les déchets.</li></ul>",
+  "sources": [
+   {
+    "label": "Navette de l'île Verte — FAQ et Avant de partir (extraits de recherche du 19/12/2026)",
+    "url": "https://www.laciotat-ileverte.com/faq"
+   },
+   {
+    "label": "Office de tourisme de La Ciotat — Profiter à La Ciotat avec son chien (extraits de recherche du 19/12/2026)",
+    "url": "https://www.destinationlaciotat.com/sejourner/les-infos-pratiques/profiter-a-la-ciotat-avec-son-chien-toutourisme"
+   }
+  ]
+ }
+}
