@@ -32,3 +32,12 @@ Nièvre (Guérigny, Raveau : pas de règle chiens), Pays Viking/cap Lévi, Radul
 - Photos et `order` 105839-105852 attribués.
 - Mis de côté (`57-88-68/a-revoir/`) : lac de la Plaine (3 doutes, règle de la plage contradictoire). Écartés : Lindre, Hirbach, Gondrexange (Moselle, sources trop minces), lac de la Maix, lac de Millieu, Lalleyriat, étang Bull, lac de la Mouche.
 - **Total des fiches stockées : 227.**
+
+## 2e vague du 19/12/2026 : 10 fiches
+
+- **Guadeloupe** : sentier de la Pointe des Châteaux (chiens interdits même en laisse, Parc national de la Guadeloupe).
+- **Lacs** : Fontclaire (Puivert, 11 : arrêté communal, laisse, plage et eau interdites), plan d'eau de Vieure (03 : laisse, plage et eau interdites), lac de Monampteuil / Axo'Plage (02 : animaux non autorisés), plans d'eau du Prieuré (Saint-Hilaire-du-Harcouët, 50 : animaux acceptés).
+- **Sites** : chapelle Notre-Dame du Haut (Ronchamp, chiens interdits partout), abbaye de Flaran (interdits sauf chiens-guides), village de Larressingle (en laisse), jardins de Coursiana (La Romieu, en laisse, réouverture en avril), musée Guerre et Paix (Novion-Porcien, interdits).
+- Photos et `order` 105853-105862.
+- Écartés : outre-mer (Guyane, Martinique, Mayotte, sentiers de la Réunion : aucune règle chiens officielle), caniparcs de Vesoul et de Besançon, fort de Charlemont, château de Lavardens, Laprade-Basse, Ginouze, Ailette, Ganguise, Camboux, Bellegarde, étangs de la Manche et de l'Allier.
+- **Total des fiches stockées : 237.**

@@ -225,3 +225,13 @@ propositions/nouvelles-fiches/france-2026-12/52-51-55-92/lac-etang-saint-cucufa-
 propositions/nouvelles-fiches/france-2026-12/52-51-55-92/lac-etangs-outines-giffaumont-champaubert-51.njk
 propositions/nouvelles-fiches/france-2026-12/57-88-68/lac-fischboedle-metzeral-68.njk
 propositions/nouvelles-fiches/france-2026-12/57-88-68/lac-plan-eau-remiremont-88.njk
+propositions/nouvelles-fiches/france-2026-12/lacs-50-02-30-03-11/lac-axoplage-monampteuil-02.njk
+propositions/nouvelles-fiches/france-2026-12/lacs-50-02-30-03-11/lac-fontclaire-puivert-11.njk
+propositions/nouvelles-fiches/france-2026-12/lacs-50-02-30-03-11/lac-plan-eau-vieure-03.njk
+propositions/nouvelles-fiches/france-2026-12/lacs-50-02-30-03-11/lac-plans-eau-prieure-saint-hilaire-du-harcouet-50.njk
+propositions/nouvelles-fiches/france-2026-12/outre-mer-2/balade-pointe-des-chateaux-saint-francois-971.njk
+propositions/nouvelles-fiches/france-2026-12/sites-70-25-32-08/activite-abbaye-flaran-valence-sur-baise-32.njk
+propositions/nouvelles-fiches/france-2026-12/sites-70-25-32-08/activite-chapelle-notre-dame-du-haut-ronchamp-70.njk
+propositions/nouvelles-fiches/france-2026-12/sites-70-25-32-08/activite-jardins-coursiana-la-romieu-32.njk
+propositions/nouvelles-fiches/france-2026-12/sites-70-25-32-08/activite-musee-guerre-et-paix-novion-porcien-08.njk
+propositions/nouvelles-fiches/france-2026-12/sites-70-25-32-08/activite-village-larressingle-32.njk
