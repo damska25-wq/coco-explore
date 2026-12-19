@@ -402,3 +402,15 @@ propositions/affiliation-camping-and-co/stock-2026-12/corse-roussillon/camping-l
 propositions/affiliation-camping-and-co/stock-2026-12/corse-roussillon/camping-milella-viggianello-2a.njk
 propositions/affiliation-camping-and-co/stock-2026-12/corse-roussillon/camping-taxo-les-pins-argeles-sur-mer-66.njk
 propositions/affiliation-camping-and-co/stock-2026-12/corse-roussillon/camping-vigna-maggiore-olmeto-2a.njk
+propositions/nouvelles-fiches/annecy-2026-12/activite-annecy-city-tour-annecy-74.njk
+propositions/nouvelles-fiches/annecy-2026-12/activite-cani-paddle-ncy-sup-sevrier-74.njk
+propositions/nouvelles-fiches/annecy-2026-12/activite-ecomusee-bois-foret-thones-74.njk
+propositions/nouvelles-fiches/annecy-2026-12/activite-grotte-cascade-seythenex-faverges-seythenex-74.njk
+propositions/nouvelles-fiches/annecy-2026-12/activite-jardins-secrets-vaulx-74.njk
+propositions/nouvelles-fiches/annecy-2026-12/activite-musee-cordonnerie-alby-sur-cheran-74.njk
+propositions/nouvelles-fiches/annecy-2026-12/activite-musee-paccard-sevrier-74.njk
+propositions/nouvelles-fiches/dogwash-washme-sud-2026-12/dogwash-washme-berre-l-etang-13.njk
+propositions/nouvelles-fiches/dogwash-washme-sud-2026-12/dogwash-washme-fuveau-13.njk
+propositions/nouvelles-fiches/dogwash-washme-sud-2026-12/dogwash-washme-grasse-06.njk
+propositions/nouvelles-fiches/dogwash-washme-sud-2026-12/dogwash-washme-marseille-grand-littoral-13.njk
+propositions/nouvelles-fiches/dogwash-washme-sud-2026-12/dogwash-washme-saintes-maries-de-la-mer-13.njk

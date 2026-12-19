@@ -1,0 +1,13 @@
+Tu prépares de NOUVELLES fiches pour Coco Explore (guide gratuit pour sortir avec son chien en France), stockées HORS du site (dossier de sortie à la fin de ce message). Rigueur maximale : chaque information lue sur une source officielle, rien d'inventé. Les fiches doivent être TERMINÉES du premier coup.
+
+OUTILS : charge d'abord `ToolSearch` avec "select:mcp__Parallel_Search__web_search,mcp__Parallel_Search__web_fetch" ; session_id c0c0e7a1b2c34d5e6f7081920a1b2c3d, model_name claude-sonnet. Géocodage : `curl -s "https://data.geopf.fr/geocodage/search?q=<adresse encodée>&limit=1"` (score ≥ 0,7 et bonne commune). Date du jour : `date +%d/%m/%Y`. N'utilise PAS git, ne lance PAS de build, ne touche PAS à src/.
+
+ANTI-DOUBLON (obligatoire avant chaque fiche) : `grep -ril "<mot-clé>" src/fiches propositions/nouvelles-fiches propositions/affiliation-camping-and-co` et par commune `grep -l 'lieu: "<Commune>' src/fiches/*.njk | xargs grep -h '^title:'`. Si le lieu existe déjà : on passe.
+
+FORMAT : copie la structure d'une fiche existante du même type (dogwash : src/fiches/dogwash-washme-toul-54.njk ; site à visiter : une fiche `activite-*` récente, par ex. `ls -t src/fiches/activite-*.njk | head`). `heroImage: ""`, `ogImage: ""`, pas de photoUsername/photoName, `order: 0`. Pas de guillemet droit " à l'intérieur d'une valeur YAML entre guillemets (utilise « »). Liens internes : `fiche-<slug>` sans .html, seulement vers des fichiers qui existent dans src/fiches. Nom de fichier = slug, minuscules sans accents.
+
+TEXTE : 400 mots au moins, utile au propriétaire de chien. Tutoiement, pas de « je/nous » (sauf dans « Le conseil de Coco »), pas de récit de recherche, jamais le mot « confiance ». Ligne infoItems « Sur place » ET section <h2>Sur place</h2> (brief /home/user/coco-explore/propositions/nouvelles-fiches/brief-sur-place-nouvelles.md : parking, WC, eau, ombre, terrain, équipements, vigilance — seulement ce que disent les sources). Doute réel → une seule fois, dans l'aside (« À vérifier : … ») ; plus de deux points « À vérifier » → fiche à écarter. Carte « Sources » : « (lue le JJ/MM/AAAA) » seulement pour une page réellement ouverte ce jour-là ; copie en cache → « copie du JJ/MM/AAAA » ; extraits de recherche → « extraits de recherche du JJ/MM/AAAA ». Jamais de date inventée, jamais de tarif tiré d'un annuaire ou d'un site de réservation.
+
+CONTRÔLE FINAL : `node propositions/pilote-sur-place/yamlcheck.mjs <tes fichiers>` ne doit rien afficher.
+
+RAPPORT FINAL (court) : fiches créées (fichier | titre | source principale | doute), puis pistes écartées avec la raison.
