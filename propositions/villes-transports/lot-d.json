@@ -1,71 +1,116 @@
 {
   "ajaccio-avec-son-chien": {
     "reseau": "Muvistrada (CAPA)",
-    "html": "<p>À Ajaccio, le règlement des transports en commun de l'agglomération admet les chiens à bord, avec des conditions selon la catégorie.</p><ul><li>Les chiens qui ne sont ni de 1re ni de 2e catégorie sont admis, tenus en laisse ou transportés dans un panier.</li><li>Les chiens de 2e catégorie sont admis, muselés et tenus en laisse ; ceux de 1re catégorie sont interdits.</li><li>Le règlement ne prévoit pas de titre de transport pour le chien. Tu restes responsable des dégâts qu'il pourrait causer.</li><li>Le règlement s'applique à l'ensemble des services de transports en commun de l'agglomération, pas seulement aux bus.</li></ul>",
+    "html": "<p>À Ajaccio, le règlement des transports en commun de l'agglomération admet les chiens à bord, avec des conditions selon la catégorie.</p><ul><li>Les chiens qui ne sont ni de 1re ni de 2e catégorie sont admis, tenus en laisse ou transportés dans un panier.</li><li>Les chiens de 2e catégorie sont admis, muselés et tenus en laisse ; ceux de 1re catégorie sont interdits.</li><li>Les chiens guides d'aveugle ou d'assistance sont admis gratuitement ; le règlement ne mentionne pas de tarif pour les autres chiens. Le propriétaire est responsable des dégâts que son chien pourrait causer.</li><li>Les autres services du réseau (navettes comprises) appliquent les mêmes conditions que les bus.</li></ul>",
     "sources": [
-      {"label": "CAPA — Règlement d'exploitation des réseaux de transport en commun, article 2.4 (extraits de recherche du 19/12/2026)", "url": "https://www.capamove.corsica/wp-content/uploads/2025/10/REGLEMENTEXPLOITATION_TC_CAPA_vDef.pdf"}
+      {
+        "label": "CAPA — Règlement d'exploitation des réseaux de transport en commun, article 2.4 (copie du 15/12/2026)",
+        "url": "https://www.capamove.corsica/wp-content/uploads/2025/10/REGLEMENTEXPLOITATION_TC_CAPA_vDef.pdf"
+      }
     ]
   },
   "pau-avec-son-chien": {
     "reseau": "Idelis",
-    "html": "<p>À Pau, le règlement d'Idelis interdit les chiens dans les bus, même tenus en laisse : seuls les petits animaux en sac, panier ou cage fermés sont admis.</p><ul><li>Les animaux de petite taille voyagent gratuitement, dans un panier, un sac ou une cage convenablement fermé.</li><li>Ils ne doivent ni salir, ni gêner les autres clients, ni occuper une place assise.</li><li>Les chiens guides et d'assistance sont admis gratuitement.</li><li>La règle vaut pour le bus à haut niveau de service Febus, les bus, Libertis et Idelis à la demande.</li></ul>",
+    "html": "<p>À Pau, le règlement d'Idelis interdit les chiens dans les bus, même tenus en laisse : seuls les petits animaux en sac, panier ou cage fermés sont admis.</p><ul><li>Les animaux de petite taille voyagent gratuitement, dans un panier, un sac ou une cage convenablement fermé.</li><li>Ils ne doivent ni salir, ni gêner les autres clients, ni occuper une place assise.</li><li>Les chiens guides et d'assistance sont admis gratuitement.</li><li>La règle vaut pour le bus à haut niveau de service Febus, les bus et le service Libertis.</li></ul>",
     "sources": [
-      {"label": "Idelis — Règlement public d'usage, articles 5.1 et 8.1 (extraits de recherche du 19/12/2026)", "url": "https://www.idelis.fr/fileadmin/Fichiers_client/RPU/RPU2019_definitif_approuve_2023_novembre_2026_Libre_acces.pdf"},
-      {"label": "Idelis — Foire aux questions (extraits de recherche du 19/12/2026)", "url": "https://www.idelis.fr/contact/faq"}
+      {
+        "label": "Idelis — Règlement public d'usage, articles 5.1 et 8.1 (lu le 19/12/2026)",
+        "url": "https://www.idelis.fr/fileadmin/Fichiers_client/RPU/RPU2019_definitif_approuve_2023_novembre_2026_Libre_acces.pdf"
+      },
+      {
+        "label": "Idelis — Foire aux questions (lu le 19/12/2026)",
+        "url": "https://www.idelis.fr/contact/faq"
+      }
     ]
   },
   "biarritz-avec-son-chien": {
     "reseau": "Txik Txak (Chronoplus)",
-    "html": "<p>Sur le réseau Txik Txak, qui dessert Biarritz et l'agglomération, seuls les chiens de petite taille portés dans un sac ou un panier fermé sont admis, gratuitement.</p><ul><li>Le sac, le panier ou la cage ne doit pas dépasser 0,45 m dans sa plus grande longueur.</li><li>Le chien ne doit ni salir, ni gêner les autres voyageurs ou le conducteur.</li><li>Les chiens guides et d'assistance sont admis gratuitement.</li><li>Les autres chiens, même tenus en laisse, ne sont pas mentionnés comme admis : le règlement dit que les animaux ne sont pas admis à bord, sauf ces cas.</li></ul>",
+    "html": "<p>Sur le réseau Txik Txak, qui dessert Biarritz et l'agglomération, seuls les chiens de petite taille portés dans un sac ou un panier fermé sont admis, gratuitement.</p><ul><li>Le sac, le panier ou la cage ne doit pas dépasser 0,45 m dans sa plus grande longueur.</li><li>Le chien ne doit ni salir, ni gêner les autres voyageurs ou le conducteur.</li><li>Les chiens guides et d'assistance sont admis gratuitement.</li><li>Les autres chiens, même tenus en laisse, ne font pas partie des cas admis : le règlement dit que les animaux ne sont pas admis à bord, sauf ces cas.</li></ul>",
     "sources": [
-      {"label": "Txik Txak — Règlement public d'usage du 5 août 2025, article 2.3.3 (extraits de recherche du 19/12/2026)", "url": "https://storage.googleapis.com/is-wp-93-prod/uploads-prod/2025/08/Reglement-public-dusage-2025_08_05.pdf"}
+      {
+        "label": "Txik Txak — Règlement public d'usage du 5 août 2025, article 2.3.3 (copie du 02/09/2026)",
+        "url": "https://storage.googleapis.com/is-wp-93-prod/uploads-prod/2025/08/Reglement-public-dusage-2025_08_05.pdf"
+      }
     ]
   },
   "tarbes-avec-son-chien": {
     "reseau": "TLP Mobilités",
-    "html": "<p>À Tarbes, le réseau TLP Mobilités tolère les animaux dans les bus s'ils sont dans un panier.</p><ul><li>La consigne affichée dans le mode d'emploi du bus du réseau : la présence des animaux est tolérée s'ils sont dans un panier. Elle ne parle pas des grands chiens en laisse.</li><li>Pour le service Handibus, les chiens d'assistance sont admis et les petits animaux le sont dans une cage ou un panier tenu par leur propriétaire ; la présence de l'animal doit être signalée à la réservation.</li><li>Le règlement du réseau classe le non-respect des conditions d'accès des animaux parmi les infractions.</li></ul>",
+    "html": "<p>À Tarbes, le réseau TLP Mobilités tolère les animaux dans les bus s'ils sont dans un panier.</p><ul><li>La consigne du guide du réseau : la présence des animaux est tolérée s'ils sont dans un panier. Elle ne parle pas des grands chiens en laisse.</li><li>Pour le service Handibus, les chiens d'assistance pour non-voyants sont admis gratuitement et les petits animaux le sont dans une cage ou un panier porté par leur propriétaire ; la présence de l'animal doit être signalée à la réservation.</li></ul>",
     "sources": [
-      {"label": "TLP Mobilités — Se déplacer à Lourdes, guide du réseau, « Le bus mode d'emploi » (extraits de recherche du 19/12/2026)", "url": "https://storage.googleapis.com/is-wp-59-prod/uploads-prod/2025/05/VF-DIGITAL.pdf"},
-      {"label": "TLP Mobilités — Règlement Handibus, article 4.4 (extraits de recherche du 19/12/2026)", "url": "https://www.tlp-mobilites.com/reglement-dutilisation-du-service-service-tpmr-handibus"}
+      {
+        "label": "TLP Mobilités — Se déplacer à Lourdes, guide du réseau, « Le bus mode d'emploi » (copie du 11/09/2026)",
+        "url": "https://storage.googleapis.com/is-wp-59-prod/uploads-prod/2025/05/VF-DIGITAL.pdf"
+      },
+      {
+        "label": "TLP Mobilités — Règlement Handibus, article 4.4 (copie du 11/12/2026)",
+        "url": "https://www.tlp-mobilites.com/reglement-dutilisation-du-service-service-tpmr-handibus"
+      }
     ]
   },
   "beziers-avec-son-chien": {
     "reseau": "Beemob",
     "html": "<p>À Béziers, le règlement du réseau Beemob accepte les chiens tenus en laisse et muselés, gratuitement et dans la limite d'un chien par personne.</p><ul><li>À partir du deuxième chien en laisse, un titre de transport valide est à acheter pour chaque chien supplémentaire.</li><li>Les petits animaux domestiques sont aussi admis dans un panier, un sac ou une cage fermé, sur les genoux.</li><li>Les chiens sont interdits sur les sièges ; les chiens de 1re catégorie sont interdits à bord.</li><li>Les chiens guides et d'assistance sont admis gratuitement.</li></ul>",
     "sources": [
-      {"label": "Beemob — Voyager en bus, mode d'emploi (copie du 16/12/2026)", "url": "https://beemob.fr/fr/Ed0-Reglementations.html"}
+      {
+        "label": "Beemob — Voyager en bus, mode d'emploi (copie du 16/12/2026)",
+        "url": "https://beemob.fr/fr/Ed0-Reglementations.html"
+      }
     ]
   },
   "carcassonne-avec-son-chien": {
     "reseau": "RTCA (Linéa)",
     "html": "<p>À Carcassonne, le règlement du réseau RTCA interdit les chiens à bord, sauf les chiens guides et d'assistance et les petits animaux dans un contenant fermé.</p><ul><li>Une tolérance existe pour les animaux domestiques de petite taille transportés dans un panier, un sac ou une cage convenablement fermé.</li><li>L'animal ne doit pas occuper une place assise, ni salir ou incommoder les voyageurs.</li><li>Les chiens d'assistance, y compris les chiens élèves guides d'aveugle, sont admis.</li><li>Les NAC (rats, serpents, araignées…) sont formellement interdits.</li></ul>",
     "sources": [
-      {"label": "RTCA — Règlement intérieur du réseau, version de juin 2024, article 2.7 (extraits de recherche du 19/12/2026)", "url": "https://img-scoop-cms.airweb.fr/uploads/sites/8/R%C3%A8glement-int%C3%A9rieur-r%C3%A9seau-RTCA-version-juin-2024.pdf"},
-      {"label": "RTCA — Extrait du règlement affiché (extraits de recherche du 19/12/2026)", "url": "https://img-scoop-cms.airweb.fr/uploads/sites/8/A3-R%C3%A8glements.pdf"}
+      {
+        "label": "RTCA — Règlement intérieur du réseau, version de juin 2024, article 2.7 (lu le 19/12/2026)",
+        "url": "https://img-scoop-cms.airweb.fr/uploads/sites/8/R%C3%A8glement-int%C3%A9rieur-r%C3%A9seau-RTCA-version-juin-2024.pdf"
+      },
+      {
+        "label": "RTCA — Extrait du règlement affiché (copie du 28/11/2026)",
+        "url": "https://img-scoop-cms.airweb.fr/uploads/sites/8/A3-R%C3%A8glements.pdf"
+      }
     ]
   },
   "albi-avec-son-chien": {
     "reseau": "LibéA",
-    "html": "<p>À Albi, le règlement intérieur de LibéA n'admet gratuitement que les chiens guides et les petits animaux transportés dans un sac ou équivalent.</p><ul><li>Le petit animal ne doit pas occuper une place ni incommoder les autres usagers.</li><li>Les chiens de 1re et de 2e catégorie sont interdits dans les véhicules.</li><li>Le règlement s'applique aux lignes régulières, périurbaines, au transport à la demande et au transport pour personnes à mobilité réduite.</li><li>Le propriétaire est seul responsable des dégradations ou accidents causés par son animal.</li></ul>",
+    "html": "<p>À Albi, le règlement intérieur de LibéA n'admet gratuitement que les chiens guides et les petits animaux transportés dans un sac ou équivalent.</p><ul><li>Les chiens guides doivent être tenus par un harnais spécial.</li><li>Le petit animal ne doit pas occuper une place ni incommoder les autres usagers.</li><li>Les chiens de 1re et de 2e catégorie sont interdits dans les véhicules.</li><li>Le propriétaire est seul responsable des dégradations ou accidents causés par son animal. La FAQ du réseau résume : seuls sont tolérés les animaux dans un panier et les chiens guides.</li></ul>",
     "sources": [
-      {"label": "LibéA — Règlement intérieur du service public des transports (extraits de recherche du 19/12/2026)", "url": "https://www.libea-mobilites.fr/wp-content/uploads/sites/4/2026/03/Reglements-transports-libeA.pdf"},
-      {"label": "LibéA — Foire aux questions (extraits de recherche du 19/12/2026)", "url": "https://www.libea-mobilites.fr/sinformer/faq-foire-aux-questions"}
+      {
+        "label": "LibéA — Règlement intérieur du service public des transports (copie du 19/09/2026)",
+        "url": "https://www.libea-mobilites.fr/wp-content/uploads/sites/4/2026/03/Reglements-transports-libeA.pdf"
+      },
+      {
+        "label": "LibéA — Foire aux questions (copie du 03/12/2026)",
+        "url": "https://www.libea-mobilites.fr/sinformer/faq-foire-aux-questions"
+      }
     ]
   },
   "montauban-avec-son-chien": {
     "reseau": "Transports du Grand Montauban",
     "html": "<p>À Montauban, le règlement du réseau urbain n'accepte que les petits animaux dans un panier fermé et les chiens guides ou d'assistance.</p><ul><li>Les animaux de petite taille voyagent sur les genoux, dans un panier convenablement fermé.</li><li>Ils ne doivent ni salir ni incommoder les voyageurs.</li><li>Les chiens guides d'aveugle ou d'assistance sont admis, avec la mention sur la carte d'invalidité.</li><li>Le propriétaire reste responsable des dégâts causés par son animal à bord.</li></ul>",
     "sources": [
-      {"label": "SEMTM — Règlement réseau urbain, article 3.2.5 (extraits de recherche du 19/12/2026)", "url": "https://montgm.com/wp-content/uploads/2025/01/Reglement-Urbain-SEMTM.pdf"},
-      {"label": "Transports du Grand Montauban — Le règlement (extraits de recherche du 19/12/2026)", "url": "https://montgm.com/reglement"}
+      {
+        "label": "SEMTM — Règlement réseau urbain, article 3.2.5 (copie du 05/12/2026)",
+        "url": "https://montgm.com/wp-content/uploads/2025/01/Reglement-Urbain-SEMTM.pdf"
+      },
+      {
+        "label": "Transports du Grand Montauban — Le règlement (lu le 19/12/2026)",
+        "url": "https://montgm.com/reglement"
+      }
     ]
   },
   "cannes-avec-son-chien": {
     "reseau": "Palm Bus",
-    "html": "<p>À Cannes, le réseau Palm Bus tolère les grands chiens en laisse et muselés, et accepte les petits chiens dans un panier ou sur les genoux.</p><ul><li>Les chiens de grande taille sont tolérés à condition d'être tenus en laisse, muselés et de respecter les impératifs du service (propreté, circulation dans le véhicule).</li><li>Les chiens de petite taille peuvent être maintenus dans un panier ou sur les genoux.</li><li>Les chiens d'assistance sont les bienvenus.</li><li>Pas de chien de catégorie 1 ni d'animal dangereux.</li></ul>",
+    "html": "<p>À Cannes, la FAQ du réseau Palm Bus tolère les grands chiens en laisse et muselés, et accepte les petits chiens dans un panier ou sur les genoux.</p><ul><li>Les chiens de grande taille sont tolérés à condition d'être tenus en laisse, muselés et de respecter les impératifs du service (propreté, circulation dans le véhicule).</li><li>Les chiens de petite taille peuvent être maintenus dans un panier ou sur les genoux.</li><li>Les chiens d'assistance sont les bienvenus.</li><li>Pas de chien de catégorie 1 ni d'animal dangereux. La page « Le réseau » du site ne cite que les chiens de petite taille : en cas de doute, demande au conducteur.</li></ul>",
     "sources": [
-      {"label": "Palm Bus — Foire aux questions (extraits de recherche du 19/12/2026)", "url": "https://palmdeplacements.fr/faq"},
-      {"label": "Palm Bus — Le réseau, bien voyager (extraits de recherche du 19/12/2026)", "url": "https://palmdeplacements.fr/le-reseau"}
+      {
+        "label": "Palm Bus — Foire aux questions (copie du 17/12/2026)",
+        "url": "https://palmdeplacements.fr/faq"
+      },
+      {
+        "label": "Palm Bus — Le réseau, bien voyager (copie du 08/12/2026)",
+        "url": "https://palmdeplacements.fr/le-reseau"
+      }
     ]
   }
 }

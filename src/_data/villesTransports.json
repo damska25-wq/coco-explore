@@ -373,48 +373,48 @@
  },
  "ajaccio-avec-son-chien": {
   "reseau": "Muvistrada (CAPA)",
-  "html": "<p>À Ajaccio, le règlement des transports en commun de l'agglomération admet les chiens à bord, avec des conditions selon la catégorie.</p><ul><li>Les chiens qui ne sont ni de 1re ni de 2e catégorie sont admis, tenus en laisse ou transportés dans un panier.</li><li>Les chiens de 2e catégorie sont admis, muselés et tenus en laisse ; ceux de 1re catégorie sont interdits.</li><li>Le règlement ne prévoit pas de titre de transport pour le chien. Tu restes responsable des dégâts qu'il pourrait causer.</li><li>Le règlement s'applique à l'ensemble des services de transports en commun de l'agglomération, pas seulement aux bus.</li></ul>",
+  "html": "<p>À Ajaccio, le règlement des transports en commun de l'agglomération admet les chiens à bord, avec des conditions selon la catégorie.</p><ul><li>Les chiens qui ne sont ni de 1re ni de 2e catégorie sont admis, tenus en laisse ou transportés dans un panier.</li><li>Les chiens de 2e catégorie sont admis, muselés et tenus en laisse ; ceux de 1re catégorie sont interdits.</li><li>Les chiens guides d'aveugle ou d'assistance sont admis gratuitement ; le règlement ne mentionne pas de tarif pour les autres chiens. Le propriétaire est responsable des dégâts que son chien pourrait causer.</li><li>Les autres services du réseau (navettes comprises) appliquent les mêmes conditions que les bus.</li></ul>",
   "sources": [
    {
-    "label": "CAPA — Règlement d'exploitation des réseaux de transport en commun, article 2.4 (extraits de recherche du 19/12/2026)",
+    "label": "CAPA — Règlement d'exploitation des réseaux de transport en commun, article 2.4 (copie du 15/12/2026)",
     "url": "https://www.capamove.corsica/wp-content/uploads/2025/10/REGLEMENTEXPLOITATION_TC_CAPA_vDef.pdf"
    }
   ]
  },
  "pau-avec-son-chien": {
   "reseau": "Idelis",
-  "html": "<p>À Pau, le règlement d'Idelis interdit les chiens dans les bus, même tenus en laisse : seuls les petits animaux en sac, panier ou cage fermés sont admis.</p><ul><li>Les animaux de petite taille voyagent gratuitement, dans un panier, un sac ou une cage convenablement fermé.</li><li>Ils ne doivent ni salir, ni gêner les autres clients, ni occuper une place assise.</li><li>Les chiens guides et d'assistance sont admis gratuitement.</li><li>La règle vaut pour le bus à haut niveau de service Febus, les bus, Libertis et Idelis à la demande.</li></ul>",
+  "html": "<p>À Pau, le règlement d'Idelis interdit les chiens dans les bus, même tenus en laisse : seuls les petits animaux en sac, panier ou cage fermés sont admis.</p><ul><li>Les animaux de petite taille voyagent gratuitement, dans un panier, un sac ou une cage convenablement fermé.</li><li>Ils ne doivent ni salir, ni gêner les autres clients, ni occuper une place assise.</li><li>Les chiens guides et d'assistance sont admis gratuitement.</li><li>La règle vaut pour le bus à haut niveau de service Febus, les bus et le service Libertis.</li></ul>",
   "sources": [
    {
-    "label": "Idelis — Règlement public d'usage, articles 5.1 et 8.1 (extraits de recherche du 19/12/2026)",
+    "label": "Idelis — Règlement public d'usage, articles 5.1 et 8.1 (lu le 19/12/2026)",
     "url": "https://www.idelis.fr/fileadmin/Fichiers_client/RPU/RPU2019_definitif_approuve_2023_novembre_2026_Libre_acces.pdf"
    },
    {
-    "label": "Idelis — Foire aux questions (extraits de recherche du 19/12/2026)",
+    "label": "Idelis — Foire aux questions (lu le 19/12/2026)",
     "url": "https://www.idelis.fr/contact/faq"
    }
   ]
  },
  "biarritz-avec-son-chien": {
   "reseau": "Txik Txak (Chronoplus)",
-  "html": "<p>Sur le réseau Txik Txak, qui dessert Biarritz et l'agglomération, seuls les chiens de petite taille portés dans un sac ou un panier fermé sont admis, gratuitement.</p><ul><li>Le sac, le panier ou la cage ne doit pas dépasser 0,45 m dans sa plus grande longueur.</li><li>Le chien ne doit ni salir, ni gêner les autres voyageurs ou le conducteur.</li><li>Les chiens guides et d'assistance sont admis gratuitement.</li><li>Les autres chiens, même tenus en laisse, ne sont pas mentionnés comme admis : le règlement dit que les animaux ne sont pas admis à bord, sauf ces cas.</li></ul>",
+  "html": "<p>Sur le réseau Txik Txak, qui dessert Biarritz et l'agglomération, seuls les chiens de petite taille portés dans un sac ou un panier fermé sont admis, gratuitement.</p><ul><li>Le sac, le panier ou la cage ne doit pas dépasser 0,45 m dans sa plus grande longueur.</li><li>Le chien ne doit ni salir, ni gêner les autres voyageurs ou le conducteur.</li><li>Les chiens guides et d'assistance sont admis gratuitement.</li><li>Les autres chiens, même tenus en laisse, ne font pas partie des cas admis : le règlement dit que les animaux ne sont pas admis à bord, sauf ces cas.</li></ul>",
   "sources": [
    {
-    "label": "Txik Txak — Règlement public d'usage du 5 août 2025, article 2.3.3 (extraits de recherche du 19/12/2026)",
+    "label": "Txik Txak — Règlement public d'usage du 5 août 2025, article 2.3.3 (copie du 02/09/2026)",
     "url": "https://storage.googleapis.com/is-wp-93-prod/uploads-prod/2025/08/Reglement-public-dusage-2025_08_05.pdf"
    }
   ]
  },
  "tarbes-avec-son-chien": {
   "reseau": "TLP Mobilités",
-  "html": "<p>À Tarbes, le réseau TLP Mobilités tolère les animaux dans les bus s'ils sont dans un panier.</p><ul><li>La consigne affichée dans le mode d'emploi du bus du réseau : la présence des animaux est tolérée s'ils sont dans un panier. Elle ne parle pas des grands chiens en laisse.</li><li>Pour le service Handibus, les chiens d'assistance sont admis et les petits animaux le sont dans une cage ou un panier tenu par leur propriétaire ; la présence de l'animal doit être signalée à la réservation.</li><li>Le règlement du réseau classe le non-respect des conditions d'accès des animaux parmi les infractions.</li></ul>",
+  "html": "<p>À Tarbes, le réseau TLP Mobilités tolère les animaux dans les bus s'ils sont dans un panier.</p><ul><li>La consigne du guide du réseau : la présence des animaux est tolérée s'ils sont dans un panier. Elle ne parle pas des grands chiens en laisse.</li><li>Pour le service Handibus, les chiens d'assistance pour non-voyants sont admis gratuitement et les petits animaux le sont dans une cage ou un panier porté par leur propriétaire ; la présence de l'animal doit être signalée à la réservation.</li></ul>",
   "sources": [
    {
-    "label": "TLP Mobilités — Se déplacer à Lourdes, guide du réseau, « Le bus mode d'emploi » (extraits de recherche du 19/12/2026)",
+    "label": "TLP Mobilités — Se déplacer à Lourdes, guide du réseau, « Le bus mode d'emploi » (copie du 11/09/2026)",
     "url": "https://storage.googleapis.com/is-wp-59-prod/uploads-prod/2025/05/VF-DIGITAL.pdf"
    },
    {
-    "label": "TLP Mobilités — Règlement Handibus, article 4.4 (extraits de recherche du 19/12/2026)",
+    "label": "TLP Mobilités — Règlement Handibus, article 4.4 (copie du 11/12/2026)",
     "url": "https://www.tlp-mobilites.com/reglement-dutilisation-du-service-service-tpmr-handibus"
    }
   ]
@@ -434,25 +434,25 @@
   "html": "<p>À Carcassonne, le règlement du réseau RTCA interdit les chiens à bord, sauf les chiens guides et d'assistance et les petits animaux dans un contenant fermé.</p><ul><li>Une tolérance existe pour les animaux domestiques de petite taille transportés dans un panier, un sac ou une cage convenablement fermé.</li><li>L'animal ne doit pas occuper une place assise, ni salir ou incommoder les voyageurs.</li><li>Les chiens d'assistance, y compris les chiens élèves guides d'aveugle, sont admis.</li><li>Les NAC (rats, serpents, araignées…) sont formellement interdits.</li></ul>",
   "sources": [
    {
-    "label": "RTCA — Règlement intérieur du réseau, version de juin 2024, article 2.7 (extraits de recherche du 19/12/2026)",
+    "label": "RTCA — Règlement intérieur du réseau, version de juin 2024, article 2.7 (lu le 19/12/2026)",
     "url": "https://img-scoop-cms.airweb.fr/uploads/sites/8/R%C3%A8glement-int%C3%A9rieur-r%C3%A9seau-RTCA-version-juin-2024.pdf"
    },
    {
-    "label": "RTCA — Extrait du règlement affiché (extraits de recherche du 19/12/2026)",
+    "label": "RTCA — Extrait du règlement affiché (copie du 28/11/2026)",
     "url": "https://img-scoop-cms.airweb.fr/uploads/sites/8/A3-R%C3%A8glements.pdf"
    }
   ]
  },
  "albi-avec-son-chien": {
   "reseau": "LibéA",
-  "html": "<p>À Albi, le règlement intérieur de LibéA n'admet gratuitement que les chiens guides et les petits animaux transportés dans un sac ou équivalent.</p><ul><li>Le petit animal ne doit pas occuper une place ni incommoder les autres usagers.</li><li>Les chiens de 1re et de 2e catégorie sont interdits dans les véhicules.</li><li>Le règlement s'applique aux lignes régulières, périurbaines, au transport à la demande et au transport pour personnes à mobilité réduite.</li><li>Le propriétaire est seul responsable des dégradations ou accidents causés par son animal.</li></ul>",
+  "html": "<p>À Albi, le règlement intérieur de LibéA n'admet gratuitement que les chiens guides et les petits animaux transportés dans un sac ou équivalent.</p><ul><li>Les chiens guides doivent être tenus par un harnais spécial.</li><li>Le petit animal ne doit pas occuper une place ni incommoder les autres usagers.</li><li>Les chiens de 1re et de 2e catégorie sont interdits dans les véhicules.</li><li>Le propriétaire est seul responsable des dégradations ou accidents causés par son animal. La FAQ du réseau résume : seuls sont tolérés les animaux dans un panier et les chiens guides.</li></ul>",
   "sources": [
    {
-    "label": "LibéA — Règlement intérieur du service public des transports (extraits de recherche du 19/12/2026)",
+    "label": "LibéA — Règlement intérieur du service public des transports (copie du 19/09/2026)",
     "url": "https://www.libea-mobilites.fr/wp-content/uploads/sites/4/2026/03/Reglements-transports-libeA.pdf"
    },
    {
-    "label": "LibéA — Foire aux questions (extraits de recherche du 19/12/2026)",
+    "label": "LibéA — Foire aux questions (copie du 03/12/2026)",
     "url": "https://www.libea-mobilites.fr/sinformer/faq-foire-aux-questions"
    }
   ]
@@ -462,39 +462,39 @@
   "html": "<p>À Montauban, le règlement du réseau urbain n'accepte que les petits animaux dans un panier fermé et les chiens guides ou d'assistance.</p><ul><li>Les animaux de petite taille voyagent sur les genoux, dans un panier convenablement fermé.</li><li>Ils ne doivent ni salir ni incommoder les voyageurs.</li><li>Les chiens guides d'aveugle ou d'assistance sont admis, avec la mention sur la carte d'invalidité.</li><li>Le propriétaire reste responsable des dégâts causés par son animal à bord.</li></ul>",
   "sources": [
    {
-    "label": "SEMTM — Règlement réseau urbain, article 3.2.5 (extraits de recherche du 19/12/2026)",
+    "label": "SEMTM — Règlement réseau urbain, article 3.2.5 (copie du 05/12/2026)",
     "url": "https://montgm.com/wp-content/uploads/2025/01/Reglement-Urbain-SEMTM.pdf"
    },
    {
-    "label": "Transports du Grand Montauban — Le règlement (extraits de recherche du 19/12/2026)",
+    "label": "Transports du Grand Montauban — Le règlement (lu le 19/12/2026)",
     "url": "https://montgm.com/reglement"
    }
   ]
  },
  "cannes-avec-son-chien": {
   "reseau": "Palm Bus",
-  "html": "<p>À Cannes, le réseau Palm Bus tolère les grands chiens en laisse et muselés, et accepte les petits chiens dans un panier ou sur les genoux.</p><ul><li>Les chiens de grande taille sont tolérés à condition d'être tenus en laisse, muselés et de respecter les impératifs du service (propreté, circulation dans le véhicule).</li><li>Les chiens de petite taille peuvent être maintenus dans un panier ou sur les genoux.</li><li>Les chiens d'assistance sont les bienvenus.</li><li>Pas de chien de catégorie 1 ni d'animal dangereux.</li></ul>",
+  "html": "<p>À Cannes, la FAQ du réseau Palm Bus tolère les grands chiens en laisse et muselés, et accepte les petits chiens dans un panier ou sur les genoux.</p><ul><li>Les chiens de grande taille sont tolérés à condition d'être tenus en laisse, muselés et de respecter les impératifs du service (propreté, circulation dans le véhicule).</li><li>Les chiens de petite taille peuvent être maintenus dans un panier ou sur les genoux.</li><li>Les chiens d'assistance sont les bienvenus.</li><li>Pas de chien de catégorie 1 ni d'animal dangereux. La page « Le réseau » du site ne cite que les chiens de petite taille : en cas de doute, demande au conducteur.</li></ul>",
   "sources": [
    {
-    "label": "Palm Bus — Foire aux questions (extraits de recherche du 19/12/2026)",
+    "label": "Palm Bus — Foire aux questions (copie du 17/12/2026)",
     "url": "https://palmdeplacements.fr/faq"
    },
    {
-    "label": "Palm Bus — Le réseau, bien voyager (extraits de recherche du 19/12/2026)",
+    "label": "Palm Bus — Le réseau, bien voyager (copie du 08/12/2026)",
     "url": "https://palmdeplacements.fr/le-reseau"
    }
   ]
  },
  "poitiers-avec-son-chien": {
   "reseau": "Vitalis",
-  "html": "<p>Sur le réseau Vitalis, les animaux sont interdits à bord, sauf les petits animaux enfermés et tenus sur les genoux. Les gros chiens ne montent pas.</p><ul><li>Un petit chien doit être enfermé dans un panier ou un sac et tenu sur tes genoux, sans gêner les autres voyageurs.</li><li>Les chiens guides d'aveugle ou d'assistance sont admis gratuitement.</li><li>L'aide en ligne de Vitalis précise que seuls les petits animaux en sac ou en boîte de transport et les chiens guides sont acceptés dans le bus.</li><li>L'exploitant n'est pas responsable des dommages causés aux animaux ni de ceux qu'ils causent.</li></ul>",
+  "html": "<p>Sur le réseau Vitalis, les animaux sont interdits à bord, sauf les petits animaux enfermés et tenus sur les genoux. Les gros chiens ne montent pas.</p><ul><li>Un petit chien doit être enfermé et tenu sur tes genoux, sans gêner les autres voyageurs.</li><li>Les chiens guides d'aveugle ou d'assistance (carte mobilité inclusion « Invalidité » et « Priorité ») sont admis gratuitement et dispensés de muselière.</li><li>L'aide en ligne de Vitalis (article de 2022) ne cite que les petits animaux en sac ou boîte de transport et les chiens guides.</li><li>L'exploitant n'est pas responsable des dommages causés aux animaux ni de ceux qu'ils causent.</li></ul>",
   "sources": [
    {
-    "label": "Vitalis — Règlement des transports au 06/12/2024 (extraits de recherche du 19/12/2026)",
+    "label": "Vitalis — Règlement des transports au 06/12/2024 (lu le 19/12/2026)",
     "url": "https://www.vitalis-poitiers.fr/reglement"
    },
    {
-    "label": "Vitalis — Puis-je monter dans un bus avec mon chien ? (extraits de recherche du 19/12/2026)",
+    "label": "Vitalis — Puis-je monter dans un bus avec mon chien ? (copie du 12/12/2026)",
     "url": "https://aide.vitalis-poitiers.fr/hc/fr/articles/8214027786013-Puis-je-monter-dans-un-bus-avec-mon-chien"
    }
   ]
@@ -504,21 +504,21 @@
   "html": "<p>Sur le réseau TCL de Limoges, les animaux ne sont pas admis, sauf les petits chiens ou chats transportés sur tes genoux dans un panier fermé ou une cage bien enveloppée.</p><ul><li>Le petit animal ne doit ni salir ni incommoder les autres voyageurs.</li><li>Les chiens guides d'aveugles sont admis ; la FAQ du réseau cite aussi les chiens de la police et de la gendarmerie.</li><li>Les chiens d'attaque sont interdits dans les véhicules.</li><li>Un grand chien, même tenu en laisse, ne fait pas partie des cas prévus.</li></ul>",
   "sources": [
    {
-    "label": "TCL — Questions fréquentes, Bien voyager (extraits de recherche du 19/12/2026)",
+    "label": "TCL — Questions fréquentes, Bien voyager (copie du 06/12/2026)",
     "url": "https://www.stcl.fr/questions-frequentes"
    },
    {
-    "label": "TCL — Règlement voyageurs, article 1-3-6 (extraits de recherche du 19/12/2026)",
+    "label": "TCL — Règlement voyageurs, article 1-3-6 (copie du 14/07/2026)",
     "url": "https://storage.googleapis.com/is-wp-160-preprod/uploads-preprod/2026/03/2024-Reglt-Voyageurs-au-12.06.pdf"
    }
   ]
  },
  "lorient-avec-son-chien": {
   "reseau": "IziLo (Lorient Agglomération)",
-  "html": "<p>Sur les bus et les bateaux IziLo, les chiens sont acceptés sous conditions, y compris les chiens plus grands s'ils sont tenus en laisse et muselés.</p><ul><li>Sont autorisés : les chiens d'assistance, les chiens de petite taille dans un panier ou un sac, et les chiens tenus en laisse et muselés.</li><li>Les chiens de catégorie 1 sont interdits à bord.</li><li>La règle vaut pour les bus comme pour les bateaux du réseau.</li><li>Le guide ne parle pas de titre de transport pour le chien ; en cas de doute, demande à la Maison des mobilités (02 97 21 28 29).</li></ul>",
+  "html": "<p>Sur les bus et les bateaux IziLo, les chiens sont acceptés sous conditions, y compris les chiens plus grands s'ils sont tenus en laisse et muselés.</p><ul><li>Sont autorisés : les chiens d'assistance, les chiens de petite taille dans un panier ou un sac, et les chiens tenus en laisse et muselés.</li><li>Les chiens de catégorie 1 sont interdits à bord.</li><li>La règle vaut pour les bus comme pour les bateaux du réseau.</li><li>Le guide ne mentionne pas de titre de transport spécifique pour le chien.</li></ul>",
   "sources": [
    {
-    "label": "IziLo — Guide de toutes les mobilités 2025-2026, Comment voyager (extraits de recherche du 19/12/2026)",
+    "label": "IziLo — Guide de toutes les mobilités 2025-2026, Comment voyager (lu le 19/12/2026)",
     "url": "https://s3.eu-west-1.amazonaws.com/files.izilo.bzh/s3fs-public/documents/IziLo_Guide-mobilites_2025-2026.pdf"
    }
   ]
@@ -528,11 +528,11 @@
   "html": "<p>Sur le réseau Kicéo, tous les animaux sont interdits, sauf les chiens d'assistance et les petits animaux enfermés, qui voyagent gratuitement.</p><ul><li>Un petit animal doit être dans un panier, un sac ou une cage bien fermés et rester sur tes genoux, sans occuper de place assise.</li><li>Les chiens guides et d'assistance sont admis en laisse, sans muselière, avec un titre de transport valide pour leur maître.</li><li>Un chien trop grand pour voyager enfermé n'est pas admis.</li><li>Le conducteur peut te demander de descendre si l'animal gêne.</li></ul>",
   "sources": [
    {
-    "label": "Kicéo — Règlement du réseau, version juin 2026, article 15.03 (extraits de recherche du 19/12/2026)",
+    "label": "Kicéo — Règlement du réseau, article 15.03 (copie du 22/09/2026)",
     "url": "https://kiceo.montransportscolaire.net/transcol/infos/reglement-interieur-du-transport-scolaire.pdf"
    },
    {
-    "label": "Kicéo — Bien voyager (extraits de recherche du 19/12/2026)",
+    "label": "Kicéo — Bien voyager (copie du 09/12/2026)",
     "url": "https://www.kiceo.fr/bien-voyager"
    }
   ]
@@ -542,11 +542,11 @@
   "html": "<p>Sur le réseau QUB, les animaux sont interdits, sauf les chiens guides ou d'assistance et les petits animaux enfermés sur tes genoux.</p><ul><li>Le petit animal voyage dans un panier, un sac ou une cage bien fermés, installé sur tes genoux, sans occuper de place assise.</li><li>Les chiens guides et les chiens en formation à l'assistance sont admis, tenus en laisse et dispensés de muselière.</li><li>Il est interdit de laisser un animal seul dans un véhicule en stationnement sur un parc relais.</li><li>Un chien trop grand pour un sac n'est pas admis.</li></ul>",
   "sources": [
    {
-    "label": "QUB — Règlement d'exploitation, article 8.1 (extraits de recherche du 19/12/2026)",
+    "label": "QUB — Règlement d'exploitation, article 8.1 (copie du 06/11/2026)",
     "url": "http://www.qub.bzh/reglement-dexploitation-0"
    },
    {
-    "label": "QUB — Conseils pour bien voyager (extraits de recherche du 19/12/2026)",
+    "label": "QUB — Conseils pour bien voyager (copie du 11/12/2026)",
     "url": "https://www.qub.bzh/vous-qub/conseils-pour-bien-voyager-qub"
    }
   ]
@@ -556,18 +556,18 @@
   "html": "<p>Sur le réseau TUB, les animaux sont interdits à bord, sauf les chiens guides ou d'assistance et les petits animaux enfermés tenus sur les genoux.</p><ul><li>Seuls les chats et chiens de petite taille sont acceptés, dans un panier ou une cage fermée maintenu sur tes genoux.</li><li>Ils ne doivent pas gêner les autres voyageurs.</li><li>Les chiens guides et d'assistance sont admis, dispensés de muselière.</li><li>Les nouveaux animaux de compagnie (rongeurs, reptiles) sont refusés même en cage.</li></ul>",
   "sources": [
    {
-    "label": "TUB — Règlement d'exploitation, article 4.9 (extraits de recherche du 19/12/2026)",
+    "label": "TUB — Règlement d'exploitation, article 4.9 (copie du 14/12/2026)",
     "url": "http://tub.bzh/sites/default/files/annexes/pages/202600409%20-%20REGLEMENT%20D%27EXPLOITATION%20.pdf"
    },
    {
-    "label": "TUB — Besoin d'aide ? (extraits de recherche du 19/12/2026)",
+    "label": "TUB — Besoin d'aide ? (copie du 17/12/2026)",
     "url": "http://www.tub.bzh/contacts/besoin-daide"
    }
   ]
  },
  "le-mans-avec-son-chien": {
   "reseau": "Setram (tramway et bus)",
-  "html": "<p>Sur tout le réseau Setram, tramway comme bus, les animaux sont interdits, sauf les chiens guides et les petits animaux enfermés.</p><ul><li>Un petit animal doit être dans un panier, un sac ou une cage bien fermés, sans occuper de place assise ni gêner les voyageurs.</li><li>Les chiens guides d'aveugles et de malentendants sont admis muselés et tenus en laisse.</li><li>Un grand chien n'est pas prévu par le règlement.</li><li>Il est interdit de laisser un animal seul dans un véhicule sur un parking relais.</li></ul>",
+  "html": "<p>Sur tout le réseau Setram, tramway comme bus, les animaux sont interdits, sauf les chiens guides et les petits animaux enfermés.</p><ul><li>Un petit animal doit être dans un panier, un sac ou une cage bien fermés, sans occuper de place assise ni gêner les voyageurs ; il peut être demandé au propriétaire de descendre en cas de gêne.</li><li>Les chiens guides d'aveugles et de malentendants sont admis muselés et tenus en laisse.</li><li>Un grand chien n'est pas prévu par le règlement (version de juillet 2018).</li><li>Il est interdit de laisser un animal seul dans un véhicule sur un parking relais.</li></ul>",
   "sources": [
    {
     "label": "Setram — Règlement d'exploitation (version juillet 2018), article 8.1 (extraits de recherche du 19/12/2026)",
@@ -577,21 +577,21 @@
  },
  "laval-avec-son-chien": {
   "reseau": "TUL",
-  "html": "<p>Sur le réseau TUL, les animaux sont interdits, sauf les chiens guides ou d'assistance et les petits animaux enfermés qui restent sur tes genoux.</p><ul><li>Le petit animal voyage dans un panier, un sac ou une cage bien fermés, sans occuper de place assise ni gêner les autres.</li><li>Les chiens guides et d'assistance sont admis en laisse.</li><li>Le mode d'emploi du réseau demande une cage de transport pour les petits animaux.</li><li>Pour le transport à la demande TULIB, le petit animal doit être en cage et signalé à la réservation.</li></ul>",
+  "html": "<p>Sur le réseau TUL, les animaux sont interdits, sauf les chiens guides ou d'assistance et les petits animaux enfermés qui restent sur tes genoux.</p><ul><li>Le petit animal voyage dans un panier, un sac ou une cage bien fermés, sans occuper de place assise ni gêner les autres.</li><li>Les chiens guides et d'assistance sont admis en laisse.</li><li>Le mode d'emploi du réseau demande une cage de transport pour les petits animaux.</li><li>Pour le transport à la demande TULIB, le petit animal doit être en cage, à signaler lors de la réservation.</li></ul>",
   "sources": [
    {
-    "label": "Laval Agglomération — Règlement d'utilisation du service TUL, article 4.4 (extraits de recherche du 19/12/2026)",
+    "label": "Laval Agglomération — Règlement d'utilisation du service TUL, article 4.4 (lu le 19/12/2026)",
     "url": "https://www.agglo-laval.fr/fileadmin/Phototheque_agglo/Documents/Actes_decisionnels/D%C3%A9lib%C3%A9rations_CC/2026/CAL53DA26CC114BP_DSP_TRANSPORTS_URBAINS__AVENANT_N4_0510_ANNEXE_18_REGLEMENT_SERVICE_TUL1.pdf"
    },
    {
-    "label": "TUL — Bus mode d'emploi (extraits de recherche du 19/12/2026)",
+    "label": "TUL — Bus mode d'emploi (copie du 03/12/2026)",
     "url": "https://www.tul-laval.com/services/bus-mode-demploi"
    }
   ]
  },
  "la-roche-sur-yon-avec-son-chien": {
   "reseau": "Impulsyon",
-  "html": "<p>Sur le réseau Impulsyon, les animaux ne sont pas admis, sauf les chiens guides ou d'assistance et les petits animaux enfermés.</p><ul><li>Un petit animal doit être dans un panier, un sac ou une cage convenablement fermés, sans salir ni incommoder les autres voyageurs.</li><li>Les chiens guides d'aveugle ou d'assistance, et les élèves chiens guides portant leur gilet de travail, sont admis sans facturation supplémentaire.</li><li>Introduire un animal sans respecter ces conditions est interdit par le règlement.</li><li>Un chien trop grand pour être enfermé n'est pas admis.</li></ul>",
+  "html": "<p>Sur le réseau Impulsyon, les animaux ne sont pas admis, sauf les chiens guides ou d'assistance et les petits animaux enfermés.</p><ul><li>Un petit animal doit être dans un panier, un sac ou une cage convenablement fermés, sans salir ni incommoder les autres voyageurs.</li><li>Les chiens guides d'aveugle ou d'assistance, et les élèves chiens guides portant leur gilet de travail, sont admis sans facturation supplémentaire.</li><li>Les chiens accompagnant une personne handicapée sont dispensés de muselière si leur propriétaire justifie de leur éducation.</li><li>Le règlement ne prévoit pas les chiens de grande taille.</li></ul>",
   "sources": [
    {
     "label": "Impulsyon — Règlement du réseau des transports urbains, article 4 (lu le 19/12/2026)",
@@ -601,130 +601,130 @@
  },
  "niort-avec-son-chien": {
   "reseau": "Tanlib",
-  "html": "<p>Les bus Tanlib sont gratuits, mais les animaux y sont interdits, sauf les chiens guides et les petits animaux enfermés (règlement en vigueur depuis le 1er juin 2026).</p><ul><li>Le petit animal doit être dans un panier, un sac ou une cage de 45 cm au maximum, gardé sur tes genoux.</li><li>Il ne doit pas occuper de place assise ni gêner les autres voyageurs.</li><li>Les chiens guides d'aveugles et de malentendants sont admis tenus en laisse.</li><li>Un chien qui ne tient pas dans un contenant de 45 cm n'est pas admis.</li></ul>",
+  "html": "<p>Sur le réseau Tanlib, les animaux sont interdits, sauf les chiens guides et les petits animaux enfermés.</p><ul><li>Le petit animal doit être dans un panier, un sac ou une cage de 45 cm au maximum, gardé sur tes genoux.</li><li>Il ne doit pas gêner les autres voyageurs.</li><li>Les chiens guides d'aveugles et de malentendants sont admis tenus en laisse.</li><li>Un chien qui ne tient pas dans un contenant de 45 cm n'est pas admis.</li></ul>",
   "sources": [
    {
-    "label": "Tanlib — Règlement d'exploitation, article 2.5, applicable au 01/06/2026 (extraits de recherche du 19/12/2026)",
+    "label": "Tanlib — Règlement d'exploitation, article 2.5, applicable au 01/06/2026 (copie du 18/12/2026)",
     "url": "https://www.tanlib.com/fichier_article/files/REGLEMENT%20VOYAGEURS%20DEXPLOITATION_2026.pdf"
    }
   ]
  },
  "angouleme-avec-son-chien": {
   "reseau": "Möbius (STGA)",
-  "html": "<p>Dans les bus Möbius, seuls les petits animaux enfermés et les chiens guides ou d'assistance sont admis ; dans tous les autres cas, ton chien ne peut pas monter.</p><ul><li>Le petit animal voyage dans une caisse de transport fermée.</li><li>Les chiens guides ou d'assistance sont admis.</li><li>Le règlement du transport à la demande (avril 2026) ajoute que le chien guide ou d'assistance doit être tenu en laisse et que le conducteur peut refuser un animal qui gêne les autres.</li></ul>",
+  "html": "<p>Dans les bus Möbius, seuls les petits animaux enfermés et les chiens guides ou d'assistance sont admis ; dans tous les autres cas, ton chien ne peut pas monter.</p><ul><li>Le petit animal voyage dans une caisse de transport fermée.</li><li>Les chiens guides ou d'assistance sont admis.</li><li>Sur le transport à la demande (règlement d'avril 2026), les chiens guides ou d'assistance doivent être tenus en laisse et les petits animaux installés dans un panier ou un petit sac.</li></ul>",
   "sources": [
    {
-    "label": "Möbius — Les règles dans le bus (extraits de recherche du 19/12/2026)",
+    "label": "Möbius — Les règles dans le bus (copie du 14/12/2026)",
     "url": "http://www.stga.fr/content/les-r%C3%A8gles-dans-le-bus"
    },
    {
-    "label": "Möbius — Guide mobilité 2026-2027, Bien voyager (extraits de recherche du 19/12/2026)",
+    "label": "Möbius — Guide mobilité 2026-2027, Bien voyager (copie du 13/12/2026)",
     "url": "https://www.stga.fr/sites/default/files/communication/download/GUIDE%20MOBILITE%CC%81%202026-2027%20WEB.pdf"
    },
    {
-    "label": "Möbius — Règlement du transport à la demande, avril 2026, article 11.1 (extraits de recherche du 19/12/2026)",
+    "label": "Möbius — Règlement du transport à la demande, avril 2026, article 11.1 (copie du 14/12/2026)",
     "url": "https://www.stga.fr/sites/default/files/communication/download/TAD%20Re%CC%80glement%20utilisation%2004-2026.pdf"
    }
   ]
  },
  "besancon-avec-son-chien": {
   "reseau": "Ginko",
-  "html": "<p>Sur le réseau Ginko, seuls les petits chiens sont admis, tenus en laisse dans les bras de leur propriétaire. Les gros chiens sont refusés.</p><ul><li>Règle valable à bord des bus, des cars et des tramways.</li><li>Les petits chiens voyagent gratuitement ; les petits animaux doivent être dans un panier.</li><li>Les chiens guides et d’assistance, pour les titulaires de la carte « mobilité inclusion » avec les mentions « invalidité » et « priorité », sont acceptés gratuitement.</li><li>Dans le service Ginko Access, un petit chien doit être dans un panier.</li></ul>",
+  "html": "<p>Sur le réseau Ginko, seuls les petits chiens sont admis, tenus en laisse dans les bras de leur propriétaire. Les gros chiens sont refusés.</p><ul><li>Règle valable à bord des bus, des cars et des tramways.</li><li>Les petits chiens voyagent gratuitement ; les petits animaux doivent être dans un panier.</li><li>Les chiens guides et d'assistance, pour les titulaires de la carte « mobilité inclusion » avec les mentions « invalidité » et « priorité », sont acceptés gratuitement.</li><li>La page des règles de sécurité du réseau résume : seuls les chiens d'assistance sont acceptés, et les petits animaux dans un sac de voyage.</li></ul>",
   "sources": [
    {
-    "label": "Ginko, Règlement d’usage des services (article 8, Animaux) (extraits de recherche du 19/12/2026)",
+    "label": "Ginko, Règlement d’usage des services (article 8, Animaux) (copie du 14/12/2026)",
     "url": "https://www.ginko.voyage/reglement-dusage-des-services-ginko"
    },
    {
-    "label": "Ginko, Les règles de sécurité sur le réseau (extraits de recherche du 19/12/2026)",
+    "label": "Ginko, Les règles de sécurité sur le réseau (copie du 07/12/2026)",
     "url": "https://www.ginko.voyage/decouvrir-visiter/bien-voyager-avec-ginko/voyager-en-securite/les-regles-de-securite-sur-le-reseau-ginko"
    }
   ]
  },
  "mulhouse-avec-son-chien": {
   "reseau": "Soléa",
-  "html": "<p>Sur le réseau Soléa, la règle dépend de la taille de ton chien et du mode de transport.</p><ul><li>Petit chien : admis dans le bus, le tram et le tram-train, gratuitement, dans tes bras ou dans un panier ; pas de muselière.</li><li>Chien moyen ou grand : admis uniquement dans les bus, en heures creuses quand l’affluence le permet, muselé, en laisse, tenu par un adulte, sans occuper de siège, avec un ticket plein tarif.</li><li>Chien moyen ou grand : refusé dans le tramway, le tram-train, les cars et les taxis.</li><li>Chiens de catégorie 1 interdits ; chiens guides admis gratuitement sans muselière.</li></ul>",
+  "html": "<p>Sur le réseau Soléa, la règle dépend de la taille de ton chien et du mode de transport.</p><ul><li>Petit chien : admis gratuitement dans le bus, le tram et le tram-train, dans les bras ou dans un panier de transport ; il est dispensé de muselière.</li><li>Chien moyen ou grand : admis uniquement dans les bus, en heures creuses quand l'affluence le permet, muselé, en laisse, tenu par une personne majeure, sans occuper de siège, moyennant le prix d'un ticket.</li><li>Chien moyen ou grand : refusé dans le tramway, le tram-train, les cars, les taxis et les véhicules Soléa à la Demande. Au-delà de Graffenwald, ce sont les règles SNCF qui s'appliquent dans le tram-train.</li><li>Chiens catégorisés interdits ; chiens guides et d'assistance admis dans tous les véhicules.</li></ul>",
   "sources": [
    {
-    "label": "Soléa, FAQ : puis-je voyager avec mon animal de compagnie ? (extraits de recherche du 19/12/2026)",
+    "label": "Soléa, FAQ : puis-je voyager avec mon animal de compagnie ? (lu le 19/12/2026)",
     "url": "https://www.solea.info/faq/puis-je-voyager-avec-mon-animal-de-compagnie"
    },
    {
-    "label": "Soléa, Règlement public d’exploitation (article 7.1) (extraits de recherche du 19/12/2026)",
+    "label": "Soléa, Règlement public d’exploitation (article 7.1) (copie du 14/12/2026)",
     "url": "https://www.solea.info/reglement-dexploitation"
    }
   ]
  },
  "colmar-avec-son-chien": {
   "reseau": "Trace",
-  "html": "<p>Sur le réseau de bus Trace, seuls les petits animaux sont admis, dans un contenant adapté. Les chiens moyens et grands sont interdits.</p><ul><li>Les petits animaux voyagent gratuitement dans un panier, une cage ou un sac.</li><li>Seuls les chiens guides d’aveugles échappent à l’interdiction des grands chiens ; ils voyagent gratuitement.</li><li>Les chiens de catégorie 1 (chiens d’attaque) sont strictement interdits.</li><li>Les services à la demande Flexitrace et FlexiStàdt suivent la même logique : petits animaux en panier, sac ou cage, et chiens d’assistance.</li></ul>",
+  "html": "<p>Sur le réseau de bus Trace, seuls les petits animaux sont admis, dans un contenant adapté. Les chiens moyens et grands sont interdits.</p><ul><li>Les petits animaux voyagent gratuitement dans un panier, une cage ou un sac.</li><li>Seuls les chiens guides d'aveugles échappent à l'interdiction des grands chiens ; ils voyagent gratuitement.</li><li>Les chiens de catégorie 1 (chiens d'attaque) sont strictement interdits.</li><li>Un chien trop grand pour un panier, une cage ou un sac n'est pas admis.</li></ul>",
   "sources": [
    {
-    "label": "Trace, Règlement de service du réseau (décembre 2026, article 4) (extraits de recherche du 19/12/2026)",
+    "label": "Trace, Règlement de service du réseau (décembre 2026, article 4) (copie du 17/12/2026)",
     "url": "https://www.trace-colmar.fr/wp-content/uploads/sites/4/2026/12/Reglement-de-service-reseau-Trace-decembre-2026.pdf"
    },
    {
-    "label": "Trace, Conseils et règlements (extraits de recherche du 19/12/2026)",
+    "label": "Trace, Conseils et règlements (lu le 19/12/2026)",
     "url": "https://www.trace-colmar.fr/se-deplacer/conseils-et-reglements"
    }
   ]
  },
  "chambery-avec-son-chien": {
   "reseau": "Synchro mobilités (Synchro-bus)",
-  "html": "<p>Dans les bus du réseau Synchro, seuls les petits animaux transportés dans un contenant sont admis ; un chien qui ne tient pas dans un panier ou un sac n’est pas accepté.</p><ul><li>Contenant fermé (panier, sac ou cage) de 45 cm de longueur au maximum.</li><li>L’animal ne doit pas salir ni gêner les voyageurs, ni occuper une place assise.</li><li>Les chiens guides d’aveugle ou d’assistance (carte d’invalidité) et les élèves chiens guides sont admis.</li><li>Le transport à la demande applique la même règle, avec signalement à la réservation pour les chiens d’assistance.</li></ul>",
+  "html": "<p>Dans les bus du réseau Synchro, seuls les petits animaux transportés dans un contenant sont admis ; un chien qui ne tient pas dans un panier ou un sac n'est pas accepté.</p><ul><li>Contenant fermé (panier, sac ou cage) de 45 cm de longueur au maximum.</li><li>L'animal ne doit pas salir ni gêner les voyageurs, ni occuper une place assise.</li><li>Les chiens guides d'aveugle ou d'assistance (carte d'invalidité) et les élèves chiens guides sont admis.</li><li>Le transport à la demande applique la même règle (contenant de 45 cm au maximum), les chiens d'assistance étant à signaler lors de la réservation.</li><li>Le règlement d'exploitation publié date de 2021 (délégation 2019-2024) : en cas de doute, demande au réseau.</li></ul>",
   "sources": [
    {
-    "label": "Synchro-bus, Règlement d’exploitation (article 2-4.1, Animaux) (extraits de recherche du 19/12/2026)",
+    "label": "Synchro-bus, Règlement d’exploitation 2019-2024 (article 2-4.1, Animaux) (copie du 22/08/2026)",
     "url": "https://storage.googleapis.com/is-wp-3-prod/uploads-prod/2021/12/Reglement-dexploitation-Synchro-bus-DSP-2019-2024.pdf"
    },
    {
-    "label": "Grand Chambéry, Règlement du transport à la demande (3.9, Animaux) (extraits de recherche du 19/12/2026)",
+    "label": "Grand Chambéry, Règlement du transport à la demande (3.9, Animaux) (copie du 09/12/2026)",
     "url": "https://www.grandchambery.fr/fileadmin/mediatheque/Oxyad/DelmDec/indexdelm_20250710/Annexe37383.pdf"
    }
   ]
  },
  "amiens-avec-son-chien": {
   "reseau": "Ametis",
-  "html": "<p>Sur le réseau de bus Ametis, les animaux ne sont pas admis en règle générale. Seuls les petits animaux, enfermés dans un panier, un sac ou une cage, font exception.</p><ul><li>Le contenant doit être convenablement fermé ; l’animal ne doit ni salir ni gêner les voyageurs.</li><li>Un grand chien n’est pas accepté.</li><li>Les chiens guides d’aveugles et d’assistance sont admis toute l’année, dispensés de muselière mais tenus en laisse.</li></ul>",
+  "html": "<p>Sur le réseau de bus Ametis, les animaux ne sont pas admis en règle générale. Seuls les petits animaux, enfermés dans un panier, un sac ou une cage, font exception.</p><ul><li>Le contenant doit être convenablement fermé ; l'animal ne doit ni salir ni gêner les voyageurs.</li><li>Un grand chien n'est pas accepté.</li><li>Les chiens guides d'aveugles sont admis toute l'année, dispensés de muselière mais tenus en laisse ; la page de la ville ajoute les chiens d'assistance.</li></ul>",
   "sources": [
    {
-    "label": "Ametis, Règlement d’exploitation (article 9, Transport des animaux) (extraits de recherche du 19/12/2026)",
+    "label": "Ametis, Règlement d’exploitation (article 9, Transport des animaux) (copie du 19/08/2026)",
     "url": "https://storage.googleapis.com/is-wp-80-prod/uploads-prod/2024/12/Reglement-dexploitation.pdf"
    },
    {
-    "label": "Amiens Métropole, Mon animal dans les transports (extraits de recherche du 19/12/2026)",
+    "label": "Amiens Métropole, Mon animal dans les transports (copie du 04/12/2026)",
     "url": "http://www.amiens.fr/Vivre-a-Amiens/L-animal-en-ville/Mon-animal-dans-les-transports"
    }
   ]
  },
  "reims-avec-son-chien": {
   "reseau": "Grand Reims Mobilités (Citura)",
-  "html": "<p>Dans les bus et le tram de Reims, les animaux domestiques sont admis à condition d’être transportés dans un panier. Le règlement ne prévoit pas d’autre cas pour les chiens.</p><ul><li>Règle du règlement d’exploitation de Grand Reims Mobilités, en vigueur au 1er septembre 2024.</li><li>Les animaux visés par l’article 211-5 du code rural (chiens de catégories 1 et 2) sont exclus, et les nouveaux animaux de compagnie sont interdits même en panier.</li><li>Les chiens guides sont acceptés ; ceux qui accompagnent une personne handicapée sont dispensés de muselière.</li></ul>",
+  "html": "<p>Sur le réseau Citura, les chiens sont admis à condition d'être transportés dans un sac ou un panier.</p><ul><li>La page du réseau précise : animaux interdits, sauf chien ou chat transporté dans un sac ou un panier.</li><li>Les chiens guides sont acceptés (carte Anecah).</li></ul>",
   "sources": [
    {
     "label": "Grand Reims Mobilités, Règlement d’exploitation (article 3, Animaux) (extraits de recherche du 19/12/2026)",
     "url": "https://grandreims-mobilites.fr/upload/Reglement_Exploitation/2024-09-01-Rglt-exploitation-vfinale.pdf"
    },
    {
-    "label": "Grand Reims Mobilités, Quelques règles à respecter (extraits de recherche du 19/12/2026)",
+    "label": "Grand Reims Mobilités, Quelques règles à respecter (copie du 17/12/2026)",
     "url": "https://grandreims-mobilites.fr/fr/QX9-Quelques-regles-a-respecter.html"
    }
   ]
  },
  "troyes-avec-son-chien": {
   "reseau": "TCAT",
-  "html": "<p>Dans les bus TCAT, seuls les petits animaux de compagnie dans un panier sont acceptés. Les chiens trop grands pour un panier ne peuvent pas monter.</p><ul><li>Un chien ou un chat de petite taille et non dangereux, transporté dans un panier adapté ou un cabas posé sur les genoux.</li><li>Les chiens d’aveugle et d’accompagnement de personnes à mobilité réduite sont acceptés.</li><li>La règle vaut pour les bus du réseau ; la charte de bonne conduite rappelle : animaux interdits sauf dans un panier, ou chien guide d’aveugle.</li></ul>",
+  "html": "<p>Dans les bus TCAT, seuls les petits animaux de compagnie dans un panier sont acceptés. Les chiens trop grands pour un panier ne peuvent pas monter.</p><ul><li>Un chien ou un chat de petite taille et non dangereux, transporté dans un panier adapté (FAQ) ou un sac (règlement de police).</li><li>Les chiens d'aveugle et d'accompagnement de personnes à mobilité réduite sont acceptés.</li><li>La charte de bonne conduite du réseau rappelle : animaux interdits sauf tenus dans un panier, ou chien guide d'aveugle.</li></ul>",
   "sources": [
    {
-    "label": "TCAT, Foire aux questions (animaux) (extraits de recherche du 19/12/2026)",
+    "label": "TCAT, Foire aux questions (animaux) (copie du 09/09/2026)",
     "url": "https://cms.98.prod.instant-system.com/foire-aux-questions"
    },
    {
-    "label": "TCAT, Prendre le bus pour la première fois (charte de bonne conduite) (extraits de recherche du 19/12/2026)",
+    "label": "TCAT, Prendre le bus pour la première fois (charte de bonne conduite) (copie du 15/12/2026)",
     "url": "https://tcat.fr/se-deplacer/le-reseau-tcat/le-bus-mode-demploi"
    },
    {
-    "label": "TCAT, Règlement de police des transports en commun (article 4) (extraits de recherche du 19/12/2026)",
+    "label": "TCAT, Règlement de police des transports en commun (article 4) (copie du 02/12/2026)",
     "url": "https://tcat.fr/reglement-de-police-des-transports-en-commun"
    }
   ]
@@ -734,11 +734,11 @@
   "html": "<p>Dans les bus Zoom du Grand Chalon, seuls les chiens et animaux de petite taille sont admis, enfermés dans un panier et posés sur tes genoux.</p><ul><li>Ils ne doivent apporter aucune gêne aux autres voyageurs.</li><li>Un chien qui ne correspond pas à ce critère n’est pas admis.</li><li>Seule exception : les chiens d’aveugle et d’assistance aux personnes handicapées, sous réserve d’être muselés ; le chien guide d’aveugle voyage gratuitement.</li><li>La FAQ du réseau confirme : seuls les petits animaux dans un panier sont admis.</li></ul>",
   "sources": [
    {
-    "label": "Zoom, Règlement du réseau (extraits de recherche du 19/12/2026)",
+    "label": "Zoom, Règlement du réseau (copie du 18/12/2026)",
     "url": "https://www.reseau-zoom.com/uploads/Reglement_du_reseau_ZOOM_58e0a6baf9.pdf"
    },
    {
-    "label": "Zoom, Foire aux questions (extraits de recherche du 19/12/2026)",
+    "label": "Zoom, Foire aux questions (copie du 18/12/2026)",
     "url": "https://www.reseau-zoom.com/fr/foire-aux-questions"
    }
   ]
@@ -748,15 +748,15 @@
   "html": "<p>Dans les bus Pastel, seuls les petits animaux domestiques transportés dans un panier, un sac ou une cage convenablement fermés sont admis, gratuitement.</p><ul><li>Ils ne doivent ni salir ni incommoder les voyageurs.</li><li>Les chiens guides, tenus par un harnais spécifique, sont admis gratuitement.</li><li>Le règlement ne mentionne aucun autre cas pour les chiens.</li><li>Sur le service à la demande Déclic Agglo, les petits animaux en panier et les chiens d’assistance sont tolérés, en laisse.</li></ul>",
   "sources": [
    {
-    "label": "Pastel, Règlement clientèle (extraits de recherche du 19/12/2026)",
+    "label": "Pastel, Règlement clientèle (copie du 17/12/2026)",
     "url": "https://buspastel.fr/Reglement-clientele-PASTEL.pdf"
    },
    {
-    "label": "Pastel, Bien voyager (extraits de recherche du 19/12/2026)",
+    "label": "Pastel, Bien voyager (lu le 19/12/2026)",
     "url": "https://buspastel.fr/bien-voyager/"
    },
    {
-    "label": "Déclic Agglo, Règlement intérieur (extraits de recherche du 19/12/2026)",
+    "label": "Déclic Agglo, Règlement intérieur (copie du 17/12/2026)",
     "url": "https://buspastel.fr/REGLEMENT-INTERIEUR-DECLIC-AGGLO.pdf"
    }
   ]
@@ -766,11 +766,11 @@
   "html": "<p>Dans les bus Optymo, les animaux sont interdits. Seules deux exceptions sont tolérées.</p><ul><li>Les animaux de petite taille, transportés dans des paniers, à condition qu’ils ne puissent ni salir ni incommoder les voyageurs.</li><li>Les chiens guides d’aveugles, tenus par un harnais spécial.</li><li>Un chien qui ne tient pas dans un panier ne peut donc pas monter.</li><li>Introduire un animal hors de ces cas fait partie des infractions sanctionnées d’une amende d’incivilité.</li></ul>",
   "sources": [
    {
-    "label": "Optymo, Conditions générales bus (mars 2026, Animaux) (extraits de recherche du 19/12/2026)",
+    "label": "Optymo, Conditions générales bus (mars 2026, Animaux) (copie du 12/12/2026)",
     "url": "https://www.optymo.fr/wp-content/uploads/2026/03/2603_CGV_BUS.pdf"
    },
    {
-    "label": "Optymo, Guide du voyageur (extraits de recherche du 19/12/2026)",
+    "label": "Optymo, Guide du voyageur (copie du 12/12/2026)",
     "url": "https://www.optymo.fr/bus/presentation-guide-voyageur"
    }
   ]
@@ -780,11 +780,11 @@
   "html": "<p>Dans les bus AggloBus, les animaux sont interdits, sauf les petits animaux domestiques enfermés et tenus sur les genoux. Le réseau est gratuit pour tous.</p><ul><li>Panier, sac ou cage convenablement fermés ; l’animal ne doit pas gêner les voyageurs ni occuper un siège.</li><li>Les animaux acceptés voyagent gratuitement.</li><li>Les chiens guides ou d’assistance (carte mobilité inclusion « invalidité » et « priorité ») sont admis, dispensés de muselière mais en laisse.</li><li>Le service LibertiBus n’accepte que les chiens guides ou d’assistance.</li></ul>",
   "sources": [
    {
-    "label": "AggloBus, Règlement d’exploitation (article 2.11, Animaux) (extraits de recherche du 19/12/2026)",
+    "label": "AggloBus, Règlement d’exploitation (article 2.11, Animaux) (lu le 19/12/2026)",
     "url": "https://files.agglobus.com/s3fs-public/documents/R%C3%A8glement%20d%27exploitation%20AggloBus_1.pdf?VersionId=ssgIBAtIaFX3CTQRD8uA3sxwtmuswJ5I"
    },
    {
-    "label": "AggloBus, Règles du réseau de transport (extraits de recherche du 19/12/2026)",
+    "label": "AggloBus, Règles du réseau de transport (copie du 24/11/2026)",
     "url": "https://www.agglobus.com/agglobus-vous/regles-du-reseau-de-transport"
    }
   ]
@@ -792,11 +792,15 @@
  "chamonix-mont-blanc-avec-son-chien": {
   "titre": "Navettes et remontées mécaniques avec son chien",
   "reseau": "Chamonix Bus ; Mont-Blanc Express ; Compagnie du Mont-Blanc",
-  "html": "<p>À Chamonix, l'office de tourisme accepte les chiens dans les bus et presque toutes les remontées, avec deux exceptions nommées.</p><ul><li>Bus et trains de la vallée : chiens acceptés en laisse. Certaines races doivent porter une muselière et le conducteur peut refuser l'accès si la condition n'est pas respectée. Le train demande un billet à 50 % du plein tarif.</li><li>Remontées et trains à crémaillère : chiens acceptés partout, sauf les deux tronçons du téléphérique de l'Aiguille du Midi et le télésiège de l'Index, au-dessus de la Flégère.</li><li>Cette page de l'office date de 2021 : confirme au guichet avant de monter.</li><li>Les réserves naturelles (Aiguilles Rouges, dont le lac Blanc) restent interdites aux chiens, même en laisse.</li></ul>",
+  "html": "<p>À Chamonix, l'office de tourisme admet les chiens dans les bus et presque toutes les remontées, avec deux exceptions nommées ; sa page date de 2021.</p><ul><li>Bus de la vallée (règlement de Chamonix Mobilité) : moins de 8 kg, sur les genoux ou en sac ou cage de 45 cm de côté au plus ; au-delà, laisse et muselière. Le conducteur peut refuser l'accès.</li><li>Train : billet à 50 % du plein tarif pour le chien (office, 2021).</li><li>Remontées et trains à crémaillère : chiens acceptés partout, sauf les deux tronçons du téléphérique de l'Aiguille du Midi et le télésiège de l'Index, au-dessus de la Flégère. En hiver, la brochure de l'office de Sallanches (2025) donne la même règle : remontées des piétons, sauf l'Aiguille du Midi.</li><li>Ces pages datent de 2021 et 2025 : confirme au guichet de la Compagnie du Mont-Blanc avant de monter.</li><li>Les réserves naturelles de la vallée sont interdites aux chiens, même en laisse.</li></ul>",
   "sources": [
    {
-    "label": "Office de tourisme de Chamonix-Mont-Blanc — Randonner avec son chien (page du 03/08/2021) (extraits de recherche du 19/12/2026)",
+    "label": "Office de tourisme de Chamonix-Mont-Blanc — Randonner avec son chien (page du 03/08/2021) (lu le 19/12/2026)",
     "url": "https://www.chamonix.com/infos-et-services/espace-presse/idees-de-randonees-avec-son-chien"
+   },
+   {
+    "label": "Chamonix Mobilité — Règlement intérieur des bus (extraits de recherche du 19/12/2026)",
+    "url": "https://www.chamonix-mobilite.com/en/reglement-interieur"
    },
    {
     "label": "Office de tourisme de Sallanches Mont-Blanc — Brochure Chiens (extraits de recherche du 19/12/2026)",
@@ -807,18 +811,18 @@
  "megeve-avec-son-chien": {
   "titre": "Navettes et remontées mécaniques avec son chien",
   "reseau": "Meg'Bus ; Evasion Mont-Blanc (Portes du Mont-Blanc, Compagnie du Mont-Blanc)",
-  "html": "<p>À Megève, les offices de tourisme indiquent que les animaux sont acceptés dans les navettes gratuites et sur deux télécabines, sans détailler les conditions.</p><ul><li>Navettes gratuites Meg'Bus : fiche de l'office de Combloux avec la mention « animaux acceptés », sans règle précise (laisse, muselière).</li><li>Télécabine du Mont d'Arbois : l'office de Megève indique « animaux acceptés ».</li><li>Pour les autres appareils, la station publie en hiver un document « Autorisation d'accès aux remontées mécaniques, pratiques spécifiques » qui traite aussi du chien : demande-le à la caisse avant de monter.</li><li>Sur les pistes de ski, les chiens sont interdits.</li></ul>",
+  "html": "<p>À Megève, les offices de tourisme indiquent que les animaux sont acceptés dans les navettes gratuites et à la télécabine du Mont d'Arbois, sans détailler les conditions.</p><ul><li>Navettes gratuites Meg'Bus (hiver du 12/12/2026 au 18/04/2027) : la fiche de l'office de Combloux indique « animaux acceptés », sans règle précise (laisse, muselière).</li><li>Télécabine du Mont d'Arbois : l'office de Megève indique « animaux acceptés ».</li><li>Pour les autres appareils, la station publie un document « Autorisation d'accès aux remontées mécaniques, pratiques spécifiques » qui traite aussi du chien ; l'édition en ligne date de 2024-2025 : demande-la à la caisse avant de monter.</li></ul>",
   "sources": [
    {
-    "label": "Office de tourisme de Combloux — Navettes Meg-Bus (extraits de recherche du 19/12/2026)",
+    "label": "Office de tourisme de Combloux — Navettes Meg-Bus (lu le 19/12/2026)",
     "url": "https://www.combloux.com/commerces/navettes-meg-bus"
    },
    {
-    "label": "Megève Tourisme — Télécabine du Mont d'Arbois (extraits de recherche du 19/12/2026)",
+    "label": "Megève Tourisme — Télécabine du Mont d'Arbois (lu le 19/12/2026)",
     "url": "https://www.megeve-tourisme.fr/equipements/telecabine-du-mont-darbois"
    },
    {
-    "label": "Remontées mécaniques de Megève — Documents pratiques (extraits de recherche du 19/12/2026)",
+    "label": "Remontées mécaniques de Megève — Documents pratiques (lu le 19/12/2026)",
     "url": "https://forfait.megeve.com/hiver/documents-pratiques/"
    }
   ]
@@ -826,18 +830,18 @@
  "morzine-avec-son-chien": {
   "titre": "Navettes et remontées mécaniques avec son chien",
   "reseau": "Navettes de Morzine ; télécabines et téléphérique Morzine-Avoriaz",
-  "html": "<p>À Morzine, les remontées vers Avoriaz acceptent les chiens tenus en laisse, mais aucune règle officielle sur les navettes gratuites n'a été trouvée.</p><ul><li>Remontées d'Avoriaz (conditions d'accès été) : chiens obligatoirement équipés d'une laisse et d'un collier ou d'un harnais, sous la responsabilité du client ; interdits au téléski des Écoles et au télésiège des Prolays.</li><li>Télécabine de Super Morzine et téléphérique des Prodains : la fiche de l'office indique « animaux acceptés ».</li><li>Navettes gratuites de Morzine : les pages consultées ne parlent pas des chiens ; renseigne-toi à l'office (04 50 74 72 72).</li></ul>",
+  "html": "<p>À Morzine, les remontées vers Avoriaz acceptent les chiens tenus en laisse ; aucune règle sur les navettes gratuites n'est publiée.</p><ul><li>Conditions d'accès d'été d'Avoriaz : chiens de compagnie obligatoirement équipés d'une laisse et d'un collier ou d'un harnais, sous la responsabilité du client.</li><li>Téléphérique des Prodains (Morzine vers Avoriaz) : la fiche de l'office indique « animaux acceptés » et mentionne aussi « animaux avec supplément », sans détail ni montant.</li><li>Navettes gratuites de Morzine : la page de l'office ne parle pas des chiens ; renseigne-toi auprès de l'office.</li></ul>",
   "sources": [
    {
-    "label": "Skipass Avoriaz — Conditions d'accès (été) (extraits de recherche du 19/12/2026)",
+    "label": "Avoriaz — Conditions d'accès (été) (lu le 19/12/2026)",
     "url": "https://www.skipass-avoriaz.com/fr/ete/domaine/conditions-acces"
    },
    {
-    "label": "Morzine Avoriaz — Téléphérique des Prodains (extraits de recherche du 19/12/2026)",
+    "label": "Morzine Avoriaz — Téléphérique des Prodains (lu le 19/12/2026)",
     "url": "https://www.morzine-avoriaz.com/equipement/telepherique-des-prodains/"
    },
    {
-    "label": "Morzine Avoriaz — Bus et navettes (extraits de recherche du 19/12/2026)",
+    "label": "Morzine Avoriaz — Bus et navettes (lu le 19/12/2026)",
     "url": "https://www.morzine-avoriaz.com/sejourner/pratique/venir-a-morzine/en-bus-et-navettes"
    }
   ]
@@ -845,18 +849,18 @@
  "la-clusaz-avec-son-chien": {
   "titre": "Navettes et remontées mécaniques avec son chien",
   "reseau": "Aravisbus ; remontées de La Clusaz (SATELC)",
-  "html": "<p>À La Clusaz, les navettes gratuites et les remontées d'été acceptent les chiens tenus en laisse, avec une muselière pour les gros chiens dans les bus.</p><ul><li>Navettes Aravisbus : tous les chiens en laisse, et les gros obligatoirement muselés (office de tourisme).</li><li>Été : télécabines de Beauregard et de la Patinoire, télésièges du Crêt du Merle et du Crêt du Loup ; chien en laisse, au comportement non agressif.</li><li>La FAQ du domaine précise que le personnel d'embarquement décide selon la taille du chien et l'affluence.</li><li>Les luges d'été ne sont pas concernées par cette autorisation.</li></ul>",
+  "html": "<p>À La Clusaz, les navettes gratuites et les remontées acceptent les chiens tenus en laisse, avec une muselière pour les gros chiens dans les bus.</p><ul><li>Navettes et skibus gratuits : tous les chiens en laisse, et les gros obligatoirement muselés (fiche de l'office de tourisme).</li><li>Remontées : les chiens sont les bienvenus, obligatoirement en laisse et avec un comportement non agressif (page des autorisations d'accès du domaine).</li><li>Été : télécabines de Beauregard et de la Patinoire, télésièges du Crêt du Merle et du Crêt du Loup, chien en laisse (FAQ été du domaine).</li></ul>",
   "sources": [
    {
-    "label": "Office de tourisme de La Clusaz — Navettes et skibus (extraits de recherche du 19/12/2026)",
+    "label": "Office de tourisme de La Clusaz — Navettes et skibus (lu le 19/12/2026)",
     "url": "https://www.laclusaz.com/details/navettes-et-skibus-de-la-clusaz"
    },
    {
-    "label": "Domaine skiable de La Clusaz — Autorisations d'accès (extraits de recherche du 19/12/2026)",
+    "label": "Domaine skiable de La Clusaz — Autorisations d'accès (lu le 19/12/2026)",
     "url": "https://forfait.laclusaz.com/fr/autorisations-acces"
    },
    {
-    "label": "Domaine skiable de La Clusaz — FAQ été (extraits de recherche du 19/12/2026)",
+    "label": "Domaine skiable de La Clusaz — FAQ été (lu le 19/12/2026)",
     "url": "https://forfait.laclusaz.com/fr/faq-ete"
    }
   ]
@@ -864,18 +868,18 @@
  "meribel-avec-son-chien": {
   "titre": "Navettes et remontées mécaniques avec son chien",
   "reseau": "Méribus ; télécabines des 3 Vallées (SETAM)",
-  "html": "<p>À Méribel, les navettes gratuites et plusieurs télécabines acceptent les chiens, mais jamais les télésièges.</p><ul><li>Méribus : la fiche de l'office indique « animaux acceptés », sans détail.</li><li>Hiver : huit télécabines (dont Saulire Express, Pas du Lac I et II, Tougnète, Olympe), chien tenu, dans les bras ou dans un sac, l'accès restant à l'appréciation du personnel (page de l'office, 2023).</li><li>Été : télécabines de Tougnète et de Pas du Lac.</li><li>Selon la FAQ du domaine, les chiens sont autorisés dans les télécabines en hiver comme en été, mais pas sur les télésièges.</li><li>Les pistes de ski sont interdites aux chiens.</li></ul>",
+  "html": "<p>À Méribel, les navettes gratuites et les télécabines acceptent les chiens, mais pas les télésièges.</p><ul><li>Méribus : la fiche de l'office indique « animaux acceptés : oui », sans détail.</li><li>Hiver : avec un forfait piéton, plusieurs télécabines, dont celles des Chalets, de Pas du Lac I et II, de Plattières et de l'Olympe (page de l'office, 2023) ; l'accès reste à l'appréciation du personnel.</li><li>Été : télécabines de Tougnète et de Pas du Lac.</li><li>Selon la FAQ du domaine (hiver 2026-2027), les chiens sont autorisés dans les télécabines en hiver comme en été, mais pas sur les télésièges.</li><li>Les pistes de ski sont interdites aux chiens.</li></ul>",
   "sources": [
    {
-    "label": "Méribel Tourisme — Venir à Méribel avec un chien (page de 2023) (extraits de recherche du 19/12/2026)",
+    "label": "Office de tourisme de Méribel — Venir à Méribel avec un chien (page de 2023) (lu le 19/12/2026)",
     "url": "https://www.meribel.net/venir-a-meribel-avec-un-chien"
    },
    {
-    "label": "Méribel Tourisme — Méribus, navettes gratuites (extraits de recherche du 19/12/2026)",
+    "label": "Office de tourisme de Méribel — Méribus, navettes gratuites (lu le 19/12/2026)",
     "url": "https://www.meribel.net/apidae/meribus-navettes-gratuites-de-meribel"
    },
    {
-    "label": "Skipass Méribel — FAQ (extraits de recherche du 19/12/2026)",
+    "label": "Skipass Méribel — FAQ (lu le 19/12/2026)",
     "url": "https://www.skipass-meribel.com/fr/faq"
    }
   ]
@@ -883,18 +887,18 @@
  "val-thorens-avec-son-chien": {
   "titre": "Navettes et remontées mécaniques avec son chien",
   "reseau": "Remontées de Val Thorens (SEVABEL) ; navettes gratuites",
-  "html": "<p>À Val Thorens, les remontées sont fermées aux chiens en hiver et ouvertes en été sous conditions.</p><ul><li>Hiver : l'office indique que les remontées de Val Thorens ne sont pas accessibles aux animaux ; elles le sont aux Menuires et à Saint-Martin-de-Belleville.</li><li>Été : télécabines 2 Lacs et Caron et téléphérique Cime Caron, avec l'accord de l'exploitant ; le chien doit être calme et tenu en laisse, un sac de transport peut être demandé selon sa taille, et le personnel peut refuser un chien agité ou agressif.</li><li>Navettes gratuites de la station : les pages consultées ne donnent aucune règle sur les chiens ; renseigne-toi auprès de l'office.</li></ul>",
+  "html": "<p>À Val Thorens, les remontées sont fermées aux chiens en hiver et ouvertes en été sous conditions.</p><ul><li>Hiver : l'office indique que les remontées de Val Thorens ne sont pas accessibles aux animaux ; elles le sont aux Menuires et à Saint-Martin-de-Belleville. Les sentiers piétons sont autorisés en laisse.</li><li>Été 2026 (du 4 juillet au 28 août, saison terminée) : télécabines 2 Lacs et Caron et téléphérique Cime Caron, avec l'accord de l'exploitant ; chien calme et tenu en laisse, sac de transport possible selon sa taille, muselière recommandée à la Cime Caron, refus possible d'un chien agité ou agressif. Les dates de l'été 2027 ne sont pas encore publiées.</li><li>Navettes gratuites de la station : la page de l'office ne donne aucune règle sur les chiens ; renseigne-toi auprès de l'office.</li></ul>",
   "sources": [
    {
-    "label": "Val Thorens — Venir avec son chien (extraits de recherche du 19/12/2026)",
+    "label": "Office de tourisme de Val Thorens — Venir avec son chien (lu le 19/12/2026)",
     "url": "https://www.valthorens.com/sejour/infos-pratiques/venir-avec-son-chien"
    },
    {
-    "label": "Val Thorens — Remontées mécaniques d'été (extraits de recherche du 19/12/2026)",
+    "label": "Office de tourisme de Val Thorens — Remontées mécaniques d'été (lu le 19/12/2026)",
     "url": "https://www.valthorens.com/decouvrir/remontees-mecaniques-ete"
    },
    {
-    "label": "Val Thorens — Navettes gratuites (extraits de recherche du 19/12/2026)",
+    "label": "Office de tourisme de Val Thorens — Navettes gratuites (lu le 19/12/2026)",
     "url": "https://www.valthorens.com/sejour/infos-pratiques/navettes-gratuites"
    }
   ]
@@ -902,14 +906,14 @@
  "les-menuires-avec-son-chien": {
   "titre": "Navettes et remontées mécaniques avec son chien",
   "reseau": "Navettes gratuites des Menuires ; ligne S63 ; remontées SEVABEL",
-  "html": "<p>Aux Menuires, les navettes gratuites et sept remontées d'hiver acceptent les chiens tenus en laisse, mais pas les télésièges en hiver.</p><ul><li>Navettes gratuites : chiens en laisse auprès de leur maître (office de tourisme).</li><li>Ligne S63 Moûtiers - Les Menuires : petits animaux gratuits dans un panier sur les genoux ; chiens hors panier ou de plus de 10 kg muselés, en laisse, avec un titre « animal domestique » à 8,90 € (tarif 2025).</li><li>Hiver : télécabines Pointe de la Masse, Roc 1, Bruyères 1 et 2, Saint-Martin 1, télébenne Croisette, téléphérique Preyerand.</li><li>Été : télécabines et télésièges ; en hiver, seulement les télécabines (conditions d'utilisation de l'exploitant).</li></ul>",
+  "html": "<p>Aux Menuires, les navettes gratuites et plusieurs remontées acceptent les chiens tenus en laisse ; en hiver, seulement des télécabines.</p><ul><li>Navettes gratuites : chiens en laisse auprès de leur maître (office de tourisme).</li><li>Ligne S63 Moûtiers - Les Menuires : petits animaux gratuits dans un panier sur les genoux ; chiens hors panier ou de plus de 10 kg muselés, en laisse, avec un titre « animal domestique » à 8,90 € (tarif 2025).</li><li>Hiver : TC Pointe de la Masse, TB Croisette, TRH Preyerand, TC Roc 1, TC Bruyères 1 et 2, TC Saint-Martin 1 (liste de l'office).</li><li>Été : TC Saint-Martin 1, TSD Saint-Martin Express, TC Roc 1, TC Pointe de la Masse (liste de l'office). Les conditions d'utilisation de l'exploitant parlent de télécabines et de télésièges l'été, des seules télécabines l'hiver, et recommandent une muselière.</li></ul>",
   "sources": [
    {
-    "label": "Office de tourisme des Menuires — Séjourner avec votre chien (extraits de recherche du 19/12/2026)",
+    "label": "Office de tourisme des Menuires — Séjourner avec votre chien (lu le 19/12/2026)",
     "url": "https://lesmenuires.com/fr/sejour-chien"
    },
    {
-    "label": "Skipass Les Menuires — Conditions générales d'utilisation (extraits de recherche du 19/12/2026)",
+    "label": "Skipass Les Menuires — Conditions générales d'utilisation (lu le 19/12/2026)",
     "url": "https://www.skipass-lesmenuires.com/fr/cgu"
    }
   ]
@@ -917,14 +921,26 @@
  "tignes-avec-son-chien": {
   "titre": "Navettes et remontées mécaniques avec son chien",
   "reseau": "Navettes de Tignes ; Train violet Val d'Isère-Tignes ; remontées TS Tignes",
-  "html": "<p>À Tignes, la navette vers Val d'Isère accepte les chiens en laisse, et l'office restreint les remontées d'été.</p><ul><li>Train violet Val d'Isère - Tignes (gratuit) : chiens admis en laisse, selon la mairie de Val d'Isère. Pour les navettes internes de Tignes, aucune règle sur les chiens n'a été trouvée.</li><li>Été : la télécabine de la Tovière est autorisée aux chiens en laisse (fermée tout l'été 2026) ; le funiculaire Perce-Neige ne l'est plus (magazine de Tignes Tourisme, mai 2025).</li><li>Hiver : les règles figurent dans les conditions d'accès de l'exploitant ; demande-les à l'office (04 79 40 04 40).</li></ul>",
+  "html": "<p>À Tignes, les conditions d'accès de l'exploitant pour l'hiver 2026-2027 admettent les chiens en laisse dans quelques cabines seulement.</p><ul><li>Hiver 2026-2027 : le tableau de l'exploitant, ligne « Animaux en laisse », autorise les télécabines de la Tovière, des Brévières et des Boisses et l'ascenseur des Brévières ; le funiculaire Perce-Neige, la Grande Motte, les télésièges et les téléskis sont marqués non autorisés.</li><li>Été : les documents de la station se contredisent. La page des remontées écrit que les animaux ne sont acceptés sur aucune remontée ; la brochure d'été 2026 indique le funiculaire seul. La télécabine de la Tovière est restée fermée tout l'été 2026.</li><li>Train violet Val d'Isère - Tignes (gratuit) : chiens admis en laisse, selon la mairie de Val d'Isère. Pour les navettes internes de Tignes, aucune règle sur les chiens n'est publiée.</li><li>Confirme au guichet ou à l'office (04 79 40 04 40) avant de monter.</li></ul>",
   "sources": [
    {
-    "label": "Mairie de Val d'Isère — Navette Tignes-Val d'Isère (extraits de recherche du 19/12/2026)",
+    "label": "STGM — Conditions d'accès aux remontées, hiver 2026-2027 (lu le 19/12/2026)",
+    "url": "https://public.tignes.net/TIGNES.NET/RM/ACCES_RM_TIGNES_HIVER.pdf"
+   },
+   {
+    "label": "Tignes — Remontées mécaniques (extraits de recherche du 19/12/2026)",
+    "url": "https://www.tignes.net/ski/domaine-skiable/les-remontees-mecaniques"
+   },
+   {
+    "label": "Tignes — Balades et randonnées, été 2026 (extraits de recherche du 19/12/2026)",
+    "url": "https://public.tignes.net/TIGNES.NET/BROCHURES/RANDONNEE_AUX_SOMMETS.pdf"
+   },
+   {
+    "label": "Mairie de Val d'Isère — Navette Tignes-Val d'Isère (lu le 19/12/2026)",
     "url": "https://www.mairie-valdisere.fr/vie-quotidienne/se-deplacer/navette-tignes-val-disere"
    },
    {
-    "label": "Tignes Tourisme — Profiter de Tignes en été avec son chien (20/05/2025) (extraits de recherche du 19/12/2026)",
+    "label": "Tignes Tourisme — Profiter de Tignes en été avec son chien (20/05/2025) (lu le 19/12/2026)",
     "url": "https://www.tignes.net/magazine/faq-tout-sur-les-toutous"
    }
   ]
@@ -932,14 +948,14 @@
  "val-d-isere-avec-son-chien": {
   "titre": "Navettes et remontées mécaniques avec son chien",
   "reseau": "Val bus ; Val d'Isère Téléphériques",
-  "html": "<p>À Val d'Isère, les navettes gratuites et cinq remontées acceptent les chiens, et la laisse est imposée par arrêté.</p><ul><li>Navettes Val bus : chiens admis en laisse (mairie et office de tourisme).</li><li>Remontées citées par l'office : télécabines de Solaise, de la Daille et du Vallon, téléphériques de l'Olympique et du Fornet. La page ne distingue pas les saisons et date de 2023.</li><li>L'arrêté du maire n° 06.135 impose la laisse dans les quartiers d'habitation, sur les pistes de ski et dans les aires de jeux et parcs des sports.</li><li>Le cœur du Parc national de la Vanoise reste interdit aux chiens.</li></ul>",
+  "html": "<p>À Val d'Isère, les navettes gratuites et cinq remontées acceptent les chiens, et la laisse est imposée par arrêté.</p><ul><li>Navettes Valbus : chiens admis en laisse (mairie).</li><li>Remontées citées par l'office : télécabines de Solaise, de la Daille et du Vallon, téléphériques de l'Olympique et du Fornet. La page ne distingue pas les saisons et date de 2023.</li><li>L'arrêté du maire n° 06.135 impose la laisse dans les quartiers d'habitation, sur les pistes de ski et dans les aires de jeux et parcs des sports.</li><li>Le cœur du Parc national de la Vanoise reste interdit aux chiens, même en laisse.</li></ul>",
   "sources": [
    {
-    "label": "Office de tourisme de Val d'Isère — Venir avec son chien (extraits de recherche du 19/12/2026)",
+    "label": "Office de tourisme de Val d'Isère — Venir avec son chien (page de 2023) (lu le 19/12/2026)",
     "url": "https://www.valdisere.com/experiences-a-vivre/venir-avec-son-chien-a-val-d-isere/"
    },
    {
-    "label": "Mairie de Val d'Isère — Vos trajets du quotidien (Val bus) (extraits de recherche du 19/12/2026)",
+    "label": "Mairie de Val d'Isère — Navettes Valbus (lu le 19/12/2026)",
     "url": "https://www.mairie-valdisere.fr/vie-quotidienne/se-deplacer/vos-trajets-du-quotidien/"
    }
   ]
@@ -947,14 +963,18 @@
  "les-arcs-avec-son-chien": {
   "titre": "Navettes et remontées mécaniques avec son chien",
   "reseau": "Funiculaire Arc en Ciel ; remontées des Arcs",
-  "html": "<p>Aux Arcs, l'office publie une liste de remontées ouvertes aux chiens, sans règle trouvée pour les navettes gratuites.</p><ul><li>Été : Lonzagne, Cabriolet, Varet, Villards, Vallandry, funiculaire, Dahu, Transarc 1 et 2 et Aiguille Rouge ; la page de l'office précise que c'est gratuit pour les chiens.</li><li>Hiver : funiculaire, Dahu, Cabriolet et Villards, sans titre de transport obligatoire pour le chien.</li><li>Les chiens ne sont pas autorisés sur les pistes.</li><li>Navettes gratuites entre Arc 1600, 1800, 1950 et 2000 : les pages consultées ne parlent pas des chiens ; renseigne-toi auprès de l'office.</li></ul>",
+  "html": "<p>Aux Arcs, l'exploitant et l'office publient une liste de remontées ouvertes aux chiens en laisse, sans règle publiée pour les navettes gratuites.</p><ul><li>Été 2026 : chiens autorisés uniquement sur le Cabriolet, le Varet, les Villards, le Vallandry, le funiculaire, le Dahu, les Transarc 1 et 2 et l'Aiguille Rouge, obligatoirement en laisse (domaine Les Arcs / Peisey-Vallandry). La page de l'office cite aussi Lonzagne et indique que c'est gratuit pour les chiens.</li><li>Hiver : la page de l'office cite le funiculaire, le Dahu, le Cabriolet et les Villards, sans titre de transport obligatoire pour le chien ; cette page n'est pas datée pour 2026-2027 : confirme au guichet.</li><li>Les chiens ne sont pas autorisés sur les pistes.</li><li>Navettes gratuites entre Arc 1600, 1800, 1950 et 2000 : la page de l'office ne parle pas des chiens ; renseigne-toi auprès de l'office.</li></ul>",
   "sources": [
    {
     "label": "Office de tourisme des Arcs — Les Arcs avec son chien (extraits de recherche du 19/12/2026)",
     "url": "https://www.lesarcs.com/les-arcs-avec-son-chien"
    },
    {
-    "label": "Les Arcs — Se déplacer et se stationner (extraits de recherche du 19/12/2026)",
+    "label": "Domaine Les Arcs / Peisey-Vallandry — Plan piéton été (extraits de recherche du 19/12/2026)",
+    "url": "https://www.lesarcs-peiseyvallandry.com/fr/plan-pieton"
+   },
+   {
+    "label": "Office de tourisme des Arcs — Se déplacer et se stationner (lu le 19/12/2026)",
     "url": "https://www.lesarcs.com/fr/guide-pratique-les-arcs/se-deplacer-et-se-stationner"
    }
   ]
@@ -962,33 +982,33 @@
  "la-plagne-avec-son-chien": {
   "titre": "Navettes et remontées mécaniques avec son chien",
   "reseau": "Navettes gratuites inter-stations ; télécabines de La Plagne",
-  "html": "<p>À La Plagne, l’office de tourisme indique que ton chien peut prendre les télécabines ouvertes aux piétons et les navettes gratuites entre les stations.</p><ul><li>Télécabines : acceptés dans toutes celles accessibles aux piétons, selon l’article « Le ski à La Plagne avec mon chien ».</li><li>Navettes gratuites inter-stations : le chien peut monter dans le bus.</li><li>Dans les villages et les transports, il reste en laisse.</li><li>La liste des télécabines ouvertes cet hiver n’est pas publiée dans ces pages : demande-la à l’office ou au guichet.</li></ul>",
+  "html": "<p>À La Plagne, l’office de tourisme indique que ton chien peut prendre les télécabines ouvertes aux piétons et les navettes gratuites entre les stations.</p><ul><li>Télécabines : toutes celles accessibles aux piétons du domaine (FAQ de l’office).</li><li>Navettes gratuites inter-stations : le chien peut monter dans le bus ; dans les villages et les transports, il reste en laisse.</li><li>La liste des télécabines ouvertes cet hiver n’est pas publiée dans ces pages : demande-la à l’office ou au guichet.</li></ul>",
   "sources": [
+   {
+    "label": "Office de tourisme de La Plagne — FAQ (lu le 19/12/2026)",
+    "url": "https://www.la-plagne.com/faq"
+   },
    {
     "label": "Office de tourisme de La Plagne — Le ski à La Plagne avec mon chien (copie du 08/12/2026)",
     "url": "https://la-plagne.com/le-mag/le-ski-a-la-plagne-avec-mon-chien"
-   },
-   {
-    "label": "Office de tourisme de La Plagne — FAQ (extraits de recherche du 19/12/2026)",
-    "url": "https://www.la-plagne.com/faq"
    }
   ]
  },
  "les-deux-alpes-avec-son-chien": {
   "titre": "Navettes et remontées mécaniques avec son chien",
   "reseau": "Navettes gratuites des 2 Alpes ; remontées mécaniques (SATA)",
-  "html": "<p>Aux 2 Alpes, la station publie une règle écrite : ton chien est admis, en laisse, dans les appareils à cabine fermée, pas sur les pistes.</p><ul><li>Gratuit au Jandri, à l’ascenseur incliné, au funiculaire, aux télécabines de Venosc et Super Venosc, et aux télémixtes du Diable, de Belle Étoile et de Vallée Blanche.</li><li>Les petits chiens peuvent monter au télésiège de Mont de Lans, avec une caisse de transport fournie au départ.</li><li>Pistes de ski et de VTT strictement interdites aux chiens ; il est admis sur les sentiers piétons et dans la grotte de glace.</li><li>La commune précise « chiens admis en laisse » pour la télécabine de Venosc ; elle ne donne pas de règle pour les navettes de la station.</li></ul>",
+  "html": "<p>Aux 2 Alpes, la station publie une règle écrite : ton chien est admis, en laisse, sur plusieurs appareils, mais pas sur les pistes.</p><ul><li>Gratuit au Jandri, à l’ascenseur incliné, au funiculaire, aux télécabines de Venosc et Super Venosc, et aux télémixtes du Diable, de Belle Étoile et de Vallée Blanche.</li><li>Les petits chiens peuvent monter au télésiège de Mont de Lans, avec une caisse de transport fournie au départ.</li><li>Pistes de ski et de VTT strictement interdites aux chiens ; il est admis sur les sentiers piétons et dans la grotte de glace. Laisse obligatoire sur tout le domaine.</li><li>La commune précise « chiens admis en laisse » pour la télécabine de Venosc ; sa page des navettes ne donne pas de règle pour les chiens.</li></ul>",
   "sources": [
    {
-    "label": "Les 2 Alpes — Les chiens sont-ils autorisés à prendre les remontées mécaniques ? (mise à jour du 24/09/2026, extraits de recherche du 19/12/2026)",
+    "label": "Les 2 Alpes — Les chiens sont-ils autorisés à prendre les remontées mécaniques ? (mise à jour du 24/09/2026) (lu le 19/12/2026)",
     "url": "https://les2alpesofficiel.zendesk.com/hc/fr/articles/28355263631517-Les-chiens-sont-ils-autoris%C3%A9s-%C3%A0-prendre-les-remont%C3%A9es-m%C3%A9caniques"
    },
    {
-    "label": "Commune des Deux Alpes — Télécabine de Venosc (extraits de recherche du 19/12/2026)",
+    "label": "Mairie des Deux Alpes — Télécabine de Venosc (lu le 19/12/2026)",
     "url": "https://www.mairie2alpes.fr/mon-quotidien/transport-et-stationnement/telecabine-de-venosc"
    },
    {
-    "label": "Commune des Deux Alpes — Navettes gratuites (extraits de recherche du 19/12/2026)",
+    "label": "Mairie des Deux Alpes — Navettes gratuites (lu le 19/12/2026)",
     "url": "https://www.mairie2alpes.fr/mon-quotidien/transport-et-stationnement/navettes-gratuites"
    }
   ]
@@ -996,18 +1016,22 @@
  "briancon-avec-son-chien": {
   "titre": "Navettes et remontées mécaniques avec son chien",
   "reseau": "Serre Chevalier Vallée Briançon ; réseau AltiGo",
-  "html": "<p>À Serre Chevalier, la FAQ officielle admet les chiens en laisse dans quelques télécabines seulement, l’hiver.</p><ul><li>Hiver : télécabines du Prorel (tronçons 1 et 2, Briançon), du Ratier (Chantemerle), de Pontillas et d’Aravet (Villeneuve), en laisse, pour rejoindre les restaurants d’altitude ; l’accès aux télésièges est interdit aux chiens.</li><li>À confirmer : la version anglaise de la même FAQ cite aussi le téléphérique de Serre Che ; la version française ne le cite pas.</li><li>Bus : le dépliant de la ligne Haute Romanche (La Grave, Villar-d’Arène, Briançon), hiver 2026-2027, indique « chiens acceptés, muselière obligatoire » ; aucune règle n’est publiée pour les autres lignes AltiGo ni pour les navettes de village.</li></ul>",
+  "html": "<p>À Serre Chevalier, la FAQ officielle admet les chiens en laisse dans quelques télécabines seulement, l’hiver.</p><ul><li>Hiver : télécabines du Prorel (tronçons 1 et 2, Briançon), du Ratier (Chantemerle), de Pontillas et d’Aravet (Villeneuve), en laisse, pour rejoindre les restaurants d’altitude ; l’accès aux télésièges est interdit aux chiens. Le tableau de l’exploitant (hiver 2025-2026) précise : en laisse, hors chiens de 1re catégorie ; l’édition 2026-2027 n’est pas en ligne.</li><li>À confirmer : la version anglaise de la même FAQ cite aussi le téléphérique de Serre Che ; la version française ne le cite pas.</li><li>Bus : le dépliant de la ligne Haute Romanche (La Grave, Villar-d’Arène, Briançon), hiver 2026-2027, indique « chiens acceptés, muselière obligatoire » ; aucune règle n’est publiée pour les autres lignes AltiGo ni pour les navettes de village dans les documents consultés.</li></ul>",
   "sources": [
    {
-    "label": "Serre Chevalier Vallée Briançon — Foire aux questions (extraits de recherche du 19/12/2026)",
+    "label": "Serre Chevalier — Foire aux questions (extraits de recherche du 19/12/2026)",
     "url": "http://www.serre-chevalier.com/fr/foire-aux-questions"
    },
    {
-    "label": "Serre Chevalier — FAQ en anglais (extraits de recherche du 19/12/2026)",
+    "label": "Serre Chevalier — FAQ en anglais (lu le 19/12/2026)",
     "url": "http://www.serre-chevalier.com/en/frequently-asked-questions"
    },
    {
-    "label": "Briançonnais Mobilité — dépliant Haute Romanche hiver 2026-2027 (extraits de recherche du 19/12/2026)",
+    "label": "SCV Domaine skiable — Conditions particulières de transport, hiver (modifié le 25/11/2025) (extraits de recherche du 19/12/2026)",
+    "url": "https://www.serre-chevalier.com/sites/default/files/2026-01/Conditions%20acces%20domaine%20chiens%20snoc%20engins%20sp%C3%A9ciaux%20V%2025%2011%202025particuli%C3%A8res%20transport%20Hiver.pdf"
+   },
+   {
+    "label": "Résalp — Dépliant Haute Romanche hiver 2026-2027 (lu le 19/12/2026)",
     "url": "https://www.autocars-resalp.com/sites/default/files/documents/2026-11/depliant-haute-romanche-hiv2627.pdf"
    }
   ]
@@ -1015,14 +1039,14 @@
  "barcelonnette-avec-son-chien": {
   "titre": "Navettes et remontées mécaniques avec son chien",
   "reseau": "Navettes gratuites de la vallée de l’Ubaye ; remontées de Pra Loup",
-  "html": "<p>Dans la vallée de l’Ubaye, les navettes gratuites et les cabines de Pra Loup acceptent ton chien, tenu en laisse.</p><ul><li>Navettes gratuites (dont Barcelonnette – Pra Loup et Barcelonnette – Le Sauze) : chien admis été comme hiver, à condition d’être en laisse.</li><li>Pra Loup : chiens acceptés gratuitement dans les cabines, en laisse, surtout en zone de pâturage où tu peux croiser des chiens de protection.</li><li>Les chiens ne sont pas admis dans le Parc national du Mercantour.</li><li>Pour Le Sauze, aucune règle propre sur les remontées n’est publiée.</li></ul>",
+  "html": "<p>Dans la vallée de l’Ubaye, les navettes gratuites et les cabines de Pra Loup acceptent ton chien, tenu en laisse.</p><ul><li>Navettes gratuites de la vallée (skibus de l’hiver, navettes d’été vers Serre-Ponçon et Jausiers) : chien admis été comme hiver, à condition d’être en laisse. La page affiche encore les horaires de l’hiver 2025-2026.</li><li>Pra Loup : chiens acceptés gratuitement dans les cabines, en laisse, surtout en zone de pâturage où tu peux croiser des chiens de protection.</li><li>La FAQ de Pra Loup rappelle aussi : pas de chiens, même en laisse, dans les espaces de nature protégée où vit la faune sauvage.</li><li>Pour Le Sauze, voir la page du Sauze.</li></ul>",
   "sources": [
    {
-    "label": "Vallée de l’Ubaye — Navettes gratuites (extraits de recherche du 19/12/2026)",
+    "label": "Vallée de l’Ubaye — Navettes gratuites (lu le 19/12/2026)",
     "url": "https://www.ubaye.com/votre-sejour/navettes-gratuites-ubaye"
    },
    {
-    "label": "Office de tourisme de Pra Loup — Questions fréquentes (extraits de recherche du 19/12/2026)",
+    "label": "Office de tourisme de Pra Loup — Questions fréquentes (page du 02/05/2025) (lu le 19/12/2026)",
     "url": "https://www.praloup.com/sorganiser/questions-frequentes"
    }
   ]
@@ -1030,18 +1054,18 @@
  "embrun-avec-son-chien": {
   "titre": "Navettes et remontées mécaniques avec son chien",
   "reseau": "Remontées mécaniques des Orres",
-  "html": "<p>Aux Orres, la règle publiée par la station est nette pour l’hiver : pas de chien sur les remontées mécaniques.</p><ul><li>Hiver : la FAQ des forfaits écrit que les animaux ne sont pas autorisés sur les remontées mécaniques, et la page des remontées piétons confirme qu’il est impossible d’y monter avec son animal.</li><li>Les piétons ne peuvent pas circuler sur les pistes de ski en hiver.</li><li>Été : la règle n’est pas publiée clairement ; renseigne-toi auprès de la station.</li><li>Navettes gratuites des Orres (réseau Vaï) : aucune règle sur les chiens n’est publiée.</li></ul>",
+  "html": "<p>Aux Orres, la règle publiée par la station est nette pour l’hiver : pas de chien sur les remontées mécaniques.</p><ul><li>Hiver : la FAQ des forfaits écrit que les animaux ne sont pas autorisés sur les remontées mécaniques, et la page des remontées piétons confirme qu’il est impossible d’y monter avec son animal.</li><li>Été : selon la page des remontées piétons, les animaux peuvent monter avec toi, mais les conditions précises sont à demander aux remontées mécaniques.</li><li>Navettes gratuites des Orres (réseau Vaï) : le dépliant 2026-2027 ne donne aucune règle sur les chiens.</li></ul>",
   "sources": [
    {
-    "label": "Les Orres — FAQ hiver des forfaits (extraits de recherche du 19/12/2026)",
+    "label": "Les Orres — FAQ hiver des forfaits (lu le 19/12/2026)",
     "url": "https://forfait.lesorres.com/fr/faq"
    },
    {
-    "label": "Les Orres — Remontées mécaniques pour les piétons (extraits de recherche du 19/12/2026)",
+    "label": "Les Orres — Remontées mécaniques pour les piétons (lu le 19/12/2026)",
     "url": "https://www.lesorres.com/activites-animations/activites/remontees-mecaniques-pour-les-pietons"
    },
    {
-    "label": "Les Orres — Horaires des navettes gratuites 2026-2027 (extraits de recherche du 19/12/2026)",
+    "label": "Les Orres — Horaires des navettes gratuites 2026-2027 (lu le 19/12/2026)",
     "url": "https://www.lesorres.com/sites/default/files/documents/horaires-navettes-gratuites-orres-2026-2027.pdf"
    }
   ]
@@ -1049,37 +1073,29 @@
  "font-romeu-avec-son-chien": {
   "titre": "Navettes et remontées mécaniques avec son chien",
   "reseau": "Altiservice (Font-Romeu Pyrénées 2000)",
-  "html": "<p>À Font-Romeu, l’exploitant Altiservice admet ton chien dans la télécabine piétonne, avec un supplément.</p><ul><li>Télécabine Airelles Express (centre de Font-Romeu vers les Airelles) : chiens autorisés, supplément de 2 € à payer sur place, chien en laisse pendant toute la randonnée ou les activités.</li><li>Télésièges : selon les conditions de l’été 2026, le domaine met à disposition, sur demande, des cages pour transporter les chiens.</li><li>Aucune règle sur les chiens n’est publiée pour les navettes de la station.</li></ul>",
+  "html": "<p>À Font-Romeu, l’exploitant Altiservice admet ton chien dans la télécabine piétonne, avec un supplément, d’après sa page de billetterie.</p><ul><li>Télécabine Airelles Express (centre de Font-Romeu vers les Airelles) : chiens autorisés, supplément de 2 € à payer sur place, chien en laisse pendant toute la randonnée ou les activités.</li><li>Cette page, mise en ligne en juin 2026, ne précise pas la saison. La même télécabine est vendue aux piétons en hiver (9 € l’aller-retour), mais la règle sur les chiens n’est pas confirmée pour l’hiver 2026-2027 : demande-la au guichet.</li><li>Aucune règle sur les chiens n’est publiée dans ces pages pour les navettes de la station.</li></ul>",
   "sources": [
    {
     "label": "Altiservice — Piéton télécabine, Font-Romeu (copie du 15/12/2026)",
     "url": "https://forfaits.altiservice.com/font-romeu-pyrenees-2000/pieton-telecabine"
    },
    {
-    "label": "Altiservice — CGV été 2026 (extraits de recherche du 19/12/2026)",
-    "url": "https://www.altiservice.com/sites/default/files/2026-06/CGV%20ETE%202026%20-%20V1.pdf"
+    "label": "Altiservice — Forfaits pour les piétons, Font-Romeu (hiver) (extraits de recherche du 19/12/2026)",
+    "url": "http://www.altiservice.com/font-romeu-pyrenees-2000/hiver/forfaits/forfaits-pour-les-pietons"
    }
   ]
  },
  "saint-lary-soulan-avec-son-chien": {
   "titre": "Navettes et remontées mécaniques avec son chien",
   "reseau": "Altiservice (Saint-Lary) ; navettes gratuites",
-  "html": "<p>À Saint-Lary, l’exploitant Altiservice admet ton chien au téléphérique Pic Lumière, équipé d’un harnais.</p><ul><li>Téléphérique Pic Lumière (village vers Pla d’Adet) : chiens admis, un seul par cabine et muni d’un harnais (été 2026).</li><li>Hiver 2025-2026 : la fiche des offres piétons indique « chiens autorisés tenus en harnais et laisse » ; le plan piéton précise « uniquement au téléphérique Pic Lumière ». Pour l’hiver 2026-2027, vérifie la règle auprès d’Altiservice.</li><li>Navettes gratuites du village et du pied des pistes : aucune règle sur les chiens n’est publiée.</li></ul>",
+  "html": "<p>À Saint-Lary, l’exploitant Altiservice admet ton chien au téléphérique Pic Lumière, équipé d’un harnais.</p><ul><li>Téléphérique Pic Lumière (village vers Pla d’Adet) : animaux autorisés, un seul par cabine et muni d’un harnais (page de billetterie mise en ligne en juin 2026).</li><li>Plan du parcours piéton d’Altiservice : « chien autorisé, uniquement au téléphérique Pic Lumière » ; ce plan date de 2025, la fiche piéton de l’hiver 2026-2027 n’est pas en ligne.</li><li>Navettes gratuites du village et du pied des pistes : aucune règle sur les chiens n’est publiée dans ces pages.</li></ul>",
   "sources": [
    {
-    "label": "Altiservice — Piéton téléphérique, Saint-Lary (extraits de recherche du 19/12/2026)",
+    "label": "Altiservice — Piéton téléphérique, Saint-Lary (copie du 15/12/2026)",
     "url": "https://forfaits.altiservice.com/saint-lary/pieton-telepherique"
    },
    {
-    "label": "Altiservice — Découverte et activités du Pla d’Adet (extraits de recherche du 19/12/2026)",
-    "url": "https://www.altiservice.com/saint-lary/activites/decouverte-et-activites-du-pla-dadet"
-   },
-   {
-    "label": "Altiservice — Offres piétons hiver 2025-2026 (extraits de recherche du 19/12/2026)",
-    "url": "https://www.altiservice.com/sites/default/files/2025-11/ALT_2025_SL_HIVER_Fiche-Pieton_v2.pdf"
-   },
-   {
-    "label": "Altiservice — Parcours piéton (extraits de recherche du 19/12/2026)",
+    "label": "Altiservice — Parcours piéton, Saint-Lary (extraits de recherche du 19/12/2026)",
     "url": "https://altiservice.com/saint-lary/activites/parcours-pieton"
    }
   ]
@@ -1087,18 +1103,18 @@
  "cauterets-avec-son-chien": {
   "titre": "Navettes et remontées mécaniques avec son chien",
   "reseau": "Navettes de Cauterets ; N’PY (télécabines et télésièges)",
-  "html": "<p>À Cauterets, les transports publics acceptent ton chien en laisse ; sur les remontées, tout dépend de la saison et du site.</p><ul><li>Transports publics (dont la navette gratuite du village) : animaux admis, tenus en laisse, selon l’office de tourisme.</li><li>Pont d’Espagne, du 1er mai au 31 octobre : chiens en laisse jusqu’au plateau du Clot et jusqu’au lac de Gaube par les remontées, pas au-delà (cœur du Parc national).</li><li>Du 1er novembre au 30 avril : chiens interdits sur le site du Pont d’Espagne, où le télésiège de Gaube est réservé aux skieurs.</li><li>Cirque du Lys, l’été : accès aux crêtes par le télésiège du Grand Barbat, chien obligatoirement en laisse.</li></ul>",
+  "html": "<p>À Cauterets, les transports publics acceptent ton chien en laisse ; sur les remontées, tout dépend de la saison et du site.</p><ul><li>Transports publics : animaux admis, tenus en laisse, selon l’office de tourisme.</li><li>Pont d’Espagne, du 1er mai au 31 octobre : chiens en laisse jusqu’au plateau du Clot et jusqu’au lac de Gaube par les remontées, pas au-delà (cœur du Parc national). Les remontées du Pont d’Espagne ont fermé pour l’été 2026 le 27 septembre.</li><li>Du 1er novembre au 30 avril : chiens strictement interdits sur tout le secteur du Pont d’Espagne (neige, pistes nordiques, raquettes).</li><li>Cirque du Lys, l’été : accès aux crêtes par le télésiège du Grand Barbat, chien obligatoirement en laisse.</li></ul>",
   "sources": [
    {
-    "label": "Office de tourisme de Cauterets — Se déplacer à Cauterets (extraits de recherche du 19/12/2026)",
+    "label": "Office de tourisme de Cauterets — Se déplacer à Cauterets (lu le 19/12/2026)",
     "url": "https://www.cauterets.com/organiser-son-sejour/se-deplacer-a-cauterets"
    },
    {
-    "label": "Office de tourisme de Cauterets — Pont d’Espagne (extraits de recherche du 19/12/2026)",
+    "label": "Office de tourisme de Cauterets — Pont d’Espagne (lu le 19/12/2026)",
     "url": "https://www.cauterets.com/nos-tops/le-pont-despagne"
    },
    {
-    "label": "Office de tourisme de Cauterets — Se balader avec un chien (extraits de recherche du 19/12/2026)",
+    "label": "Office de tourisme de Cauterets — Se balader avec un chien (lu le 19/12/2026)",
     "url": "https://www.cauterets.com/se-balader-avec-un-chien"
    }
   ]
@@ -1106,14 +1122,14 @@
  "bagneres-de-luchon-avec-son-chien": {
   "titre": "Navettes et remontées mécaniques avec son chien",
   "reseau": "Haute-Garonne Montagne (télécabine de Luchon-Superbagnères) ; navette Lipy",
-  "html": "<p>À Luchon-Superbagnères, ton chien peut monter dans la télécabine avec un titre de transport animaux.</p><ul><li>Télécabine : titre animaux obligatoire pour chaque chien, 3 € l’aller-retour, dont 1 € reversé à la SPA.</li><li>Sur le domaine, le chien reste en laisse sur les sentiers piétons et raquettes ; il n’est pas admis sur les pistes de ski.</li><li>Navette gratuite Lipy (gare et parkings vers la télécabine, 12/12/2026 au 28/03/2027) : aucune règle sur les chiens n’est publiée ; sans billet Skirail, il faut réserver auprès de l’office de tourisme.</li></ul>",
+  "html": "<p>À Luchon-Superbagnères, ton chien peut monter dans la télécabine avec un titre de transport animaux.</p><ul><li>Télécabine : titre animaux obligatoire pour chaque chien, 3 € l’aller-retour, dont 1 € reversé à la SPA.</li><li>Sur le domaine, le chien reste en laisse sur les sentiers piétons et raquettes ; il n’est pas admis sur les pistes de ski.</li><li>Navette gratuite Lipy (gare et parkings vers la télécabine, du 12/12/2026 au 28/03/2027) : aucune règle sur les chiens dans la page ; sans billet Skirail, il faut réserver auprès de l’office de tourisme.</li></ul>",
   "sources": [
    {
-    "label": "Haute-Garonne Montagne — FAQ Luchon-Superbagnères (extraits de recherche du 19/12/2026)",
+    "label": "Haute-Garonne Montagne — FAQ Luchon-Superbagnères (lu le 19/12/2026)",
     "url": "https://www.haute-garonne-montagne.com/faq-luchon-superbagneres"
    },
    {
-    "label": "Haute-Garonne Montagne — Navettes de Luchon-Superbagnères (extraits de recherche du 19/12/2026)",
+    "label": "Haute-Garonne Montagne — Navettes de Luchon-Superbagnères (lu le 19/12/2026)",
     "url": "https://www.haute-garonne-montagne.com/navette-luchon-superbagneres"
    }
   ]
@@ -1121,19 +1137,15 @@
  "gerardmer-avec-son-chien": {
   "titre": "Navettes et remontées mécaniques avec son chien",
   "reseau": "Navette des neiges ; navette des Crêtes",
-  "html": "<p>À Gérardmer, la navette des Crêtes accepte ton chien muselé, mais la navette des neiges ne publie rien sur les chiens.</p><ul><li>Navette des Crêtes (ligne 1C Gérardmer – Munster par la Schlucht, l’été) : chiens acceptés à condition d’être muselés, sous réserve de la fréquentation du bus et de l’avis du conducteur ; les petits animaux se prennent sur les genoux.</li><li>Navette des neiges gratuite (centre-ville vers la Mauselaine, du 06/02 au 07/03/2027) : aucune règle sur les chiens n’est publiée.</li><li>Télésiège express de la Mauselaine : un ticket piéton existe, sans règle publiée sur les chiens.</li></ul>",
+  "html": "<p>À Gérardmer, la navette des Crêtes accepte ton chien muselé, mais la navette des neiges ne publie rien sur les chiens.</p><ul><li>Navette des Crêtes (ligne 1C Gérardmer – Munster par la Schlucht, l’été) : chiens acceptés à condition d’être muselés, sous réserve de la fréquentation du bus et de l’avis du conducteur ; les petits animaux se prennent sur les genoux.</li><li>Navette des neiges gratuite (centre-ville vers la Mauselaine, pendant les vacances scolaires de février-mars) : aucune règle sur les chiens n’est publiée.</li><li>Télésiège express de la Mauselaine : aucune règle sur les chiens n’est publiée dans ces pages.</li></ul>",
   "sources": [
    {
-    "label": "Office de tourisme de Gérardmer — La Navette des Crêtes (extraits de recherche du 19/12/2026)",
+    "label": "Gérardmer Hautes Vosges Tourisme — La Navette des Crêtes (lu le 19/12/2026)",
     "url": "https://gerardmer.net/details_adherent.php?produit=777009595"
    },
    {
-    "label": "Gérardmer Stations — Navette gratuite (extraits de recherche du 19/12/2026)",
+    "label": "Gérardmer Stations — Navette des neiges gratuite (lu le 19/12/2026)",
     "url": "https://www.gerardmer-ski.com/fr/le-domaine-skiable/navette-gratuite"
-   },
-   {
-    "label": "Office de tourisme de Gérardmer — Guide activités et services 2026 (extraits de recherche du 19/12/2026)",
-    "url": "https://gerardmer.net/telechargements/brochures/guide-activites-et-services-2026.pdf"
    }
   ]
  }

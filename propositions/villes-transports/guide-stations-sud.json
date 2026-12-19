@@ -1,217 +1,213 @@
 {
- "auron": {
-  "nom": "Auron",
-  "commune": "Saint-Étienne-de-Tinée",
-  "departement": "06",
-  "reseau": "Navette interne d'Auron ; SEM des Cimes du Mercantour",
-  "html": "<p>À Auron, une navette interne gratuite circule dans la station ; pour les remontées, une seule règle concernant les chiens est publiée, celle de la télécabine de la Pinatelle.</p><ul><li>Navette interne : gratuite, aucune règle sur les chiens n'est publiée.</li><li>Télécabine de la Pinatelle (Saint-Étienne-de-Tinée, vers le domaine d'Auron) : les animaux sont acceptés sous conditions, dans une cage spéciale animaux et pour les animaux de moins de 30 kg, selon la fiche de l'office de tourisme.</li><li>Télésiège du Blainon, téléphérique de Las Donnas et autres appareils : aucune règle pour les chiens n'est publiée, demande à l'office de tourisme avant d'acheter un billet piéton.</li></ul>",
-  "sources": [
-   {
-    "label": "Auron — Accès, transports, parkings (extraits de recherche du 19/12/2026)",
-    "url": "https://hiver.auron.com/acces-transports-parkings"
-   },
-   {
-    "label": "Office de tourisme Nice Côte d'Azur — Télécabine de la Pinatelle (extraits de recherche du 19/12/2026)",
-    "url": "https://www.explorenicecotedazur.com/structure/le-telecabine-de-la-pinatelle/"
-   },
-   {
-    "label": "Auron — Forfaits piétons (extraits de recherche du 19/12/2026)",
-    "url": "https://hiver.auron.com/forfaits/forfaits-pietons/"
-   }
-  ]
- },
- "isola-2000": {
-  "nom": "Isola 2000",
-  "commune": "Isola",
-  "departement": "06",
-  "reseau": "Lignes d'Azur ; SEM des Cimes du Mercantour",
-  "html": "<p>À Isola 2000, la station indique que la télécabine du Mercantour est accessible avec un chien ; une navette interne dessert les quartiers.</p><ul><li>Télécabine du Mercantour (en été) : la page officielle de la station sur Facebook répond qu'elle est accessible avec un chien et que les promenades sont autorisées avec lui (réponse à une question de visiteur, été 2025).</li><li>Navette interne : elle dessert les principaux quartiers de la station (guide pratique hiver 2026-2027) ; aucune règle pour les chiens n'est publiée.</li><li>Le cœur du Parc national du Mercantour, tout proche, est interdit aux chiens, même en laisse (règle du parc, rappelée par l'office du Val d'Allos).</li></ul>",
-  "sources": [
-   {
-    "label": "Isola 2000 — page officielle Facebook, réponse à un visiteur (extraits de recherche du 19/12/2026)",
-    "url": "https://www.facebook.com/Isola2000/posts/-%C3%A0-isola-2000-les-chiens-aussi-profitent-de-la-montagne-pour-une-rando-sereine-l/1151254997027594"
-   },
-   {
-    "label": "Isola 2000 — Guide pratique hiver 2026-2027 (extraits de recherche du 19/12/2026)",
-    "url": "https://isola2000.com/wp-content/uploads/2026/12/guide-pratique-hiver-web.pdf"
-   },
-   {
-    "label": "Office du Val d'Allos — FAQ du lac d'Allos (cœur du parc) (extraits de recherche du 19/12/2026)",
-    "url": "https://www.valdallos.com/le-faq-du-lac-d-allos.html"
-   }
-  ]
- },
- "valberg": {
-  "nom": "Valberg",
-  "commune": "Péone-Valberg",
-  "departement": "06",
-  "reseau": "Navettes gratuites de Valberg ; Régie des remontées mécaniques de Valberg",
-  "html": "<p>À Valberg, des navettes électriques gratuites circulent dans la station, mais le télésiège de la Croix du Sapet n'accepte pas les animaux.</p><ul><li>Navettes intra-muros gratuites en hiver et en été ; aucune règle sur les chiens n'est publiée pour les navettes.</li><li>Télésiège de la Croix du Sapet (accès piéton, départ chaque heure à quart en hiver) : fiche de l'office de tourisme, animaux non acceptés sur les télésièges.</li><li>Sentiers raquettes et piétons : le plan officiel demande de tenir ton chien en laisse.</li><li>Pistes de ski de fond de Beuil-les-Launes : accès interdit aux chiens.</li></ul>",
-  "sources": [
-   {
-    "label": "Office de tourisme de Valberg — Télésiège de la Croix du Sapet (extraits de recherche du 19/12/2026)",
-    "url": "https://cotedazurfrance.fr/offres/telesiege-de-la-croix-du-sapet-valberg-peone-fr-3461651"
-   },
-   {
-    "label": "Valberg — Guide pratique 2026-2027 (extraits de recherche du 19/12/2026)",
-    "url": "https://www.valberg.com/app/uploads/2024/06/valberg-guide-pratique-2026-2027.pdf"
-   },
-   {
-    "label": "Valberg — Activités nordiques hiver 2026-2027 (extraits de recherche du 19/12/2026)",
-    "url": "https://www.valberg.com/app/uploads/2024/03/valberg-activites-nordiques-hiver26-27-1.pdf"
-   }
-  ]
- },
- "la-foux-d-allos": {
-  "nom": "La Foux d'Allos / Val d'Allos",
-  "commune": "Allos",
-  "departement": "04",
-  "reseau": "Navettes gratuites du Val d'Allos ; Domaines skiables du Val d'Allos",
-  "html": "<p>Au Val d'Allos, des navettes gratuites relient le village, Le Seignus et La Foux ; les chiens sont interdits sur les pistes de ski.</p><ul><li>Navettes gratuites entre le village, le parc de loisirs et Le Seignus (de 8 h 30 à 18 h, du 19 décembre au 14 mars selon les périodes), et navettes internes gratuites à La Foux jusqu'au 4 avril ; aucune règle sur les chiens n'est publiée pour les navettes.</li><li>Pistes de ski : chiens non admis, pour des raisons de sécurité.</li><li>Remontées mécaniques : aucune règle pour les chiens n'est publiée, demande à l'office de tourisme.</li><li>Cœur du Parc national du Mercantour (lac d'Allos) : chiens interdits, même en laisse, toute l'année.</li></ul>",
-  "sources": [
-   {
-    "label": "Office de tourisme du Val d'Allos — Navettes gratuites (extraits de recherche du 19/12/2026)",
-    "url": "https://www.valdallos.com/navettes-ski.html"
-   },
-   {
-    "label": "Verdon Tourisme — Val d'Allos Espace Lumière (rubrique Chiens) (extraits de recherche du 19/12/2026)",
-    "url": "https://www.verdontourisme.com/preparer-mon-sejour/decouvrir-le-verdon/a-travers-les-saisons/hiver/stations-de-ski-val-dallos"
-   },
-   {
-    "label": "Office de tourisme du Val d'Allos — FAQ du lac d'Allos (extraits de recherche du 19/12/2026)",
-    "url": "https://www.valdallos.com/le-faq-du-lac-d-allos.html"
-   }
-  ]
- },
- "le-sauze": {
-  "nom": "Le Sauze",
-  "commune": "Enchastrayes",
-  "departement": "04",
-  "reseau": "Régie Ubaye Ski",
-  "html": "<p>Au Sauze, les chiens tenus en laisse sont acceptés sur les télésièges en été.</p><ul><li>Télésièges du Sauze et du Brec (été, accès piéton) : chiens tenus en laisse acceptés, d'après l'office de tourisme de la vallée de l'Ubaye ; ouverture prévue en juillet 2027.</li><li>En hiver : aucune règle pour les chiens n'est publiée sur les remontées ni sur les navettes.</li><li>Au Sauze 1700, le front de pistes est réservé aux piétons.</li></ul>",
-  "sources": [
-   {
-    "label": "Ubaye Tourisme — Remontées mécaniques du Sauze en été (extraits de recherche du 19/12/2026)",
-    "url": "https://www.ubaye.com/activites/activites-ete/remontees-mecaniques-sauze-ete"
-   },
-   {
-    "label": "Ubaye Tourisme — Ski au Sauze (extraits de recherche du 19/12/2026)",
-    "url": "https://www.ubaye.com/ski/sauze/"
-   }
-  ]
- },
- "montclar": {
-  "nom": "Montclar",
-  "commune": "Montclar",
-  "departement": "04",
-  "reseau": "Montclar les 2 Vallées (remontées mécaniques)",
-  "html": "<p>À Montclar, les deux télésièges ouverts aux piétons indiquent « chiens acceptés », tenus en laisse.</p><ul><li>Télésiège du Belvédère (accès au plateau de la Chau) : chiens acceptés, tenus en laisse, sans supplément.</li><li>Télésiège de la Brèche (versant Ubaye, lacs du Col-Bas) : chiens acceptés, obligatoirement tenus en laisse ; en été, il peut s'arrêter au sommet pour protéger la zone Natura 2000.</li><li>Ces deux télésièges peuvent être empruntés par les piétons à la montée comme à la descente ; ouverture sous réserve de la météo.</li><li>Navettes : aucune règle n'est publiée.</li></ul>",
-  "sources": [
-   {
-    "label": "Montclar les 2 Vallées — Télésiège de la Brèche (extraits de recherche du 19/12/2026)",
-    "url": "https://www.montclar.com/equipement/telesiege-de-la-breche"
-   },
-   {
-    "label": "Montclar les 2 Vallées — Télésiège du Belvédère (extraits de recherche du 19/12/2026)",
-    "url": "https://www.montclar.com/equipement/telesiege-du-belvedere"
-   },
-   {
-    "label": "Montclar les 2 Vallées — Accès piétons (extraits de recherche du 19/12/2026)",
-    "url": "https://www.montclar.com/activites-dhiver/les-acces-pietons"
-   }
-  ]
- },
- "vars": {
-  "nom": "Vars",
-  "commune": "Vars",
-  "departement": "05",
-  "reseau": "Navettes gratuites de Vars ; SEM SEDEV",
-  "html": "<p>À Vars, la station publie une règle précise : un seul appareil est ouvert aux chiens l'hiver, le télémix de Chabrières.</p><ul><li>Hiver : chiens autorisés uniquement sur le télémix de Chabrières, en cabine, avec harnais et muselière obligatoires.</li><li>Été : chiens acceptés sur le télémix.</li><li>Une fois en haut, seuls les sentiers piétons et les itinéraires raquettes sont accessibles avec ton chien ; ramasse ses déjections.</li><li>Navettes : un service de navettes gratuit relie les villages et les départs des itinéraires, sans règle publiée pour les chiens.</li></ul>",
-  "sources": [
-   {
-    "label": "Vars — Domaine skiable, questions fréquentes (extraits de recherche du 19/12/2026)",
-    "url": "https://www.vars.com/fr/decouvrir/le-domaine-skiable/"
-   },
-   {
-    "label": "Vars — Utilisation des engins de loisirs, hiver 2026-2027 (extraits de recherche du 19/12/2026)",
-    "url": "https://www.vars.com/app/uploads/vars/2026/12/Utilisation-Engins-de-Loisirs-Hiver-2026-2027.pdf"
-   },
-   {
-    "label": "Vars — Itinéraires piétons et raquettes 2026-2027 (extraits de recherche du 19/12/2026)",
-    "url": "https://www.vars.com/app/uploads/vars/2026/10/WEB-recto-verso-guide-RAQUETTE-PIETON-2026-27.pdf"
-   }
-  ]
- },
- "risoul": {
-  "nom": "Risoul",
-  "commune": "Risoul",
-  "departement": "05",
-  "reseau": "Remontées mécaniques de Risoul",
-  "html": "<p>À Risoul, la station limite l'accès des chiens aux télésièges d'été : seuls les petits chiens en sac sont admis.</p><ul><li>Télésièges d'été (Clos du Vallon, Homme de Pierre, Plate de la Nonne) : seuls sont autorisés les chiens de petite taille dans un sac prévu à cet effet.</li><li>Les grands chiens ne sont donc pas admis sur ces appareils.</li><li>Hiver et navettes : aucune règle pour les chiens n'est publiée sur cette page.</li></ul>",
-  "sources": [
-   {
-    "label": "Risoul — Remontées mécaniques piétons été (extraits de recherche du 19/12/2026)",
-    "url": "https://www.risoul.com/remontees-mecaniques-pietons-ete.html"
-   }
-  ]
- },
- "orcieres-merlette": {
-  "nom": "Orcières Merlette",
-  "commune": "Orcières",
-  "departement": "05",
-  "reseau": "Navettes gratuites d'Orcières ; remontées mécaniques d'Orcières",
-  "html": "<p>À Orcières Merlette, un arrêté municipal interdit les chiens sur le domaine skiable l'hiver, remontées comprises.</p><ul><li>Remontées mécaniques en hiver : la station répond que l'arrêté municipal interdit les chiens sur le domaine skiable.</li><li>Les trois télémix en cabine sont ouverts aux piétons l'hiver avec un forfait piéton, mais cela ne change pas cette règle.</li><li>Navette gratuite dans la station du 19 décembre 2026 au 11 avril 2027, sans réservation ; aucune règle sur les chiens n'est publiée pour les navettes.</li></ul>",
-  "sources": [
-   {
-    "label": "Orcières Merlette — Questions fréquentes forfaits (extraits de recherche du 19/12/2026)",
-    "url": "https://pass.orcieres.com/fr/frequently-asked-questions"
-   },
-   {
-    "label": "Office de tourisme d'Orcières — Navette Merlette bus gratuit (hiver) (extraits de recherche du 19/12/2026)",
-    "url": "https://www.orcieres.com/sejourner/navette-merlette-bus-gratuit-hiver-orcieres-fr-4562782"
-   }
-  ]
- },
- "superdevoluy": {
-  "nom": "SuperDévoluy",
-  "commune": "Dévoluy",
-  "departement": "05",
-  "reseau": "Navettes inter-stations du Dévoluy ; remontées mécaniques du Dévoluy",
-  "html": "<p>Au Dévoluy, les chiens sont acceptés dans certaines cabines avec harnais ou sac à crochet, mais pas sur les fronts de neige ni sur les pistes.</p><ul><li>Hiver : chiens avec harnais à crochet, ou en sac de transport à crochet métallique, acceptés dans les cabines du télémix des Fontettes et de la télécabine du Jas.</li><li>Fronts de neige et pistes de ski : chiens interdits ; ils restent autorisés sur la voie publique ailleurs dans les stations.</li><li>Été : chiens acceptés sur les télésièges du Pélourenq et des Fontettes avec un harnais à anneau, interdits sur le télésiège de la Festoure et sur les pistes de VTT.</li><li>Navettes inter-stations entre SuperDévoluy et La Joue du Loup : aucune règle pour les chiens n'est publiée.</li></ul>",
-  "sources": [
-   {
-    "label": "Le Dévoluy — Questions fréquentes hiver (extraits de recherche du 19/12/2026)",
-    "url": "https://www.ledevoluy.com/hiver/jimagine-mon-sejour/questions-frequentes"
-   },
-   {
-    "label": "Le Dévoluy — Questions fréquentes été (extraits de recherche du 19/12/2026)",
-    "url": "https://www.ledevoluy.com/ete/jimagine-mon-sejour-2/questions-frequentes-2/"
-   },
-   {
-    "label": "Le Dévoluy — Navettes inter-stations (extraits de recherche du 19/12/2026)",
-    "url": "https://www.ledevoluy.com/hiver/offres/navettes-inter-stations-devoluy-fr-hiver-3736257"
-   }
-  ]
- },
- "montgenevre": {
-  "nom": "Montgenèvre",
-  "commune": "Montgenèvre",
-  "departement": "05",
-  "reseau": "Navettes gratuites Montgenèvre-Altigo ; Régie autonome des remontées mécaniques",
-  "html": "<p>À Montgenèvre, l'arrêté municipal de la saison 2026-2027 interdit la présence des chiens sur et au pied des pistes ; deux navettes gratuites desservent la station.</p><ul><li>Pistes de ski : la présence des chiens et leur divagation sont interdites sur et au pied des pistes.</li><li>Piétons : seuls la télécabine du Chalvet, les télémix de Serre-Thibaud et des Chalmettes, et trois pistes (Pharo, Suffin, Crête) sont accessibles aux piétons ; aucune règle sur les chiens dans ces appareils n'est publiée.</li><li>Navettes gratuites N1 (Front de Neige) et N2 (Village) : la fiche de l'office de tourisme indique « animaux acceptés ».</li></ul>",
-  "sources": [
-   {
-    "label": "Montgenèvre — Arrêté relatif à la pratique du ski alpin, saison 2026-2027 (extraits de recherche du 19/12/2026)",
-    "url": "https://skipass.montgenevre.com/media/download/montgenevreb2c/cms/media/refont-2022/pdf/2.%20ARRETE%20GENERAL%20PRATIQUE%20DU%20SKI%20ALPIN%20MTG.pdf"
-   },
-   {
-    "label": "Office de tourisme de Montgenèvre — Navettes gratuites (extraits de recherche du 19/12/2026)",
-    "url": "https://montgenevre.com/prestataire/Navettes-gratuites-Montgebus-4955799"
-   },
-   {
-    "label": "Office de tourisme de Montgenèvre — Itinéraires piétons et raquettes (extraits de recherche du 19/12/2026)",
-    "url": "https://montgenevre.com/hiver/activites/itineraires-pietons-raquettes"
-   }
-  ]
- }
+  "auron": {
+    "nom": "Auron",
+    "commune": "Saint-Étienne-de-Tinée",
+    "departement": "06",
+    "reseau": "Navette interne d'Auron ; SEM des Cimes du Mercantour",
+    "html": "<p>À Auron, une navette inter-village est citée par la station ; pour les remontées, une seule règle concernant les chiens est publiée, celle de la télécabine de la Pinatelle.</p><ul><li>Navette inter-village : la page d'accès de la station ne donne aucune règle sur les chiens.</li><li>Télécabine de la Pinatelle (Saint-Étienne-de-Tinée, vers le domaine d'Auron) : les animaux sont acceptés sous conditions, dans une cage spéciale animaux et pour les animaux de moins de 30 kg, selon la fiche de l'office de tourisme.</li><li>Télésiège du Blainon, téléphérique de Las Donnas et autres appareils : aucune règle pour les chiens n'est publiée, demande à l'office de tourisme avant d'acheter un billet piéton.</li></ul>",
+    "sources": [
+      {
+        "label": "Auron — Accès, transports, parkings (lu le 19/12/2026)",
+        "url": "https://hiver.auron.com/acces-transports-parkings"
+      },
+      {
+        "label": "Office de tourisme Nice Côte d'Azur — Télécabine de la Pinatelle (lu le 19/12/2026)",
+        "url": "https://www.explorenicecotedazur.com/structure/le-telecabine-de-la-pinatelle/"
+      }
+    ]
+  },
+  "isola-2000": {
+    "nom": "Isola 2000",
+    "commune": "Isola",
+    "departement": "06",
+    "reseau": "Lignes d'Azur ; SEM des Cimes du Mercantour",
+    "html": "<p>À Isola 2000, la page officielle de la station sur Facebook indique que la télécabine du Mercantour est accessible avec un chien ; aucune page propre de la station ne le confirme.</p><ul><li>Télécabine du Mercantour (en été) : la station répond à un visiteur, en juillet 2025, qu'elle est accessible avec un chien et que les promenades sont autorisées avec lui.</li><li>La fiche générale de la station chez l'office métropolitain coche « animaux non acceptés » sans autre précision : confirme à l'office (04 93 23 15 15) avant de monter, surtout en hiver.</li><li>Navette interne : elle dessert les principaux quartiers de la station (guide pratique hiver 2026-2027) ; aucune règle pour les chiens n'est publiée.</li><li>Le cœur du Parc national du Mercantour, tout proche, est interdit aux chiens, même en laisse (règle du parc, rappelée par l'office du Val d'Allos).</li></ul>",
+    "sources": [
+      {
+        "label": "Isola 2000 — Page officielle Facebook, réponse à un visiteur (12/07/2025) (lu le 19/12/2026)",
+        "url": "https://www.facebook.com/Isola2000/posts/-%C3%A0-isola-2000-les-chiens-aussi-profitent-de-la-montagne-pour-une-rando-sereine-l/1151254997027594"
+      },
+      {
+        "label": "Office de tourisme Nice Côte d'Azur — Fiche de la station d'Isola 2000 (extraits de recherche du 19/12/2026)",
+        "url": "https://www.explorenicecotedazur.com/station/isola-2000"
+      },
+      {
+        "label": "Isola 2000 — Guide pratique hiver 2026-2027 (extraits de recherche du 19/12/2026)",
+        "url": "https://isola2000.com/wp-content/uploads/2026/12/guide-pratique-hiver-web.pdf"
+      },
+      {
+        "label": "Office de tourisme du Val d'Allos — FAQ du lac d'Allos (cœur du parc) (lu le 19/12/2026)",
+        "url": "https://www.valdallos.com/le-faq-du-lac-d-allos.html"
+      }
+    ]
+  },
+  "valberg": {
+    "nom": "Valberg",
+    "commune": "Péone-Valberg",
+    "departement": "06",
+    "reseau": "Navettes gratuites de Valberg ; Régie des remontées mécaniques de Valberg",
+    "html": "<p>À Valberg, des navettes électriques gratuites circulent dans la station, mais les animaux ne sont pas acceptés sur les télésièges d'après une fiche ancienne.</p><ul><li>Navettes intra-muros gratuites en hiver et en été, et navettes intervillages gratuites l'hiver : aucune règle sur les chiens n'est publiée pour les navettes (guide pratique 2026-2027).</li><li>Télésiège de la Croix du Sapet : la fiche de Destination Côte d'Azur France, datée de 2019, indique que les animaux ne sont pas acceptés sur les télésièges ; confirme à l'office de tourisme.</li><li>Sentiers raquettes et piétons : la légende du plan officiel demande de tenir ton chien en laisse.</li><li>Pistes de ski de fond de Beuil-les-Launes : accès interdit aux chiens.</li></ul>",
+    "sources": [
+      {
+        "label": "Destination Côte d'Azur France — Télésiège de la Croix du Sapet (fiche de 2019) (lu le 19/12/2026)",
+        "url": "https://cotedazurfrance.fr/offres/telesiege-de-la-croix-du-sapet-valberg-peone-fr-3461651"
+      },
+      {
+        "label": "Valberg — Guide pratique 2026-2027 (lu le 19/12/2026)",
+        "url": "https://www.valberg.com/app/uploads/2024/06/valberg-guide-pratique-2026-2027.pdf"
+      },
+      {
+        "label": "Valberg — Activités nordiques hiver 2026-2027 (lu le 19/12/2026)",
+        "url": "https://www.valberg.com/app/uploads/2024/03/valberg-activites-nordiques-hiver26-27-1.pdf"
+      }
+    ]
+  },
+  "la-foux-d-allos": {
+    "nom": "La Foux d'Allos / Val d'Allos",
+    "commune": "Allos",
+    "departement": "04",
+    "reseau": "Navettes gratuites du Val d'Allos ; Domaines skiables du Val d'Allos",
+    "html": "<p>Au Val d'Allos, des navettes gratuites relient le village, Le Seignus et La Foux ; les chiens sont interdits sur les pistes de ski.</p><ul><li>Navettes gratuites entre les trois sites du Val d'Allos tout au long de la saison de ski ; aucune règle sur les chiens n'est publiée pour les navettes.</li><li>Pistes de ski : chiens non admis, pour des raisons de sécurité (Verdon Tourisme).</li><li>Remontées mécaniques : aucune règle pour les chiens n'est publiée, demande à l'office de tourisme.</li><li>Cœur du Parc national du Mercantour (lac d'Allos) : chiens interdits, même tenus en laisse ou portés sur soi, toute l'année.</li></ul>",
+    "sources": [
+      {
+        "label": "Office de tourisme du Val d'Allos — Navettes gratuites (lu le 19/12/2026)",
+        "url": "https://www.valdallos.com/navettes-ski.html"
+      },
+      {
+        "label": "Verdon Tourisme — Val d'Allos Espace Lumière (page de 2023) (lu le 19/12/2026)",
+        "url": "https://www.verdontourisme.com/preparer-mon-sejour/decouvrir-le-verdon/a-travers-les-saisons/hiver/stations-de-ski-val-dallos"
+      },
+      {
+        "label": "Office de tourisme du Val d'Allos — FAQ du lac d'Allos (lu le 19/12/2026)",
+        "url": "https://www.valdallos.com/le-faq-du-lac-d-allos.html"
+      }
+    ]
+  },
+  "le-sauze": {
+    "nom": "Le Sauze",
+    "commune": "Enchastrayes",
+    "departement": "04",
+    "reseau": "Régie Ubaye Ski",
+    "html": "<p>Au Sauze, les chiens tenus en laisse sont acceptés sur les télésièges en été.</p><ul><li>Télésièges du Sauze et du Brec (été, accès piéton) : chiens tenus en laisse acceptés, d'après l'office de tourisme de la vallée de l'Ubaye ; ouverture annoncée pour juillet 2027.</li><li>En hiver : aucune règle pour les chiens n'est publiée sur les remontées ni sur les navettes.</li></ul>",
+    "sources": [
+      {
+        "label": "Vallée de l'Ubaye — Remontées mécaniques du Sauze en été (lu le 19/12/2026)",
+        "url": "https://www.ubaye.com/activites/activites-ete/remontees-mecaniques-sauze-ete"
+      }
+    ]
+  },
+  "montclar": {
+    "nom": "Montclar",
+    "commune": "Montclar",
+    "departement": "04",
+    "reseau": "Montclar les 2 Vallées (remontées mécaniques)",
+    "html": "<p>À Montclar, les deux télésièges ouverts aux piétons indiquent « chiens acceptés », tenus en laisse.</p><ul><li>Télésiège du Belvédère (accès au plateau de la Chau) : chiens acceptés, tenus en laisse, sans supplément.</li><li>Télésiège de la Brèche : chiens acceptés, obligatoirement tenus en laisse, sans supplément ; accès piéton en été vers le versant de Dormillouse et les lacs du Col-Bas, site classé espace naturel sensible où il faut rester sur le sentier balisé.</li><li>Ces deux télésièges peuvent être empruntés par les piétons à la montée comme à la descente. Les fiches des équipements affichent des tarifs d'été 2026 : confirme les conditions pour l'hiver.</li><li>Navettes : aucune règle n'est publiée.</li></ul>",
+    "sources": [
+      {
+        "label": "Montclar Les 2 Vallées — Télésiège de la Brèche (lu le 19/12/2026)",
+        "url": "https://www.montclar.com/equipement/telesiege-de-la-breche"
+      },
+      {
+        "label": "Montclar Les 2 Vallées — Télésiège du Belvédère (lu le 19/12/2026)",
+        "url": "https://www.montclar.com/equipement/telesiege-du-belvedere"
+      },
+      {
+        "label": "Montclar Les 2 Vallées — Accès piétons (lu le 19/12/2026)",
+        "url": "https://www.montclar.com/activites-dhiver/les-acces-pietons"
+      }
+    ]
+  },
+  "vars": {
+    "nom": "Vars",
+    "commune": "Vars",
+    "departement": "05",
+    "reseau": "Navettes gratuites de Vars ; SEM SEDEV",
+    "html": "<p>À Vars, la station publie une règle précise : un seul appareil est ouvert aux chiens l'hiver, le télémix de Chabrières.</p><ul><li>Hiver : chiens autorisés uniquement sur le télémix de Chabrières, en cabine, avec harnais et muselière obligatoires.</li><li>Été : chiens acceptés sur le télémix.</li><li>Une fois en haut, seuls les sentiers piétons et les itinéraires raquettes sont accessibles avec ton chien ; ramasse ses déjections. Le guide des itinéraires demande de tenir les chiens en laisse.</li><li>Navettes : un service de navettes gratuit est cité dans le guide des itinéraires, sans règle publiée pour les chiens.</li></ul>",
+    "sources": [
+      {
+        "label": "Vars — Le domaine skiable, questions fréquentes (lu le 19/12/2026)",
+        "url": "https://www.vars.com/fr/decouvrir/le-domaine-skiable/"
+      },
+      {
+        "label": "Vars — Utilisation d'engins de loisirs, hiver 2026-2027 (lu le 19/12/2026)",
+        "url": "https://www.vars.com/app/uploads/vars/2026/12/Utilisation-Engins-de-Loisirs-Hiver-2026-2027.pdf"
+      },
+      {
+        "label": "Vars — Itinéraires piétons et raquettes 2026-2027 (lu le 19/12/2026)",
+        "url": "https://www.vars.com/app/uploads/vars/2026/10/WEB-recto-verso-guide-RAQUETTE-PIETON-2026-27.pdf"
+      }
+    ]
+  },
+  "risoul": {
+    "nom": "Risoul",
+    "commune": "Risoul",
+    "departement": "05",
+    "reseau": "Remontées mécaniques de Risoul",
+    "html": "<p>À Risoul, la station limite l'accès des chiens aux télésièges d'été : seuls les petits chiens en sac sont admis.</p><ul><li>Télésièges d'été : seuls sont autorisés les chiens de petite taille dans un sac prévu à cet effet.</li><li>Les grands chiens ne sont donc pas admis sur ces appareils.</li><li>Hiver et navettes : aucune règle pour les chiens n'est publiée sur cette page.</li></ul>",
+    "sources": [
+      {
+        "label": "Risoul — Remontées mécaniques piétons été (lu le 19/12/2026)",
+        "url": "https://www.risoul.com/remontees-mecaniques-pietons-ete.html"
+      }
+    ]
+  },
+  "orcieres-merlette": {
+    "nom": "Orcières Merlette",
+    "commune": "Orcières",
+    "departement": "05",
+    "reseau": "Navettes gratuites d'Orcières ; remontées mécaniques d'Orcières",
+    "html": "<p>À Orcières Merlette, un arrêté municipal interdit les chiens sur le domaine skiable l'hiver, remontées comprises.</p><ul><li>Remontées mécaniques en hiver : la FAQ de la station répond que l'arrêté municipal interdit les chiens sur le domaine skiable.</li><li>Trois télémix en cabine (Drouvet 1, Drouvet 2, Rocherousse) sont ouverts aux piétons l'hiver avec un forfait piéton, mais cela ne change pas cette règle.</li><li>Navette gratuite dans la station : la page de l'office ne donne aucune règle sur les chiens.</li></ul>",
+    "sources": [
+      {
+        "label": "Orcières — Questions fréquentes forfaits (lu le 19/12/2026)",
+        "url": "https://pass.orcieres.com/fr/frequently-asked-questions"
+      },
+      {
+        "label": "Orcières Merlette — Navette Merlette bus gratuit (hiver) (lu le 19/12/2026)",
+        "url": "https://www.orcieres.com/sejourner/navette-merlette-bus-gratuit-hiver-orcieres-fr-4562782"
+      }
+    ]
+  },
+  "superdevoluy": {
+    "nom": "SuperDévoluy",
+    "commune": "Dévoluy",
+    "departement": "05",
+    "reseau": "Navettes inter-stations du Dévoluy ; remontées mécaniques du Dévoluy",
+    "html": "<p>Au Dévoluy, les chiens sont acceptés dans les cabines du télémix des Fontettes avec harnais ou sac à crochet, mais pas sur les fronts de neige ni sur les pistes.</p><ul><li>Hiver : chiens avec harnais à crochet, ou en sac de transport à crochet métallique, acceptés dans les cabines du télémix des Fontettes.</li><li>Fronts de neige et pistes de ski : chiens interdits ; ils restent autorisés sur la voie publique ailleurs dans les stations.</li><li>Été : chiens acceptés sur les télésièges du Pélourenq et des Fontettes avec un harnais à anneau, interdits sur le télésiège de la Festoure et sur les pistes de VTT.</li><li>Navettes inter-stations entre SuperDévoluy et La Joue du Loup : aucune règle pour les chiens n'est publiée.</li></ul>",
+    "sources": [
+      {
+        "label": "Le Dévoluy — Questions fréquentes hiver (lu le 19/12/2026)",
+        "url": "https://www.ledevoluy.com/hiver/jimagine-mon-sejour/questions-frequentes"
+      },
+      {
+        "label": "Le Dévoluy — Questions fréquentes été (lu le 19/12/2026)",
+        "url": "https://www.ledevoluy.com/ete/jimagine-mon-sejour-2/questions-frequentes-2/"
+      },
+      {
+        "label": "Le Dévoluy — Navettes inter-stations (lu le 19/12/2026)",
+        "url": "https://www.ledevoluy.com/hiver/offres/navettes-inter-stations-devoluy-fr-hiver-3736257"
+      }
+    ]
+  },
+  "montgenevre": {
+    "nom": "Montgenèvre",
+    "commune": "Montgenèvre",
+    "departement": "05",
+    "reseau": "Navettes gratuites Montgenèvre-Altigo ; Régie autonome des remontées mécaniques",
+    "html": "<p>À Montgenèvre, l'arrêté général du ski alpin interdit la présence des chiens sur et au pied des pistes ; deux navettes gratuites desservent la station.</p><ul><li>Pistes de ski : la présence des chiens et leur divagation sont interdites sur et au pied des pistes.</li><li>Piétons : seuls la télécabine du Chalvet, les télémix de Serre-Thibaud et des Chalmettes, et trois pistes (Pharo, Suffin, Crête) sont accessibles aux piétons ; aucune règle sur les chiens dans ces appareils n'est publiée.</li><li>Navettes gratuites N1 (Front de Neige) et N2 (Village) : la page de l'office ne donne aucune règle sur les chiens.</li></ul>",
+    "sources": [
+      {
+        "label": "Montgenèvre — Arrêté général de pratique du ski alpin (lu le 19/12/2026)",
+        "url": "https://skipass.montgenevre.com/media/download/montgenevreb2c/cms/media/refont-2022/pdf/2.%20ARRETE%20GENERAL%20PRATIQUE%20DU%20SKI%20ALPIN%20MTG.pdf"
+      },
+      {
+        "label": "Montgenèvre — Navettes gratuites (lu le 19/12/2026)",
+        "url": "https://montgenevre.com/prestataire/Navettes-gratuites-Montgebus-4955799"
+      },
+      {
+        "label": "Montgenèvre — Itinéraires piétons et raquettes (lu le 19/12/2026)",
+        "url": "https://montgenevre.com/hiver/activites/itineraires-pietons-raquettes"
+      }
+    ]
+  }
 }
