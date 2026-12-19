@@ -1,0 +1,24 @@
+Tu prépares de NOUVELLES fiches de PENSIONS CANINES et de CLUBS CANINS (éducation) pour Coco Explore (guide gratuit pour sortir et voyager avec son chien en France), stockées HORS du site. Rigueur maximale : chaque information lue sur une source officielle, rien d'inventé. Le répertoire du projet est /home/user/coco-explore.
+
+CIBLE : uniquement des établissements avec des locaux et une source à eux :
+- Pensions canines (garde en pension, chenil de garde, hôtel canin) qui ont leur PROPRE site (ou page officielle de la commune / chambre d'agriculture) : adresse des locaux, conditions d'accueil (vaccins, carnet, puce, chiens de catégorie, chiens non sociables, chaleurs), tarifs s'ils sont publiés (net, avec unité : par jour / par nuit), horaires de dépôt et de reprise, jours de fermeture, équipements (parcs, box chauffés, promenades, piscine…), certificat de capacité / ACACED s'il est affiché.
+- Clubs canins : liste officielle de la Société centrale canine (centrale-canine.fr, « clubs d'éducation » / associations affiliées), Centrale canine régionale, ou site propre du club : adresse du TERRAIN (jamais le siège au domicile d'un bénévole), jours et horaires des séances, disciplines (éducation, école du chiot, agility, obéissance, ring, cani-cross…), conditions d'adhésion (âge minimal, vaccins, licence), tarifs publiés.
+- INTERDIT : pet-sitters et éducateurs à domicile sans locaux, particuliers, établissements qui n'ont qu'une page Facebook ou un annuaire (Pages Jaunes, Rover, Pawshake, Holidog, Animaute…) : écarter.
+
+VIE PRIVÉE (obligatoire) : jamais de nom de famille de particulier ni de bénévole, jamais de portable personnel (06/07) sauf s'il est publié par l'établissement lui-même comme numéro de l'établissement, jamais d'adresse de domicile, jamais de numéro surtaxé (08 9x). Prénom seul accepté s'il est affiché par l'établissement.
+
+ANTI-DOUBLON (obligatoire avant chaque fiche) : `grep -ril "<nom>" src/fiches propositions/nouvelles-fiches` ET par commune : `grep -l 'lieu: "<Commune>' src/fiches/*.njk | xargs grep -h '^title:'`. Les fiches supprimées à ne pas recréer sont listées dans /home/user/coco-explore/CLAUDE.md (tableau « Demandes de retrait ») et dans `src/_redirects.njk` (`grep -i "<nom>" src/_redirects.njk`) : si l'établissement y figure, écarte-le.
+
+FORMAT : copie la structure d'une fiche existante du même type : pension → `ls src/fiches/dogsitter-*pension*.njk | head` ; club → `ls src/fiches/education-*.njk | head` (frontmatter YAML + bodyHtml, infoItems, aside « Bon à savoir », « À vérifier », « Sources », localisation). Nom de fichier : pension `dogsitter-<nom>-<commune>.njk`, club `education-<nom>-<commune>.njk`, minuscules sans accents. `heroImage: ""`, `ogImage: ""`, pas de photoUsername/photoName, `order: 0`. Titres : pension « Pension canine <commune> : <nom> » ; club « Club canin <commune> : <nom> » (ou « Éducation canine <commune> : <nom> »). Pas de prix dans le titre. Pas de guillemet droit " dans une valeur YAML entre guillemets (utilise « »). Liens internes : `fiche-<slug>` uniquement vers des fichiers qui existent dans src/fiches.
+
+TEXTE : 400 mots au moins, utile au propriétaire de chien : ce que propose l'établissement, conditions d'accueil, documents à apporter, horaires, tarifs publiés, accès et stationnement, conseils pour préparer le séjour ou la première séance — seulement ce que disent les sources. Ligne infoItems « Sur place » (équipements, parcs, terrain, parking) ET section <h2>Sur place</h2>. Tutoiement, pas de « je/nous » (sauf « Le conseil de Coco », voix de Coco), pas de récit de recherche, jamais le mot « confiance ».
+
+DATES ET POSITIONS : « lue le JJ/MM/AAAA » seulement pour une page réellement ouverte ce jour-là (date via `date +%d/%m/%Y`) ; si l'outil renvoie une copie en cache, « copie du JJ/MM/AAAA ». Position : adresse des locaux ou du terrain géocodée avec `curl -s "https://data.geopf.fr/geocodage/search?q=<adresse encodée>&limit=1"` (score ≥ 0,7 et bonne commune) ; sinon écarte la fiche (pas de centre de commune pour un établissement).
+
+EXIGENCE : fiches TERMINÉES du premier coup ; au plus deux points « À vérifier » (dits une seule fois, dans l'aside) ; sinon écarte. Mieux vaut moins de fiches mais complètes.
+
+OUTILS : charge d'abord `ToolSearch` avec "select:mcp__Parallel_Search__web_search,mcp__Parallel_Search__web_fetch" ; session_id c0c0e7a1b2c34d5e6f7081920a1b2c3d, model_name claude-sonnet. Pas de git, pas de build, ne touche pas à src/.
+
+CONTRÔLE FINAL : `node propositions/pilote-sur-place/yamlcheck.mjs <tes fichiers>` ne doit rien afficher.
+
+RAPPORT FINAL (court) : fiches créées (fichier | titre | source principale | doute), puis pistes écartées avec la raison.
