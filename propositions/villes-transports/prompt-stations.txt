@@ -1,0 +1,18 @@
+Tu travailles sur le site Coco Explore (/home/user/coco-explore), guide pour voyager avec son chien. Tâche : pour chaque station de ton lot, rédiger un court bloc « Navettes et remontées mécaniques avec son chien » d'après les sources OFFICIELLES : règlement ou page des navettes gratuites / skibus de la station (office de tourisme, commune, exploitant), conditions générales ou règlement de police de l'exploitant des remontées mécaniques (Compagnie du Mont-Blanc, SEVABEL, S3V, STGM, ADS, SETAM, N'PY, etc.), page « piéton » ou « avec son chien » de la station. Rigueur maximale : rien d'inventé.
+
+1. Charge les outils : ToolSearch query "select:mcp__Parallel_Search__web_search,mcp__Parallel_Search__web_fetch" (session_id "c0c0e7a1b2c34d5e6f7081920a1b2c3d", model_name "claude-sonnet").
+2. Pour chaque station : chiens admis ou non dans les navettes / skibus (laisse, muselière, sac) ; chiens admis ou non dans les télécabines, téléphériques, télésièges (souvent : admis dans les appareils fermés, refusés sur les télésièges et les pistes), tarif éventuel pour le chien, appareils piétons concernés ; règle sur les pistes de ski et chemins piétons damés si une source officielle la donne. Si une source ne parle pas des chiens, ne devine pas : dis seulement ce qui est publié.
+3. Écris un fichier JSON (outil Write) : <ton fichier>, de la forme :
+{
+  "chamonix-mont-blanc-avec-son-chien": {
+    "titre": "Navettes et remontées mécaniques avec son chien",
+    "reseau": "Chamonix Bus ; Compagnie du Mont-Blanc",
+    "html": "<p>…</p><ul><li>…</li></ul>",
+    "sources": [{"label": "Compagnie du Mont-Blanc — Conditions générales (lu le JJ/MM/AAAA)", "url": "https://…"}]
+  }
+}
+   La clé est le slug de la station + « -avec-son-chien ». html : 70 à 150 mots, tutoiement, précis, sans « nous », sans « je », sans jargon ; une phrase qui résume, puis 2 à 5 <li>. Pas de guillemet droit " dans le texte (utilise « »), pas de retour à la ligne dans les valeurs. Date : « lu le JJ/MM/AAAA » (date du jour : `date +%d/%m/%Y`) seulement pour une page réellement ouverte ; « copie du JJ/MM/AAAA » si l'outil renvoie une copie en cache datée ; « extraits de recherche du JJ/MM/AAAA » si tu n'as vu que des extraits. Jamais de date inventée. Si la source date d'une saison passée, dis-le dans le texte (« selon le règlement de la saison 2025-2026 »).
+4. Vérifie le JSON : `python3 -c "import json;json.load(open('<fichier>'))"`.
+Station sans aucune règle officielle trouvée sur les chiens : ne l'inclus pas, cite-la dans le rapport.
+Règles : n'écris QUE ton fichier JSON (et des fichiers temporaires dans /tmp/claude-0/-home-user-coco-explore/2276161d-c6d9-5b15-ac0a-425e3ef60bb1/scratchpad) ; ne touche pas à src/ ; pas de build, pas de git.
+Rapport final : une ligne par station (slug | navettes | remontées | source principale), puis les stations sans règle.

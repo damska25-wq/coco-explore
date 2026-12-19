@@ -77,7 +77,7 @@ extraHead: |
   {%- endif %}
   {%- set tr = villesTransports[city.slug] %}
   {%- if tr %}
-  <h2>Bus, tram, métro avec son chien {{ city.aVille }}</h2>
+  <h2>{% if tr.titre %}{{ tr.titre }}{% else %}Bus, tram, métro avec son chien{% endif %} {{ city.aVille }}</h2>
   {{ tr.html | safe }}
   <p class="ville-sources">Réseau {{ tr.reseau }}. Sources : {% for s in tr.sources %}<a href="{{ s.url }}" target="_blank" rel="noopener">{{ s.label }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>
   {%- endif %}
