@@ -1012,6 +1012,7 @@ a.brand:hover .paw { transform: rotate(-8deg) scale(1.08); }
 .guide-partner { font-size: 0.9rem; color: rgba(var(--ink),0.7); font-style: italic; }
 .guide-sources { margin-top: 2em; font-size: 0.92rem; }
 .guide-sources li, .guide-more li { margin: 4px 0; overflow-wrap: anywhere; }
+.guide-sources-inline { font-size: 0.85rem; opacity: 0.8; overflow-wrap: anywhere; }
 .guide-list { display: grid; gap: 16px; margin-top: 24px; }
 .guide-card { display: block; padding: 18px 20px; border: 1px solid rgba(var(--ink),0.12); border-radius: 10px; background: var(--surface); text-decoration: none; color: var(--encre); }
 .guide-card:hover { border-color: var(--terracotta); }

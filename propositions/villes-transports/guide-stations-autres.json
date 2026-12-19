@@ -1,0 +1,313 @@
+{
+ "ax-3-domaines": {
+  "nom": "Ax 3 Domaines",
+  "commune": "Ax-les-Thermes",
+  "departement": "09",
+  "reseau": "Télécabines d'Ax 3 Domaines (Savasem)",
+  "html": "<p>À Ax 3 Domaines, ton chien peut monter en télécabine depuis Ax-les-Thermes, mais l'accueil s'arrête vite sur le domaine.</p><ul><li>Télécabine du Baou (Ax-les-Thermes - Bonascre) : chiens admis tenus en laisse, été comme hiver, selon l'office de tourisme des Pyrénées ariégeoises.</li><li>Télésiège du Lièvre Blanc : les fiches de l'office se contredisent (admis en été selon l'une, refusé selon l'autre). Aucune règle n'est publiée pour la télécabine du Saquet.</li><li>Raquettes : le sentier botanique accepte les chiens en laisse courte ; ax.ski les interdit strictement sur le Bois de Manseille et la boucle du Panoramique.</li></ul>",
+  "sources": [
+   {
+    "label": "Office de tourisme des Pyrénées ariégeoises - Télécabine du Baou (extraits de recherche du 19/12/2026)",
+    "url": "https://www.pyrenees-ariegeoises.com/a-voir-a-faire/telecabine-du-baou-entre-ax-les-thermes-et-le-plateau-de-bonascre-station-ax-3-domaines-ax-les-thermes-fr-4221981"
+   },
+   {
+    "label": "Ax 3 Domaines - Raquettes (extraits de recherche du 19/12/2026)",
+    "url": "https://www.ax.ski/fr/raquettes"
+   },
+   {
+    "label": "Office de tourisme des Pyrénées ariégeoises - Journée fraîcheur (extraits de recherche du 19/12/2026)",
+    "url": "https://www.pyrenees-ariegeoises.com/a-voir-a-faire/journee-fraicheur-a-la-station-ax-3-domaines-ax-les-thermes-fr-4334528"
+   }
+  ]
+ },
+ "les-angles": {
+  "nom": "Les Angles",
+  "commune": "Les Angles",
+  "departement": "66",
+  "reseau": "Télécabine Les Pèlerins ; navettes gratuites Zenbus",
+  "html": "<p>Aux Angles, la station dit clairement que ton chien est le bienvenu dans la télécabine, et gratuitement.</p><ul><li>Télécabine Les Pèlerins (village - plateau de Bigorre) : chiens admis attachés en laisse, sans payer, selon la foire aux questions de la billetterie officielle.</li><li>Navettes gratuites du village (suivies sur l'appli Zenbus) : aucune règle sur les chiens n'est publiée.</li><li>Forfait piéton : les chiens doivent obligatoirement être tenus en laisse. En hiver, piétons et raquettes sont interdits sur le domaine skiable : reste sur les sentiers prévus.</li></ul>",
+  "sources": [
+   {
+    "label": "Billetterie des Angles - Foire aux questions (extraits de recherche du 19/12/2026)",
+    "url": "https://forfait-ski.lesangles.com/fr/faq"
+   },
+   {
+    "label": "Billetterie des Angles - Forfaits piétons (extraits de recherche du 19/12/2026)",
+    "url": "https://forfait-ski.lesangles.com/fr/tarifs-pietons"
+   },
+   {
+    "label": "Les Angles - Se déplacer (extraits de recherche du 19/12/2026)",
+    "url": "https://lesangles.com/se-deplacer/"
+   }
+  ]
+ },
+ "peyragudes": {
+  "nom": "Peyragudes",
+  "commune": "Germ",
+  "departement": "65",
+  "reseau": "Télécabine Skyvall (N'PY) ; navettes de Loudenvielle et de Balestas",
+  "html": "<p>Peyragudes est l'une des rares stations pyrénéennes où une remontée accepte ton chien : la télécabine Skyvall.</p><ul><li>Skyvall (Loudenvielle - Peyresourde, environ 10 minutes) : chiens acceptés, uniquement dans cette télécabine, selon peyragudes.com.</li><li>Télésièges, téléskis et pistes : chiens refusés (règle générale de N'PY pour ses stations).</li><li>Le chemin piéton de Peyraloup (800 m, du pied des pistes de Peyresourde à Balestas) est ouvert aux chiens.</li><li>Navettes gratuites de Balestas et de Loudenvielle : aucune règle sur les chiens n'est publiée.</li></ul>",
+  "sources": [
+   {
+    "label": "Peyragudes - Télécabine Skyvall (extraits de recherche du 19/12/2026)",
+    "url": "https://peyragudes.com/pass-skyvall"
+   },
+   {
+    "label": "N'PY - Emmener son chien au ski dans les Pyrénées (lu le 19/12/2026)",
+    "url": "https://n-py.com/fr/blog/emmener-chien-ski-pyrenees"
+   },
+   {
+    "label": "Pyrénées2vallées - Les navettes en station (extraits de recherche du 19/12/2026)",
+    "url": "https://www.pyrenees2vallees.com/les-navettes-en-station-se-deplacer-facilement"
+   }
+  ]
+ },
+ "gourette": {
+  "nom": "Gourette",
+  "commune": "Eaux-Bonnes",
+  "departement": "64",
+  "reseau": "Télécabines de Bézou, de Cotch et du Ley (EPSA / N'PY)",
+  "html": "<p>À Gourette, les chiens sont admis dans la station, mais les sources divergent pour les remontées.</p><ul><li>Les fiches de gourette.com et de tourisme64 cochent « animaux acceptés » pour les télécabines de Bézou et du Ley (montée gratuite, hiver), sans préciser laisse ni conditions. Un annuaire de l'office du Pays de Nay indique à l'inverse « animal de compagnie accepté : non » pour la station.</li><li>Télésièges, téléskis et pistes : interdits aux chiens (règle générale de N'PY).</li><li>Raquettes et piétons ne sont pas autorisés sur les pistes ; en été, chiens en laisse dans le secteur.</li></ul><p>Appelle l'EPSA avant de monter : 05 59 05 12 60.</p>",
+  "sources": [
+   {
+    "label": "Gourette - Télécabine de Bézou (extraits de recherche du 19/12/2026)",
+    "url": "https://www.gourette.com/loisirs/telecabine-de-bezou"
+   },
+   {
+    "label": "N'PY - Emmener son chien au ski dans les Pyrénées (lu le 19/12/2026)",
+    "url": "https://n-py.com/fr/blog/emmener-chien-ski-pyrenees"
+   },
+   {
+    "label": "Gourette - Balades et randonnées (extraits de recherche du 19/12/2026)",
+    "url": "https://www.gourette.com/la-station-en-ete/balades-et-randonnees"
+   },
+   {
+    "label": "Office de tourisme du Pays de Nay - Station de Gourette (extraits de recherche du 19/12/2026)",
+    "url": "https://www.tourisme-bearn-paysdenay.com/fr/loisir-ski/station-de-ski-de-gourette-loiaqu064fs0006i"
+   }
+  ]
+ },
+ "la-pierre-saint-martin": {
+  "nom": "La Pierre Saint-Martin",
+  "commune": "Arette",
+  "departement": "64",
+  "reseau": "Domaine skiable et navette de l'espace nordique (N'PY)",
+  "html": "<p>La Pierre Saint-Martin est l'une des stations les plus fermées aux chiens : la station l'écrit dans sa foire aux questions.</p><ul><li>Domaine skiable alpin et nordique : chiens non autorisés. L'espace nordique du Braca, où vivent les chiens de traîneau, leur est fermé.</li><li>Ton chien peut rester dans le village, la galerie, les terrasses, les rues et les routes, toujours tenu en laisse.</li><li>La navette entre la station et l'espace nordique ne mène donc pas à un lieu ouvert aux chiens ; aucune règle de transport n'est publiée.</li><li>N'PY conseille les balades hors pistes en zones pastorales ou en forêt.</li></ul>",
+  "sources": [
+   {
+    "label": "La Pierre Saint-Martin - Vos questions, nos réponses (extraits de recherche du 19/12/2026)",
+    "url": "https://www.lapierrestmartin.com/pratique/annuaire/faq/vos-questions-nos-reponses"
+   },
+   {
+    "label": "N'PY - Emmener son chien au ski dans les Pyrénées (lu le 19/12/2026)",
+    "url": "https://n-py.com/fr/blog/emmener-chien-ski-pyrenees"
+   },
+   {
+    "label": "La Pierre Saint-Martin - Transports (extraits de recherche du 19/12/2026)",
+    "url": "https://www.lapierrestmartin.com/pratique/acces/transports"
+   }
+  ]
+ },
+ "piau-engaly": {
+  "nom": "Piau-Engaly",
+  "commune": "Aragnouet",
+  "departement": "65",
+  "reseau": "Remontées de Piau-Engaly (N'PY) ; navette gratuite de la station",
+  "html": "<p>À Piau-Engaly, ton chien reste au niveau de la station et des itinéraires raquettes : les remontées lui sont fermées.</p><ul><li>N'PY indique que les chiens sont interdits sur les pistes et dans la plupart des remontées en hiver.</li><li>Raquettes de la forêt du Hourc : chiens admis tenus en laisse, mais pas dans le mini-bus gratuit qui y mène.</li><li>L'itinéraire L'Horizon comporte une montée en télésiège : chiens non autorisés.</li><li>La station touche le Parc national des Pyrénées, dont la zone cœur interdit les chiens, même tenus en laisse.</li></ul>",
+  "sources": [
+   {
+    "label": "Piau Explore - Raquette Espace Forêt du Hourc (extraits de recherche du 19/12/2026)",
+    "url": "https://explore.piau-engaly.com/trek/34445-RAQUETTE---Espace-Foret-du-Hourc"
+   },
+   {
+    "label": "Piau Explore - Raquette via télésiège L'Horizon (extraits de recherche du 19/12/2026)",
+    "url": "https://explore.piau-engaly.com/trek/34442-RAQUETTE-VIA-TELESIEGE---L-horizon"
+   },
+   {
+    "label": "N'PY - Emmener son chien au ski dans les Pyrénées (lu le 19/12/2026)",
+    "url": "https://n-py.com/fr/blog/emmener-chien-ski-pyrenees"
+   }
+  ]
+ },
+ "grand-tourmalet-la-mongie": {
+  "nom": "Le Grand Tourmalet (La Mongie et Barèges)",
+  "commune": "La Mongie",
+  "departement": "65",
+  "reseau": "Pic du Midi ; remontées du Grand Tourmalet (N'PY) ; navettes gratuites",
+  "html": "<p>Au Grand Tourmalet, l'exploitant est net : ton chien ne monte pas dans les remontées.</p><ul><li>Téléphérique du Pic du Midi (au départ de La Mongie) : animaux interdits, au téléphérique comme au sommet ; seuls les chiens guides et d'assistance sont acceptés.</li><li>Télésièges, téléskis et pistes : interdits aux chiens (règle générale de N'PY).</li><li>Navettes gratuites de Barèges à Tournaboup et de La Mongie : aucune règle sur les chiens n'est publiée.</li><li>La plupart des itinéraires raquettes et des sentiers piétons admettent les chiens en laisse, selon N'PY.</li></ul>",
+  "sources": [
+   {
+    "label": "Pic du Midi - Foire aux questions (extraits de recherche du 19/12/2026)",
+    "url": "http://picdumidi.com/fr/faq"
+   },
+   {
+    "label": "N'PY - Infos en direct Pic du Midi (extraits de recherche du 19/12/2026)",
+    "url": "http://www.n-py.com/fr/pic-du-midi/infos-en-direct"
+   },
+   {
+    "label": "N'PY - Emmener son chien au ski dans les Pyrénées (lu le 19/12/2026)",
+    "url": "https://n-py.com/fr/blog/emmener-chien-ski-pyrenees"
+   },
+   {
+    "label": "N'PY - Transports au Grand Tourmalet (extraits de recherche du 19/12/2026)",
+    "url": "http://www.n-py.com/fr/grand-tourmalet/acces-transport"
+   }
+  ]
+ },
+ "super-besse": {
+  "nom": "Super-Besse",
+  "commune": "Super-Besse",
+  "departement": "63",
+  "reseau": "Navettes de Super-Besse ; téléphérique de la Perdrix",
+  "html": "<p>Super-Besse publie ses règles équipement par équipement : ton chien est admis presque partout, sauf aux heures d'affluence dans les navettes.</p><ul><li>Navettes gratuites de la station et navette Besse - Super-Besse (du 19/12/2026 au 14/03/2027) : chiens admis hors vacances scolaires seulement.</li><li>Téléphérique de la Perdrix : chiens admis en laisse. L'hiver, les piétons font un aller-retour obligatoire (descente à pied interdite).</li><li>Raquettes du secteur Madalet et parcours Tibou : chiens en laisse autorisés.</li></ul>",
+  "sources": [
+   {
+    "label": "Massif du Sancy - Navette intra-station Super-Besse (extraits de recherche du 19/12/2026)",
+    "url": "https://www.sancy.com/fr/fiche/commerce-et-service/navette-intra-station-super-besse-periode-hiver-super-besse_TFO4675562/"
+   },
+   {
+    "label": "Massif du Sancy - Navette Super-Besse / Besse (extraits de recherche du 19/12/2026)",
+    "url": "https://www.sancy.com/fr/fiche/commerce-et-service/navette-super-besse-besse-periode-hiver-super-besse_TFO6312826"
+   },
+   {
+    "label": "Puy-de-Dôme Tourisme - Téléphérique de la Perdrix (extraits de recherche du 19/12/2026)",
+    "url": "https://www.puydedome-tourisme.com/fr/fiche/equipement/telepherique-de-la-perdrix-super-besse_TFO4699695"
+   },
+   {
+    "label": "Massif du Sancy - Pistes de raquettes Madalet (extraits de recherche du 19/12/2026)",
+    "url": "https://www.sancy.com/fr/fiche/equipement/pistes-de-raquettes-secteur-super-besse-madalet-super-besse_TFO4787234/"
+   }
+  ]
+ },
+ "le-mont-dore": {
+  "nom": "Le Mont-Dore",
+  "commune": "Le Mont-Dore",
+  "departement": "63",
+  "reseau": "Navettes gratuites du Sancy et du Capucin ; téléphérique du Sancy",
+  "html": "<p>Au Mont-Dore, les navettes et le téléphérique du Sancy sont notés « animaux acceptés » par l'office de tourisme du massif.</p><ul><li>Navettes gratuites Le Mont-Dore - Le Sancy et Le Mont-Dore - Le Capucin (espace nordique) : animaux acceptés, sans autre précision.</li><li>Téléphérique du Sancy : animaux tenus en laisse acceptés. Fermé pour travaux jusqu'au 18/12/2026, il rouvre le 19/12/2026.</li><li>Accès interdit aux animaux dans le Val de Courre (réserve de Chastreix-Sancy). De décembre à avril, l'escalier du sommet est fermé aux piétons.</li></ul>",
+  "sources": [
+   {
+    "label": "Massif du Sancy - Navette Le Mont-Dore / Le Sancy (extraits de recherche du 19/12/2026)",
+    "url": "https://www.sancy.com/fr/fiche/commerce-et-service/navette-le-mont-dore-le-sancy-periode-hiver-mont-dore_TFO4675565"
+   },
+   {
+    "label": "Massif du Sancy - Téléphérique du Sancy (extraits de recherche du 19/12/2026)",
+    "url": "https://www.sancy.com/fr/fiche/equipement/telepherique-du-sancy-mont-dore_TFO4992723"
+   },
+   {
+    "label": "Massif du Sancy - Questions fréquentes (extraits de recherche du 19/12/2026)",
+    "url": "https://www.sancy.com/questions-frequentes"
+   }
+  ]
+ },
+ "le-lioran": {
+  "nom": "Le Lioran",
+  "commune": "Le Lioran",
+  "departement": "15",
+  "reseau": "Téléphérique du Plomb du Cantal ; télésiège du Buron du Baguet",
+  "html": "<p>Au Lioran, la station accepte ton chien dans le téléphérique du Plomb du Cantal, sans supplément.</p><ul><li>Téléphérique du Plomb du Cantal (1 855 m) : chiens tenus en laisse acceptés, gratuitement. Du 19/12/2026 au 21/03/2027, de 9 h 15 à 17 h, selon la météo.</li><li>Les piétons n'y font qu'un aller-retour en hiver : la descente à pied vers la station n'est pas possible.</li><li>Télésiège du Buron du Baguet, ouvert aux piétons : aucune règle sur les chiens n'est publiée sur la page de la station.</li></ul>",
+  "sources": [
+   {
+    "label": "Le Lioran - Téléphérique et télésièges, hiver 2026-2027 (extraits de recherche du 19/12/2026)",
+    "url": "https://www.lelioran.com/hiver/telepherique-et-telesieges"
+   },
+   {
+    "label": "Hautes Terres Tourisme - Téléphérique du Plomb du Cantal (extraits de recherche du 19/12/2026)",
+    "url": "https://www.hautesterrestourisme.fr/fr/fiche/equipement/telepherique-du-plomb-du-cantal-le-lioran_TFO4884047"
+   }
+  ]
+ },
+ "metabief": {
+  "nom": "Métabief",
+  "commune": "Métabief",
+  "departement": "25",
+  "reseau": "Télésiège du Morond ; navettes hivernales du Haut-Doubs",
+  "html": "<p>À Métabief, la station admet ton chien sur le télésiège du Morond, avec des conditions précises.</p><ul><li>Hiver : chiens autorisés sur le télésiège pour les piétons uniquement ; les skieurs ne peuvent pas monter avec leur chien.</li><li>Conditions : harnais pour les grands chiens, chien maintenu en sécurité pendant tout le trajet, consignes du personnel à respecter.</li><li>En été, l'office de tourisme demande un harnais et la laisse.</li><li>Sur le domaine, la marche est interdite sur les pistes. Pour les navettes gratuites de la communauté de communes, aucune règle sur les chiens n'est publiée.</li></ul>",
+  "sources": [
+   {
+    "label": "Station de Métabief - Accès et questions pratiques (extraits de recherche du 19/12/2026)",
+    "url": "https://www.station-metabief.com/fr/acces"
+   },
+   {
+    "label": "Destination Haut-Doubs - Station VTT, été 2026 (extraits de recherche du 19/12/2026)",
+    "url": "https://www.destination-haut-doubs.com/station-vtt.html"
+   },
+   {
+    "label": "Station de Métabief - Autres activités (extraits de recherche du 19/12/2026)",
+    "url": "https://www.station-metabief.com/fr/autres-activites"
+   }
+  ]
+ },
+ "les-rousses": {
+  "nom": "Les Rousses",
+  "commune": "Les Rousses",
+  "departement": "39",
+  "reseau": "Skibus de la Station des Rousses ; télésièges piétons",
+  "html": "<p>À la Station des Rousses, rien n'est publié sur les chiens dans les skibus ni dans les télésièges, mais les itinéraires piétons sont documentés.</p><ul><li>Skibus : du 19/12/2026 au 07/03/2027, 1 € le trajet, gratuit avec un forfait de ski ou de raquettes. Règle sur les chiens non publiée.</li><li>Télésièges Dappes/Dôle et Jouvenceaux, accessibles aux piétons en hiver : règle sur les chiens non publiée.</li><li>Espaces libertés et sentiers raquettes ou piétons : chiens en laisse autorisés, interdits dans les zones de biotope (forêts du Risoux et du Massacre).</li><li>Pistes de ski de fond : chiens interdits.</li></ul>",
+  "sources": [
+   {
+    "label": "Jura sur Léman - Foire aux questions (extraits de recherche du 19/12/2026)",
+    "url": "https://www.jurasurleman.com/foire-aux-questions"
+   },
+   {
+    "label": "Station des Rousses - Skibus (extraits de recherche du 19/12/2026)",
+    "url": "https://www.lesrousses.com/sejourner/transport-station-des-rousses/skibus"
+   }
+  ]
+ },
+ "le-markstein": {
+  "nom": "Le Markstein",
+  "commune": "Le Markstein",
+  "departement": "68",
+  "reseau": "Domaine nordique Markstein Grand-Ballon ; cars Fluo",
+  "html": "<p>Au Markstein, les règles publiées concernent le domaine nordique : ton chien y est admis en laisse, mais pas sur les pistes de ski de fond.</p><ul><li>Guide officiel des bonnes pratiques à la neige (commun avec le Lac Blanc et les Trois Fours) : chiens tenus en laisse sur le domaine nordique, interdits sur les pistes de ski de fond.</li><li>Les piétons doivent rester sur les cheminements piétons, les raquettistes sur les circuits balisés.</li><li>Remontées des pistes alpines et cars Fluo qui desservent la station le week-end : aucune règle sur les chiens n'est publiée.</li></ul>",
+  "sources": [
+   {
+    "label": "Markstein, Lac Blanc, Trois Fours - Guide des bonnes pratiques à la neige (extraits de recherche du 19/12/2026)",
+    "url": "https://www.lemarkstein.net/files/4715/5075/1369/Guide_des_bonnes_pratiques__la_neige_Nordique_Luge_Raquettes.pdf"
+   }
+  ]
+ },
+ "le-lac-blanc": {
+  "nom": "Le Lac Blanc",
+  "commune": "Orbey",
+  "departement": "68",
+  "reseau": "Navette des Crêtes ; télésiège piéton du Lac Blanc",
+  "html": "<p>Au Lac Blanc, la station accueille ton chien sur ses sentiers, sans navette en hiver.</p><ul><li>Hiver : chiens obligatoirement tenus en laisse sur les sentiers raquettes et piétons ; pas de navette pour monter à la station.</li><li>Pistes de ski de fond : chiens interdits (guide officiel des bonnes pratiques à la neige).</li><li>Été : la Navette des Crêtes accepte les chiens muselés, sous réserve de la fréquentation et de l'avis du conducteur.</li><li>Télésiège piéton (été, montée 5 €) : aucune règle sur les chiens n'est publiée.</li></ul>",
+  "sources": [
+   {
+    "label": "Lac Blanc - Foire aux questions hiver (extraits de recherche du 19/12/2026)",
+    "url": "https://www.lac-blanc.com/hiver/pratique-hiver/foire-aux-questions-faq-ski-hiver/"
+   },
+   {
+    "label": "Lac Blanc - Navette des Crêtes (extraits de recherche du 19/12/2026)",
+    "url": "https://www.lac-blanc.com/ete/infos-pratiques-station-vosges/navette-des-cretes-col-calvaire"
+   },
+   {
+    "label": "Lac Blanc - Foire aux questions été (extraits de recherche du 19/12/2026)",
+    "url": "https://www.lac-blanc.com/ete/infos-pratiques-station-vosges/foire-aux-questions"
+   }
+  ]
+ },
+ "la-schlucht": {
+  "nom": "La Schlucht",
+  "commune": "Xonrupt-Longemer",
+  "departement": "88",
+  "reseau": "Télésiège de la Schlucht ; Navette des Crêtes",
+  "html": "<p>Au col de la Schlucht, aucune règle n'est publiée pour les chiens dans le télésiège, mais les sentiers sont précisés.</p><ul><li>Dans un document de l'exploitant du site daté de 2022 : le sentier des Roches et les belvédères sont interdits aux chiens ; le sentier de la Schlucht au Hohneck est ouvert aux chiens obligatoirement en laisse.</li><li>Pistes de ski de fond : chiens interdits (guide officiel des bonnes pratiques à la neige).</li><li>Navette des Crêtes (été) : chiens acceptés muselés, sous réserve de la fréquentation et du conducteur.</li></ul>",
+  "sources": [
+   {
+    "label": "SITLOR - Col de la Schlucht, document de 2022 (extraits de recherche du 19/12/2026)",
+    "url": "https://www.sitlor.fr/photos/777/777000648_d1.pdf"
+   },
+   {
+    "label": "Markstein, Lac Blanc, Trois Fours - Guide des bonnes pratiques à la neige (extraits de recherche du 19/12/2026)",
+    "url": "https://www.lemarkstein.net/files/4715/5075/1369/Guide_des_bonnes_pratiques__la_neige_Nordique_Luge_Raquettes.pdf"
+   },
+   {
+    "label": "Lac Blanc - Navette des Crêtes (extraits de recherche du 19/12/2026)",
+    "url": "https://www.lac-blanc.com/ete/infos-pratiques-station-vosges/navette-des-cretes-col-calvaire"
+   }
+  ]
+ }
+}

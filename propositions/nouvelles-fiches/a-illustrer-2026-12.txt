@@ -414,3 +414,12 @@ propositions/nouvelles-fiches/dogwash-washme-sud-2026-12/dogwash-washme-fuveau-1
 propositions/nouvelles-fiches/dogwash-washme-sud-2026-12/dogwash-washme-grasse-06.njk
 propositions/nouvelles-fiches/dogwash-washme-sud-2026-12/dogwash-washme-marseille-grand-littoral-13.njk
 propositions/nouvelles-fiches/dogwash-washme-sud-2026-12/dogwash-washme-saintes-maries-de-la-mer-13.njk
+propositions/nouvelles-fiches/caniparcs-villes-2026-12/activite-aire-canine-pierre-mendes-france-reims-51.njk
+propositions/nouvelles-fiches/caniparcs-villes-2026-12/activite-aire-ebats-sainte-radegonde-tours-37.njk
+propositions/nouvelles-fiches/caniparcs-villes-2026-12/activite-caniludiparc-toison-or-dijon-21.njk
+propositions/nouvelles-fiches/caniparcs-villes-2026-12/activite-caniparcs-dijon-21.njk
+propositions/nouvelles-fiches/caniparcs-villes-2026-12/activite-espace-canin-baumette-angers-49.njk
+propositions/nouvelles-fiches/caniparcs-villes-2026-12/activite-espace-canin-douves-chateau-tours-37.njk
+propositions/nouvelles-fiches/caniparcs-villes-2026-12/activite-espaces-canins-liberte-angers-49.njk
+propositions/nouvelles-fiches/caniparcs-villes-2026-12/activite-espaces-canins-perpignan-66.njk
+propositions/nouvelles-fiches/caniparcs-villes-2026-12/activite-zones-liberte-grenoble-38.njk
