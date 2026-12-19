@@ -1,0 +1,9 @@
+Repository /home/user/coco-explore (Eleventy site Coco Explore, dog travel guide for France). Translate French guides into English standalone pages, modelled EXACTLY on the existing EN page src/en/ski-resorts-with-your-dog.njk (read it first: same frontmatter keys permalink / permalinkPath / altLangUrl / lang: "en" / title / description / layout: base.njk, same wrapper <section class="wrap guide-page">, crumb "<a href="/en/">Coco Explore</a> / <title>", <span class="tag">, h1, <p class="guide-lead">, body, then a sources list in the same format as that page).
+
+For each French guide (src/guides/<name>.njk), read it fully (frontmatter sources + bodyHtml) and write the English page:
+- Same facts only: rules, prices, dates, doubts, sources. Add nothing, drop nothing factual. Keep the date wording equivalent: "lu le" -> "read on", "copie du" -> "copy of", "extraits de recherche du" -> "search excerpts of".
+- Natural English for foreign travellers (British, Dutch, Belgian visitors), second person. No "I/we" except inside "Coco's tip" callouts (Coco speaks in the first person there). Never the word "confidence".
+- Internal links: links to French fiches/category pages stay as they are (French pages); link to /en/ pages only if they exist in src/en/. Keep external links with target="_blank" rel="noopener".
+- description: 150 characters max. title: under 70 characters.
+- Validate frontmatter: node -e "require('js-yaml').load(require('fs').readFileSync('<file>','utf8').split('---')[1])"
+Do not edit any other file, no git, no build. Final report: files written, word counts, anything you could not translate faithfully.
