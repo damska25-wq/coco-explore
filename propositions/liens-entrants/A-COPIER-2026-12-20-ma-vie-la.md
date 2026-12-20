@@ -26,3 +26,28 @@ Merci encore, et belle fin d'année,
 Damien
 Coco Explore — cocoexplore.com
 ```
+
+## 2e réponse (après leur message du 20/12 : taille, chien seul, coordonnées, photos)
+
+Adresse :
+```
+p.grosseuvre@sfr.fr
+```
+Objet :
+```
+Re: Votre gîte Ma vie là sur Coco Explore
+```
+Texte :
+```
+Bonjour,
+
+Merci beaucoup pour votre retour rapide.
+
+C'est en ligne : votre page indique maintenant qu'il n'y a pas de limite de taille ni de poids pour les chiens, qu'ils peuvent rester seuls au gîte s'ils en ont l'habitude, ainsi que votre numéro de téléphone et votre adresse mail : https://cocoexplore.com/fiche-gite-ma-vie-la-saint-julien-de-cassagnas-30
+
+Pour les photos, rien ne presse : envoyez-les quand vous le pourrez, je les mettrai à la place de la photo d'illustration, avec votre nom en crédit.
+
+Merci encore, et belle fin d'année,
+Damien
+Coco Explore — cocoexplore.com
+```
