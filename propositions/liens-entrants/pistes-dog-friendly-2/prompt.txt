@@ -1,0 +1,16 @@
+Repository /home/user/coco-explore (French dog-travel guide Coco Explore). Goal: find MORE accommodations in France that are truly built around dogs ("dog friendly" as a concept, not just "animaux acceptés"), of any type: gîtes, chambres d'hôtes, campings, hôtels, chalets, cabanes, yourtes, roulottes, domaines. Model: Le Clos des Laves (src/fiches/gite-clos-des-laves-les-deux-rives-63.njk) and the 19 already listed in propositions/liens-entrants/pistes-hebergements-dog-friendly-2026-12-20.md (read it: same table format, same criteria, same rejected cases). Do not repeat any of those.
+
+Criteria to keep a candidate (all from the establishment's OWN website):
+- the site presents dogs as a core part of the offer: enclosed garden or dog park, dog equipment (douche, gamelles, couchage), dog activities, "100 % dog friendly", reserved to guests with dogs, several dogs accepted, no or small supplement;
+- an own website (not only Facebook, Airbnb or an annuaire);
+- a professional contact e-mail published by the establishment (no private mobile, no family name).
+Reject: chains, "chiens acceptés sur demande" only, big supplements, dog boarding without owners, closed establishments.
+
+Use Parallel Search (ToolSearch "select:mcp__Parallel_Search__web_search,mcp__Parallel_Search__web_fetch"). Annuaires (EmmèneTonChien, Tourisme avec mon chien, Je voyage avec mon chien, Qualidog lists, offices de tourisme) may be used only to FIND candidates; then read the establishment's own site. Note any label of another guide displayed (Qualidog, etc.).
+
+For each candidate check Coco Explore: grep -ril on the name in src/fiches, propositions and ECHANGES-LIENS.md: mark « fiche : <slug> » or « non », « déjà contacté : oui/non ».
+
+Dates: « lue le 20/12/2026 » only for a page really opened today, « copie du JJ/MM/AAAA » for a cached copy, « extraits de recherche du 20/12/2026 » for snippets. Never invent.
+No fiche creation, no edit of src/, no git, no build.
+Write your table to the file named in your task (create it), columns: Nom | Commune (dépt) | Type | Ce qu'il propose pour les chiens (source : site propre) | Contact publié | Label autre guide | Fiche Coco Explore | Déjà contacté ; then « Candidats écartés » with reasons; then « Limites ».
+Final report (French, short): number kept, top 5 without another guide's label.
