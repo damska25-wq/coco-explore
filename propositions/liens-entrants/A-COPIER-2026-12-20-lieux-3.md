@@ -387,7 +387,7 @@ lepetitchose.palombaggia
 ```
 Texte :
 ```
-Bonjour ! Je m'occupe de Coco Explore, un site qui aide les propriétaires de chiens à trouver où partir en vacances et en balade avec leur compagnon, partout en France. Vos animaux tenus en laisse sont les bienvenus en terrasse et sur votre plage : c'est rare à Palombaggia, et votre restaurant a maintenant sa page sur Coco Explore 🐶 https://cocoexplore.com/fiche-restaurant-le-petit-chose-porto-vecchio-2a
+Bonjour ! Je m'occupe de Coco Explore, un site qui aide les propriétaires de chiens à trouver où partir en vacances et en balade avec leur compagnon, partout en France. Vos animaux tenus en laisse sont les bienvenus en terrasse et sur votre plage, et votre restaurant a maintenant sa page sur Coco Explore 🐶 https://cocoexplore.com/fiche-restaurant-le-petit-chose-porto-vecchio-2a
 
 N'hésitez pas à me dire si quelque chose est à corriger, notamment vos dates d'ouverture 2027. Si vous avez des photos (avec des chiens !), je les mettrai volontiers à la place de la photo d'illustration, avec votre nom en crédit. Si vous le souhaitez, un lien vers votre page dans votre bio ou en story aiderait d'autres propriétaires de chiens à vous trouver.
 
