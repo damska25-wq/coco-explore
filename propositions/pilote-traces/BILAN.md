@@ -10,3 +10,9 @@ Résultat : 11 fiches avec tracé officiel (9 avec GPX), 9 sans.
 ## À suivre (chantier complet)
 - Pertes de la Valserine (Bellegarde) : Terre Valserhône Tourisme signale le site fermé par arrêté municipal 2026/T787 (dégâts de crue) ; la fiche parle d'une portion fermée : à vérifier.
 - Retirés à la relecture (parcours différent ou partiel, carte seulement en PDF, image statique) : Mont Vinaigre, Saint-Cyr–Bandol, Digue à la Mer, Belvédère d'En-Vau, Sainte-Victoire, Forêt de Retz, Grand Birieux, Gorges de l'Albarine.
+
+## Candidats à confirmer dans un navigateur (GPX vu, carte non vue par l'outil)
+- Erquy : îlot Saint-Michel, Lanruen, plages sauvages et lacs bleus (cotesdarmor.com) ; Paimpol : pointe de Guilben ; Saint-Brieuc : ville et vallées, vallée du Gouëdic (baiedesaintbrieuc.com) ; Crozant : sentier des peintres (tourisme-creuse.com).
+- Forêt de Saoû, boucle des Clos : https://www.drome-cestmanature.com/fiches/les-clos-2
+- Côte des Deux Amants : https://www.eureka-attractivite.fr/itineraires-touristiques/circuit-des-deux-amants-itinor027v506or2
+- Vallée de l'Epte : oisetourisme.com/itineraire/voie-verte-de-la-vallee-de-lepte

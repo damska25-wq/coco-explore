@@ -1,0 +1,17 @@
+src/fiches/balade-circuit-ilot-saint-michel-erquy-22.njk
+src/fiches/balade-circuit-lanruen-erquy-22.njk
+src/fiches/balade-circuit-plages-sauvages-lacs-bleus-erquy-22.njk
+src/fiches/balade-pointe-de-guilben-paimpol-22.njk
+src/fiches/balade-saint-brieuc-ville-et-vallees-22.njk
+src/fiches/balade-vallee-de-gouedic-saint-brieuc-22.njk
+src/fiches/balade-sentier-des-peintres-crozant.njk
+src/fiches/balade-foret-saou-boucle-clos-26.njk
+src/fiches/balade-cote-deux-amants-amfreville-sous-les-monts-27.njk
+src/fiches/balade-vallee-epte-gisors-27.njk
+src/fiches/balade-boucle-du-moros-concarneau-29.njk
+src/fiches/balade-circuit-des-lavoirs-roscoff-29.njk
+src/fiches/balade-circuit-entre-terre-et-mer-roscoff-29.njk
+src/fiches/balade-circuit-perharidy-roscoff-29.njk
+src/fiches/balade-sentier-des-cretes-ajaccio-2a.njk
+src/fiches/balade-sentier-douaniers-parata-ajaccio-2a.njk
+src/fiches/balade-sentier-emile-orain-lannion-22.njk
