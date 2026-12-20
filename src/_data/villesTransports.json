@@ -4,7 +4,7 @@
   "html": "<p>À Paris, la RATP accepte les petits chiens sur tout son réseau dans un contenant fermé, et les grands chiens seulement dans le métro et le RER.</p><ul><li>Petit chien : gratuit sur tout le réseau (métro, RER, bus, tramway), dans un sac, un panier ou une caisse fermée adaptée à sa taille.</li><li>Grand chien : admis uniquement dans le métro et le RER, gratuitement, muselé et tenu en laisse. Il n'est accepté ni dans les bus ni dans les tramways.</li><li>Chiens d'assistance et chiens-guides : admis partout, gratuitement, sans muselière, en laisse et avec un harnais d'identification ; un justificatif peut être demandé.</li><li>Chiens de 1re et 2e catégorie : non admis sur le réseau.</li><li>Un animal hors d'un contenant adapté, ou un grand chien sans muselière, expose à une amende.</li></ul><p>Pour les trains, consulte le <a href='/guide-train-chien'>guide train</a>.</p>",
   "sources": [
    {
-    "label": "RATP — Puis-je voyager avec mon animal ? (page modifiée le 28/08/2026, extraits de recherche du 19/12/2026)",
+    "label": "RATP — Puis-je voyager avec mon animal ? (page modifiée le 28/08/2026, copie du 07/12/2026)",
     "url": "https://www.ratp.fr/aide-contact/questions/preparer-mon-trajet/voyage-en-regle/voyager-animal"
    }
   ]
@@ -14,11 +14,11 @@
   "html": "<p>À Lyon, le réseau TCL admet les petits chiens dans un contenant fermé, et les chiens de plus de 6 kg en laisse, muselés et munis d'une attestation (ticket Waf).</p><ul><li>Moins de 6 kg : gratuit, dans un panier, un sac ou une cage bien fermé de 45 x 30 x 25 cm au maximum, sur les genoux ou aux pieds, sans occuper de siège.</li><li>Plus de 6 kg : laisse et muselière obligatoires, attestation (ticket Waf) liée au numéro de puce ou de tatouage, à présenter en cas de contrôle en plus de ton propre titre, avec la carte d'identification du chien.</li><li>Le règlement s'applique à tout le réseau : bus, tramway, métro, funiculaires.</li><li>Chiens d'assistance : admis sur tout le réseau. Chiens classés dangereux : non admis.</li></ul><p>Pour les trains, consulte le <a href='/guide-train-chien'>guide train</a>.</p>",
   "sources": [
    {
-    "label": "TCL — Règlement du réseau, article 5 (version d'octobre 2026, extraits de recherche du 19/12/2026)",
+    "label": "TCL — Règlement du réseau unifié, article 5 (version du 15/10/2026, copie du 13/12/2026)",
     "url": "https://www.tcl.fr/a-propos-de-tcl/reglement-du-reseau"
    },
    {
-    "label": "TCL — Les chiens sont-ils autorisés sur le réseau TCL ? (extraits de recherche du 19/12/2026)",
+    "label": "TCL — Les chiens sont-ils autorisés sur le réseau TCL ? (copie du 19/12/2026)",
     "url": "https://www.tcl.fr/aide-et-contact/le-reseau-tcl/les-chiens-sont-ils-autorises-sur-le-reseau-tcl"
    }
   ]
@@ -28,11 +28,11 @@
   "html": "<p>À Marseille, le règlement de la RTM interdit les animaux sur tout le réseau, sauf quelques exceptions : un grand chien, même muselé et en laisse, n'est pas admis.</p><ul><li>Petit animal : admis gratuitement s'il est dans un panier, un sac ou une cage bien fermé, posé sur tes genoux et non sur un siège, sans salir ni gêner les voyageurs.</li><li>Chiens-guides d'aveugle ou d'assistance de voyageurs titulaires d'une carte d'invalidité : admis, tenus en laisse de 80 cm au plus.</li><li>La règle vaut pour le bus, le métro, le tramway, la navette, le ferry-boat et le bateau.</li><li>Le propriétaire est responsable des dégâts causés par son animal.</li></ul><p>Pour les trains, consulte le <a href='/guide-train-chien'>guide train</a>.</p>",
   "sources": [
    {
-    "label": "RTM — Règlement public d'exploitation, article 2.4 (extraits de recherche du 19/12/2026)",
+    "label": "RTM — Règlement public d'exploitation, article 2.4 (copie du 17/11/2026)",
     "url": "https://www.rtm.fr/reglement-public-exploitation"
    },
    {
-    "label": "RTM — FAQ, animaux (extraits de recherche du 19/12/2026)",
+    "label": "RTM — FAQ, animaux (copie du 01/12/2026)",
     "url": "https://www.rtm.fr/faq"
    }
   ]
@@ -42,25 +42,25 @@
   "html": "<p>À Bordeaux, le réseau TBM admet les chiens non dangereux en laisse dans le tramway, le bus et les navettes fluviales, avec un titre de transport pour le chien.</p><ul><li>Chien non classé en catégorie 1 ou 2 : admis tenu fermement en laisse, sans créer de désordre ; il ne peut pas occuper une place assise.</li><li>Titre de transport : le chien est à régler au prix d'une place plein tarif, quel que soit le titre de son propriétaire.</li><li>Gratuit : petit animal dans un panier, un sac ou une cage fermé de 0,45 m au maximum, et chiens-guides.</li><li>Chiens de catégorie 1 et 2 : interdits dans les trams, bus et navettes fluviales, même muselés.</li></ul><p>Pour les trains, consulte le <a href='/guide-train-chien'>guide train</a>.</p>",
   "sources": [
    {
-    "label": "TBM — Les animaux sont-ils autorisés sur le réseau TBM ? (extraits de recherche du 19/12/2026)",
+    "label": "TBM — Les animaux sont-ils autorisés sur le réseau TBM ? (copie du 19/12/2026)",
     "url": "https://aide.infotbm.com/?question=animaux-autorises-sur-reseau-tbm"
    },
    {
-    "label": "TBM — Règlement public d'usage, article 1.9.1 (extraits de recherche du 19/12/2026)",
+    "label": "TBM — Règlement public d'usage, article 1.9.1 (lu le 20/12/2026)",
     "url": "https://infotbm.com/sites/default/files/medias/fichiers/cgv_rpu/RPU_TBM.pdf"
    }
   ]
  },
  "nice-avec-son-chien": {
   "reseau": "Lignes d'Azur",
-  "html": "<p>À Nice, les grands chiens ne sont admis que dans le tramway (lignes 1, 2, 3 et B), en laisse courte et muselés ; les petits animaux voyagent en contenant partout.</p><ul><li>Petit animal : admis s'il est enfermé dans un sac ou un panier (ou porté dans les bras selon le règlement), sans salir ni incommoder, et sans occuper de siège.</li><li>Grand chien hors panier : accepté sur les lignes de tramway 1, 2, 3 et B, laisse courte et muselière obligatoires. Le règlement ne cite pas les bus pour les grands chiens.</li><li>Chiens de catégorie 1 : accès interdit. Chiens-guides : exemptés de muselière.</li><li>Divergence : la FAQ du réseau décrit des conditions plus restrictives ; demande confirmation à Lignes d'Azur avant de partir.</li></ul><p>Pour les trains, consulte le <a href='/guide-train-chien'>guide train</a>.</p>",
+  "html": "<p>À Nice, les grands chiens ne sont admis que dans le tramway (lignes 1, 2, 3 et B), en laisse courte et muselés ; les petits animaux voyagent en contenant partout.</p><ul><li>Petit animal : admis s'il est enfermé dans un sac ou un panier (ou porté dans les bras selon le règlement), sans salir ni incommoder, et sans occuper de siège.</li><li>Grand chien hors panier : accepté sur les lignes de tramway 1, 2, 3 et B, laisse courte et muselière obligatoires. Le règlement ne cite pas les bus pour les grands chiens.</li><li>Chiens de catégorie 1 : accès interdit. Chiens-guides : exemptés de muselière.</li><li>Divergence : la FAQ du réseau est plus restrictive (petits chiens muselés, en laisse, sur les genoux ; chiens de catégories 2 et 3 muselés, en laisse courte, dans les trams seulement). Demande confirmation à Lignes d'Azur avant de partir.</li></ul><p>Pour les trains, consulte le <a href='/guide-train-chien'>guide train</a>.</p>",
   "sources": [
    {
-    "label": "Lignes d'Azur — Règlement général du réseau, avenant 13 (décembre 2025, extraits de recherche du 19/12/2026)",
+    "label": "Lignes d'Azur — Règlement général du réseau, avenant 13 (décembre 2025, copie du 30/09/2026)",
     "url": "https://www.lignesdazur.com/uploads/Reglement_general_du_reseau_de_transports_publics_0cb059d2ea.pdf"
    },
    {
-    "label": "Lignes d'Azur — FAQ Voyager sur le réseau (extraits de recherche du 19/12/2026)",
+    "label": "Lignes d'Azur — FAQ Voyager sur le réseau (page du 29/07/2026, copie du 18/12/2026)",
     "url": "https://www.lignesdazur.com/aide-et-contact/faq-voyager-sur-le-reseau"
    }
   ]
@@ -70,11 +70,11 @@
   "html": "<p>À Toulouse, Tisséo interdit les animaux dans le métro, le tram et les bus, sauf les chiens d'assistance et les petits animaux portés ou en panière fermée : un chien en laisse ne peut pas monter.</p><ul><li>Petit animal : admis gratuitement s'il est porté sous le bras ou transporté dans une panière fermée, sans salir ni gêner les voyageurs et sans occuper de place assise.</li><li>Chiens-guides d'aveugles et chiens d'assistance : admis, tenus en laisse.</li><li>Manquement à la règle : amende de 150 euros annoncée par Tisséo.</li><li>La règle s'applique à tout le réseau Tisséo, métro compris.</li></ul><p>Pour les trains, consulte le <a href='/guide-train-chien'>guide train</a>.</p>",
   "sources": [
    {
-    "label": "Tisséo — Règlement d'utilisation du réseau, version du 24/05/2022 (extraits de recherche du 19/12/2026)",
+    "label": "Tisséo — Règlement d'utilisation du réseau, article Animaux (copie du 12/12/2026)",
     "url": "https://www.tisseo.fr/cgvu-reglements-dutilisation/reglement-dutilisation-du-reseau-de-transport-en-commun-tisseo"
    },
    {
-    "label": "Tisséo — Voyager avec un animal de compagnie (extraits de recherche du 19/12/2026)",
+    "label": "Tisséo — Voyager avec un animal de compagnie (copie du 21/10/2026)",
     "url": "https://www.tisseo.fr/aide-et-contact?question=et-dans-quelle-mesure-puis-je-voyager-avec-un-animal-de-compagnie"
    }
   ]
@@ -84,47 +84,47 @@
   "html": "<p>À Nantes, le règlement de Naolib interdit les animaux, sauf les chiens d'assistance et les petits animaux transportés dans un contenant fermé : un grand chien n'est pas admis.</p><ul><li>Petit animal domestique : admis dans un panier, un sac ou une cage bien fermé, maintenu sur les genoux (hors animaux classés dangereux et nouveaux animaux de compagnie).</li><li>Chiens-guides d'aveugle et chiens d'assistance accompagnant une personne à mobilité réduite : admis, tenus par un harnais spécial.</li><li>La règle vaut pour le tramway, le bus et le navibus.</li><li>La Ville de Nantes indique que les chiens de plus de 6 kg ne sont pas autorisés dans les transports en commun.</li></ul><p>Pour les trains, consulte le <a href='/guide-train-chien'>guide train</a>.</p>",
   "sources": [
    {
-    "label": "Naolib — Règlement voyageur (extraits de recherche du 19/12/2026)",
+    "label": "Naolib — Règlement voyageur (page de 2023, copie du 16/10/2026)",
     "url": "https://naolib.fr/fr/transports-en-commun/tram-bus-navibus/reglement-voyageur-1"
    },
    {
-    "label": "Nantes Métropole — La place des chiens dans les transports, 20/06/2024 (extraits de recherche du 19/12/2026)",
+    "label": "Nantes Métropole — La place des chiens dans les transports, 20/06/2024 (copie du 19/12/2026)",
     "url": "https://metropole.nantes.fr/actualites/la-place-des-chiens-dans-les-transports-debattue-au-conseil-municipal"
    }
   ]
  },
  "lille-avec-son-chien": {
   "reseau": "Ilévia",
-  "html": "<p>À Lille, les règlements d'Ilévia interdisent les animaux dans le métro, le tramway et le bus, sauf les chiens d'assistance et les petits animaux dans un contenant fermé.</p><ul><li>Petit animal domestique : admis s'il est transporté dans un panier, un sac ou une cage convenablement fermé, sans salir ni gêner les voyageurs.</li><li>Chiens accompagnant des personnes handicapées (chiens-guides, chiens d'assistance) : admis, tenus en laisse ; dans le métro, utilise les portillons doubles.</li><li>Un chien trop grand pour un contenant n'est pas admis, même muselé et en laisse.</li><li>Le propriétaire est responsable des dégâts causés par son animal.</li></ul><p>Pour les trains, consulte le <a href='/guide-train-chien'>guide train</a>.</p>",
+  "html": "<p>À Lille, les règlements d'Ilévia interdisent les animaux dans le métro, le tramway et le bus, sauf les chiens d'assistance et les petits animaux dans un contenant fermé (règle confirmée par la FAQ du réseau).</p><ul><li>Petit animal domestique : admis s'il est transporté dans un panier, un sac ou une cage convenablement fermé, sans salir ni gêner les voyageurs.</li><li>Chiens accompagnant des personnes handicapées (chiens-guides, chiens d'assistance) : admis, tenus en laisse ; dans le métro, utilise les portillons doubles.</li><li>Un chien trop grand pour un contenant n'est pas admis, même muselé et en laisse.</li><li>Le propriétaire est responsable des dégâts causés par son animal.</li></ul><p>Pour les trains, consulte le <a href='/guide-train-chien'>guide train</a>.</p>",
   "sources": [
    {
-    "label": "Ilévia — Règlement d'utilisation du métro, article 05.01 (extraits de recherche du 19/12/2026)",
+    "label": "Ilévia — Règlement d'utilisation du métro et du tramway, article 05.01 (copie du 23/11/2026)",
     "url": "https://www.ilevia.fr/cms/institutionnel/reglement-dutilisation-metro"
    },
    {
-    "label": "Ilévia — Règlement d'utilisation autobus et autocar, article 05.01 (extraits de recherche du 19/12/2026)",
+    "label": "Ilévia — Règlement d'utilisation autobus et autocar, article 05.01 (copie du 06/11/2026)",
     "url": "https://www.ilevia.fr/cms/institutionnel/reglement-dutilisation-autobus-et-autocar"
    },
    {
-    "label": "Ilévia — FAQ Pendant mon voyage (extraits de recherche du 19/12/2026)",
+    "label": "Ilévia — FAQ Pendant mon voyage (copie du 18/12/2026)",
     "url": "https://www.ilevia.fr/faq/pendant-mon-voyage"
    }
   ]
  },
  "strasbourg-avec-son-chien": {
   "reseau": "CTS",
-  "html": "<p>À Strasbourg, les chiens muselés et tenus en laisse courte sont admis dans le tram, mais pas dans les bus, où seuls les petits animaux en contenant fermé sont acceptés.</p><ul><li>Tram : chiens muselés et en laisse courte admis ; un petit chien peut voyager dans un contenant fermé. Selon la Ville, c'est gratuit pour tous les chiens (hors catégorie 1) depuis le 01/07/2023.</li><li>Bus : seuls les petits animaux domestiques bien enfermés dans un contenant sont admis, en plus des chiens d'assistance.</li><li>Chiens-guides et d'assistance : admis, muselière tolérée absente.</li><li>Ton chien ne monte pas sur les sièges ; en cas de manquement, la CTS annonce 150 euros d'amende.</li></ul><p>Pour les trains, consulte le <a href='/guide-train-chien'>guide train</a>.</p>",
+  "html": "<p>À Strasbourg, les chiens muselés et tenus en laisse courte sont admis dans le tram, mais pas dans les bus, où seuls les petits animaux en contenant fermé sont acceptés.</p><ul><li>Tram : chiens muselés et en laisse courte admis ; un petit chien peut voyager dans un contenant fermé. Selon la Ville, c'est gratuit pour tous les chiens (hors catégorie 1) depuis le 01/07/2023.</li><li>Bus : seuls les petits animaux domestiques bien enfermés dans un contenant sont admis, en plus des chiens d'assistance.</li><li>Chiens-guides et d'assistance : admis ; l'absence de muselière est tolérée.</li><li>En cas d'animal non admis à bord, la CTS indique une indemnité forfaitaire de 150 euros.</li></ul><p>Pour les trains, consulte le <a href='/guide-train-chien'>guide train</a>.</p>",
   "sources": [
    {
-    "label": "CTS — Règlement bus et tram, février 2026 (extraits de recherche du 19/12/2026)",
+    "label": "CTS — Règlement bus et tram, février 2026 (copie du 19/11/2026)",
     "url": "https://www.cts-strasbourg.eu/export/sites/default/.galleries/Documents/REGLEMENT-BUS-TRAM-CTS-FEVRIER-2026.pdf"
    },
    {
-    "label": "CTS — Voyager en règle, animaux (extraits de recherche du 19/12/2026)",
+    "label": "CTS — Voyager en règle, animaux (copie du 18/12/2026)",
     "url": "https://www.cts-strasbourg.eu/fr/faq/voyager-en-regle"
    },
    {
-    "label": "Ville de Strasbourg — Les chiens (extraits de recherche du 19/12/2026)",
+    "label": "Ville de Strasbourg — Les chiens (copie du 16/12/2026)",
     "url": "https://www.strasbourg.eu/les-chiens"
    }
   ]
@@ -134,39 +134,39 @@
   "html": "<p>Sur le réseau TaM (bus et tramway), le chien est toléré sous conditions : petit dans un panier fermé, ou plus grand en laisse et muselé.</p><ul><li>Les petits chiens et les chats voyagent dans un panier ou une cage fermée.</li><li>Les chiens plus grands sont tolérés tenus en laisse avec muselière.</li><li>Le chien ne doit ni salir les lieux ni incommoder les autres voyageurs.</li><li>Les chiens-guides sont admis.</li><li>Sur le transport à la demande de TaM, le chien doit être signalé par téléphone au moment de la réservation.</li></ul><p>Le réseau ne précise pas si un titre de transport est demandé pour le chien.</p>",
   "sources": [
    {
-    "label": "TaM — Voyager avec un animal dans le bus ou le tramway (extraits de recherche du 19/12/2026)",
+    "label": "TaM — Voyager avec un animal dans le bus ou le tramway (copie du 19/11/2026)",
     "url": "https://tamcontact.freshdesk.com/support/solutions/articles/101000521226-est-ce-que-je-peux-voyager-avec-un-animal-dans-le-bus-ou-le-tramway-"
    },
    {
-    "label": "TaM — CGU du transport à la demande, article 9 (extraits de recherche du 19/12/2026)",
+    "label": "TaM — CGU du transport à la demande, article 9 (copie du 17/12/2026)",
     "url": "https://resatam.com/TAM/fr-FR/Account/CGU"
    }
   ]
  },
  "rennes-avec-son-chien": {
   "reseau": "STAR",
-  "html": "<p>Sur le réseau STAR (bus et métro), seuls les petits animaux enfermés sont admis : les grands chiens ne le sont pas, hors chiens d'assistance.</p><ul><li>Les animaux domestiques de petite taille voyagent gratuitement dans un panier, un sac ou une cage convenablement fermés.</li><li>Ils ne doivent pas occuper de place assise.</li><li>Les chiens d'assistance et les chiens guides sont admis gratuitement aux côtés de la personne.</li><li>Même règle sur le service Handistar.</li></ul><p>Pour un chien trop grand pour un panier, prévois un autre moyen de te déplacer.</p>",
+  "html": "<p>Sur le réseau STAR, seuls les petits animaux enfermés sont admis, d'après la page officielle du réseau : les grands chiens ne le sont pas.</p><ul><li>Les animaux domestiques de petite taille voyagent gratuitement dans un panier, un sac ou une cage convenablement fermés.</li><li>Ils ne doivent pas occuper de place assise.</li><li>Même règle sur le service Handistar.</li><li>La page du réseau date de juillet 2021 : confirme auprès de STAR avant de partir, notamment pour un chien d'assistance.</li></ul><p>Pour un chien trop grand pour un panier, prévois un autre moyen de te déplacer.</p>",
   "sources": [
    {
-    "label": "STAR — Les animaux sont-ils autorisés sur le réseau STAR ? (extraits de recherche du 19/12/2026, page du 13/07/2021)",
+    "label": "STAR — Les animaux sont-ils autorisés sur le réseau STAR ? (extraits de recherche du 20/12/2026, page du 13/07/2021)",
     "url": "https://www.star.fr/foire-aux-questions?question=les-animaux-sont-ils-autorises-sur-le-reseau-star"
    }
   ]
  },
  "grenoble-avec-son-chien": {
   "reseau": "M réso (ex-TAG)",
-  "html": "<p>Le règlement du réseau M réso, en vigueur depuis le 01/01/2026, tolère les chiens sur les bus et les trams : petits chiens portés, grands chiens en laisse et muselés.</p><ul><li>Les petits chiens, chats et oiseaux sont tolérés et transportés gratuitement, portés par leur maître.</li><li>Les chiens de plus grande taille, qui ne peuvent pas être tenus dans les bras, sont tolérés muselés et tenus en laisse.</li><li>Les chiens de 1re et 2e catégorie sont interdits sur le réseau.</li><li>Les chiens d'assistance sont admis gratuitement.</li><li>Sur le transport à la demande Flexo, seuls les petits animaux en panier ou sac fermé sont tolérés.</li></ul><p>Le gratuit pour les grands chiens est indiqué par la Ville de Grenoble ; le guide d'accessibilité du réseau parle d'un titre de transport obligatoire : demande au réseau en cas de doute.</p>",
+  "html": "<p>Le règlement du réseau M réso tolère les chiens sur les bus et les trams : petits chiens portés, grands chiens en laisse et muselés.</p><ul><li>Les petits chiens, chats et oiseaux sont tolérés et transportés gratuitement, portés par leur maître.</li><li>Les chiens de plus grande taille, qui ne peuvent pas être tenus dans les bras, sont tolérés muselés et tenus en laisse.</li><li>Les chiens d'attaque (1re catégorie) et de garde et de défense (2e catégorie) sont interdits sur le réseau.</li><li>Les chiens de personnes aveugles, malvoyantes ou handicapées sont admis gratuitement.</li><li>Sur le transport sur réservation Flexo, le règlement se contredit : un passage tolère les petits animaux en panier ou sac, un autre n'autorise pas les animaux à bord. Demande au réseau avant de réserver.</li></ul><p>Pour les grands chiens, le règlement ne précise pas la gratuité et le mémo du voyageur parle d'un titre de transport obligatoire : demande au réseau en cas de doute.</p>",
   "sources": [
    {
-    "label": "M réso — Règlement général d'utilisation, article 3.6 (extraits de recherche du 19/12/2026)",
+    "label": "M réso — Règlement général d'utilisation, article 3.6 (copie du 19/12/2026)",
     "url": "https://www.reso-m.fr/cms_viewFile.php?idtf=6644&path=Reglement-utilisation-2026-01.pdf"
    },
    {
-    "label": "M réso — Bien voyager (extraits de recherche du 19/12/2026)",
+    "label": "M réso — Bien voyager (copie du 18/12/2026)",
     "url": "https://www.reso-m.fr/83-bien-voyager.htm"
    },
    {
-    "label": "M réso — Guide pratique de l'accessibilité (extraits de recherche du 19/12/2026)",
+    "label": "M réso — Guide pratique de l'accessibilité, mémo du voyageur (copie du 17/12/2026)",
     "url": "https://www.reso-m.fr/cms_viewFile.php?idtf=4487&path=Guide-accessibilite-2026-08.pdf"
    }
   ]
@@ -176,11 +176,11 @@
   "html": "<p>Sur les bus et bateaux-bus du réseau Mistral, les chiens sont acceptés sous conditions, avec un titre pour les grands chiens.</p><ul><li>Un petit chien (ou un chat) voyage gratuitement dans un panier.</li><li>Un chien de grande taille est tenu en laisse et muselé, et paie le tarif « 1 voyage » acheté au conducteur.</li><li>Les chiens guides de personnes non-voyantes voyagent gratuitement.</li></ul><p>Le guide mobilité 2026 du réseau reprend la même règle (« animaux acceptés sous conditions »).</p>",
   "sources": [
    {
-    "label": "Réseau Mistral — J'utilise les bus et bateaux-bus (extraits de recherche du 19/12/2026)",
+    "label": "Réseau Mistral — J'utilise les bus et bateaux-bus (copie du 17/12/2026)",
     "url": "https://www.reseaumistral.com/jutilise-les-bus-et-bateaux-bus"
    },
    {
-    "label": "Réseau Mistral — Guide mobilité avril 2026 (extraits de recherche du 19/12/2026)",
+    "label": "Réseau Mistral — Guide mobilité 2026 (lu le 20/12/2026)",
     "url": "https://s3.eu-west-1.amazonaws.com/files.reseaumistral.com/s3fs-public/documents/RDTPM_guidemobilite_2026_4mai_BD_LB.pdf"
    }
   ]
@@ -190,49 +190,49 @@
   "html": "<p>Sur le réseau Fil Bleu (bus et tram), les animaux sont interdits en principe, avec des exceptions qui incluent les chiens plus grands, en laisse et muselés, avec un titre.</p><ul><li>Un petit animal voyage gratuitement dans un panier, un sac ou une cage convenablement fermés, tenu sur les genoux, sans occuper de siège.</li><li>Si l'animal ne peut pas tenir sur les genoux, il doit être tenu en laisse avec une muselière et un titre de transport valide et validé est obligatoire.</li><li>Les chiens guides et les chiens accompagnant une personne handicapée voyagent gratuitement.</li><li>Les chiens de catégorie 1 sont interdits.</li></ul>",
   "sources": [
    {
-    "label": "Fil Bleu — Règlement public d'usage, article 9.1 (extraits de recherche du 19/12/2026)",
+    "label": "Fil Bleu — Règlement public d'usage, article 9.1 (copie du 19/12/2026)",
     "url": "https://www.filbleu.fr/fileadmin/contenu/Horaires_et_trajets/Les_regles/20250929_Reglement_public_d_usage_Fil_Bleu_au_29_septembre_2025.pdf"
    },
    {
-    "label": "Fil Bleu — Règles pour bien voyager (extraits de recherche du 19/12/2026)",
+    "label": "Fil Bleu — Règles pour bien voyager (copie du 14/12/2026)",
     "url": "https://www.filbleu.fr/horaires-et-trajets/les-regles/2"
    }
   ]
  },
  "angers-avec-son-chien": {
   "reseau": "irigo",
-  "html": "<p>Sur le réseau irigo (bus et tram), les grands chiens ne sont pas admis : seuls les petits animaux en panier et les chiens d'assistance le sont.</p><ul><li>Les animaux de petite taille sont admis transportés dans un panier, un sac ou une cage convenablement fermés, sans occuper de place assise.</li><li>Les chiens d'assistance sont acceptés, tenus en laisse et identifiables par un harnais, un gilet ou une médaille.</li><li>Sur le service à la demande irigoFlex, les animaux sont interdits, avec les mêmes exceptions, et leur présence doit être signalée à la réservation.</li></ul>",
+  "html": "<p>Sur le réseau irigo (bus et tram), les grands chiens ne sont pas admis : seuls les petits animaux en panier et les chiens d'assistance le sont.</p><ul><li>Les animaux de petite taille sont admis transportés dans un panier, un sac ou une cage convenablement fermés, sans occuper de place assise.</li><li>Les chiens d'assistance sont acceptés, tenus en laisse et identifiables par un harnais, un gilet ou une médaille.</li></ul>",
   "sources": [
    {
-    "label": "irigo — Foire aux questions (extraits de recherche du 19/12/2026)",
+    "label": "irigo — Foire aux questions (copie du 15/12/2026)",
     "url": "https://www.irigo.fr/contact/foire-aux-questions"
    },
    {
-    "label": "irigo — Règlement d'exploitation commerciale, article 8.1 (extraits de recherche du 19/12/2026)",
+    "label": "irigo — Règlement d'exploitation commerciale, article 8.1 (lu le 20/12/2026)",
     "url": "https://files.irigo.fr/s3fs-public/fichiers/documents/Reglement%20d'exp.%20commerciale%20transports%20urbains%20-%20vDEF.pdf"
    }
   ]
  },
  "dijon-avec-son-chien": {
   "reseau": "Divia",
-  "html": "<p>Sur le réseau Divia (bus et tram), les animaux sont interdits sauf exceptions : seuls les petits animaux enfermés et les chiens guides ou d'assistance sont admis.</p><ul><li>Les animaux de petite taille sont admis dans un panier, un sac, une poussette ou une cage convenablement fermés, installés sur les genoux de leur propriétaire.</li><li>Ils ne doivent pas occuper de place assise ni gêner les voyageurs, sinon il peut t'être demandé de descendre.</li><li>Les chiens guides ou d'assistance sont admis, en laisse et sans muselière.</li></ul><p>Le guide pratique du réseau précise « de petite taille (moins de 6 kg) ».</p>",
+  "html": "<p>Sur le réseau Divia (bus et tram), les animaux sont interdits sauf exceptions : seuls les petits animaux enfermés et les chiens guides ou d'assistance sont admis.</p><ul><li>Les animaux de petite taille sont admis dans un panier, un sac, une poussette ou une cage convenablement fermés, installés sur les genoux de leur propriétaire.</li><li>Ils ne doivent pas occuper de place assise ni gêner les voyageurs, sinon il peut t'être demandé de descendre.</li><li>Les chiens guides ou d'assistance sont admis, en laisse et sans muselière.</li></ul><p>Le guide pratique du réseau précise « de petite taille (< 6 kg) » et un panier adapté ou une poussette pour animaux.</p>",
   "sources": [
    {
-    "label": "DiviaMobilités — Règlement d'usage, article 7.1 (extraits de recherche du 19/12/2026)",
+    "label": "DiviaMobilités — Règlement d'usage, article 7.1 (lu le 20/12/2026)",
     "url": "https://information.divia.fr/informations-legales/reglement-dusage/"
    },
    {
-    "label": "Divia — Guide pratique, règlement à bord (extraits de recherche du 19/12/2026)",
+    "label": "Divia — Guide pratique, règlement à bord (document du 19/03/2026, copie du 16/12/2026)",
     "url": "https://static.divia.fr/pdf/documents-voyageurs/guide-pratique.pdf"
    }
   ]
  },
  "annecy-avec-son-chien": {
   "reseau": "Sibra",
-  "html": "<p>Sur les bus Sibra, un petit animal enfermé est admis, et un chien en laisse et muselé est accepté selon l'affluence, au choix du conducteur.</p><ul><li>Les petits animaux domestiques voyagent convenablement enfermés (panier fermé, petite cage aérée).</li><li>Les chiens tenus en laisse et muselés sont acceptés selon l'affluence et à l'appréciation du conducteur.</li><li>Les chiens guides sont admis, en laisse, sans restriction de taille.</li><li>Les chiens de 1re catégorie sont interdits.</li></ul><p>Le règlement ne mentionne pas de titre spécifique pour le chien.</p>",
+  "html": "<p>Sur les bus Sibra, un petit animal enfermé est admis, et un chien en laisse et muselé est accepté selon l'affluence, au choix du conducteur.</p><ul><li>Les petits animaux domestiques voyagent convenablement enfermés (panier fermé, petite cage aérée).</li><li>Les chiens tenus en laisse et muselés sont acceptés selon l'affluence et à l'appréciation du conducteur.</li><li>Les chiens guides sont admis, en laisse, sans restriction de taille.</li><li>Les chiens de 1re catégorie sont interdits.</li></ul>",
   "sources": [
    {
-    "label": "Sibra — Conditions générales de vente et règlement intérieur bus et cars, article 17, édition du 01/07/2026 (extraits de recherche du 19/12/2026)",
+    "label": "Sibra — Conditions générales de vente et règlement intérieur bus et cars, article 17, mise à jour du 01/07/2026 (copie du 19/12/2026)",
     "url": "https://www.sibra.fr/app/uploads/2026/07/Reglement_BUS_CARS_CGV_01072026_3.pdf"
    }
   ]
@@ -242,25 +242,25 @@
   "html": "<p>Sur le réseau Astuce, les chiens ne sont pas admis, sauf les petits chiens transportés dans un contenant fermé et les chiens guides ou d'assistance.</p><ul><li>Ton petit chien voyage gratuitement s'il est dans un panier, un sac ou une cage de 45 cm de large au maximum.</li><li>Il ne doit pas occuper de place assise et reste sous ta maîtrise absolue, sans gêner ni mettre en danger les autres voyageurs.</li><li>Les chiens guides d'aveugle et les chiens portant la cape Handi'Chiens sont admis avec leur accompagnant, qui doit avoir un titre de transport validé.</li><li>Un chien trop grand pour entrer dans un contenant n'est pas admis : le règlement ne prévoit ni laisse ni muselière comme alternative.</li></ul>",
   "sources": [
    {
-    "label": "Astuce (Transdev Rouen) — Règlement d'exploitation du 21/07/2026, article 8 (extraits de recherche du 19/12/2026)",
+    "label": "Astuce (Transdev Rouen) — Règlement d'exploitation du 21/07/2026, article 8 (copie du 09/12/2026)",
     "url": "https://media-prd.myastuce.fr/uploads/assets/Reglement_public_d_exploitation_504f60a5a7.pdf"
    },
    {
-    "label": "Astuce — Guide des mobilités 2026-2027, règles pour bien voyager (extraits de recherche du 19/12/2026)",
+    "label": "Astuce — Guide des mobilités 2026-2027 (copie du 09/12/2026)",
     "url": "https://media-prd.myastuce.fr/uploads/assets/Guide_des_Mobilites_2026_2027_web_2497a1ecf0.pdf"
    }
   ]
  },
  "le-havre-avec-son-chien": {
   "reseau": "LiA",
-  "html": "<p>Sur le réseau LiA, les animaux sont interdits dans tous les véhicules, avec deux exceptions : les petits chiens enfermés et les chiens d'assistance.</p><ul><li>Un petit chien ou un chat est admis s'il est dans une cage ou un panier adapté (sac de transport fermé).</li><li>Les chiens guides d'aveugle et les chiens d'assistance sont admis, ainsi que les chiens accompagnés d'un maître-chien porteur de sa carte professionnelle.</li><li>Ces animaux ne doivent ni salir ni incommoder les autres voyageurs ; tu restes responsable des dégâts qu'ils causent.</li><li>Le règlement ne prévoit pas d'accès pour un chien de taille moyenne ou grande tenu en laisse. Le funiculaire de la Côte a son propre règlement de police.</li></ul><p>Une page de la Ville du Havre (mise à jour en 2024) indique encore que les chiens en laisse et muselés sont admis : c'est le règlement du réseau LiA, plus récent, qui fait foi.</p>",
+  "html": "<p>Sur le réseau LiA, les animaux sont interdits dans tous les véhicules, avec deux exceptions : les petits chiens enfermés et les chiens d'assistance.</p><ul><li>Un petit chien ou un chat est admis s'il est dans une cage ou un panier adapté (sac de transport fermé).</li><li>Les chiens guides d'aveugle et les chiens d'assistance sont admis, ainsi que les chiens accompagnés d'un maître-chien porteur de sa carte professionnelle.</li><li>Ces animaux ne doivent ni salir ni incommoder les autres voyageurs ; tu restes responsable des dégâts qu'ils causent.</li><li>Le règlement n'admet pas un chien de taille moyenne ou grande tenu en laisse.</li></ul>",
   "sources": [
    {
-    "label": "LiA — Règlement public d'exploitation du 01/07/2026, article 10.1 (extraits de recherche du 19/12/2026)",
+    "label": "LiA — Règlement public d'exploitation du 01/07/2026, article 10.1 (copie du 15/12/2026)",
     "url": "https://www.transports-lia.fr/uploads/Reglement_public_d_exploitation_4a0e31f6d1.pdf"
    },
    {
-    "label": "LiA — Bien voyager et FAQ Pendant mon voyage (extraits de recherche du 19/12/2026)",
+    "label": "LiA — Bien voyager (copie du 17/12/2026)",
     "url": "https://www.transports-lia.fr/fr/bien-voyager"
    }
   ]
@@ -270,11 +270,11 @@
   "html": "<p>Sur le réseau T2C, bus et tram suivent la même règle : les animaux ne sont pas admis, sauf les petits chiens ou chats dans un panier et les chiens guides ou d'assistance.</p><ul><li>Ton petit chien voyage gratuitement s'il est obligatoirement dans un panier ou équivalent qui le protège de tout contact avec les autres voyageurs.</li><li>Il n'occupe pas de place assise et reste sous ta maîtrise absolue.</li><li>Les chiens guides d'aveugle et les chiens d'assistance (justificatif de formation, y compris en formation) sont admis gratuitement, un chien par voyageur. Les chiens de soutien émotionnel ne sont pas acceptés.</li><li>Un chien qui ne tient pas dans un panier n'est pas admis.</li></ul>",
   "sources": [
    {
-    "label": "T2C — Règlement public d'exploitation du 01/01/2022, article 17.1 (extraits de recherche du 19/12/2026)",
+    "label": "T2C — Règlement public d'exploitation du 01/01/2022, article 17.1 (copie du 17/12/2026)",
     "url": "https://cms.t2c.fr/sites/default/files/2025-12/R%C3%A8glement%20Public%202022.pdf"
    },
    {
-    "label": "T2C — Voyager sur le réseau T2C (extraits de recherche du 19/12/2026)",
+    "label": "T2C — Voyager sur le réseau T2C (lu le 20/12/2026)",
     "url": "https://www.t2c.fr/page/voyager-sur-le-reseau-t2c"
    }
   ]
@@ -284,7 +284,7 @@
   "html": "<p>La STAS tolère les animaux domestiques à bord des bus et des trams, mais seulement à titre exceptionnel et à des conditions précises.</p><ul><li>Ton chien ne doit gêner personne, ne jamais occuper de place assise, et rester muselé et tenu en laisse par une personne majeure.</li><li>Les petits animaux voyagent dans un panier fermé.</li><li>Tu dois payer un titre de transport pour ton chien, sauf s'il est dans un panier ou s'il s'agit d'un chien guide d'aveugle.</li><li>L'accès de tout animal reste à l'appréciation des agents STAS, et les chiens de 1re catégorie sont interdits.</li></ul>",
   "sources": [
    {
-    "label": "STAS — Questions fréquentes, Règlement des transports et des infractions (extraits de recherche du 19/12/2026)",
+    "label": "STAS — Questions fréquentes, Règlement des transports et des infractions (copie du 10/12/2026)",
     "url": "https://www.reseau-stas.fr/fr/questions-frequentes/12/stas-reglement-des-transports-et-des-infractions/165"
    }
   ]
@@ -294,35 +294,35 @@
   "html": "<p>Le règlement du Met' admet les animaux domestiques à bord, à condition qu'ils ne gênent ni ne mettent en danger les autres voyageurs.</p><ul><li>Ton chien ne doit pas occuper les sièges.</li><li>Tu paies le prix du voyage pour ton animal, sauf s'il est tenu dans les bras ou s'il s'agit d'un chien guide.</li><li>Les chiens de 2e catégorie sont admis muselés et tenus en laisse par une personne majeure ; les chiens de 1re catégorie sont interdits.</li><li>Les chiens guides d'aveugle ou d'assistance accompagnant une personne titulaire de la carte d'invalidité sont dispensés de muselière.</li></ul>",
   "sources": [
    {
-    "label": "Le Met' — Règlement d'exploitation, version 2026, rubrique Les animaux (extraits de recherche du 19/12/2026)",
+    "label": "Le Met' — Règlement d'exploitation, version 2026, rubrique Les animaux (copie du 17/12/2026)",
     "url": "https://storage.googleapis.com/is-wp-55-prod/uploads-prod/2026/01/MET-voussoir-reglement-exploitation-v2026-site-1.pdf"
    },
    {
-    "label": "Le Met' — FAQ Bien voyager (extraits de recherche du 19/12/2026)",
+    "label": "Le Met' — FAQ Bien voyager (copie du 17/12/2026)",
     "url": "https://www.lemet.fr/faq"
    }
   ]
  },
  "nancy-avec-son-chien": {
   "reseau": "Stan",
-  "html": "<p>Sur le réseau Stan, les animaux sont interdits, sauf les chiens guides ou d'assistance et les animaux de petite taille placés dans un panier.</p><ul><li>Un chien qui ne tient pas dans un panier ne peut pas monter, même en laisse ou muselé.</li><li>Les chiens guides pour malvoyants et les chiens d'assistance sont admis.</li><li>Prévois un sac ou un panier adapté pour un petit chien si tu veux prendre le bus ou le trolleybus.</li></ul>",
+  "html": "<p>Sur le réseau Stan, les animaux sont interdits, sauf les chiens guides ou d'assistance et les animaux de petite taille placés dans un panier.</p><ul><li>Un chien qui ne tient pas dans un panier ne peut pas monter, même en laisse ou muselé.</li><li>Les chiens guides pour malvoyants et les chiens d'assistance sont admis.</li><li>Prévois un sac ou un panier adapté pour un petit chien si tu veux prendre le réseau.</li></ul>",
   "sources": [
    {
-    "label": "Stan — Mode d'emploi, rubrique Les animaux et les objets (extraits de recherche du 19/12/2026)",
+    "label": "Stan — Mode d'emploi, rubrique Les animaux et les objets (copie du 10/12/2026)",
     "url": "https://www.reseau-stan.com/se-deplacer/accessibilite/mode-demploi"
    }
   ]
  },
  "caen-avec-son-chien": {
   "reseau": "Twisto",
-  "html": "<p>Sur le réseau Twisto, les animaux ne sont pas admis dans les bus ni dans le tramway, avec deux exceptions.</p><ul><li>Les chiens guides ou d'assistance sont admis, tenus en laisse.</li><li>Un petit animal domestique est toléré s'il est dans un panier, un sac ou une cage convenablement fermé, de 1 mètre de côté au maximum.</li><li>Il ne doit pas occuper de place assise, ni salir ni gêner les autres voyageurs.</li><li>Un chien trop grand pour un contenant n'est pas admis, même en laisse ou muselé.</li></ul>",
+  "html": "<p>Sur le réseau Twisto, les animaux ne sont pas admis dans les bus ni dans le tramway, avec deux exceptions.</p><ul><li>Les chiens dressés guides de personnes non-voyantes sont admis.</li><li>Un petit animal domestique est toléré s'il est dans un panier, un sac ou une cage convenablement fermé, de 1 mètre de côté au maximum.</li><li>Il ne doit pas occuper de place assise, ni salir ni gêner les autres voyageurs.</li><li>Un chien trop grand pour un contenant n'est pas admis, même en laisse ou muselé.</li></ul>",
   "sources": [
    {
-    "label": "Twisto — Règlement d'exploitation et d'utilisation du réseau, 14/01/2025, article 4.3 (extraits de recherche du 19/12/2026)",
+    "label": "Twisto — Règlement d'exploitation et d'utilisation du réseau 2025, article 4.3 (copie du 06/07/2026)",
     "url": "https://s3.eu-west-1.amazonaws.com/files.twisto.fr/s3fs-public/documents/REG-EXP-0001%20-%20R%C3%A8glement%20d'exploitation%202025.pdf?VersionId=Dnu7HT3LoZ7FsDifl1UIIEvqctu0LCvk"
    },
    {
-    "label": "Twisto — FAQ et règles pour bien voyager (extraits de recherche du 19/12/2026)",
+    "label": "Twisto — FAQ, règlement d'exploitation (copie du 11/12/2026)",
     "url": "https://www.twisto.fr/contact/faq"
    }
   ]
@@ -332,7 +332,7 @@
   "html": "<p>Sur le réseau TAO, bus et tramway suivent la même règle : les animaux sont interdits à bord, avec deux dérogations.</p><ul><li>Un animal domestique de petite taille est admis s'il est convenablement enfermé et tenu sur tes genoux, sans gêner les autres voyageurs.</li><li>Les chiens guides d'aveugle ou d'assistance sont admis gratuitement avec leur propriétaire titulaire de la carte mobilité inclusion portant les mentions Invalidité et Priorité, ou avec la personne qui les éduque. Ils sont dispensés de muselière.</li><li>Un chien trop grand pour être enfermé et tenu sur les genoux n'est pas admis.</li></ul>",
   "sources": [
    {
-    "label": "TAO — Règlement d'exploitation du 01/09/2025, article 2.10 (extraits de recherche du 19/12/2026)",
+    "label": "TAO — Règlement d'exploitation, article 2.10 (extraits de recherche du 20/12/2026)",
     "url": "https://www.tao-mobilites.fr/upload/mentions_legales/TAO_REGLEMENT_UTILISATION_RESEAU.pdf"
    }
   ]
@@ -342,31 +342,31 @@
   "html": "<p>Orizo accepte les chiens dans ses bus et son tram, y compris les grands chiens, à des conditions différentes selon la taille.</p><ul><li>Un petit chien ou un chat voyage gratuitement dans un panier ou un cabas, sur tes genoux.</li><li>Un chien de grande taille doit être muselé et tenu en laisse, et son voyage est payant : ticket ou abonnement à son nom.</li><li>Le chien guide d'une personne non-voyante ou malvoyante voyage gratuitement, sans muselière, sur présentation de la carte d'invalidité à la montée.</li></ul><p>Cette règle est tirée de la version de juin 2024 du règlement ; vérifie la version en vigueur sur orizo.fr avant de partir.</p>",
   "sources": [
    {
-    "label": "Orizo — Règlement du voyageur, mise à jour juin 2024, article 6 Transport d'animaux (extraits de recherche du 19/12/2026)",
+    "label": "Orizo — Règlement du voyageur, mise à jour juin 2024, article 6 Transport d'animaux (copie du 13/12/2026)",
     "url": "https://eboutique.orizo.fr/fileadmin/Client/REGLEMENT_INTERIEUR_ORIZO__JUILLET_2022-MAJ062024.pdf"
    }
   ]
  },
  "perpignan-avec-son-chien": {
   "reseau": "Sankéo",
-  "html": "<p>Dans les bus Sankéo, les chiens sont tolérés de deux façons, selon qu'ils tiennent ou non dans un panier.</p><ul><li>Un chien ou un chat dans un panier, tenu sur tes genoux, voyage gratuitement. Les autres animaux sont interdits.</li><li>Un chien qui n'est pas dans une enceinte close est admis en payant une place plein tarif, à condition d'être tenu en laisse et muselé.</li><li>Dans ce cas, il ne doit pas occuper de place assise et doit être toléré par les autres voyageurs.</li><li>Les chiens guides sont admis, tenus en laisse.</li></ul>",
+  "html": "<p>Dans les bus Sankéo, les chiens sont tolérés de deux façons, selon qu'ils tiennent ou non dans un panier.</p><ul><li>Un chien ou un chat dans un panier, tenu sur tes genoux, voyage gratuitement. Les autres animaux sont interdits.</li><li>Un chien qui n'est pas dans une enceinte close est admis en payant une place plein tarif, à condition d'être tenu en laisse et muselé.</li><li>Les chiens guides sont admis, tenus en laisse.</li></ul>",
   "sources": [
    {
-    "label": "Sankéo — FAQ, Les animaux sont-ils acceptés à bord des bus ? (extraits de recherche du 19/12/2026)",
+    "label": "Sankéo — FAQ, Les animaux sont-ils acceptés à bord des bus ? (copie du 30/11/2026)",
     "url": "https://www.sankeo.com/faq-2"
    }
   ]
  },
  "la-rochelle-avec-son-chien": {
   "reseau": "Yélo",
-  "html": "<p>Dans les bus Yélo, seuls les petits animaux enfermés et les chiens guides ou d'assistance sont admis : les autres chiens sont interdits.</p><ul><li>Un petit animal domestique voyage gratuitement dans un panier, un sac ou une cage convenablement fermé, sans salir ni incommoder les autres voyageurs.</li><li>Aucun animal n'occupe de place assise.</li><li>Les chiens guides et d'assistance, tenus par un harnais spécial, et les chiens des forces de l'ordre accompagnés de leur maître sont admis.</li><li>Dans les bus de mer, les animaux ne sont pas admis, sauf les petits animaux domestiques dans un panier ou une cage fermé, gratuitement.</li></ul>",
+  "html": "<p>Dans les bus Yélo, seuls les petits animaux enfermés et les chiens guides ou d'assistance sont admis : les autres chiens sont interdits.</p><ul><li>Un petit animal domestique voyage gratuitement, transporté dans un sac ou un contenant fermé, sans salir ni incommoder les autres voyageurs.</li><li>Aucun animal n'occupe de place assise.</li><li>Les chiens guides et d'assistance, tenus par un harnais spécial, et les chiens des forces de l'ordre accompagnés de leur maître sont admis.</li><li>Tout autre chien est interdit dans les bus.</li></ul>",
   "sources": [
    {
-    "label": "Yélo — Règlement d'exploitation du 28/10/2025, article 11.1 (extraits de recherche du 19/12/2026)",
+    "label": "Yélo — Règlement d'exploitation du 28/10/2025, article 11.1 (copie du 15/12/2026)",
     "url": "https://img-scoop-cms.airweb.fr/uploads/sites/5/R%C3%A8glement-dexploitation-Y%C3%A9lo-v_28102025.pdf"
    },
    {
-    "label": "Yélo — FAQ, animaux à bord des bus et des bus de mer (extraits de recherche du 19/12/2026)",
+    "label": "Yélo — FAQ, animaux à bord des bus (lu le 20/12/2026)",
     "url": "https://yelo.agglo-larochelle.fr/faq/"
    }
   ]
@@ -570,11 +570,11 @@
   "html": "<p>Sur tout le réseau Setram, tramway comme bus, les animaux sont interdits, sauf les chiens guides et les petits animaux enfermés.</p><ul><li>Un petit animal doit être dans un panier, un sac ou une cage bien fermés, sans occuper de place assise ni gêner les voyageurs ; il peut être demandé au propriétaire de descendre en cas de gêne.</li><li>Les chiens guides d'aveugles et de malentendants sont admis muselés et tenus en laisse.</li><li>Un grand chien n'est pas prévu par le règlement : sa version de juillet 2018 est toujours celle que la Setram met en lien sur sa page « Comment voyager ».</li><li>Il est interdit de laisser un animal seul dans un véhicule sur un parking relais.</li></ul>",
   "sources": [
    {
-    "label": "Setram — Règlement d'exploitation (version juillet 2018), article 8.1 (extraits de recherche du 19/12/2026)",
+    "label": "Setram — Règlement d'exploitation (version juillet 2018), article 8.1 (extraits de recherche du 20/12/2026)",
     "url": "https://www.setram.fr/upload/Site_version_2024/REGLEMENT-EXPLOITATION-version-juillet-2018.pdf"
    },
    {
-    "label": "Setram — Comment voyager (copie du 19/12/2026)",
+    "label": "Setram — Comment voyager (lu le 20/12/2026)",
     "url": "https://www.setram.fr/fr/PRq-Comment-voyager-3F.html"
    }
   ]
@@ -703,7 +703,7 @@
  },
  "reims-avec-son-chien": {
   "reseau": "Grand Reims Mobilités (Citura)",
-  "html": "<p>Sur le réseau Citura, les chiens sont admis à condition d'être transportés dans un sac ou un panier.</p><ul><li>La page du réseau précise : animaux interdits, sauf chien ou chat transporté dans un sac ou un panier.</li><li>Les chiens guides sont acceptés (carte Anecah).</li></ul>",
+  "html": "<p>Sur le réseau Citura, ton chien est accepté s'il est transporté dans un sac ou un panier.</p><ul><li>La page du réseau, titrée « Animaux interdits », précise que ton animal de compagnie, chien ou chat, est le bienvenu transporté dans un sac ou un panier.</li><li>Les chiens guides sont acceptés (carte Anecah).</li></ul>",
   "sources": [
    {
     "label": "Grand Reims Mobilités, Règlement d’exploitation (article 3, Animaux) (extraits de recherche du 19/12/2026)",
@@ -796,18 +796,18 @@
  "chamonix-mont-blanc-avec-son-chien": {
   "titre": "Navettes et remontées mécaniques avec son chien",
   "reseau": "Chamonix Bus ; Mont-Blanc Express ; Compagnie du Mont-Blanc",
-  "html": "<p>À Chamonix, l'office de tourisme admet les chiens dans les bus et presque toutes les remontées, avec deux exceptions nommées ; sa page date de 2021.</p><ul><li>Bus de la vallée (règlement de Chamonix Mobilité) : moins de 8 kg, sur les genoux ou en sac ou cage de 45 cm de côté au plus ; au-delà, laisse et muselière. Le conducteur peut refuser l'accès.</li><li>Train : billet à 50 % du plein tarif pour le chien (office, 2021).</li><li>Remontées et trains à crémaillère : chiens acceptés partout, sauf les deux tronçons du téléphérique de l'Aiguille du Midi et le télésiège de l'Index, au-dessus de la Flégère. En hiver, la brochure de l'office de Sallanches (2025) donne la même règle : remontées des piétons, sauf l'Aiguille du Midi.</li><li>Ces pages datent de 2021 et 2025 : confirme au guichet de la Compagnie du Mont-Blanc avant de monter.</li><li>Les réserves naturelles de la vallée sont interdites aux chiens, même en laisse.</li></ul>",
+  "html": "<p>À Chamonix, l'office de tourisme admet les chiens dans les bus et presque toutes les remontées, avec deux exceptions nommées ; sa page date de 2021.</p><ul><li>Bus de la vallée (règlement de Chamonix Mobilité) : moins de 8 kg, sur les genoux ou en sac ou cage de 45 cm de côté au plus ; au-delà, laisse et muselière. Le conducteur peut refuser l'accès.</li><li>Train : billet à 50 % du plein tarif pour le chien (office, 2021).</li><li>Remontées et trains à crémaillère : chiens acceptés partout, sauf les deux tronçons du téléphérique de l'Aiguille du Midi et le télésiège de l'Index, au-dessus de la Flégère. En hiver, la brochure de l'office de Sallanches (2025) donne la même règle : remontées des piétons, sauf l'Aiguille du Midi.</li><li>Ces pages datent de 2021 et 2025 : confirme au guichet de la Compagnie du Mont-Blanc avant de monter.</li></ul>",
   "sources": [
    {
-    "label": "Office de tourisme de Chamonix-Mont-Blanc — Randonner avec son chien (page du 03/08/2021) (lu le 19/12/2026)",
+    "label": "Office de tourisme de Chamonix-Mont-Blanc — Randonner avec son chien (page du 03/08/2021, copie du 13/10/2026)",
     "url": "https://www.chamonix.com/infos-et-services/espace-presse/idees-de-randonees-avec-son-chien"
    },
    {
-    "label": "Chamonix Mobilité — Règlement intérieur des bus (extraits de recherche du 19/12/2026)",
+    "label": "Chamonix Mobilité — Règlement intérieur des bus (copie du 08/12/2026)",
     "url": "https://www.chamonix-mobilite.com/en/reglement-interieur"
    },
    {
-    "label": "Office de tourisme de Sallanches Mont-Blanc — Brochure Chiens (extraits de recherche du 19/12/2026)",
+    "label": "Office de tourisme de Sallanches Mont-Blanc — Brochure Chiens (document du 14/04/2025, copie du 11/11/2026)",
     "url": "https://sallanchesmontblanc.com/sites/default/files/Brochure%20Chiens_web.pdf"
    }
   ]
@@ -925,26 +925,26 @@
  "tignes-avec-son-chien": {
   "titre": "Navettes et remontées mécaniques avec son chien",
   "reseau": "Navettes de Tignes ; Train violet Val d'Isère-Tignes ; remontées TS Tignes",
-  "html": "<p>À Tignes, les conditions d'accès de l'exploitant pour l'hiver 2026-2027 admettent les chiens en laisse dans quelques cabines seulement.</p><ul><li>Hiver 2026-2027 : le tableau de l'exploitant, ligne « Animaux en laisse », autorise les télécabines de la Tovière, des Brévières et des Boisses et l'ascenseur des Brévières ; le funiculaire Perce-Neige, la Grande Motte, les télésièges et les téléskis sont marqués non autorisés.</li><li>Été : les documents de la station se contredisent. La page des remontées écrit que les animaux ne sont acceptés sur aucune remontée ; la brochure d'été 2026 indique le funiculaire seul. La télécabine de la Tovière est restée fermée tout l'été 2026.</li><li>Train violet Val d'Isère - Tignes (gratuit) : chiens admis en laisse, selon la mairie de Val d'Isère. Pour les navettes internes de Tignes, aucune règle sur les chiens n'est publiée.</li><li>Confirme au guichet ou à l'office (04 79 40 04 40) avant de monter.</li></ul>",
+  "html": "<p>À Tignes, les conditions d'accès de l'exploitant pour l'hiver 2026-2027 admettent les chiens en laisse dans quelques cabines seulement.</p><ul><li>Hiver 2026-2027 : le tableau de l'exploitant, ligne « Animaux en laisse », autorise les télécabines de la Tovière, des Brévières et des Boisses et l'ascenseur des Brévières ; le funiculaire Perce-Neige, la Grande Motte, les télésièges et les téléskis sont marqués non autorisés.</li><li>Été : les documents de la station se contredisent. La page des remontées écrit que les animaux ne sont acceptés sur aucune remontée ; la brochure d'été 2026 indique le funiculaire seul, sans aller au-delà de la terrasse du restaurant d'arrivée (parc national de la Vanoise) ; un article de l'office de mai 2025 autorise la télécabine de la Tovière mais plus le funiculaire Perce-Neige, et précise que la Tovière est fermée tout l'été 2026.</li><li>Train violet Val d'Isère - Tignes (gratuit) : chiens admis en laisse, selon la mairie de Val d'Isère. Pour les navettes internes de Tignes, aucune règle sur les chiens n'est publiée.</li><li>Confirme au guichet ou à l'office (04 79 40 04 40) avant de monter.</li></ul>",
   "sources": [
    {
-    "label": "STGM — Conditions d'accès aux remontées, hiver 2026-2027 (lu le 19/12/2026)",
+    "label": "STGM — Conditions d'accès aux remontées, hiver 2026-2027 (copie du 12/12/2026)",
     "url": "https://public.tignes.net/TIGNES.NET/RM/ACCES_RM_TIGNES_HIVER.pdf"
    },
    {
-    "label": "Tignes — Remontées mécaniques (extraits de recherche du 19/12/2026)",
+    "label": "Tignes — Remontées mécaniques (copie du 19/12/2026)",
     "url": "https://www.tignes.net/ski/domaine-skiable/les-remontees-mecaniques"
    },
    {
-    "label": "Tignes — Balades et randonnées, été 2026 (extraits de recherche du 19/12/2026)",
+    "label": "Tignes — Balades et randonnées, été 2026 (copie du 12/12/2026)",
     "url": "https://public.tignes.net/TIGNES.NET/BROCHURES/RANDONNEE_AUX_SOMMETS.pdf"
    },
    {
-    "label": "Mairie de Val d'Isère — Navette Tignes-Val d'Isère (lu le 19/12/2026)",
+    "label": "Mairie de Val d'Isère — Navette Tignes-Val d'Isère (page du 26/03/2026, copie du 08/12/2026)",
     "url": "https://www.mairie-valdisere.fr/vie-quotidienne/se-deplacer/navette-tignes-val-disere"
    },
    {
-    "label": "Tignes Tourisme — Profiter de Tignes en été avec son chien (20/05/2025) (lu le 19/12/2026)",
+    "label": "Tignes Tourisme — Profiter de Tignes en été avec son chien (20/05/2025, copie du 12/12/2026)",
     "url": "https://www.tignes.net/magazine/faq-tout-sur-les-toutous"
    }
   ]
@@ -967,18 +967,14 @@
  "les-arcs-avec-son-chien": {
   "titre": "Navettes et remontées mécaniques avec son chien",
   "reseau": "Funiculaire Arc en Ciel ; remontées des Arcs",
-  "html": "<p>Aux Arcs, l'exploitant et l'office publient une liste de remontées ouvertes aux chiens en laisse, sans règle publiée pour les navettes gratuites.</p><ul><li>Été 2026 : chiens autorisés uniquement sur le Cabriolet, le Varet, les Villards, le Vallandry, le funiculaire, le Dahu, les Transarc 1 et 2 et l'Aiguille Rouge, obligatoirement en laisse (domaine Les Arcs / Peisey-Vallandry). La page de l'office cite aussi Lonzagne et indique que c'est gratuit pour les chiens.</li><li>Hiver : la page de l'office cite le funiculaire, le Dahu, le Cabriolet et les Villards, sans titre de transport obligatoire pour le chien ; cette page n'est pas datée pour 2026-2027 : confirme au guichet.</li><li>Les chiens ne sont pas autorisés sur les pistes.</li><li>Navettes gratuites entre Arc 1600, 1800, 1950 et 2000 : la page de l'office ne parle pas des chiens ; renseigne-toi auprès de l'office.</li></ul>",
+  "html": "<p>Aux Arcs, le domaine publie une liste de remontées ouvertes aux chiens en été, mais aucune règle pour l'hiver ni pour les navettes gratuites.</p><ul><li>Été : chiens autorisés uniquement sur le Cabriolet, le Varet, les Villards, le Vallandry, le funiculaire, le Dahu, les Transarc 1 et 2 et l'Aiguille Rouge, obligatoirement en laisse (domaine Les Arcs / Peisey-Vallandry).</li><li>Hiver : aucune règle sur les chiens n'est publiée par l'office ni par le domaine ; confirme au guichet des remontées avant de monter.</li><li>Navettes gratuites entre les stations : la page de l'office décrit les horaires mais ne parle pas des chiens ; renseigne-toi auprès de l'office.</li></ul>",
   "sources": [
    {
-    "label": "Office de tourisme des Arcs — Les Arcs avec son chien (extraits de recherche du 19/12/2026)",
-    "url": "https://www.lesarcs.com/les-arcs-avec-son-chien"
-   },
-   {
-    "label": "Domaine Les Arcs / Peisey-Vallandry — Plan piéton été (extraits de recherche du 19/12/2026)",
+    "label": "Domaine Les Arcs / Peisey-Vallandry — Plan piéton, règle de l'été (lu le 20/12/2026)",
     "url": "https://www.lesarcs-peiseyvallandry.com/fr/plan-pieton"
    },
    {
-    "label": "Office de tourisme des Arcs — Se déplacer et se stationner (lu le 19/12/2026)",
+    "label": "Office de tourisme des Arcs — Se déplacer et se stationner (copie du 17/12/2026)",
     "url": "https://www.lesarcs.com/fr/guide-pratique-les-arcs/se-deplacer-et-se-stationner"
    }
   ]
@@ -1020,22 +1016,18 @@
  "briancon-avec-son-chien": {
   "titre": "Navettes et remontées mécaniques avec son chien",
   "reseau": "Serre Chevalier Vallée Briançon ; réseau AltiGo",
-  "html": "<p>À Serre Chevalier, la FAQ officielle admet les chiens en laisse dans quelques télécabines seulement, l’hiver.</p><ul><li>Hiver : télécabines du Prorel (tronçons 1 et 2, Briançon), du Ratier (Chantemerle), de Pontillas et d’Aravet (Villeneuve), en laisse, pour rejoindre les restaurants d’altitude ; l’accès aux télésièges est interdit aux chiens. Le tableau de l’exploitant (hiver 2025-2026) précise : en laisse, hors chiens de 1re catégorie ; l’édition 2026-2027 n’est pas en ligne.</li><li>À confirmer : la version anglaise de la même FAQ cite aussi le téléphérique de Serre Che ; la version française ne le cite pas.</li><li>Bus : le dépliant de la ligne Haute Romanche (La Grave, Villar-d’Arène, Briançon), hiver 2026-2027, indique « chiens acceptés, muselière obligatoire » ; aucune règle n’est publiée pour les autres lignes AltiGo ni pour les navettes de village dans les documents consultés.</li></ul>",
+  "html": "<p>À Serre Chevalier, les chiens en laisse sont acceptés l'hiver dans quelques télécabines seulement.</p><ul><li>Hiver : télécabines du Prorel (tronçons 1 et 2, Briançon), du Ratier (Chantemerle), de Pontillas et d'Aravet (Villeneuve), tenus en laisse ; le téléphérique de Serre Chevalier (Chantemerle) figure aussi dans la liste de la FAQ des forfaits. L'accès aux télésièges est interdit aux chiens. Le tableau de l'exploitant (hiver 2025-2026) précise : en laisse, hors chiens de 1re catégorie ; l'édition 2026-2027 n'est pas en ligne.</li><li>À confirmer : la ligne du téléphérique est difficile à lire dans le tableau de l'exploitant ; demande au guichet avant de monter.</li><li>Bus : le dépliant de la ligne Haute Romanche (La Grave, Villar-d'Arène, Briançon), hiver 2026-2027, indique « chiens acceptés, muselière obligatoire » ; aucune règle n'est publiée pour les autres lignes AltiGo ni pour les navettes de village dans les documents consultés.</li></ul>",
   "sources": [
    {
-    "label": "Serre Chevalier — Foire aux questions (extraits de recherche du 19/12/2026)",
-    "url": "http://www.serre-chevalier.com/fr/foire-aux-questions"
+    "label": "Serre Chevalier Forfaits — Foire aux questions, « Mon chien est-il autorisé sur le domaine ? » (extraits de recherche du 20/12/2026)",
+    "url": "https://www.serrechevalier-pass.com/fr/faq"
    },
    {
-    "label": "Serre Chevalier — FAQ en anglais (lu le 19/12/2026)",
-    "url": "http://www.serre-chevalier.com/en/frequently-asked-questions"
-   },
-   {
-    "label": "SCV Domaine skiable — Conditions particulières de transport, hiver (modifié le 25/11/2025) (extraits de recherche du 19/12/2026)",
+    "label": "SCV Domaine skiable — Conditions particulières de transport, hiver (modifié le 25/11/2025) (copie du 18/12/2026)",
     "url": "https://www.serre-chevalier.com/sites/default/files/2026-01/Conditions%20acces%20domaine%20chiens%20snoc%20engins%20sp%C3%A9ciaux%20V%2025%2011%202025particuli%C3%A8res%20transport%20Hiver.pdf"
    },
    {
-    "label": "Résalp — Dépliant Haute Romanche hiver 2026-2027 (lu le 19/12/2026)",
+    "label": "Résalp — Dépliant Haute Romanche hiver 2026-2027 (copie du 09/12/2026)",
     "url": "https://www.autocars-resalp.com/sites/default/files/documents/2026-11/depliant-haute-romanche-hiv2627.pdf"
    }
   ]
@@ -1080,11 +1072,11 @@
   "html": "<p>À Font-Romeu, l’exploitant Altiservice admet ton chien dans la télécabine piétonne, avec un supplément, d’après sa page de billetterie.</p><ul><li>Télécabine Airelles Express (centre de Font-Romeu vers les Airelles) : chiens autorisés, supplément de 2 € à payer sur place, chien en laisse pendant toute la randonnée ou les activités.</li><li>Cette page, mise en ligne en juin 2026, ne précise pas la saison. La même télécabine est vendue aux piétons en hiver (9 € l’aller-retour), mais la règle sur les chiens n’est pas confirmée pour l’hiver 2026-2027 : demande-la au guichet.</li><li>Aucune règle sur les chiens n’est publiée dans ces pages pour les navettes de la station.</li></ul>",
   "sources": [
    {
-    "label": "Altiservice — Piéton télécabine, Font-Romeu (copie du 15/12/2026)",
+    "label": "Altiservice — Piéton télécabine, Font-Romeu (page du 05/06/2026, copie du 15/12/2026)",
     "url": "https://forfaits.altiservice.com/font-romeu-pyrenees-2000/pieton-telecabine"
    },
    {
-    "label": "Altiservice — Forfaits pour les piétons, Font-Romeu (hiver) (extraits de recherche du 19/12/2026)",
+    "label": "Altiservice — Forfaits pour les piétons, Font-Romeu (hiver) (page du 04/12/2026, copie du 15/12/2026)",
     "url": "http://www.altiservice.com/font-romeu-pyrenees-2000/hiver/forfaits/forfaits-pour-les-pietons"
    }
   ]
@@ -1092,14 +1084,14 @@
  "saint-lary-soulan-avec-son-chien": {
   "titre": "Navettes et remontées mécaniques avec son chien",
   "reseau": "Altiservice (Saint-Lary) ; navettes gratuites",
-  "html": "<p>À Saint-Lary, l’exploitant Altiservice admet ton chien au téléphérique Pic Lumière, équipé d’un harnais.</p><ul><li>Téléphérique Pic Lumière (village vers Pla d’Adet) : animaux autorisés, un seul par cabine et muni d’un harnais (page de billetterie mise en ligne en juin 2026).</li><li>Plan du parcours piéton d’Altiservice : « chien autorisé, uniquement au téléphérique Pic Lumière » ; ce plan date de 2025, la fiche piéton de l’hiver 2026-2027 n’est pas en ligne.</li><li>Navettes gratuites du village et du pied des pistes : aucune règle sur les chiens n’est publiée dans ces pages.</li></ul>",
+  "html": "<p>À Saint-Lary, l’exploitant Altiservice admet ton chien au téléphérique Pic Lumière, équipé d’un harnais.</p><ul><li>Téléphérique Pic Lumière (village vers Pla d’Adet) : animaux autorisés, un seul par cabine et muni d’un harnais (page de billetterie mise en ligne en juin 2026).</li><li>Plan du parcours piéton d’Altiservice : « chien autorisé, uniquement au téléphérique Pic Lumière » ; ce plan n'est pas daté et ne précise pas la saison : confirme avant de monter.</li><li>Navettes gratuites du village et du pied des pistes : aucune règle sur les chiens n’est publiée dans ces pages.</li></ul>",
   "sources": [
    {
     "label": "Altiservice — Piéton téléphérique, Saint-Lary (copie du 15/12/2026)",
     "url": "https://forfaits.altiservice.com/saint-lary/pieton-telepherique"
    },
    {
-    "label": "Altiservice — Parcours piéton, Saint-Lary (extraits de recherche du 19/12/2026)",
+    "label": "Altiservice — Parcours piéton, Saint-Lary (lu le 20/12/2026)",
     "url": "https://altiservice.com/saint-lary/activites/parcours-pieton"
    }
   ]
