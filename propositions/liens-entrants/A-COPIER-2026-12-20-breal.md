@@ -19,7 +19,7 @@ Elle apparaît aussi sur la page des stations de lavage pour chien d'Ille-et-Vil
 
 Pourriez-vous y jeter un œil ? Si quelque chose est inexact, il suffit de me répondre et je corrige. Deux informations manquent encore : le tarif (prix pour combien de minutes) et le mode de paiement (carte, pièces, jetons). Si vous me les donnez, je les ajoute.
 
-La page utilise pour l'instant une photo d'illustration. Si vous le souhaitez, vous pouvez m'envoyer deux ou trois photos du kiosque, dont vous détenez les droits : je les mettrai à la place, avec votre nom en crédit.
+La page utilise pour l'instant une photo d'illustration. Pourriez-vous m'envoyer, en réponse à ce mail, une photo de votre kiosque de lavage (l'extérieur ou la baignoire, et avec un chien, c'est encore mieux) ? Je la mettrai en tête de votre page, avec votre nom en crédit. Merci de m'envoyer une photo que vous avez prise vous-même ou dont vous détenez les droits.
 
 Si vous le souhaitez, un lien vers votre page depuis votre site aiderait aussi d'autres propriétaires de chiens à vous trouver.
 
