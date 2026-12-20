@@ -16,3 +16,5 @@ Résultat : 11 fiches avec tracé officiel (9 avec GPX), 9 sans.
 - Forêt de Saoû, boucle des Clos : https://www.drome-cestmanature.com/fiches/les-clos-2
 - Côte des Deux Amants : https://www.eureka-attractivite.fr/itineraires-touristiques/circuit-des-deux-amants-itinor027v506or2
 - Vallée de l'Epte : oisetourisme.com/itineraire/voie-verte-de-la-vallee-de-lepte
+- Printemps 2027 : cascade des Anglais (Vernet-les-Bains), sentier fermé du 30/09 au 01/04 par arrêté, GPX officiel de 6,7 km à ajouter à la réouverture ; gorges de l'Alzou (moulin du Saut), circuit fermé jusqu'au 31/03/2027.
+- Cascade du Garet : départ officiel à environ 2 km du point de la fiche, position à vérifier.
