@@ -107,3 +107,12 @@ Nouvelles pistes par région (hors fiches déjà en ligne) :
 Pistes les plus prometteuses (le gîte dit lui-même que les chiens sont admis) : château de Suscinio (chiens admis partout, y compris à l'intérieur, en laisse), Grande Brière (chiens en laisse, y compris en barque), étang de Kernevey (baignade avec son chien), Mont Sainte-Odile déjà en ligne, puis Nideck, Donon et Guirbaden (« randonnée avec votre chien » selon L'Envol du Coquelicot). Les sites alsaciens de Chez Sandrine (parcs animaliers, Haut-Koenigsbourg, Champ du Feu) sont cités sans règle chien : à vérifier un par un.
 
 Remarques : les sites des gîtes ne publient ni livret téléchargeable ni liste d'adresses nominatives sauf la Belle Vilaine (guide gratuit sur inscription e-mail, non lu), L'Envol du Coquelicot (guide de randonnées remis sur place) et la page « Autour de nous » de Chez Sandrine. Chaque piste exigerait sa propre source officielle (site du lieu, mairie, office de tourisme, gestionnaire) avant création de fiche ; le site du gîte ne sert que de piste, jamais de source suffisante. Les communes non précisées (Kernevey, Nideck, Donon, Guirbaden) sont à établir sur source officielle.
+
+## Suite (20/12/2026) : fiches préparées hors site
+
+- Kerhinet (Saint-Lyphard, Brière) : `balade-village-kerhinet-saint-lyphard-44.njk`, order 106099.
+- Nideck (Oberhaslach) : `balade-cascade-chateaux-nideck-oberhaslach-67.njk`, order 106100.
+- Donon (Grandfontaine) : `balade-donon-temple-grandfontaine-67.njk`, order 106101.
+- Guirbaden (Mollkirch) : `balade-chateau-guirbaden-mollkirch-67.njk`, order 106102 (titre neutre : règle chiens publiée seulement pour une sortie guidée de l'office ; donjon en travaux).
+- Étang de Kernevy (Saint-Dolay, ENS du Département) : écarté, aucune règle chiens officielle (fiche ENS sur morbihan.fr non lisible) ; order 106098 libre.
+- Château de Suscinio : fiche en ligne `balade-domaine-suscinio-sarzeau-56` complétée (chiens en laisse admis aussi à l'intérieur du château, site officiel suscinio.fr et FAQ de la billetterie).

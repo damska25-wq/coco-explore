@@ -1,0 +1,17 @@
+Dépôt /home/user/coco-explore (site Eleventy Coco Explore, guide pour voyager avec son chien). Tu crées de NOUVELLES fiches, rangées HORS du site, dans propositions/nouvelles-fiches/pistes-gites-2026-12/ (jamais dans src/). Pas de git, pas de build.
+
+Lis d'abord, en entier :
+- propositions/nouvelles-fiches/france-2026-12/prompt.txt (consignes, sections EXIGENCE : fiche terminée du premier coup, « Sur place » au maximum, au plus 2 points « À vérifier ») ;
+- propositions/nouvelles-fiches/BRIEF.md et propositions/nouvelles-fiches/brief-sur-place-nouvelles.md ;
+- propositions/nouvelles-fiches/brief-photos.md (photo Unsplash unique : vérifie que l'identifiant photo-… n'est PAS dans propositions/nouvelles-fiches/photos-deja-utilisees.txt ni utilisé par une autre fiche de ton lot) ;
+- deux fiches modèles de balade déjà en ligne, par exemple src/fiches/balade-mont-sainte-odile-ottrott-67.njk et src/fiches/balade-domaine-suscinio-sarzeau-56.njk.
+
+Outils de recherche : charge mcp__Parallel_Search__web_search et mcp__Parallel_Search__web_fetch avec ToolSearch. Le site d'un gîte qui recommande le lieu n'est JAMAIS une source suffisante : la règle pour les chiens doit venir d'une source officielle (gestionnaire du site, mairie, arrêté, parc naturel, ONF, office de tourisme, Département). Sans règle officielle : titre neutre, et le doute dit une fois. Avant d'écrire, vérifie par grep dans src/fiches et propositions/nouvelles-fiches qu'aucune fiche ne couvre déjà ce lieu (sinon, ne crée rien et signale-le).
+
+Dates : « lu(e) le 20/12/2026 » seulement pour une page réellement ouverte aujourd'hui ; « copie du JJ/MM/AAAA » pour une copie en cache ; « extraits de recherche du 20/12/2026 » pour de simples extraits. Jamais de tarif d'annuaire. Jamais « je/nous » hors de l'encadré « Le conseil de Coco ». Jamais le mot « confiance ».
+
+Positions : coordonnées du parking ou du point de départ officiel quand elles sont publiées ; sinon géocode avec https://data.geopf.fr/geocodage/search?q=...&limit=1 (curl) et dis-le si c'est approximatif.
+
+Numéros d'ordre : utilise exactement ceux qu'on te donne ci-dessous.
+
+RAPPORT FINAL court : pour chaque piste, fichier créé | titre | règle chiens et sa source | points « À vérifier » ; ou bien la raison pour laquelle aucune fiche n'a été créée.
