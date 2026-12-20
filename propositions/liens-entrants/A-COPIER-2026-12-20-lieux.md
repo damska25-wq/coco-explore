@@ -357,34 +357,3 @@ Au plaisir de vous lire,
 Damien
 Coco Explore — cocoexplore.com
 ```
-
-## 15. Husky Évasion (Mijanès)
-
-Canal : form — https://www.huskyevasion.fr/ (page Contact, formulaire)
-
-Formulaire : https://www.huskyevasion.fr/ (page Contact, formulaire)
-
-```
-Husky Évasion sur Coco Explore, le guide pour sortir et voyager avec son chien
-```
-```
-Bonjour,
-
-Je m'occupe de Coco Explore, un site qui aide les propriétaires de chiens à trouver où partir en vacances et en balade avec leur compagnon, partout en France.
-
-Vos sorties en traîneau, cani-trottinette et cani-marche avec votre meute, à Mijanès et à La Llagonne, sont exactement le genre d'idées que nos lecteurs cherchent pour l'hiver. J'ai donc créé une page consacrée à votre établissement : https://cocoexplore.com/fiche-activite-husky-evasion-mijanes-09
-
-Le site ne s'arrête pas là : il recense aussi les balades, les lacs, les restaurants, les hébergements, les vétérinaires et les stations de lavage qui accueillent les chiens en Ariège, avec la règle exacte de chaque lieu et ses sources : https://cocoexplore.com/departement-ariege. Vos clients peuvent s'en servir pour préparer leurs sorties.
-
-Votre page reprend les informations publiées par votre établissement. Pourriez-vous y jeter un œil ? Si quelque chose est inexact ou a changé, il suffit de me répondre et je corrige. Un point en particulier, que beaucoup de nos lecteurs se demanderont : peuvent-ils venir avec leur propre chien, le garder près d'eux pendant la sortie, ou le faire participer à une cani-marche ?
-
-La page utilise pour l'instant une photo d'illustration. Si vous le souhaitez, vous pouvez m'envoyer deux ou trois photos de votre établissement (avec des chiens, c'est encore mieux), dont vous détenez les droits : je les mettrai à la place, avec votre nom en crédit.
-
-Si vous le souhaitez, un lien vers votre page depuis votre site aiderait aussi d'autres propriétaires de chiens à vous trouver.
-
-La page est gratuite et le restera : vous n'avez rien à payer ni à signer, et vous pouvez me demander à tout moment de la modifier ou de la retirer.
-
-Au plaisir de vous lire,
-Damien
-Coco Explore — cocoexplore.com
-```
