@@ -23,7 +23,7 @@ La page utilise pour l'instant une photo d'illustration. Pourriez-vous m'envoyer
 
 Si vous le souhaitez, un lien vers votre page depuis votre site aiderait aussi d'autres propriétaires de chiens à vous trouver.
 
-La page est gratuite et le restera : vous n'avez rien à payer ni à signer, et vous pouvez me demander à tout moment de la modifier ou de la retirer.
+Ce référencement est offert, sans aucun engagement de votre part, et votre page peut être modifiée ou retirée à tout moment, sur simple demande.
 
 Belle journée,
 Damien
