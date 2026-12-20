@@ -1,0 +1,10 @@
+src/fiches/balade-etang-coupeau-saint-berthevin-53.njk
+src/fiches/balade-etang-rincerie-selle-craonnaise-53.njk
+src/fiches/balade-familiale-evron-53.njk
+src/fiches/balade-fenderie-montourtier-53.njk
+src/fiches/balade-halage-chateau-gontier-53.njk
+src/fiches/balade-jardin-bout-du-monde-chateau-gontier-53.njk
+src/fiches/balade-jardin-perrine-laval-53.njk
+src/fiches/balade-parc-loisirs-vaux-ambrieres-les-vallees-53.njk
+src/fiches/balade-plan-eau-argentre-53.njk
+src/fiches/balade-plan-eau-bouere-53.njk

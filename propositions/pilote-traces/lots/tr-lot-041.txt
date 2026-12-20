@@ -1,0 +1,10 @@
+src/fiches/balade-voie-verte-vauvert-gallician-30.njk
+src/fiches/activite-caniparcs-toulouse.njk
+src/fiches/balade-canal-du-midi-toulouse.njk
+src/fiches/balade-cascade-de-juzet-luchon-31.njk
+src/fiches/balade-cascade-du-coeur-vallee-du-lys-luchon-31.njk
+src/fiches/balade-comminges-luchonnais-patous.njk
+src/fiches/balade-granges-de-soupere-luchon.njk
+src/fiches/balade-ile-du-ramier-poudrerie-toulouse-31.njk
+src/fiches/balade-jardin-compans-caffarelli-toulouse-31.njk
+src/fiches/balade-jardin-des-plantes-grand-rond-toulouse-31.njk

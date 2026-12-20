@@ -1,0 +1,10 @@
+src/fiches/balade-pointe-parata-sanguinaires-ajaccio-2a.njk
+src/fiches/balade-sentier-des-cretes-ajaccio-2a.njk
+src/fiches/balade-sentier-douaniers-parata-ajaccio-2a.njk
+src/fiches/balade-sentier-littoral-bonifacio-2a.njk
+src/fiches/balade-sentier-testa-bonifacio-2a.njk
+src/fiches/balade-strada-vecia-bonifacio-2a.njk
+src/fiches/balade-vallee-solenzara-vasques-2a.njk
+src/fiches/balade-rando-13-boucle-ile-rousse-2b.njk
+src/fiches/balade-sentier-douaniers-revellata-calvi-2b.njk
+src/fiches/foret-vizzavona-2b.njk

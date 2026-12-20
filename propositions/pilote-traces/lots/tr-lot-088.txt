@@ -1,0 +1,10 @@
+src/fiches/balade-voie-verte-des-gaves-lourdes.njk
+src/fiches/caminadour-bord-adour-tarbes.njk
+src/fiches/cascade-du-garet.njk
+src/fiches/cirque-de-gavarnie.njk
+src/fiches/cirque-de-troumouse.njk
+src/fiches/cirque-du-litor.njk
+src/fiches/col-aspin-plo-del-naou.njk
+src/fiches/cretes-du-hautacam.njk
+src/fiches/le-taoulet-la-mongie.njk
+src/fiches/tuco-par-les-escloses.njk

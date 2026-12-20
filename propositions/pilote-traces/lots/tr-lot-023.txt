@@ -1,0 +1,10 @@
+src/fiches/balade-circuit-resistants-bouex.njk
+src/fiches/balade-coulee-verte-angouleme.njk
+src/fiches/balade-esplanade-barrage-saint-germain-de-confolens.njk
+src/fiches/balade-etang-landaudrie-rancogne.njk
+src/fiches/balade-flow-velo-charente.njk
+src/fiches/balade-grande-prairie-saint-yrieix-sur-charente.njk
+src/fiches/balade-parc-francois-1er-cognac.njk
+src/fiches/balade-parc-fregeneuil-angouleme.njk
+src/fiches/activite-espace-liberte-parc-delmas-la-rochelle.njk
+src/fiches/activite-parc-canin-mireuil-la-rochelle.njk

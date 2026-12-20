@@ -1,0 +1,10 @@
+src/fiches/calanques-marseille.njk
+src/fiches/activite-gorges-albarine-tenay.njk
+src/fiches/balade-etang-grand-birieux.njk
+src/fiches/balade-fort-ecluse-leaz.njk
+src/fiches/balade-pertes-valserine-bellegarde.njk
+src/fiches/balade-tour-lac-nantua.njk
+src/fiches/lac-ile-chambod-gorges-ain.njk
+src/fiches/balade-bords-aisne-soissons-02.njk
+src/fiches/balade-cote-204-chateau-thierry-02.njk
+src/fiches/balade-foret-retz-villers-cotterets-02.njk

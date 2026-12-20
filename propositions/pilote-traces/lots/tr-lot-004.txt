@@ -1,0 +1,10 @@
+src/fiches/balade-sentier-littoral-grimaud.njk
+src/fiches/balade-sentier-littoral-moutte-salins-saint-tropez.njk
+src/fiches/balade-sentier-mimosa-roquebrune-sur-argens.njk
+src/fiches/balade-sentier-nerthes-gros-cerveau-sanary.njk
+src/fiches/balade-square-haffner-bandol.njk
+src/fiches/lac-ecureuil.njk
+src/fiches/sentier-littoral.njk
+src/fiches/balade-aire-pique-nique-maulandi-sospel.njk
+src/fiches/balade-basse-vallee-siagne-cannes.njk
+src/fiches/balade-colline-du-chateau-nice.njk

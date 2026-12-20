@@ -1,0 +1,10 @@
+src/fiches/balade-foret-domaniale-orleans-45.njk
+src/fiches/balade-jardin-des-plantes-orleans-45.njk
+src/fiches/balade-jargeau-plage-deux-ponts-45.njk
+src/fiches/balade-maison-de-la-loire-meung-sur-loire-45.njk
+src/fiches/balade-montargis-canaux-45.njk
+src/fiches/balade-parc-pasteur-orleans-45.njk
+src/fiches/balade-promenade-des-moulins-olivet-45.njk
+src/fiches/balade-villeseque.njk
+src/fiches/belvedere-copeyre-gluges.njk
+src/fiches/cascades-perdues-laval-de-cere.njk

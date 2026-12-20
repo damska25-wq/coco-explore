@@ -1,0 +1,10 @@
+src/fiches/balade-la-bandol-classic-bandol.njk
+src/fiches/balade-les-2-caps-lardier-taillat-croix-valmer.njk
+src/fiches/balade-massif-cap-sicie-six-fours.njk
+src/fiches/balade-mont-aigre-esterel-frejus.njk
+src/fiches/balade-mont-vinaigre-esterel-frejus.njk
+src/fiches/balade-parc-du-canet-bandol.njk
+src/fiches/balade-parc-olbius-riquier-hyeres.njk
+src/fiches/balade-perthus-occidental-saint-raphael.njk
+src/fiches/balade-plaine-des-maures.njk
+src/fiches/balade-rastel-agay-plateau-antheor-saint-raphael.njk

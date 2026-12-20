@@ -1,0 +1,10 @@
+src/fiches/activite-dog-contact-rivesaltes.njk
+src/fiches/activite-parc-a-wouaf-corneilla.njk
+src/fiches/balade-bois-des-chenes-perpignan-66.njk
+src/fiches/balade-canigou-patous.njk
+src/fiches/balade-chateau-royal-fort-saint-elme-collioure.njk
+src/fiches/balade-etang-canet-saint-nazaire-canet-en-roussillon.njk
+src/fiches/balade-hauts-de-collioure.njk
+src/fiches/balade-jardin-de-la-basse-perpignan-66.njk
+src/fiches/balade-jardin-des-plantes-capellans-saint-cyprien-66.njk
+src/fiches/balade-lac-bouillouses-cerdagne.njk

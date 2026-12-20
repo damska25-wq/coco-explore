@@ -1,0 +1,10 @@
+src/fiches/promenade-pierre-loti-bergerac.njk
+src/fiches/site-duellas-riviere-isle.njk
+src/fiches/voie-verte-sarlat-cazoules.njk
+src/fiches/balade-bords-doubs-besancon-25.njk
+src/fiches/balade-foret-chaux-roset-fluans-25.njk
+src/fiches/balade-foret-etangs-brognard-25.njk
+src/fiches/balade-grand-taureau-gounefay-pontarlier-25.njk
+src/fiches/balade-parc-glacis-besancon-25.njk
+src/fiches/balade-parc-grand-cours-pontarlier-25.njk
+src/fiches/balade-parc-pres-la-rose-montbeliard-25.njk

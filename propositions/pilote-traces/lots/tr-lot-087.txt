@@ -1,0 +1,10 @@
+src/fiches/balade-cirque-du-lys-ilheou-cauterets.njk
+src/fiches/balade-ferme-basque-ferme-igau-cauterets.njk
+src/fiches/balade-granges-de-lias-soulan-saint-lary-soulan.njk
+src/fiches/balade-hospice-du-rioumajou-saint-lary-soulan.njk
+src/fiches/balade-jardin-massey-tarbes.njk
+src/fiches/balade-pic-du-jer-lourdes.njk
+src/fiches/balade-raillere-chemin-demontzey-cauterets.njk
+src/fiches/balade-reine-hortense-cauterets.njk
+src/fiches/balade-vallee-fruitiere-lac-estom-cauterets.njk
+src/fiches/balade-vallon-thermal-cauterets.njk

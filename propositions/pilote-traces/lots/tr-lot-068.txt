@@ -1,0 +1,10 @@
+src/fiches/balade-parc-champagne-reims-51.njk
+src/fiches/balade-patte-oie-reims-51.njk
+src/fiches/balade-sentier-vigneron-mutigny-51.njk
+src/fiches/balade-boulingrin-chaumont-52.njk
+src/fiches/balade-canal-chamarandes-choignes-52.njk
+src/fiches/balade-grand-jardin-joinville-52.njk
+src/fiches/balade-lac-der-eclaron-52.njk
+src/fiches/balade-lac-liez-peigney-52.njk
+src/fiches/balade-lac-vingeanne-villegusien-52.njk
+src/fiches/balade-parc-deauville-saint-dizier-52.njk

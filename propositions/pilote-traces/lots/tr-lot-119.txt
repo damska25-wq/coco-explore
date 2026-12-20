@@ -1,0 +1,10 @@
+src/fiches/balade-lac-de-monteux-monteux.njk
+src/fiches/balade-mont-ventoux-jean-henri-fabre.njk
+src/fiches/balade-navette-fluviale-barthelasse-avignon.njk
+src/fiches/balade-partage-des-eaux-isle-sur-la-sorgue.njk
+src/fiches/balade-rocher-des-doms-avignon.njk
+src/fiches/balade-sentier-ocres-roussillon.njk
+src/fiches/balade-sentier-pitchouns-bedoin.njk
+src/fiches/bords-du-rhone-barthelasse-avignon.njk
+src/fiches/luberon-randonnee.njk
+src/fiches/mont-ventoux.njk

@@ -1,0 +1,10 @@
+src/fiches/balade-sentier-hiver-meribel-morel-altiport-73.njk
+src/fiches/balade-sentier-hiver-rond-point-meribel-73.njk
+src/fiches/balade-sentier-montagnette-val-thorens-73.njk
+src/fiches/balade-sentiers-hiver-les-menuires-73.njk
+src/fiches/balade-sentiers-pietons-hiver-plagne-centre-bellecote-73.njk
+src/fiches/balade-toutou-street-plagne-montalbert-73.njk
+src/fiches/balade-vallee-du-manchet-hiver-val-disere.njk
+src/fiches/coeur-parc-national-vanoise-chien.njk
+src/fiches/activite-bateaux-lac-annecy.njk
+src/fiches/activite-parc-animalier-merlet-les-houches.njk

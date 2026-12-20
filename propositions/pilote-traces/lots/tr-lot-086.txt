@@ -1,0 +1,10 @@
+src/fiches/balade-promenade-gave-oloron.njk
+src/fiches/balade-rhune-sare-ascain.njk
+src/fiches/balade-sentier-de-parme-bessouye-anglet.njk
+src/fiches/balade-sentier-du-littoral-bidart-64.njk
+src/fiches/balade-sentier-littoral-senix-port-saint-jean-de-luz.njk
+src/fiches/balade-tour-des-geants-pau.njk
+src/fiches/plateau-benou.njk
+src/fiches/balade-beout-lourdes.njk
+src/fiches/balade-cambasque-pont-de-sahucs-cauterets.njk
+src/fiches/balade-chemin-des-peres-fruitiere-cauterets.njk

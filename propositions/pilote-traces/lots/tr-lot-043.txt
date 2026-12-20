@@ -1,0 +1,10 @@
+src/fiches/berges-de-la-save-samatan-lombez.njk
+src/fiches/berges-osse-vic-fezensac.njk
+src/fiches/foret-de-berdoues.njk
+src/fiches/lac-daignan.njk
+src/fiches/lac-de-mauvezin.njk
+src/fiches/lac-du-lizet.njk
+src/fiches/promenade-claude-desbons-auch.njk
+src/fiches/sentier-baise-condom-valence-sur-baise.njk
+src/fiches/balade-boucle-ville-d-hiver-arcachon.njk
+src/fiches/balade-front-de-mer-jetee-thiers-arcachon.njk

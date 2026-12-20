@@ -1,0 +1,10 @@
+src/fiches/balade-voie-verte-sete-balaruc-sete.njk
+src/fiches/cirque-de-moureze.njk
+src/fiches/balade-aire-liberte-chiens-briantais-saint-malo-35.njk
+src/fiches/balade-balade-urbaine-cancale-la-houle-35.njk
+src/fiches/balade-carriere-rocher-coupe-fougeres-35.njk
+src/fiches/balade-chemin-douaniers-clair-de-lune-dinard-35.njk
+src/fiches/balade-circuit-ville-foret-fougeres-35.njk
+src/fiches/balade-jardin-du-parc-vitre-35.njk
+src/fiches/balade-parc-briantais-saint-malo-35.njk
+src/fiches/balade-parc-de-bel-air-redon-35.njk

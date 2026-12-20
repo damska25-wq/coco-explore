@@ -1,0 +1,10 @@
+src/fiches/balade-chemin-halage-hortillonnages-amiens-80.njk
+src/fiches/balade-cite-medievale-saint-valery-sur-somme-80.njk
+src/fiches/balade-ecomusee-hortillonnages-rivery-80.njk
+src/fiches/balade-etangs-barette-vaux-sur-somme-80.njk
+src/fiches/balade-foret-crecy-80.njk
+src/fiches/balade-larris-montagne-vaux-eclusier-vaux-80.njk
+src/fiches/balade-marais-cavins-bourdon-80.njk
+src/fiches/balade-parc-bouvaque-abbeville-80.njk
+src/fiches/balade-parc-hotoie-amiens-80.njk
+src/fiches/balade-parc-saint-pierre-amiens-80.njk

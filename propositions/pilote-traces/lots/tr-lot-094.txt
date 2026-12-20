@@ -1,0 +1,10 @@
+src/fiches/parc-canin-venissieux-69.njk
+src/fiches/parc-chambovet-lyon-69.njk
+src/fiches/parc-confluence-lyon-69.njk
+src/fiches/parc-feyssine-villeurbanne-69.njk
+src/fiches/parc-gerland-lyon-69.njk
+src/fiches/parc-parilly-69.njk
+src/fiches/parc-sergent-blandan-lyon-69.njk
+src/fiches/parc-tete-or-lyon-69.njk
+src/fiches/activite-bateau-audacieux-gray-70.njk
+src/fiches/activite-foret-lure-70.njk

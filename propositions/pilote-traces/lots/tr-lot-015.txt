@@ -1,0 +1,10 @@
+src/fiches/balade-porteille-d-orgeix-ax-les-thermes-09.njk
+src/fiches/balade-saint-sauveur-foix-09.njk
+src/fiches/balade-terrasses-du-pech-foix-09.njk
+src/fiches/cascade-ars-aulus-les-bains.njk
+src/fiches/cascade-de-la-piche-prayols.njk
+src/fiches/foret-belesta-fontaine-fontestorbes.njk
+src/fiches/gorges-de-la-frau.njk
+src/fiches/roquefort-les-cascades.njk
+src/fiches/balade-bords-seine-troyes-10.njk
+src/fiches/balade-foret-chaource-10.njk

@@ -1,0 +1,10 @@
+src/fiches/balade-parc-des-peres-la-rochelle.njk
+src/fiches/balade-phare-chassiron-saint-denis-oleron.njk
+src/fiches/balade-remparts-saint-martin-de-re.njk
+src/fiches/balade-sentier-douaniers-royan.njk
+src/fiches/balade-sentier-tannes-moeze-oleron.njk
+src/fiches/balade-boucle-foret-vigne-sancerre-18.njk
+src/fiches/balade-canal-berry-18.njk
+src/fiches/balade-canal-de-berry-vierzon-18.njk
+src/fiches/balade-foret-allogny-18.njk
+src/fiches/balade-marais-bourges-18.njk

@@ -1,0 +1,10 @@
+src/fiches/balade-foret-saint-gobain-02.njk
+src/fiches/balade-horizons-fontaine-chateau-thierry-02.njk
+src/fiches/balade-parc-arbre-a-l-oiseau-soissons-02.njk
+src/fiches/balade-parc-champs-elysees-saint-quentin-02.njk
+src/fiches/balade-parc-isle-saint-quentin-02.njk
+src/fiches/balade-plateau-californie-craonne-02.njk
+src/fiches/balade-remparts-laon-02.njk
+src/fiches/activite-foret-troncais.njk
+src/fiches/activite-parc-sources-vichy.njk
+src/fiches/balade-etangs-foret-troncais.njk

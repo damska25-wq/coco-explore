@@ -20,3 +20,8 @@ Do not change anything else. No git, no build.
 Validate YAML of each edited file: node propositions/pilote-sur-place/yamlcheck.mjs <files>
 
 Final report: one line per fiche: fiche | trace url or "aucun tracé officiel" | publisher | GPX yes/no | short reason if none.
+
+Speed: urban parks, gardens, dog parks and squares usually have no route map: if the fiche is such a place and its own official page shows no trace, write "aucun tracé officiel" without long searching. Spend your effort on real walks (sentiers, boucles, voies vertes, randonnées).
+Process each lot file given to you in order, and report per lot.
+Rule (added after lot 001-003 review): if the official route is only a part of the fiche's walk, or the fiche's walk is only a part of the official route, or one is a loop and the other an out-and-back, do NOT add it.
+More rules (after review of lots 004-009): do NOT add a trace when the fiche covers a whole massif/forest/gorge and the official route is just one loop inside it; when the only map is in a PDF; when the page only shows a static image of the route; when the official distance differs from the fiche by more than about 20 %. Set gpx: true only if you saw the GPX download on that very page. Run yamlcheck on every file you edit.

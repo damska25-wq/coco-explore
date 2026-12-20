@@ -1,0 +1,10 @@
+src/fiches/balade-parc-bosquets-luneville-54.njk
+src/fiches/balade-parc-cure-air-nancy-54.njk
+src/fiches/balade-parc-olry-nancy-54.njk
+src/fiches/balade-parc-pepiniere-nancy-54.njk
+src/fiches/balade-parc-sainte-marie-nancy-54.njk
+src/fiches/balade-butte-montsec-55.njk
+src/fiches/balade-foret-domaniale-verdun-55.njk
+src/fiches/balade-forts-douaumont-vaux-verdun-55.njk
+src/fiches/balade-lac-madine-nonsard-heudicourt-55.njk
+src/fiches/balade-parc-esplanade-bar-le-duc-55.njk

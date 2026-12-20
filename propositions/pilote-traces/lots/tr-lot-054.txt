@@ -1,0 +1,10 @@
+src/fiches/reserve-hauts-plateaux-vercors-isere.njk
+src/fiches/activite-jurafaune-hauteroche-39.njk
+src/fiches/activite-parc-heria-doucier-39.njk
+src/fiches/activite-parc-sauline-dole.njk
+src/fiches/balade-sentier-lac-lamoura-39.njk
+src/fiches/balade-sentier-tourbiere-rousses-39.njk
+src/fiches/balade-circuit-adour-saint-sever.njk
+src/fiches/balade-courant-contis.njk
+src/fiches/balade-courant-huchet.njk
+src/fiches/balade-ecomusee-marqueze.njk

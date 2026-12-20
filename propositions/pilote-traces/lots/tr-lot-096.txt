@@ -1,0 +1,10 @@
+src/fiches/balade-lac-pres-saint-jean-chalon-sur-saone.njk
+src/fiches/balade-parc-nord-macon.njk
+src/fiches/balade-prairie-saint-nicolas-chalon-sur-saone.njk
+src/fiches/balade-reserve-truchere-ratenelle-71.njk
+src/fiches/balade-roseraie-cluny-71.njk
+src/fiches/balade-voie-bleue-macon-tournus-71.njk
+src/fiches/balade-voie-bleue-tournus-chalon-71.njk
+src/fiches/balade-voie-verte-cluny-71.njk
+src/fiches/balade-arche-de-la-nature-le-mans-72.njk
+src/fiches/balade-bords-du-loir-la-fleche-72.njk

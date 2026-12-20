@@ -1,0 +1,10 @@
+src/fiches/balade-le-cade-millau.njk
+src/fiches/balade-oppidum-de-la-granede-millau.njk
+src/fiches/belcastel-bords-de-laveyron.njk
+src/fiches/canyon-de-bozouls.njk
+src/fiches/chaos-montpellier-le-vieux.njk
+src/fiches/coteaux-de-ginolhac-entraygues.njk
+src/fiches/ermitage-saint-michel-peyreleau.njk
+src/fiches/lac-de-saint-amans-le-truel.njk
+src/fiches/sentier-basse-vallee-viaur-bor-et-bar.njk
+src/fiches/sentier-cretes-roquecesiere.njk

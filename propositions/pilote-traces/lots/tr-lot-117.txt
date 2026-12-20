@@ -1,0 +1,10 @@
+src/fiches/passerelle-mazamet-hautpoul.njk
+src/fiches/penne-gorges-de-laveyron.njk
+src/fiches/peyro-clabado-lacrouzette.njk
+src/fiches/presquile-dambialet.njk
+src/fiches/sentier-baronne-gresigne.njk
+src/fiches/sentier-plaine-agout-saint-lieux.njk
+src/fiches/auvillar-circuits-poutoy-moulin.njk
+src/fiches/balade-bois-de-lasserre-montauban.njk
+src/fiches/base-loisirs-lomagnol-beaumont-de-lomagne.njk
+src/fiches/bruniquel.njk

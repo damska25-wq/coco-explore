@@ -1,0 +1,10 @@
+src/fiches/balade-parc-chateau-sable-sur-sarthe-72.njk
+src/fiches/balade-parc-de-tesse-le-mans-72.njk
+src/fiches/balade-parc-gue-de-maulny-le-mans-72.njk
+src/fiches/balade-parc-jean-moulin-saint-calais-72.njk
+src/fiches/balade-voie-verte-bords-sarthe-72.njk
+src/fiches/activite-gorges-leysse-trou-enfer.njk
+src/fiches/activite-randonnee-massif-bauges.njk
+src/fiches/balade-boucle-de-mateigena-courchevel.njk
+src/fiches/balade-chemin-de-bellecote-arc-1800-hiver.njk
+src/fiches/balade-chemin-des-sources-daille-hiver-val-disere.njk

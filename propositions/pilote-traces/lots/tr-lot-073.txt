@@ -1,0 +1,10 @@
+src/fiches/balade-promenades-saint-mihiel-55.njk
+src/fiches/balade-quais-meuse-verdun-55.njk
+src/fiches/balade-voie-verte-meuse-dun-sur-meuse-55.njk
+src/fiches/balade-circuit-des-alignements-carnac-56.njk
+src/fiches/balade-circuit-des-marais-carnac-56.njk
+src/fiches/balade-circuit-hortensias-ploermel-56.njk
+src/fiches/balade-circuit-saint-colomban-carnac-56.njk
+src/fiches/balade-circuit-tro-vraz-carnac-56.njk
+src/fiches/balade-cote-sauvage-port-de-peche-quiberon-56.njk
+src/fiches/balade-cote-sauvage-quiberon-56.njk

@@ -1,0 +1,10 @@
+src/fiches/balade-bois-du-porzou-concarneau-29.njk
+src/fiches/balade-boucle-du-moros-concarneau-29.njk
+src/fiches/balade-centre-ville-canisites-quimper.njk
+src/fiches/balade-circuit-des-lavoirs-roscoff-29.njk
+src/fiches/balade-circuit-entre-terre-et-mer-roscoff-29.njk
+src/fiches/balade-circuit-lanriec-minaouet-concarneau-29.njk
+src/fiches/balade-circuit-perharidy-roscoff-29.njk
+src/fiches/balade-foret-huelgoat-29.njk
+src/fiches/balade-gr34-baie-morlaix-29.njk
+src/fiches/balade-monts-arree-roch-trevezel-29.njk

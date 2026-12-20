@@ -1,0 +1,10 @@
+src/fiches/activite-gabarres-beynac-24.njk
+src/fiches/activite-jardins-marqueyssac-24.njk
+src/fiches/activite-jardins-panoramiques-limeuil-24.njk
+src/fiches/balade-boucle-de-la-salamandre-sarlat.njk
+src/fiches/balade-voie-verte-isle-perigueux-24.njk
+src/fiches/bimbillou-dronne-brantome.njk
+src/fiches/bords-isle-saint-leon-saint-astier.njk
+src/fiches/etang-campreal-bergerac.njk
+src/fiches/jardin-arenes-perigueux.njk
+src/fiches/parc-pombonne-bergerac.njk

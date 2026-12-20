@@ -1,0 +1,10 @@
+src/fiches/balade-plomarch-douarnenez-29.njk
+src/fiches/balade-pointe-pen-hir-camaret-29.njk
+src/fiches/balade-tour-du-cap-de-la-chevre-crozon.njk
+src/fiches/gr34-presquile-crozon-29.njk
+src/fiches/balade-aiguilles-bavella-trou-bombe-2a.njk
+src/fiches/balade-calanches-piana-2a.njk
+src/fiches/balade-capu-laurosu-propriano-2a.njk
+src/fiches/balade-cascade-piscia-di-gallu-ospedale-2a.njk
+src/fiches/balade-casteddu-di-tappa-porto-vecchio-2a.njk
+src/fiches/balade-piscia-di-ghjaddu-porto-vecchio-2a.njk

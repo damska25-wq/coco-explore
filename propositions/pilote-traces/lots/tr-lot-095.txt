@@ -1,0 +1,10 @@
+src/fiches/activite-jardin-anglais-vesoul-70.njk
+src/fiches/activite-parc-animalier-maladiere-port-sur-saone-70.njk
+src/fiches/activite-voie-verte-ognon-villersexel-70.njk
+src/fiches/balade-colline-motte-vesoul-70.njk
+src/fiches/balade-lac-vaivre-vesoul-70.njk
+src/fiches/balade-parc-ile-sauzay-gray-70.njk
+src/fiches/balade-plateau-cita-vesoul-70.njk
+src/fiches/balade-quais-saone-gray-70.njk
+src/fiches/activite-haras-national-cluny-71.njk
+src/fiches/balade-espace-liberte-chalon-sur-saone.njk

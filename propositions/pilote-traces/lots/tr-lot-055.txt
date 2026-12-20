@@ -1,0 +1,10 @@
+src/fiches/balade-foret-hossegor-soorts-hossegor.njk
+src/fiches/balade-foret-landes-gascogne.njk
+src/fiches/balade-parc-jean-rameau.njk
+src/fiches/balade-promenade-fleurie-mimizan-40.njk
+src/fiches/balade-sentier-adour-dax.njk
+src/fiches/balade-sentier-de-la-dune-capbreton.njk
+src/fiches/balade-tour-du-lac-aureilhan-mimizan-40.njk
+src/fiches/balade-bois-oratoire-vendome-41.njk
+src/fiches/balade-creusille-trois-ponts-blois.njk
+src/fiches/balade-etangs-ferte-saint-cyr-41.njk

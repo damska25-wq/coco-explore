@@ -1,0 +1,10 @@
+src/fiches/balade-promenade-anne-dalegre-laval-53.njk
+src/fiches/balade-promenade-moulins-sainte-suzanne-53.njk
+src/fiches/balade-zone-humide-pree-cosse-le-vivien-53.njk
+src/fiches/balade-bois-chadelle-longwy-54.njk
+src/fiches/balade-bords-meurthe-malzeville-54.njk
+src/fiches/balade-canal-marne-rhin-laneuveville-54.njk
+src/fiches/balade-foret-haye-velaine-54.njk
+src/fiches/balade-lac-pierre-percee-54.njk
+src/fiches/balade-moselle-pont-a-mousson-54.njk
+src/fiches/balade-moselle-villey-le-sec-54.njk

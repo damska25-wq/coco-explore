@@ -1,0 +1,10 @@
+src/fiches/balade-foret-hez-froidmont-60.njk
+src/fiches/balade-foret-laigue-60.njk
+src/fiches/balade-parc-chateau-compiegne-60.njk
+src/fiches/balade-parc-ecologique-bon-secours-senlis-60.njk
+src/fiches/balade-parc-marcel-dassault-beauvais-60.njk
+src/fiches/balade-plan-eau-canada-beauvais-60.njk
+src/fiches/balade-promenade-imperatrice-compiegne-60.njk
+src/fiches/balade-remparts-senlis-60.njk
+src/fiches/balade-voie-verte-beauvais-chapelle-aux-pots-60.njk
+src/fiches/activite-parc-chateau-flers-61.njk

@@ -1,0 +1,10 @@
+src/fiches/balade-barrage-vauban-strasbourg-67.njk
+src/fiches/balade-ecluses-gambsheim-67.njk
+src/fiches/balade-foret-haguenau-gros-chene-67.njk
+src/fiches/balade-foret-neuhof-strasbourg-67.njk
+src/fiches/balade-ill-aux-tresors-selestat-67.njk
+src/fiches/balade-illwald-circuit-club-vosgien-selestat-67.njk
+src/fiches/balade-mont-sainte-odile-ottrott-67.njk
+src/fiches/balade-parc-citadelle-strasbourg-67.njk
+src/fiches/balade-parc-orangerie-strasbourg-67.njk
+src/fiches/balade-vignoble-rosheim-67.njk

@@ -1,0 +1,10 @@
+src/fiches/balade-vallee-trieux-pontrieux-22.njk
+src/fiches/activite-parc-animalier-loups-chabrieres-gueret-23.njk
+src/fiches/balade-confluent-deux-creuses-fresselines.njk
+src/fiches/balade-etang-montet-boussac-bourg.njk
+src/fiches/balade-foret-chabrieres-gueret-23.njk
+src/fiches/balade-gorges-anzeme-mouline.njk
+src/fiches/balade-gorges-creuse-crozant-fresselines.njk
+src/fiches/balade-sentier-des-peintres-crozant.njk
+src/fiches/balade-vallee-des-peintres-crozant.njk
+src/fiches/activite-gabares-norbert-roque-gageac-24.njk

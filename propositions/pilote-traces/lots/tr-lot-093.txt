@@ -1,0 +1,10 @@
+src/fiches/balade-passerelle-trois-pays-saint-louis-68.njk
+src/fiches/balade-petite-venise-colmar-68.njk
+src/fiches/balade-sentier-viticole-eguisheim-68.njk
+src/fiches/balade-trois-chateaux-haut-eguisheim-68.njk
+src/fiches/balade-trois-chateaux-ribeauville-68.njk
+src/fiches/activite-jardin-botanique-roseraie-tete-or-lyon.njk
+src/fiches/activite-vieux-lyon.njk
+src/fiches/berges-rhone-lyon-69.njk
+src/fiches/caniparc-chaziere-lyon-69.njk
+src/fiches/caniparcs-villeurbanne-69.njk

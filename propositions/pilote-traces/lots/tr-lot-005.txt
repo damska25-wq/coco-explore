@@ -1,0 +1,10 @@
+src/fiches/balade-croisette-cannes.njk
+src/fiches/balade-madone-de-fenestre-saint-martin-vesubie.njk
+src/fiches/balade-parc-aire-saint-michel-falicon.njk
+src/fiches/balade-promenade-belvedere-californie-cannes.njk
+src/fiches/balade-promenade-du-paillon-nice.njk
+src/fiches/balade-village-la-brigue.njk
+src/fiches/mercantour.njk
+src/fiches/mont-chauve-aspremont.njk
+src/fiches/parc-grande-corniche.njk
+src/fiches/parc-vinaigrier.njk

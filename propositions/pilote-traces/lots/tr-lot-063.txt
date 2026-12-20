@@ -1,0 +1,10 @@
+src/fiches/chemin-halage-canal-lateral-garonne-agen.njk
+src/fiches/circuit-confluent-lot-garonne-aiguillon.njk
+src/fiches/parc-passeligne-boe.njk
+src/fiches/sentier-auradou-penne-dagenais.njk
+src/fiches/balade-causse-auge-mende-48.njk
+src/fiches/balade-croix-mont-mimat-mende-48.njk
+src/fiches/causse-de-sauveterre.njk
+src/fiches/chaos-nimes-le-vieux.njk
+src/fiches/cirque-de-pougnadoires.njk
+src/fiches/cirque-des-baumes-la-malene.njk

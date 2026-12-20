@@ -1,0 +1,10 @@
+src/fiches/balade-lac-ribou-cholet-49.njk
+src/fiches/balade-parc-balzac-angers-49.njk
+src/fiches/balade-parc-de-moine-cholet-49.njk
+src/fiches/balade-parc-isle-briand-lion-dangers-49.njk
+src/fiches/balade-parc-oriental-maulevrier-49.njk
+src/fiches/balade-parc-pignerolle-saint-barthelemy-danjou-49.njk
+src/fiches/balade-parc-saint-nicolas-angers-49.njk
+src/fiches/balade-vignoble-angevin-rochefort-sur-loire-49.njk
+src/fiches/activite-jardin-plantes-avranches-50.njk
+src/fiches/balade-gorges-vire-cascade-mortain-50.njk

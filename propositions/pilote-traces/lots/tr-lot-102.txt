@@ -1,0 +1,10 @@
+src/fiches/activite-parc-gambade-annemasse.njk
+src/fiches/balade-aiguillette-des-posettes-chamonix.njk
+src/fiches/balade-balcon-des-aravis-la-clusaz.njk
+src/fiches/balade-boucle-du-lac-jaillet-megeve.njk
+src/fiches/balade-chapeau-depuis-les-tines-chamonix.njk
+src/fiches/balade-chemin-du-calvaire-megeve.njk
+src/fiches/balade-circuit-trois-lacs-semnoz-annecy.njk
+src/fiches/balade-jardins-europe-annecy.njk
+src/fiches/balade-lac-des-gaillands-chamonix.njk
+src/fiches/balade-parc-des-dereches-morzine.njk

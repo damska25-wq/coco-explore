@@ -1,0 +1,10 @@
+src/fiches/balade-grand-bois-bessat-pilat-42.njk
+src/fiches/balade-graviere-oiseaux-mably-42.njk
+src/fiches/balade-parc-europe-saint-etienne-42.njk
+src/fiches/balade-parc-mitterrand-saint-etienne-42.njk
+src/fiches/balade-parc-montaud-saint-etienne-42.njk
+src/fiches/ecopole-forez-chambeon.njk
+src/fiches/lac-de-villerest-goutte-fronde-commelle-vernay.njk
+src/fiches/reserve-biterne-maison-etangs-forez.njk
+src/fiches/reserve-naturelle-gorges-de-la-loire.njk
+src/fiches/sentier-pertuiset-noirie-unieux-chien.njk

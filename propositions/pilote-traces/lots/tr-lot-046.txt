@@ -1,0 +1,10 @@
+src/fiches/balade-mont-saint-baudille-montpeyroux-34.njk
+src/fiches/balade-mont-saint-loup-agde.njk
+src/fiches/balade-notre-dame-lieu-plaisant-saint-guilhem-34.njk
+src/fiches/balade-parc-edith-piaf-montpellier-34.njk
+src/fiches/balade-parc-lez-montpellier-34.njk
+src/fiches/balade-parc-malbosc-montpellier-34.njk
+src/fiches/balade-parc-montcalm-montpellier-34.njk
+src/fiches/balade-parc-rieucoulon-montpellier-34.njk
+src/fiches/balade-plateau-telegraphe-saint-bauzille-34.njk
+src/fiches/balade-roc-deux-vierges-saint-saturnin-34.njk

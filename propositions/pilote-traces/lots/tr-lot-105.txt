@@ -1,0 +1,10 @@
+src/fiches/balade-jardin-eugenie-djendi-paris-15.njk
+src/fiches/balade-jardin-frida-kahlo-paris-20.njk
+src/fiches/balade-jardin-grands-moulins-paris-13.njk
+src/fiches/balade-square-claude-nicolas-ledoux-paris-14.njk
+src/fiches/balade-square-georges-cain-paris-3.njk
+src/fiches/balade-square-louis-lumiere-paris-20.njk
+src/fiches/balade-square-nadar-paris-18.njk
+src/fiches/balade-square-rejane-paris-20.njk
+src/fiches/balade-square-robert-bajac-paris-13.njk
+src/fiches/balade-terrain-sport-alexandre-luquet-paris-20.njk

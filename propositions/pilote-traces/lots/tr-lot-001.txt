@@ -1,0 +1,10 @@
+src/fiches/activite-parc-bois-maurin-bandol.njk
+src/fiches/balade-ancienne-voie-ferree-dattier-cavalaire.njk
+src/fiches/balade-balcons-cap-roux-saint-raphael.njk
+src/fiches/balade-cap-lardier.njk
+src/fiches/balade-combes-jauffret-ramatuelle.njk
+src/fiches/balade-dolmen-gaoutabry.njk
+src/fiches/balade-foret-maures-collobrieres.njk
+src/fiches/balade-garde-freinet-plan-de-la-tour.njk
+src/fiches/balade-grand-tour-ours-saint-raphael.njk
+src/fiches/balade-ile-du-gaou-six-fours.njk

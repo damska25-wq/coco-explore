@@ -1,0 +1,10 @@
+src/fiches/balade-plan-eau-bruyeres-les-menuires-73.njk
+src/fiches/balade-promenade-du-lac-aix-les-bains-73.njk
+src/fiches/balade-reserve-plan-de-tueda-hiver-meribel-73.njk
+src/fiches/balade-sentier-2-lacs-val-thorens-73.njk
+src/fiches/balade-sentier-balcon-brevieres-savinaz-gurraz-tignes.njk
+src/fiches/balade-sentier-balcon-tignes-le-lac-tignes-1800.njk
+src/fiches/balade-sentier-bois-de-la-laye-lavachet-tignes.njk
+src/fiches/balade-sentier-des-mairiers-plagne-1800-73.njk
+src/fiches/balade-sentier-du-berger-les-menuires-73.njk
+src/fiches/balade-sentier-hiver-meribel-centre-mottaret-73.njk

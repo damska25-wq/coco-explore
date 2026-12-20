@@ -1,0 +1,10 @@
+src/fiches/reserve-etang-biguglia-2b.njk
+src/fiches/sentiers-castagniccia-2b.njk
+src/fiches/activite-bambouseraie-cevennes-generargues.njk
+src/fiches/balade-bois-des-espeisses-nimes-30.njk
+src/fiches/balade-gorges-du-gardon-russan-30.njk
+src/fiches/balade-jardins-fontaine-nimes.njk
+src/fiches/balade-pinede-ponant-boucanet-grau-du-roi.njk
+src/fiches/balade-pont-romain-sommieres.njk
+src/fiches/balade-viarhona-aigues-mortes-grau-du-roi.njk
+src/fiches/balade-viarhona-beaucaire-30.njk

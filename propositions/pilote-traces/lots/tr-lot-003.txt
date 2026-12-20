@@ -1,0 +1,10 @@
+src/fiches/balade-rocher-roquebrune-sur-argens.njk
+src/fiches/balade-rocher-saint-barthelemy-saint-raphael.njk
+src/fiches/balade-saint-cyr-bandol.njk
+src/fiches/balade-sainte-baume.njk
+src/fiches/balade-sentier-douaniers-mitre-toulon-83.njk
+src/fiches/balade-sentier-douaniers-saint-aygulf-frejus.njk
+src/fiches/balade-sentier-du-littoral-six-fours-chiens-interdits.njk
+src/fiches/balade-sentier-gorgues-plan-de-la-tour.njk
+src/fiches/balade-sentier-la-castellane-grimaud.njk
+src/fiches/balade-sentier-littoral-croix-valmer.njk

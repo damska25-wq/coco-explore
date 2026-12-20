@@ -1,0 +1,10 @@
+src/fiches/foret-de-montech.njk
+src/fiches/lafrancaise-point-de-vue-vallee-des-loisirs.njk
+src/fiches/moissac-confluence-canal.njk
+src/fiches/montauban-berges-du-tarn.njk
+src/fiches/parc-de-la-lere-monteils.njk
+src/fiches/point-de-vue-boudou.njk
+src/fiches/balade-chemin-lavandes-sault.njk
+src/fiches/balade-colorado-provencal.njk
+src/fiches/balade-dentelles-montmirail.njk
+src/fiches/balade-fontaine-de-vaucluse.njk

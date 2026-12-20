@@ -1,0 +1,10 @@
+src/fiches/balade-voie-verte-haute-seine-10.njk
+src/fiches/activite-reserve-africaine-sigean.njk
+src/fiches/balade-capoulade-gruissan.njk
+src/fiches/balade-chateaux-cathares-aude.njk
+src/fiches/balade-cite-carcassonne.njk
+src/fiches/balade-goutine-clape-gruissan.njk
+src/fiches/balade-les-goules-gruissan.njk
+src/fiches/balade-pays-de-sault-patous.njk
+src/fiches/balade-tour-etang-gruissan.njk
+src/fiches/balade-berges-de-layoule-rodez.njk
