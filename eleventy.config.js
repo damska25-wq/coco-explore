@@ -96,6 +96,7 @@ export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("src/sw.js");
   eleventyConfig.addPassthroughCopy("src/robots.txt");
   eleventyConfig.addPassthroughCopy("src/llms.txt");
+  eleventyConfig.addPassthroughCopy("src/e132e1751b42224d1f4bd3a78de809e8.txt"); // clé IndexNow (Bing, Yandex…)
   eleventyConfig.addPassthroughCopy("src/_headers");
   eleventyConfig.addPassthroughCopy("src/google42d095cf02301eb6.html");
 

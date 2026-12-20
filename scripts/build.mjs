@@ -47,3 +47,51 @@ for (const [label, cmd, args] of steps) {
     process.exit(1);
   }
 }
+
+// IndexNow (Bing, Yandex, Seznam…) : liste des adresses nouvelles, modifiées ou
+// supprimées depuis la version en ligne, calculée en comparant les sitemaps
+// (adresse + lastmod) de la version en ligne et du nouveau build. La liste est
+// écrite dans _site/indexnow-urls.txt ; la fonction netlify/functions/indexnow.mjs
+// l'envoie à IndexNow une fois le déploiement réussi. Production seulement ;
+// en cas d'erreur, aucune liste n'est écrite (le build n'échoue jamais pour ça).
+async function writeIndexNowList() {
+  if (process.env.CONTEXT !== "production") return;
+  const { readFileSync, writeFileSync, readdirSync } = await import("node:fs");
+  const parse = (xml) => {
+    const m = new Map();
+    for (const u of xml.matchAll(/<url>([\s\S]*?)<\/url>/g)) {
+      const loc = (u[1].match(/<loc>([^<]+)<\/loc>/) || [])[1];
+      const lastmod = (u[1].match(/<lastmod>([^<]+)<\/lastmod>/) || [])[1] || "";
+      if (loc) m.set(loc, lastmod);
+    }
+    return m;
+  };
+  try {
+    const files = readdirSync("_site").filter((f) => /^sitemap-.+\.xml$/.test(f));
+    const next = new Map();
+    const live = new Map();
+    const dated = new Set(); // adresses dont le lastmod suit la date git du fichier
+    for (const f of files) {
+      for (const [k, v] of parse(readFileSync("_site/" + f, "utf8"))) {
+        next.set(k, v);
+        if (f.startsWith("sitemap-fiches-")) dated.add(k);
+      }
+      const res = await fetch("https://cocoexplore.com/" + f);
+      if (res.ok) for (const [k, v] of parse(await res.text())) live.set(k, v);
+    }
+    if (live.size < 1000) throw new Error("sitemaps en ligne illisibles (" + live.size + " adresses)");
+    const urls = [];
+    // Seuls les sitemaps de fiches datent leurs pages d'après git ; les autres
+    // (pages, en) prennent la date du build : pour elles, seules les adresses
+    // nouvelles ou supprimées comptent.
+    for (const [k, v] of next) {
+      if (!live.has(k) || (dated.has(k) && live.get(k) !== v)) urls.push(k);
+    }
+    for (const k of live.keys()) if (!next.has(k)) urls.push(k);
+    writeFileSync("_site/indexnow-urls.txt", urls.slice(0, 10000).join("\n"));
+    console.log(`IndexNow : ${urls.length} adresse(s) à signaler après le déploiement.`);
+  } catch (e) {
+    console.error("IndexNow : liste non calculée :", e.message);
+  }
+}
+await writeIndexNowList();
