@@ -1,0 +1,18 @@
+Tu crées des fiches d'hébergement « dog friendly » pour le site Coco Explore (dépôt /home/user/coco-explore, Eleventy, fiches dans src/fiches/*.njk, frontmatter YAML + bodyHtml).
+
+Lis d'abord, en entier :
+- /home/user/coco-explore/propositions/nouvelles-fiches/BRIEF.md et brief-sur-place-nouvelles.md (règles des nouvelles fiches : mode SIRENE, source officielle de l'établissement lui-même, rien d'inventé, « Sur place » rempli au maximum, 400 mots ou plus, au plus 2 points « À vérifier ») ;
+- le modèle /home/user/coco-explore/src/fiches/gite-clos-des-laves-les-deux-rives-63.njk (même structure : frontmatter, infoItems, bodyHtml, encadré « Le conseil de Coco », carte « Sources » dans l'aside) ;
+- les pistes /home/user/coco-explore/propositions/liens-entrants/pistes-hebergements-dog-friendly-2026-12-20.md (ligne de chaque gîte).
+
+Pour chaque gîte de ta liste :
+1. Ouvre le site propre de l'établissement (outils Parallel Search : ToolSearch "select:mcp__Parallel_Search__web_search,mcp__Parallel_Search__web_fetch") : accueil, page chiens/animaux, tarifs, contact, mentions légales. Relève tout ce qui sert au propriétaire de chien : nombre et taille des chiens, supplément (seulement s'il est publié par l'établissement, avec l'unité), jardin clos et hauteur, parc canin, équipements (douche, gamelles, plaids), règles (chien seul, piscine, catégories), environs (balades), capacité, ouverture, adresse publiée par l'établissement, téléphone et e-mail publiés par lui.
+2. Vérifie qu'aucune fiche n'existe déjà : grep -ril sur le nom dans src/fiches et propositions/nouvelles-fiches.
+3. Écris la fiche dans /home/user/coco-explore/propositions/nouvelles-fiches/gites-dog-friendly-2026-12/<slug>.njk (PAS dans src/). Slug « gite-<nom>-<commune>-<dept> ». Titre au format « <Nom avec type>, <Commune> : chien accepté[, supplément N €/nuit] » (« sans supplément » si l'établissement l'écrit). tag "Hébergement", breadcrumbCatId/Label comme le modèle, departement, lieu, lat/lng (géocode l'adresse publiée par l'établissement avec https://data.geopf.fr/geocodage/search?q=...&limit=1 via curl ; si l'adresse n'est pas publiée, centre de la commune et dis-le), order = le numéro qu'on te donne, heroImage/ogImage : suis /home/user/coco-explore/propositions/nouvelles-fiches/brief-photos.md (photo Unsplash neutre de gîte, maison de campagne, chien dans un jardin ; unique ; ajoute l'identifiant au fichier photos-deja-utilisees.txt avant d'écrire).
+4. Sources : « lue le 20/12/2026 » seulement pour une page réellement ouverte aujourd'hui ; « copie du JJ/MM/AAAA » pour une copie en cache ; « extraits de recherche du 20/12/2026 » pour un simple extrait. Jamais une date inventée. Un annuaire (EmmèneTonChien, Tourisme avec mon chien…) peut être cité en complément, jamais comme seule preuve de l'accueil du chien. Si l'établissement affiche un label d'un autre guide (Qualidog…), tu peux le mentionner sobrement.
+5. Vie privée : jamais de nom de famille d'un particulier ; prénom seulement s'il l'affiche lui-même ; adresse et téléphone seulement s'ils sont publiés par l'établissement comme coordonnées du gîte.
+6. Texte public : pas de « je/nous » hors « Le conseil de Coco », pas de mot « confiance », pas de récit de recherche, pas de « lors de cette recherche ».
+7. Contrôle : node /home/user/coco-explore/propositions/pilote-sur-place/yamlcheck.mjs <fichier> ne doit rien afficher.
+Si l'établissement ne confirme pas lui-même l'accueil des chiens, ou s'il semble fermé, n'écris pas la fiche et explique pourquoi.
+Pas de git, pas de build, ne touche pas à src/.
+RAPPORT FINAL : pour chaque gîte, fichier | titre | sources lues | doutes ; puis l'e-mail de contact publié par l'établissement (pour le mail qui suivra).
