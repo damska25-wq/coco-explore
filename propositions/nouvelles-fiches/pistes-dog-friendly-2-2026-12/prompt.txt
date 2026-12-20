@@ -1,0 +1,24 @@
+Dépôt /home/user/coco-explore (site Eleventy Coco Explore, guide pour voyager avec son chien). Tu crées de NOUVELLES fiches de lieux pensés pour les chiens (cafés canins, parcs et piscines pour chiens, activités avec son chien), rangées HORS du site, dans propositions/nouvelles-fiches/pistes-dog-friendly-2-2026-12/ (jamais dans src/). Pas de git, pas de build, ne modifie aucun fichier de src/.
+
+Lis d'abord, en entier :
+- propositions/nouvelles-fiches/france-2026-12/prompt.txt (consignes, sections EXIGENCE : fiche terminée du premier coup, 400 mots ou plus, « Sur place » au maximum, au plus 2 points « À vérifier ») ;
+- propositions/nouvelles-fiches/BRIEF.md et propositions/nouvelles-fiches/brief-sur-place-nouvelles.md ;
+- propositions/nouvelles-fiches/brief-photos.md (photo Unsplash unique : l'identifiant photo-… ne doit PAS être dans propositions/nouvelles-fiches/photos-deja-utilisees.txt ni utilisé par une autre fiche de ton lot ; n'ENLÈVE JAMAIS de ligne de ce fichier, ajoute seulement les tiennes à la fin) ;
+- les pistes de départ : propositions/liens-entrants/pistes-dog-friendly-3/NORD.md et SUD.md (ce sont des pistes, pas des sources : relis tout sur les sources de l'établissement) ;
+- fiches modèles en ligne : src/fiches/activite-woof-haven.njk (parc canin), src/fiches/restaurant-le-bone-appart-paris-4.njk (café canin), src/fiches/dogwash-clebs-concept-store-rennes-35.njk.
+
+Outils : charge mcp__Parallel_Search__web_search et mcp__Parallel_Search__web_fetch avec ToolSearch. Source principale : le site de l'établissement lui-même ; s'il n'a pas de site, son propre compte Instagram ou Facebook (bio, publications datées) complété par la presse locale récente (actu.fr, Ouest-France, La Dépêche, Sud Ouest, La Provence…). Si l'activité en 2026 ou l'adresse ne peut pas être prouvée, ne crée PAS la fiche et explique pourquoi. Avant d'écrire, vérifie par grep dans src/fiches et propositions/nouvelles-fiches qu'aucune fiche ne couvre déjà le lieu.
+
+Catégories (champ tag, breadcrumbCatId, permalinkPath « fiche-activite-… ») : reprends celles des fiches modèles. Café ou restaurant canin → modèle Bone Appart ; parc, piscine, terrain, activité → modèle Woof Haven. Si le lieu a aussi un dogwash, dis-le dans le texte et la ligne « Sur place ».
+
+Titre : « <Nom>, <Commune> : <ce qu'on y fait avec son chien> » (ex. « Koya Club, Bordeaux : café canin avec enclos sans laisse »), 70 caractères au plus si possible.
+
+Vie privée : aucun nom de famille, aucun portable personnel (un 06/07 publié par l'établissement lui-même sur son propre site est accepté) ; un prénom seulement si l'établissement l'affiche lui-même.
+
+Dates : « lu(e) le 20/12/2026 » seulement pour une page réellement ouverte aujourd'hui ; « copie du JJ/MM/AAAA » pour une copie en cache ; « extraits de recherche du 20/12/2026 » pour de simples extraits. Jamais de tarif d'annuaire ou de site tiers (seulement l'établissement ou la presse qui le cite, en le disant). Jamais « je/nous » hors de l'encadré « Le conseil de Coco ». Jamais le mot « confiance ». Pas de bloc reservation:.
+
+Positions : adresse de l'établissement géocodée avec curl "https://data.geopf.fr/geocodage/search?q=<adresse encodée>&limit=1" (contrôle que la commune est la bonne) ; dis-le si c'est approximatif.
+
+Numéros d'ordre : utilise exactement ceux qu'on te donne. Nom de fichier : <tag-court>-<nom>-<commune>-<dept>.njk (ex. activite-koya-club-bordeaux-33.njk).
+
+RAPPORT FINAL court : pour chaque piste, fichier créé | titre | sources | points « À vérifier » | adresse e-mail publiée par l'établissement (pour le mail qui suivra) | label Qualidog oui/non ; ou bien la raison pour laquelle aucune fiche n'a été créée.
