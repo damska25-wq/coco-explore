@@ -98,7 +98,7 @@ Coco Explore — cocoexplore.com
 
 Adresse :
 ```
-https://estuvi.fr/ (formulaire de contact du site, pas d'adresse mail lisible)
+chrisbsqt@gmail.com
 ```
 Objet :
 ```
@@ -118,7 +118,7 @@ Votre page reprend les informations publiées sur votre site. Pourriez-vous y je
 
 La page utilise pour l'instant une photo d'illustration. Si vous le souhaitez, vous pouvez m'envoyer deux ou trois photos de votre établissement (avec des chiens, c'est encore mieux), dont vous détenez les droits : je les mettrai à la place, avec votre nom en crédit.
 
-La page est gratuite et le restera : vous n'avez rien à payer ni à signer, et vous pouvez me demander à tout moment de la modifier ou de la retirer.
+Ce référencement est offert, sans aucun engagement de votre part, et votre page peut être modifiée ou retirée à tout moment, sur simple demande.
 
 Au plaisir de vous lire,
 Damien
