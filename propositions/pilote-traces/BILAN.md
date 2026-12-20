@@ -18,3 +18,10 @@ Résultat : 11 fiches avec tracé officiel (9 avec GPX), 9 sans.
 - Vallée de l'Epte : oisetourisme.com/itineraire/voie-verte-de-la-vallee-de-lepte
 - Printemps 2027 : cascade des Anglais (Vernet-les-Bains), sentier fermé du 30/09 au 01/04 par arrêté, GPX officiel de 6,7 km à ajouter à la réouverture ; gorges de l'Alzou (moulin du Saut), circuit fermé jusqu'au 31/03/2027.
 - Cascade du Garet : départ officiel à environ 2 km du point de la fiche, position à vérifier.
+
+## Bilan du chantier complet (20/12/2026)
+- 1 369 balades passées en revue (lots 001 à 137, plus les candidats repassés) ; 311 fiches FR ont désormais un tracé officiel (286 avec fichier GPX), 7 fiches EN.
+- Règle assouplie le 20/12 : page officielle du même parcours avec carte interactive ou GPX du parcours sur la page.
+- Retirés à la relecture : éditeur non confirmé (Sancerre, Aureilhan/Loopi), itinéraire vélo pour une marche (Meyssac-Curemonte), parcours différent ou partiel (Combleux, parc du Deauville, Châtellerault-Loudun, Pierre Branlante), page « impraticable » ou chiens interdits (Mandavit, Abbadia), carte non confirmée (Arc 1800, Ouillette, massif des Alluets).
+- Rendement faible et normal pour les parcs urbains, jardins, forêts entières et voies vertes cyclables.
+- À reprendre à la réouverture : Val Thorens (sentiers des 2 Lacs et de la Montagnette, pages « fermé »), Tro Vraz (Carnac, impraticable en hiver), cascade des Anglais, moulin du Saut.
