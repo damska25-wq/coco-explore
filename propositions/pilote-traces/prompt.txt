@@ -1,0 +1,22 @@
+Repository /home/user/coco-explore (Eleventy site Coco Explore, dog walks in France). Load the Parallel Search tools with ToolSearch ("select:mcp__Parallel_Search__web_search,mcp__Parallel_Search__web_fetch").
+
+Goal: for each walk fiche (balade) listed in your lot file, find the OFFICIAL page that shows the route of THIS walk on a map (and ideally offers a GPX download), and add it to the fiche frontmatter.
+
+Accepted sources (official only): tourist office, Département / Conseil départemental (e.g. "rando" sites of the département), parc national / parc naturel régional, Conservatoire du littoral, ONF, commune, FFRandonnée (comité départemental), Geotrek portals run by these bodies. NOT accepted: Visorando, AllTrails, Komoot, Wikiloc, blogs, Cirkwi pages not published by an official body, Google My Maps of private people.
+
+Rules:
+- The page must describe the same walk as the fiche (same start, same loop or same path; check the name, start point and distance against the fiche text). If the official route is clearly different (other start, much longer variant), do not add it.
+- The page must show the route (map with the trace) — a text-only page does not count. Note whether a GPX (or KML/GPX download) is offered on that page.
+- Prefer the page already cited in the fiche's sources if it shows the route.
+- One trace per fiche at most.
+
+Edit ONLY the frontmatter of each fiche (Edit tool), adding just after the `lng:` line:
+trace:
+  url: "<url>"
+  label: "<short name of the publisher, in French, e.g. Office de tourisme de Hyères, Département du Var, Parc national de Port-Cros>"
+  gpx: true   (or false)
+If the fiche has an English version (src/en/fiches/<same-name>-en.njk), add the same block there, with the label translated (e.g. "Hyères tourist office", "Var département").
+Do not change anything else. No git, no build.
+Validate YAML of each edited file: node propositions/pilote-sur-place/yamlcheck.mjs <files>
+
+Final report: one line per fiche: fiche | trace url or "aucun tracé officiel" | publisher | GPX yes/no | short reason if none.

@@ -93,6 +93,12 @@ extraScripts: |
       <svg class="icon"><use href="#i-pin"/></svg>
       <div><span class="label">{{ "Getting there" if lang == "en" else "S'y rendre" }}</span><span class="value"><a href="https://www.google.com/maps/dir/?api=1&amp;destination={{ lat }},{{ lng }}" target="_blank" rel="noopener" data-track="itineraire">{{ "Directions ↗" if lang == "en" else "Itinéraire ↗" }}</a></span></div>
     </div>
+    {%- if trace and trace.url %}
+    <div class="info-item">
+      <svg class="icon"><use href="#i-pin"/></svg>
+      <div><span class="label">{{ "Route map" if lang == "en" else "Tracé" }}</span><span class="value"><a href="{{ trace.url }}" target="_blank" rel="noopener" data-track="trace">{{ "See the official route ↗" if lang == "en" else "Voir le tracé officiel ↗" }}</a>{% if trace.label %} <span class="trace-src">({{ trace.label }}{% if trace.gpx %}{{ ", GPX file" if lang == "en" else ", fichier GPX" }}{% endif %})</span>{% endif %}</span></div>
+    </div>
+    {%- endif %}
     <div class="info-item">
       <svg class="icon"><use href="#i-pin"/></svg>
       <div><span class="label">{{ "Address" if lang == "en" else "Adresse" }}</span><span class="value"><button type="button" class="copy-address-btn" id="copy-address" data-copied="{{ "Copied!" if lang == "en" else "Copié !" }}" data-address="{{ (h1 + ', ' + lieu) | escape }}">{{ "Copy address" if lang == "en" else "Copier l'adresse" }}</button> <span id="copy-address-status" class="copy-address-status"></span></span></div>
