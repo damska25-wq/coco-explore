@@ -376,7 +376,7 @@ Vos sorties en traîneau, cani-trottinette et cani-marche avec votre meute, à M
 
 Le site ne s'arrête pas là : il recense aussi les balades, les lacs, les restaurants, les hébergements, les vétérinaires et les stations de lavage qui accueillent les chiens en Ariège, avec la règle exacte de chaque lieu et ses sources : https://cocoexplore.com/departement-ariege. Vos clients peuvent s'en servir pour préparer leurs sorties.
 
-Votre page reprend les informations publiées par votre établissement. Pourriez-vous y jeter un œil ? Si quelque chose est inexact ou a changé, il suffit de me répondre et je corrige. Un point en particulier, que beaucoup de nos lecteurs se demanderont : peuvent-ils venir avec leur propre chien (le laisser dans la voiture, le garder près d'eux pendant la sortie, ou le faire participer à une cani-marche) ?
+Votre page reprend les informations publiées par votre établissement. Pourriez-vous y jeter un œil ? Si quelque chose est inexact ou a changé, il suffit de me répondre et je corrige. Un point en particulier, que beaucoup de nos lecteurs se demanderont : peuvent-ils venir avec leur propre chien, le garder près d'eux pendant la sortie, ou le faire participer à une cani-marche ?
 
 La page utilise pour l'instant une photo d'illustration. Si vous le souhaitez, vous pouvez m'envoyer deux ou trois photos de votre établissement (avec des chiens, c'est encore mieux), dont vous détenez les droits : je les mettrai à la place, avec votre nom en crédit.
 
