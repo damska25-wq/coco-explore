@@ -1,0 +1,16 @@
+Repository /home/user/coco-explore (French dog-travel guide Coco Explore). Goal: find places in France that are truly BUILT AROUND DOGS, in categories OTHER than accommodation: restaurants, cafés and bars with a real dog offer (dog menu, dog bar, "café canin", treats, dog-friendly concept stated by the place itself), dog swimming pools and hydrotherapy pools open to the public, agility or dog parks open to the public with a booking or day ticket (private parks rented by the hour), dog-friendly private beaches or beach clubs that state dogs are welcome, supervised dog activities (cani-rando, cani-paddle, cani-VTT, canoë avec chien, mushing) run by professionals, dog-friendly shops with services (concept stores with dog bar, dog bakery). Not hotels, gîtes or campings.
+
+Criteria to keep a candidate (from the place's OWN website, or its own official social page if it has no website):
+- dogs are a core part of the offer, stated by the place itself (not just "chiens acceptés en terrasse");
+- open in 2026 (no closed or "fermé définitivement" place; check the most recent sign of activity);
+- a professional contact (e-mail or contact form or Instagram account) published by the place; never a private mobile or a family name.
+Reject: chains, places that only "accept" dogs, closed places, private individuals without premises.
+
+Use Parallel Search (ToolSearch "select:mcp__Parallel_Search__web_search,mcp__Parallel_Search__web_fetch"; session_id "c0c0e7a1b2c34d5e6f7081920a1b2c3d"). Press articles, offices de tourisme, annuaires and lists ("bar à chiens", "café canin", "piscine pour chien", "terrain d'agility à louer", "dog park privé", "restaurant menu pour chien") may be used only to FIND candidates; then read the place's own site.
+
+For each candidate check Coco Explore: grep -ril on the name (and the commune) in src/fiches, propositions and ECHANGES-LIENS.md: mark « fiche : <slug> » or « non », « déjà contacté : oui/non ». Also check the do-not-recreate list in CLAUDE.md (section « Demandes de retrait ») and propositions/a-trancher-chantier-amelio.md.
+
+Dates: « lue le 20/12/2026 » only for a page really opened today, « copie du JJ/MM/AAAA » for a cached copy (the tool gives acquired_at), « extraits de recherche du 20/12/2026 » for snippets. Never invent.
+No fiche creation, no edit of src/, no git, no build.
+Write your table to the file named in your task (create it), columns: Nom | Commune (dépt) | Catégorie | Ce qu'il propose pour les chiens (source) | Ouvert en 2026 (preuve) | Contact publié | Fiche Coco Explore | Déjà contacté ; then « Candidats écartés » with reasons; then « Limites ». Aim for 15 to 25 kept candidates, spread over your regions.
+Final report (French, short): number kept, the 8 best.
