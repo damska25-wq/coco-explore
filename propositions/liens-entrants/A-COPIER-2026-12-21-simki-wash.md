@@ -24,3 +24,33 @@ Au plaisir d'échanger et bonne continuation dans le développement de votre ré
 Damien
 Coco Explore — cocoexplore.com
 ```
+
+
+## Simki Wash, 2e réponse (question sur la fréquentation, 21/12/2026)
+
+Adresse :
+```
+simkiwash@gmail.com
+```
+Objet :
+```
+Re: Votre station de lavage pour chien sur Coco Explore
+```
+Texte :
+```
+Bonjour,
+
+Bien sûr, avec plaisir, et en toute transparence.
+
+Coco Explore est un site jeune, et sa fréquentation reste modeste. Sur les trois derniers mois, le site est apparu environ 130 000 fois dans les résultats de Google, pour environ 1 200 visites. Les pages des stations de lavage pour chien en représentent une bonne part : elles sont apparues environ 4 000 fois sur la même période, et les recherches comme « dogwash autour de moi » ou « station lavage chien libre service » font partie de celles qui nous amènent le plus de visiteurs, surtout depuis un téléphone.
+
+Le site est aussi visible sur Bing (environ 200 apparitions par jour en décembre), qui alimente en partie les réponses des assistants comme ChatGPT.
+
+Votre page étant toute récente, je n'ai pas encore de chiffres propres à la station de Noves. Si cela vous intéresse, je peux vous les communiquer d'ici quelques semaines, quand elle aura eu le temps d'être prise en compte.
+
+Je préfère vous donner des chiffres réels plutôt que de vous promettre trop : Coco Explore grandit pas à pas, avec aujourd'hui plus de 11 000 lieux et services recensés partout en France, dont plus de 300 stations de lavage pour chien.
+
+Au plaisir d'échanger,
+Damien
+Coco Explore — cocoexplore.com
+```
