@@ -1,0 +1,67 @@
+[
+ {
+  "id": 6302527,
+  "name": "Station de toilettage Wash.ME",
+  "streetAndNumber": "46 Route de Foix",
+  "zip": "09130",
+  "city": "Le Fossat",
+  "lat": 43.171386,
+  "lng": 1.410328,
+  "openingHours": [],
+  "phone": "+33 9 70 82 32 47",
+  "addressExtra": "Station Newtech Energie",
+  "order": 106202
+ },
+ {
+  "id": 6302539,
+  "name": "Station de toilettage Wash.ME",
+  "streetAndNumber": "21 Avenue de l'Europe",
+  "zip": "16200",
+  "city": "Jarnac",
+  "lat": 45.68679822,
+  "lng": -0.16886053,
+  "openingHours": [],
+  "phone": "+33 9 70 82 32 47",
+  "addressExtra": "Intermarché Super",
+  "order": 106203
+ },
+ {
+  "id": 6302554,
+  "name": "Station de toilettage Wash.ME",
+  "streetAndNumber": "59 bis Avenue d'Aquitaine",
+  "zip": "24490",
+  "city": "La Roche-Chalais",
+  "lat": 45.14603702,
+  "lng": 0.00618602,
+  "openingHours": [],
+  "phone": "+33 9 70 82 32 47",
+  "addressExtra": "Intermarché Super",
+  "order": 106204
+ },
+ {
+  "id": 6302563,
+  "name": "Station de toilettage Wash.ME",
+  "streetAndNumber": "2 Avenue Gaston Doumergue",
+  "zip": "30130",
+  "city": "Pont-Saint-Esprit",
+  "lat": 44.2550432,
+  "lng": 4.6460418,
+  "openingHours": [],
+  "phone": "+33 9 70 82 32 47",
+  "addressExtra": "Intermarché Super",
+  "order": 106205
+ },
+ {
+  "id": 6302620,
+  "name": "Station de toilettage Wash.ME",
+  "streetAndNumber": "1 Avenue Rouget de Lisle",
+  "zip": "76330",
+  "city": "Port-Jérôme-sur-Seine",
+  "lat": 49.48077552,
+  "lng": 0.58569792,
+  "openingHours": [],
+  "phone": "+33 9 70 82 32 47",
+  "addressExtra": "Carrefour PROXI",
+  "order": 106206
+ }
+]
