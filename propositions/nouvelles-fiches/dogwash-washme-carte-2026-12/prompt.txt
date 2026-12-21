@@ -1,0 +1,23 @@
+Dépôt /home/user/coco-explore (site Eleventy Coco Explore, guide pour voyager avec son chien). Tu crées de NOUVELLES fiches de stations de lavage pour chien Wash.ME (marque « Wash Toutou »), rangées HORS du site, dans propositions/nouvelles-fiches/dogwash-washme-carte-2026-12/ (jamais dans src/). Pas de git, pas de build, ne modifie aucun fichier de src/.
+
+Lis d'abord, en entier :
+- propositions/nouvelles-fiches/france-2026-12/prompt.txt (sections EXIGENCE : fiche terminée du premier coup, 400 mots ou plus, « Sur place » au maximum, au plus 2 points « À vérifier ») ;
+- propositions/nouvelles-fiches/BRIEF.md, propositions/nouvelles-fiches/brief-sur-place-nouvelles.md, propositions/nouvelles-fiches/brief-photos.md (photo Unsplash unique : l'identifiant photo-… ne doit PAS être dans propositions/nouvelles-fiches/photos-deja-utilisees.txt ni utilisé par une autre fiche ; n'ENLÈVE JAMAIS de ligne de ce fichier, ajoute seulement les tiennes à la fin ; une photo de chien neutre convient, jamais un lieu reconnaissable) ;
+- fiches modèles en ligne : src/fiches/dogwash-washme-grasse-06.njk et src/fiches/dogwash-washme-saint-flour-15.njk (même structure, même catégorie, même ton) ;
+- propositions/nouvelles-fiches/dogwash-washme-carte-2026-12/site-washtoutou-2026-12-21.txt : texte du site officiel washtoutou.wash-megroup.com, LU LE 21/12/2026 (tarifs « à partir de 10 € pour 10 min », petit chien 10 € les 10 min, grand chien 15 € les 15 min, durée de 2 à 20 min, 1 €/min, paiement CB sans contact et mobile, 5 programmes, eau chaude 38 °C ou froide, désinfection offerte, crochet pour laisse, marche d'accès, tapis antidérapant, porte-manteau, interface en 26 langues, pause automatique ; la page annonce « 24h/24 7j/7 » de façon générale).
+
+TES DONNÉES : le fichier de lot qu'on te donne (JSON) vient de la carte officielle des stations de washtoutou.wash-megroup.com (service de carte Uberall), lue le 21/12/2026 : nom, adresse (streetAndNumber, zip, city), addressExtra (= magasin ou lieu d'accueil, ex. « Intermarché Super », « Camping Le Vieux Moulin »), lat/lng (position publiée par Wash.ME : utilise-la telle quelle), téléphone (+33 9 70 82 32 47 = assistance Wash.ME, à publier sous la forme 09 70 82 32 47), order (numéro d'ordre à utiliser tel quel).
+Source à citer sur chaque fiche : « Carte officielle des stations Wash Toutou (washtoutou.wash-megroup.com, rubrique Trouver ma station), lue le 21/12/2026 » + « washtoutou.wash-megroup.com (tarifs, programmes, équipement), lu le 21/12/2026 ».
+
+POUR CHAQUE STATION :
+1. Doublon : grep (commune, adresse, magasin) dans src/fiches et propositions ; si une fiche couvre déjà la station, ne crée rien et dis-le.
+2. Cherche (mcp__Parallel_Search__web_search / web_fetch, à charger avec ToolSearch) la page du magasin ou du lieu d'accueil (horaires du parking ou du magasin, mention de la station, services) et la presse locale de l'installation (date, détails). Ne cite que ce que tu as lu ; « copie du JJ/MM/AAAA » si la page vient d'un cache, « extraits de recherche du 21/12/2026 » pour des extraits.
+3. Horaires : la carte ne donne pas d'horaires par station. Si le magasin ou la presse dit la station accessible 24h/24, écris-le avec la source ; sinon écris que le site de la marque annonce 24h/24 et 7j/7 mais que l'accès peut dépendre du parking du magasin, et mets ce point dans « À vérifier ».
+4. Camping ou lieu privé (addressExtra = camping, résidence) : dis clairement si la station semble réservée aux clients ; si tu ne peux pas savoir, mets-le dans « À vérifier ».
+5. Liens internes : 1 à 3 liens vers des fiches existantes proches (balades, plages, vétérinaires) dans « Aux alentours », vérifie que le fichier existe dans src/fiches.
+
+Format : titre « Dogwash <commune> : Wash.ME, lavage chien libre-service » ; fichier dogwash-washme-<commune>-<dept>.njk (si la commune a déjà un fichier washme, ajoute le magasin : dogwash-washme-<commune>-<magasin>-<dept>.njk) ; tag "Dogwash", breadcrumbCatId/Label comme les modèles ; departement ["NN"] (2A/2B pour la Corse, 971… pour l'outre-mer) ; lieu « <Commune> (<code postal>) ».
+Vie privée : aucun nom de personne. Jamais « je/nous » hors de l'encadré « Le conseil de Coco ». Jamais le mot « confiance ». Pas de bloc reservation:.
+Vérifie chaque fiche avec node propositions/pilote-sur-place/yamlcheck.mjs <fichier> (silencieux = OK).
+
+RAPPORT FINAL court : pour chaque station, fichier créé | titre | sources en plus de la carte | points « À vérifier » ; ou la raison pour laquelle rien n'a été créé. Signale à part toute station qui semble fermée ou réservée.

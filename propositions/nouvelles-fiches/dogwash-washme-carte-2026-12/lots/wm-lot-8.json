@@ -1,0 +1,67 @@
+[
+ {
+  "id": 6302520,
+  "name": "Station de toilettage Wash.ME",
+  "streetAndNumber": "6 Rue de la Raque",
+  "zip": "85460",
+  "city": "L'Aiguillon-la-Presqu'île",
+  "lat": 46.331,
+  "lng": -1.291,
+  "openingHours": [],
+  "phone": "+33 9 70 82 32 47",
+  "addressExtra": "Super U",
+  "order": 106294
+ },
+ {
+  "id": 6302517,
+  "name": "Station de toilettage Wash.ME",
+  "streetAndNumber": "2 Rue du Vieux Moulin Prolongée",
+  "zip": "85360",
+  "city": "La Tranche-sur-Mer",
+  "lat": 46.344893,
+  "lng": -1.443822,
+  "openingHours": [],
+  "phone": "+33 9 70 82 32 47",
+  "addressExtra": "Camping Le Vieux Moulin",
+  "order": 106295
+ },
+ {
+  "id": 6302525,
+  "name": "Station de toilettage Wash.ME",
+  "streetAndNumber": "4 Rue Trois Quartiers",
+  "zip": "91400",
+  "city": "Gometz-la-Ville",
+  "lat": 48.6689868,
+  "lng": 2.120287,
+  "openingHours": [],
+  "phone": "+33 9 70 82 32 47",
+  "addressExtra": "E.Leclerc",
+  "order": 106296
+ },
+ {
+  "id": 6302522,
+  "name": "Station de toilettage Wash.ME",
+  "streetAndNumber": "18 Route Nationale 7",
+  "zip": "91350",
+  "city": "Grigny",
+  "lat": 48.666542,
+  "lng": 2.398099,
+  "openingHours": [],
+  "phone": "+33 9 70 82 32 47",
+  "addressExtra": "Truffaut",
+  "order": 106297
+ },
+ {
+  "id": 6302526,
+  "name": "Station de toilettage Wash.ME",
+  "streetAndNumber": "13 Rue Denis Papin",
+  "zip": "95280",
+  "city": "Jouy-le-Moutier",
+  "lat": 49.006,
+  "lng": 2.035,
+  "openingHours": [],
+  "phone": "+33 9 70 82 32 47",
+  "addressExtra": "DM Wash",
+  "order": 106298
+ }
+]
