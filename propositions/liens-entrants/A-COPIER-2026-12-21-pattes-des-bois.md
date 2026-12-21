@@ -1,8 +1,12 @@
-# Les Pattes des Bois (Grimaud) — message Facebook (21/12/2026)
+# Les Pattes des Bois (Grimaud) — mail (21/12/2026)
 
-Destinataire :
+Adresse :
 ```
-Page Facebook « Les pattes des bois »
+lespattesdesbois83@gmail.com
+```
+Objet :
+```
+Les Pattes des Bois sur Coco Explore, le guide pour voyager avec son chien
 ```
 Texte :
 ```
@@ -12,7 +16,7 @@ Je m'occupe de Coco Explore, un site qui aide les propriétaires de chiens à tr
 
 J'ai vu votre annonce de garde de chiens dans le Golfe de Saint-Tropez. Les vacanciers qui viennent avec leur chien cherchent souvent quelqu'un de confiance pour quelques heures, le temps d'aller à la plage ou de visiter un village : j'ai donc créé une page pour Les Pattes des Bois : https://cocoexplore.com/fiche-dogsitter-les-pattes-des-bois-grimaud-83
 
-Elle reprend les informations de votre annonce (secteur, durées de garde, diplôme d'assistante vétérinaire, ACACED). Pourriez-vous y jeter un œil ? Si quelque chose est inexact, il suffit de me répondre et je corrige. Je n'ai mis ni votre nom ni d'adresse ; si vous le souhaitez, je peux ajouter vos tarifs, l'endroit où se passe la garde (chez vous, chez le propriétaire, en balade) et un moyen de vous joindre.
+Elle reprend les informations de votre annonce et de votre page Facebook (secteur, durées de garde, diplôme d'assistante vétérinaire, ACACED, téléphone et mail). Pourriez-vous y jeter un œil ? Si quelque chose est inexact, il suffit de me répondre et je corrige. Je n'ai mis ni votre nom ni d'adresse ; si vous le souhaitez, je peux ajouter vos tarifs et l'endroit où se passe la garde (chez vous, chez le propriétaire, en balade).
 
 La page utilise pour l'instant une photo d'illustration. Si vous le souhaitez, vous pouvez m'envoyer une ou deux photos prises pendant vos gardes, dont vous détenez les droits : je les mettrai à la place, avec votre nom en crédit.
 
