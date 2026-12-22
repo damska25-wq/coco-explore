@@ -12,15 +12,19 @@ Texte :
 ```
 Bonjour Madame Kaiser,
 
-Merci beaucoup pour votre réponse, et ravi que la présentation vous plaise.
+Quel plaisir de lire votre message ! Merci du fond du cœur pour vos mots si chaleureux : ils me touchent vraiment, et ils me donnent une belle énergie pour continuer à faire grandir Coco Explore.
 
-C'est corrigé : votre page présente maintenant vos quatre lévriers, Lili, Lola, Lupi et Benji, et précise qu'en location exclusive de la tour d'hôtes, plus de six chiens sont possibles après votre accord préalable : https://cocoexplore.com/fiche-hotel-chateau-de-planquery-planquery-14
+Et merci pour ces magnifiques photos. Lili, Lola, Lupi et Benji sont superbes, et on a tout de suite envie de venir courir avec eux dans votre jardin. Je les ai déjà mises sur votre page, avec le crédit « Château de Planquery » : les deux tours en tête de page, vos quatre lévriers et le petit blanc et noir qui court vers l'objectif, puis le parc et le jardin : https://cocoexplore.com/fiche-hotel-chateau-de-planquery-planquery-14
 
-Votre page « Vacances avec chien en Normandie », présentée par vos quatre chiens, est une très jolie idée. Merci aussi de proposer un lien vers Coco Explore sur votre site : c'est très gentil, et cela aidera d'autres propriétaires de chiens à vous trouver.
+J'ai aussi fait les deux corrections : vos quatre chiens sont bien tous des lévriers, présentés par leur nom, et la page précise qu'en location exclusive de la tour d'hôtes, plus de six chiens sont possibles après votre accord préalable.
 
-Pour les photos, le plus simple est de me les envoyer en pièces jointes, en taille d'origine (celles du jardin avec vos lévriers et des deux tours seraient parfaites). Je les mettrai sur votre page à la place de la photo d'illustration, avec le crédit « Château de Planquery ».
+Votre page « Vacances avec chien en Normandie », présentée par vos quatre chiens, est une idée formidable : c'est exactement l'esprit que j'aime retrouver chez les hôtes qui accueillent vraiment les chiens. Et un immense merci pour le lien vers Coco Explore sur votre site, c'est un très beau geste qui aidera d'autres propriétaires de chiens à trouver leur bonheur.
 
-Belle soirée et bonnes fêtes de fin d'année,
+Si un jour vous souhaitez changer une photo ou si quelque chose évolue, un petit mot suffit et je mets votre page à jour avec plaisir.
+
+Je vous souhaite, ainsi qu'à toute votre joyeuse bande à quatre pattes, de très belles fêtes de fin d'année en Normandie.
+
+Très chaleureusement,
 Damien
 Coco Explore — cocoexplore.com
 ```
