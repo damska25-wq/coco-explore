@@ -654,6 +654,9 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("latestByCategory", (fiches, catId, n) =>
     fiches
       .filter((f) => f.data.breadcrumbCatId === catId)
+      // Vitrines de l'accueil : jamais un lieu interdit ou qui refuse les
+      // chiens (analyse du 22/12/2026 : plages interdites sous « Où poser sa serviette »).
+      .filter((f) => f.data.regleChien !== "interdit" && dogStatusOf(f) !== "refus")
       .sort((a, b) => b.data.order - a.data.order)
       .slice(0, n)
   );

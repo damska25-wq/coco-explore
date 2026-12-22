@@ -39,7 +39,7 @@ export default [
     h1Dep: "Plages où les chiens sont acceptés {enNom}",
     introDep: "Coco Explore référence <strong>{n} plages {enNom}</strong> avec, pour chacune, la règle pour les chiens : toute l'année ou hors saison seulement, horaires, laisse, zones réservées, ou interdiction quand c'est le cas. Communes : {villes}. Pense à vérifier sur place, les arrêtés peuvent changer d'une saison à l'autre.",
     linkDep: "Toutes les plages pour chiens {enNom}",
-    linkNat: "Toutes les plages où les chiens sont acceptés",
+    linkNat: "Toutes les plages et leurs règles pour les chiens",
     faq: [
       { q: "Qui fixe les règles pour les chiens sur la plage ?", a: "Le maire, par arrêté municipal. Les règles changent donc d'une commune à l'autre, et parfois d'une plage à sa voisine : interdiction l'été seulement, créneaux tôt le matin et le soir, zone réservée aux chiens, laisse obligatoire, ou plus rarement interdiction toute l'année. Chaque fiche reprend l'arrêté ou la source officielle quand on l'a trouvé." },
       { q: "Quand les chiens sont-ils interdits sur les plages ?", a: "Le plus souvent pendant la saison estivale, avec des dates qui varient selon les communes (par exemple du 1er juillet au 31 août à Larmor-Plage en 2026, du 15 avril au 15 septembre à Arzon). Les dates peuvent changer d'une année à l'autre : fie-toi au panneau à l'entrée de la plage." },
