@@ -1,0 +1,13 @@
+Dépôt /home/user/coco-explore (site Coco Explore, guide pour voyager avec son chien). Tu vérifies des fiches de stations de lavage pour chien Wash.ME rangées HORS du site, dans propositions/nouvelles-fiches/dogwash-washme-carte-2026-12/. Elles ne sont pas publiées. Chaque fiche a un point « À vérifier » ; ton travail est de le lever avec une source officielle, ou de dire clairement qu'il reste.
+
+Outils de recherche : charge d'abord mcp__Parallel_Search__web_search et mcp__Parallel_Search__web_fetch avec ToolSearch (query "select:mcp__Parallel_Search__web_search,mcp__Parallel_Search__web_fetch"). Le registre des entreprises est joignable avec curl : https://recherche-entreprises.api.gouv.fr/search?q=<nom ou SIREN> (connexion parfois instable : réessaie 2-3 fois). La liste officielle Wash.ME est dans carte-washme-uberall-2026-12-21.json (même dossier) ; le site officiel est washtoutou.wash-megroup.com.
+
+Sources acceptées : carte et site Wash.ME, page officielle du magasin ou de la station-service hôte (site de l'enseigne : magasins-u.com, intermarche.com, e.leclerc, totalenergies…), site du camping ou de l'établissement, mairie, registre des entreprises, BODACC, presse locale (à citer comme presse). Jamais un annuaire seul pour trancher.
+
+Pour chaque fiche :
+1. Lis la fiche et son encadré « À vérifier ».
+2. Cherche la réponse. Exemples : enseigne et adresse exactes du magasin hôte (la carte Wash.ME fait foi pour l'emplacement de la cabine ; si la presse cite un autre magasin, regarde si la station a déménagé ou s'il y a deux stations) ; activité de la société hôte (registre : état administratif, procédure collective) ; station de camping ouverte ou non au public de passage (site du camping, page Wash.ME, presse) ; horaires (ceux du magasin ou de la station-service hôte si la cabine est sur son parking et que la source le dit).
+3. Si tu as une réponse sûre : corrige la fiche avec l'outil Edit (texte, ligne infoItems, encadré « À vérifier » allégé ou retiré, ajoute la source dans la carte « Sources » avec « lue le 22/12/2026 » si tu as ouvert la page aujourd'hui, sinon « extraits de recherche du 22/12/2026 »). Si la station semble ne plus exister ou n'est pas accessible au public, NE SUPPRIME RIEN : signale-le dans le rapport.
+Règles : rien d'inventé ; pas de « je/nous » hors encadré « Le conseil de Coco » ; jamais le mot « confiance » ; au plus 2 points dans « À vérifier » ; aucun nom de particulier ; garde le YAML valide (pas de clé en double). N'édite que les fiches qu'on te donne. Pas de build, pas de git.
+
+RAPPORT FINAL (court) : une ligne par fiche : fichier | verdict (LEVÉ / PARTIEL / RESTE / À ÉCARTER) | ce qui a été trouvé et la source | ce qui a été modifié.
