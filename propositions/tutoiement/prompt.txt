@@ -1,0 +1,22 @@
+Dépôt /home/user/coco-explore (site Eleventy Coco Explore, guide pour voyager avec son chien). Le site TUTOIE le lecteur (« ton chien », « réserve », « appelle »). Certaines fiches françaises le vouvoient encore par endroits. Ta mission : passer ces passages au tutoiement, et rien d'autre.
+
+Fichiers : la liste des lots indiquée plus bas (un chemin de fiche par ligne dans chaque fichier propositions/tutoiement/lots/tu-lot-NN.txt).
+
+Pour chaque fiche :
+1. Lis-la (Read) et repère chaque « vous / votre / vos » (et les verbes à l'impératif ou au présent en « -ez » qui vont avec) adressé AU LECTEUR, dans le frontmatter (description, cardTeaser, value des infoItems) comme dans bodyHtml, y compris « Le conseil de Coco ».
+2. Réécris ces passages au tutoiement avec l'outil Edit, en accordant tout : vous → tu / te / toi ; votre → ton / ta ; vos → tes ; « réservez » → « réserve », « appelez » → « appelle », « prévoyez » → « prévois », « venez » → « viens », « demandez » → « demande », « vous êtes » → « tu es », « vous pouvez » → « tu peux », « renseignez-vous » → « renseigne-toi », « avant de vous déplacer » → « avant de te déplacer », « chez vous » → « chez toi », « pour vous comme pour votre chien » → « pour toi comme pour ton chien », « qu'on vous place » → « qu'on te place ». Vérifie l'élision (« te » devant voyelle → « t' » : « t'installer », « t'y rendre ») et l'accord des participes. Titres h2/h3 compris (« Avec votre chien » → « Avec ton chien »).
+3. NE CHANGE PAS :
+   - les citations entre « » ou entre guillemets, les intitulés de pages ou de documents cités (sources, titres de brochures), les adresses web ;
+   - les noms propres et enseignes (« Animaux et Vous », « Vos 4 pattes en balade », « Mon Rendez Vous Veto », « Chez Vous »…) et le mot « rendez-vous » ;
+   - « vous » pluriel qui désigne le lecteur ET son chien ensemble (« à vous deux », « l'un de vous ») : garde-le tel quel ;
+   - les phrases adressées aux professionnels (« C'est votre établissement ? »).
+   - tout le reste du texte : aucune autre reformulation, aucune information ajoutée ou retirée, aucune autre correction.
+4. Ne touche à aucun autre fichier (pas de fiches anglaises), ne lance ni build ni git.
+
+Rapport final, court : pour chaque lot, le nombre de fiches modifiées et de passages changés, puis la liste des cas laissés au vouvoiement exprès (fichier + passage, une ligne chacun) et tout doute.
+
+Précisions (après les premiers lots) :
+- « vous » qui désigne plusieurs PERSONNES (« si vous êtes deux, visitez à tour de rôle », « l'un de vous », « vous relayer », « chacun votre tour ») : garde-le.
+- « vous » qui désigne le lecteur et ses animaux (« si vous êtes plusieurs animaux », « si vous êtes plus d'un chien ») : tutoie en reformulant au plus court (« si tu viens avec plusieurs animaux », « si tu as plus d'un chien »).
+- Un conseil d'un organisme rapporté SANS guillemets n'est pas une citation : tutoie-le.
+- Travaille fichier par fichier ; si tu passes par un script, chaque remplacement doit viser une chaîne précise que tu as lue dans la fiche.

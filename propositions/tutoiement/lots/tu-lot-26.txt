@@ -1,0 +1,11 @@
+src/fiches/veterinaire-vet-osteo-plus-parentis-en-born.njk
+src/fiches/veterinaire-vetbassin-gujan-mestras.njk
+src/fiches/veterinaire-vplus-blaye.njk
+src/fiches/veterinaire-vplus-monflanquin-villereal.njk
+src/fiches/veterinaire-yes-we-nac-eybens.njk
+src/fiches/village-club-mileade-samatan.njk
+src/fiches/village-gites-bouviers-saint-paul-le-froid.njk
+src/fiches/village-montana-val-thorens.njk
+src/fiches/voie-verte-saint-affrique-vabres-labbaye.njk
+src/fiches/vvf-club-essentiel-lac-de-vouglans-maisod.njk
+src/fiches/yelloh-village-domaine-de-l-oree-les-sables-d-olonne.njk
