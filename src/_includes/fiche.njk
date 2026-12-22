@@ -187,12 +187,28 @@ extraScripts: |
 {%- if lang != "en" %}
 <section class="wrap fiche-report callout">
   {%- set closedSubject = "Établissement fermé ? — " + h1 %}
+  {%- set proposeBody = "Bonjour,\n\nJe voudrais proposer un lieu qui accueille les chiens, près de « " + h1 + " » (" + lieu + ") :\n\nNom du lieu :\nCommune :\nType (plage, balade, hébergement, restaurant, service…) :\nCe qui est prévu pour les chiens :\nSite ou page officielle (si possible) :\n\nMerci !" %}
   {%- set closedBody = "Bonjour,\n\nIl me semble que ce lieu est fermé (définitivement ou pour une longue période) :\n« " + h1 + " »\nhttps://cocoexplore.com/" + (permalinkPath | cleanUrl) + "\n\nCe que j'ai constaté (panneau, site, appel, date) :\n[décris ici]\n\nMerci !" %}
-  <p><strong>Une information a changé ?</strong> Fermeture, nouvelle règle pour les chiens, horaires ou tarifs : <a href="mailto:contact@cocoexplore.com?subject={{ reportSubject | urlencode }}&amp;body={{ reportBody | urlencode }}" data-track="signaler-erreur">signale-la en un clic</a>, la fiche sera vérifiée et corrigée. <a href="mailto:contact@cocoexplore.com?subject={{ closedSubject | urlencode }}&amp;body={{ closedBody | urlencode }}" data-track="signaler-ferme">Cet établissement est fermé ?</a></p>
+  <p><strong>Une information a changé ?</strong> Fermeture, nouvelle règle pour les chiens, horaires ou tarifs : <a href="mailto:contact@cocoexplore.com?subject={{ reportSubject | urlencode }}&amp;body={{ reportBody | urlencode }}" data-track="signaler-erreur">signale-la en un clic</a>, la fiche sera vérifiée et corrigée. <a href="mailto:contact@cocoexplore.com?subject={{ closedSubject | urlencode }}&amp;body={{ closedBody | urlencode }}" data-track="signaler-ferme">Cet établissement est fermé ?</a> Tu connais un autre lieu qui accueille bien les chiens par ici ? <a href="mailto:contact@cocoexplore.com?subject={{ ('Proposer un lieu près de ' + (lieu or h1)) | urlencode }}&amp;body={{ proposeBody | urlencode }}" data-track="proposer-lieu">Propose-le</a>.</p>
 </section>
 {%- endif %}
 
 {%- if lang != "en" %}{% set cp = cocoPhotos[slug] %}{% include "coco-photos.njk" %}{% endif %}
+
+{%- if lang != "en" and breadcrumbCatId == "hebergements" %}
+{%- set v24 = collections.vet24Fiches | nearestFiche(lat, lng, 60) %}
+{%- set vt = collections.vetFiches | nearestFiche(lat, lng, 30) %}
+{%- if v24 or vt %}
+<section class="wrap fiche-vet callout">
+  <p><strong>Si ton chien a besoin d'un vétérinaire pendant le séjour :</strong></p>
+  <ul>
+    {%- if vt and (not v24 or vt.fiche.url != v24.fiche.url) %}{% set n = vt.fiche.data.cardTitle or vt.fiche.data.h1 %}<li>Le plus proche : <a href="/{{ vt.fiche.data.permalinkPath | cleanUrl }}">{{ n }}</a> ({% if vt.fiche.data.cardTag not in n %}{{ vt.fiche.data.cardTag }}, {% endif %}{{ "moins de 1" if vt.km < 1 else (vt.km | round) }} km à vol d'oiseau)</li>{% endif %}
+    {%- if v24 %}{% set n = v24.fiche.data.cardTitle or v24.fiche.data.h1 %}<li>Urgences 24h/24 : <a href="/{{ v24.fiche.data.permalinkPath | cleanUrl }}">{{ n }}</a> ({% if v24.fiche.data.cardTag not in n %}{{ v24.fiche.data.cardTag }}, {% endif %}{{ "moins de 1" if v24.km < 1 else (v24.km | round) }} km à vol d'oiseau)</li>{% endif %}
+  </ul>
+  <p class="fiche-vet-note">Note son numéro avant de partir : la nuit et le week-end, son répondeur indique le vétérinaire de garde. Voir aussi le <a href="/guide-urgence-veterinaire-chien">guide urgence vétérinaire</a>.</p>
+</section>
+{%- endif %}
+{%- endif %}
 
 {%- if lang != "en" and guidesByCat[breadcrumbCatId] %}
 <section class="wrap fiche-guides callout">
