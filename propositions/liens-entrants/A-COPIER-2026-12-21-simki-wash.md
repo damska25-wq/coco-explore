@@ -54,3 +54,31 @@ Au plaisir d'échanger,
 Damien
 Coco Explore — cocoexplore.com
 ```
+
+
+## 3e réponse (22/12/2026, après son mail : point en février, futures implantations Simki Wash Franchise)
+
+Adresse :
+```
+simkiwash@gmail.com
+```
+Objet :
+```
+Re: Votre station de lavage pour chien sur Coco Explore
+```
+Texte :
+```
+Bonjour Ghislain,
+
+Merci beaucoup pour votre message, je partage tout à fait votre état d'esprit : nous sommes tous les deux au début de l'aventure, et c'est une belle occasion de grandir ensemble.
+
+C'est entendu pour février : je vous enverrai à ce moment-là les chiffres de la page de votre station de Noves (nombre d'apparitions dans Google et Bing, et visites), pour mesurer les premiers résultats.
+
+Et dès qu'une nouvelle station Simki Wash ouvre, il vous suffit de m'envoyer son adresse, ses horaires, son tarif et une ou deux photos : je lui crée sa page sur Coco Explore, comme pour Noves.
+
+Je vous souhaite également de très belles fêtes de fin d'année.
+
+Bien cordialement,
+Damien
+Coco Explore — cocoexplore.com
+```
