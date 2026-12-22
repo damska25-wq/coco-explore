@@ -9,6 +9,12 @@ extraHead: |
     .partner-contact { display: flex; flex-wrap: wrap; gap: 20px; margin-top: 4px; }
     .partner-contact-link { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; }
     .partner-contact-link svg { flex-shrink: 0; color: var(--heading-soft); }
+    .table-scroll { overflow-x: auto; margin: 12px 0 18px; }
+    .partner-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; min-width: 480px; }
+    .partner-table th, .partner-table td { padding: 9px 10px; border-bottom: 1px solid rgba(34,48,58,0.12); text-align: center; vertical-align: top; }
+    .partner-table tbody th { text-align: left; font-weight: 500; }
+    .partner-table thead th { font-weight: 700; }
+    .partner-table .muted { color: rgba(34,48,58,0.6); font-size: 0.85rem; }
   </style>
 bodyHtml: |
   <section class="wrap legal-body">
@@ -26,6 +32,25 @@ bodyHtml: |
       <li>Une priorité d'affichage dans les listes de votre secteur et dans les suggestions « à proximité » des fiches voisines.</li>
       <li>Un contact direct avec nous pour garder vos informations (horaires, tarifs, coordonnées) toujours à jour en priorité.</li>
     </ul>
+
+    <h2>Les formules</h2>
+    <p>Tarifs de lancement réservés aux premiers partenaires (« partenaires fondateurs ») : le premier mois est offert, sans engagement, et le tarif reste garanti tant que l'établissement reste partenaire.</p>
+    <div class="table-scroll">
+    <table class="partner-table">
+      <thead><tr><th></th><th>Fiche essentielle</th><th>Partenaire</th><th>Partenaire Plus</th></tr></thead>
+      <tbody>
+        <tr><th>Prix</th><td><strong>Gratuit</strong></td><td><strong>9 €/mois</strong><br><span class="muted">au lieu de 19 €</span></td><td><strong>15 €/mois</strong><br><span class="muted">au lieu de 29 €</span></td></tr>
+        <tr><th>Fiche avec accueil du chien, adresse, contact, sources</th><td>✓</td><td>✓</td><td>✓</td></tr>
+        <tr><th>Corrections et mises à jour sur simple demande</th><td>✓</td><td>✓ en priorité</td><td>✓ en priorité</td></tr>
+        <tr><th>Badge « Partenaire » sur la fiche</th><td>—</td><td>✓</td><td>✓</td></tr>
+        <tr><th>Priorité d'affichage dans les listes du secteur</th><td>—</td><td>✓</td><td>✓</td></tr>
+        <tr><th>Encadré « Actualités » (offres, événements, saison)</th><td>—</td><td>—</td><td>✓</td></tr>
+        <tr><th>Plus de photos sur la fiche</th><td>—</td><td>—</td><td>✓</td></tr>
+        <tr><th>« Coup de cœur » sur la page du département</th><td>—</td><td>—</td><td>✓</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p>La fiche essentielle est et restera gratuite : aucun établissement n'a à payer pour être référencé, et une formule payante ne change jamais ce que la fiche dit de l'accueil des chiens.</p>
 
     <h2>Comment ça fonctionne</h2>
     <p>Le programme est encore en phase de test : nous l'ouvrons progressivement à quelques professionnels, secteur par secteur, pour nous assurer que la formule a vraiment du sens avant de la généraliser.</p>

@@ -661,6 +661,17 @@ export default function (eleventyConfig) {
       .slice(0, n)
   );
 
+  // Vitrine « Les dernières adresses ajoutées » de l'accueil (22/12/2026) :
+  // fiches les plus récentes, sans lieu interdit ni refus.
+  eleventyConfig.addFilter("latestShowcase", (fiches, n) =>
+    [...fiches]
+      .filter((f) => f.data.regleChien !== "interdit" && dogStatusOf(f) !== "refus" && f.data.heroImage)
+      .sort((a, b) => b.data.order - a.data.order)
+      // une seule fiche par catégorie, pour une vitrine variée
+      .filter(function (f) { const c = f.data.breadcrumbCatId; if (this.has(c)) return false; this.add(c); return true; }, new Set())
+      .slice(0, n)
+  );
+
   // Les N fiches ajoutées le plus récemment (order croissant à chaque nouvelle fiche).
   eleventyConfig.addFilter("latest", (fiches, n) =>
     [...fiches].sort((a, b) => b.data.order - a.data.order).slice(0, n)

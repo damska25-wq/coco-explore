@@ -160,6 +160,27 @@ extraScripts: |
   {% endfor %}
 </section>
 
+<section class="fiches wrap latest-home" id="nouveautes">
+  <div class="section-head">
+    <span class="eyebrow">Nouveautés</span>
+    <h2>Les dernières adresses ajoutées par Coco</h2>
+  </div>
+  <div class="fiche-grid">
+    {%- for fiche in collections.fiches | latestShowcase(6) %}
+    <a href="{{ fiche.data.permalinkPath | cleanUrl }}" class="fiche-card">
+      <div class="thumb">
+        <img src="{{ fiche.data.heroImage | optimizeImg | safe }}" loading="lazy" alt="{% if 'unsplash' in (fiche.data.heroImage or '') %}Photo d'illustration{% else %}{{ fiche.data.cardTitle | safe }} — {{ fiche.data.cardTag | safe }}{% endif %}">
+      </div>
+      <div class="body">
+        <span class="tag">{{ fiche.data.cardTag | safe }}</span>
+        <h3>{{ fiche.data.cardTitle | safe }}</h3>
+        <p>{{ fiche.data.breadcrumbCatLabel | safe }}</p>
+      </div>
+    </a>
+    {%- endfor %}
+  </div>
+</section>
+
 <section class="categories wrap guides-home">
   <div class="section-head">
     <span class="eyebrow">Guides pratiques</span>
