@@ -1,0 +1,23 @@
+Dépôt /home/user/coco-explore (site Eleventy Coco Explore, guide pour voyager avec son chien en France ; le site TUTOIE le lecteur).
+
+Mission : rédiger UN nouveau guide « Week-ends sans voiture avec son chien », dans le fichier
+propositions/guides-2026-12/weekends-sans-voiture-chien.njk (hors du site : ne crée ni ne modifie rien dans src/, pas de build, pas de git).
+
+Modèle de format : lis src/guides/train-chien.njk et src/guides/ferry-chien.njk (frontmatter : layout guide.njk, permalink "{{ permalinkPath }}", permalinkPath guide-weekends-sans-voiture-chien.html, title, description ≤ 160 caractères, h1, kicker "Transport", order 24, updated "2026-12-22", readingTime, sources (label + url), related, faq (4 à 6 questions), bodyHtml). Pas d'altLangUrl. Pas d'encadré affilié.
+
+Contenu attendu :
+1. Introduction courte : partir sans voiture avec un chien, c'est possible si on choisit une destination où le train, le car ou le bateau mènent au plus près, et où l'on peut se déplacer à pied sur place.
+2. Rappel bref des règles de transport, sans recopier les guides : renvoie vers /guide-train-chien, /guide-ferry-chien et les pages ville qui ont le bloc « Bus, tram, métro avec son chien » (données dans src/_data/villesTransports.json). Chiffres repris tels quels de ces guides (ex. billet chien 10 € TGV INOUI / OUIGO, sac 45 x 30 x 25 cm, muselière hors sac).
+3. 8 à 10 destinations, une section h2 ou h3 chacune, choisies pour être joignables sans voiture ET riches en fiches Coco Explore : par exemple Annecy (gare, lac à pied), Arcachon (TER depuis Bordeaux, plages, Cap Ferret en bateau), une île bretonne (Groix, Belle-Île, Bréhat, Batz…), Saint-Malo/Dinard, la côte normande (Trouville-Deauville, Étretat ou Honfleur selon la desserte réelle), Porquerolles ou une île du Var, La Rochelle + île d'Aix ou Ré, Chamonix (train Mont-Blanc Express), Biarritz/Saint-Jean-de-Luz, Collioure/Banyuls (TER côte Vermeille)… Choisis selon ce que tu peux SOURCER.
+   Pour chaque destination : comment y aller sans voiture (train, TER, car, bateau ; règle chiens de la compagnie, sourcée), comment se déplacer sur place à pied ou en bus (règle du réseau si connue, depuis villesTransports.json), 2 à 4 idées sur place avec lien vers des fiches EXISTANTES du site (balade, plage, hébergement « chien accepté », restaurant), la règle des plages s'il y en a (été / hiver), et un point de vigilance.
+4. Liens internes : seulement vers des pages qui existent. Pour une fiche, vérifie dans src/fiches/<nom>.njk la valeur de permalinkPath (lien = cette valeur sans .html, ex. href="fiche-balade-xxx"). Pour une page ville : href="<ville>-avec-son-chien" seulement si le fichier _site/<ville>-avec-son-chien.html existe. N'invente aucune adresse.
+5. Encadré « Le conseil de Coco » (div class="callout") une ou deux fois, Coco parle à la 1re personne.
+6. Section finale « Avant de partir » : liste courte (billet chien, sac ou muselière, eau, sacs à crottes, papiers, vérifier les règles de plage de la saison).
+
+Règles de rigueur (obligatoires) :
+- Chaque règle de transport ou de lieu vient d'une source officielle (compagnie, réseau, mairie, office de tourisme) ou d'une fiche/guide du site déjà sourcé (dans ce cas reprends sa source dans la liste sources). Recherche : outils mcp__Parallel_Search__web_search / web_fetch (charge-les avec ToolSearch "select:mcp__Parallel_Search__web_search,mcp__Parallel_Search__web_fetch").
+- Si une règle n'est pas publiée, dis-le simplement (« la compagnie ne publie pas de règle pour les chiens : demande avant de réserver »). Rien d'inventé : pas d'horaires, de prix ni de durées de trajet non sourcés.
+- Jamais « je/nous » hors du conseil de Coco ; jamais « confiance », « lors de cette recherche ». Tutoiement partout.
+- 1 400 à 2 200 mots dans bodyHtml.
+
+Rapport final, court : destinations retenues, destinations écartées et pourquoi, liste des liens internes utilisés, points incertains.
