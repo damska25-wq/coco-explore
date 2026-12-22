@@ -18,7 +18,7 @@ Merci aussi pour vos belles photos : Lili, Lola, Lupi et Benji sont superbes. Je
 
 J'ai aussi fait les deux corrections : vos quatre chiens sont bien tous des lévriers, présentés par leur nom, et la page précise qu'en location exclusive de la tour d'hôtes, plus de six chiens sont possibles après votre accord préalable.
 
-Votre page « Vacances avec chien en Normandie », présentée par vos quatre chiens, est une très belle idée. Et merci pour le lien vers Coco Explore sur votre site, c'est très gentil et cela aidera d'autres propriétaires de chiens à vous trouver.
+Votre page « Vacances avec chien en Normandie », présentée par vos quatre chiens, est une très belle idée. Et merci pour le lien vers Coco Explore sur votre site, c'est très gentil et cela aidera d'autres propriétaires de chiens à vous trouver. Pour ce lien, vous pouvez utiliser l'adresse de votre page : https://cocoexplore.com/fiche-hotel-chateau-de-planquery-planquery-14 (ou, si vous préférez, celle du site : https://cocoexplore.com).
 
 Si quelque chose évolue, un petit mot suffit et je mets votre page à jour.
 
