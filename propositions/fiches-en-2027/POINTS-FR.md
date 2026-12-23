@@ -46,3 +46,7 @@
 - plages-pordic-plouha-22 : Petit Havre « interdit 10h-19h » contre conseil de ne pas y aller l'été.
 - plages-greves-paimpol-22, lac-guerledan-22 : jargon dans les Sources (« déjà cité dans cette fiche ») ; Saint-Quay sans date.
 - etang-boulet-feins-35 (pas de carte Sources), plages-baie-mont-saint-michel-35 (Cherrueix sans date).
+- etang-chevre-la-boueixiere-35 : « 3 km, circuits 6-9 km » contre 3,6 / 9 / 16 km.
+- Pirou présenté « en laisse toute l'année » dans 4 fiches voisines (Saint-Germain-sur-Ay, Hauteville, Agon-Coutainville, Blainville) alors que sa fiche signale une interdiction possible l'été (cale Louis Robert).
+- plage-saint-germain-sur-ay-50 : titre « en laisse l'été » sans la zone de baignade interdite.
+- dogwash-jardiland-cesson-sevigne-35 : pas de carte Sources.
