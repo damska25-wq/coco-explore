@@ -76,3 +76,6 @@
 - plage-lignon-chambon-sur-lignon-chien : trois horaires de surveillance différents.
 - plage-eaux-douces-crots, plage-rives-de-beaugency-45 : paragraphes répétés ; Beaugency « lu précédemment » sans date.
 - plage-pont-arc-vallon : « la plage la plus large » (= période).
+- etang-loubiere-vesdun-18 : code postal 18245 contre 18360.
+- base-loisirs-xtrem-village-lamontjoie : accroche avec jet-ski alors que la base nautique est fermée jusqu'en juin 2027.
+- trou-de-la-lune-ibie : cardTag « Saint-Maurice-d'Ibie » contre Lagorce.
