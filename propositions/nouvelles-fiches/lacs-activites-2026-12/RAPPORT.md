@@ -15,3 +15,10 @@ Constat : beaucoup de grands lacs de l'Ouest existent déjà sous forme de fiche
 Château de la Madeleine (Chevreuse), Château de Saint-Mesmin, Forteresse de Penne, Chemin de fer touristique du Tarn, Fort d'Uxegney, Fraispertuis-City, Mascarin (Saint-Leu).
 Avant publication : Madeleine (règle d'un document du PNR de 2017), Mascarin (muselière exigée par la page du Département de 2015, absente de la brochure 2026 ; un guide privé dit les animaux non admis : appeler le 02 62 24 92 27), fermetures de fin d'année à reformuler (Mascarin après le 02/01, Penne après le 03/01/2027), saisons et tarifs 2027.
 Écartés : Port-Royal des Champs (règle seulement sur Pass Patrimoine), Maison du Marais poitevin (travaux 2027-2028 ?), refus (Thoiry, France Miniature, Désert de Retz, Monte-Cristo, Elsa Triolet, Melle, Oiron, Bougon, Mouton Village, Cagnac, Berchigranges, Valombreuse, Balata, Maison du Coco, Vieux Domaine) ; Guadeloupe et Martinique : aucune fiche (Habitation Clément et Savane des Esclaves sans règle publiée).
+
+## lacs-grand-est (9 fiches : Bas-Rhin 2, Meuse 2, Moselle 2, Haute-Marne, Haut-Rhin, Aube)
+Plage des Mouettes (Lauterbourg, interdit), Lac Vert (Doulcon), Col Vert (Bonzée), Ramstein Plage (Baerenthal), Étang de Haspelschiedt, Lac de la Mouche, Lac de Michelbach, Baggersee (Illkirch), Lac du Temple (réserve du PNR).
+Avant publication : la Mouche et Michelbach en « incertain » (titres faibles, à garder seulement si une règle officielle est trouvée), Baggersee (profil de baignade ancien, « en principe »), Col Vert (règlement ancien, point au centre du village), Haspelschiedt (horaires et tarifs de 2022), Baerenthal (alerte cyanobactéries de la préfecture sans étang précis), sources surtout en « copie du », arrêtés de Perrancey et Saint-Ciergues cités sans lien.
+Écartés : Lac du Der (déjà en balades), Plobsheim, Mutche (a-revoir de lacs-est), Lindre, Hirbach, Gondrexange, Ballon, Lauch, Reiningue, Creutzwald, Solan, Walscheid, Contrisson.
+
+## Bilan : 36 fiches (19 lacs, 17 activités), toutes hors site, photos et order à attribuer à la publication.
