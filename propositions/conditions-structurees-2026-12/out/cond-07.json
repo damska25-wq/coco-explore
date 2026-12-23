@@ -1,0 +1,3457 @@
+[
+ {
+  "id": "hotel-alize-toulouse",
+  "supplement": "gratuit",
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-all-suite-besancon",
+  "supplement": {
+   "montant": 7,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-alpes-cevennes-guilherand-granges",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-alphee-bareges",
+  "supplement": {
+   "montant": 18,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-alpina-eclectic-spa-chamonix",
+  "supplement": {
+   "montant": 25,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "Spa interdit aux animaux."
+ },
+ {
+  "id": "hotel-amadour-rocamadour",
+  "supplement": {
+   "montant": 15,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-amare-corsica-propriano-2a",
+  "supplement": {
+   "montant": 35,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": 15,
+  "taille": null,
+  "nombreMax": 1,
+  "categories": null,
+  "chienSeul": "non",
+  "zones": [],
+  "note": "Jusqu'à 30 kg dans les Suites Villas Casamare, certaines races."
+ },
+ {
+  "id": "hotel-ambotel-la-tourmaline-amberieu-en-bugey",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-amerique-palavas-les-flots",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-ansylade-ile-d-yeu",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-arvor-dinan-22",
+  "supplement": {
+   "montant": 10,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-atelier-villeneuve-avignon",
+  "supplement": {
+   "montant": 7,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-au-marais-coulon",
+  "supplement": {
+   "montant": 8,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-au-relais-des-lilas-parthenay",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-au-sans-souci-chinon-37",
+  "supplement": {
+   "montant": 6,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 2,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-au-terminus-lons-le-saunier",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-au-valery-sete",
+  "supplement": "gratuit",
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-auberge-de-mens",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": "petits-moyens",
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-auberge-les-clarines-le-chatelard",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [
+   "certains-logements"
+  ],
+  "note": ""
+ },
+ {
+  "id": "hotel-augustins-aix",
+  "supplement": {
+   "montant": 20,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": 20,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-aurena-aurillac",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-azur-saint-junien",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-bambi-baume-les-dames",
+  "supplement": {
+   "montant": 6,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-barriere-golf-deauville-14",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-barriere-le-normandy-deauville-14",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-barriere-le-royal-deauville-14",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-base-camp-lodge-bourg-saint-maurice",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-bb-agen-47",
+  "supplement": {
+   "montant": 6,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": "non",
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-bb-albi",
+  "supplement": {
+   "montant": 6,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-bb-chateaufarine-besancon",
+  "supplement": {
+   "montant": 6,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": "conditions",
+  "zones": [],
+  "note": "Pas en salle de petit-déjeuner ; pas seul en absence prolongée."
+ },
+ {
+  "id": "hotel-bb-montauban",
+  "supplement": {
+   "montant": 6,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-bb-pezenas",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": "petits",
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "Petite taille selon l'office seulement ; pas au petit-déjeuner."
+ },
+ {
+  "id": "hotel-beau-rivage-aix-les-bains",
+  "supplement": {
+   "montant": 10,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-beau-sejour-menthon-saint-bernard",
+  "supplement": {
+   "montant": 14,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": 15,
+  "taille": null,
+  "nombreMax": 1,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-beaucour-strasbourg-67",
+  "supplement": {
+   "montant": 12,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [
+   "certains-logements"
+  ],
+  "note": "Chambres à parquet ; pas en salle de petit-déjeuner."
+ },
+ {
+  "id": "hotel-begude-saint-pierre-vers-pont-du-gard",
+  "supplement": {
+   "montant": 20,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-best-western-cheval-blanc-honfleur-14",
+  "supplement": {
+   "montant": 13,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-best-western-hotel-de-france-bourg-en-bresse",
+  "supplement": {
+   "montant": 10,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-best-western-le-palladior-voiron",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-boeuf-couronne-mezieres-en-brenne-36",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-bois-dormant-champagnole",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-bonne-adresse-sainte-adresse-76",
+  "supplement": {
+   "montant": 10,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-bonne-auberge-breil-sur-roya",
+  "supplement": "gratuit",
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-boule-dor-barbezieux",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "Sans frais au restaurant."
+ },
+ {
+  "id": "hotel-bourbon-mercure-bourges-18",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-bourgogne-cluny",
+  "supplement": {
+   "montant": 15,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-bourgtheroulde-rouen-76",
+  "supplement": {
+   "montant": 25,
+   "max": null,
+   "unite": "séjour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 2,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-breizh-du-golfe-arzon-56",
+  "supplement": {
+   "montant": 15,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": "petits",
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-brice-garden",
+  "supplement": "gratuit",
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "Gratuit sous 10 kg ; au-delà, contacter l'hôtel avant."
+ },
+ {
+  "id": "hotel-brit-belfort-bessoncourt",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-brit-belfort-centre-boreal",
+  "supplement": {
+   "montant": 10,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-brit-confort-saint-yrieix-la-perche",
+  "supplement": {
+   "montant": 5,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": 5,
+  "taille": null,
+  "nombreMax": 1,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-brit-hotel-bressuire",
+  "supplement": {
+   "montant": 8.5,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-brit-hotel-confort-cleria-lorient-56",
+  "supplement": {
+   "montant": 10,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-brit-hotel-confort-lannion-centre-gare-22",
+  "supplement": {
+   "montant": 10,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-brit-hotel-macon-centre-gare-71",
+  "supplement": {
+   "montant": 10,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 1,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-brit-vesoul-pusey",
+  "supplement": {
+   "montant": 10,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-burnichon-tarare",
+  "supplement": {
+   "montant": 8,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-byblos-saint-tropez",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-campanile-agen-47",
+  "supplement": {
+   "montant": 5,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 2,
+  "categories": "refusées",
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-campanile-annecy-centre-gare",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 2,
+  "categories": "refusées",
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-campanile-avallon",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 2,
+  "categories": "refusées",
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-campanile-bayeux",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 2,
+  "categories": "refusées",
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-campanile-chambery",
+  "supplement": {
+   "montant": 5,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 2,
+  "categories": "refusées",
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-campanile-dole",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 2,
+  "categories": "refusées",
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-campanile-hendaye",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 2,
+  "categories": "refusées",
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-campanile-nevers-nord-varennes-vauzelles",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 2,
+  "categories": "refusées",
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-campanile-pontarlier",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 2,
+  "categories": "refusées",
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-campo-di-mare-porto-vecchio-2a",
+  "supplement": {
+   "montant": 7,
+   "max": 14,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "7 € sous 20 kg, 14 € au-delà."
+ },
+ {
+  "id": "hotel-canard-gourmand-samatan",
+  "supplement": "gratuit",
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-cantu-di-fiumu-zonza-2a",
+  "supplement": {
+   "montant": 5,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": "non",
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-capucins-avallon",
+  "supplement": {
+   "montant": 6,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-capucins-belfort",
+  "supplement": {
+   "montant": 10,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-cardinal-sauzon-56",
+  "supplement": {
+   "montant": 15,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [
+   "pas-piscine"
+  ],
+  "note": ""
+ },
+ {
+  "id": "hotel-carlton-cannes",
+  "supplement": {
+   "montant": 100,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-casa-bianca-calvi-2b",
+  "supplement": {
+   "montant": 10,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-castel-brando-erbalunga-brando-2b",
+  "supplement": "gratuit",
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-castel-clara-bangor-56",
+  "supplement": {
+   "montant": 20,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 2,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-castel-damandre-les-planches-pres-arbois",
+  "supplement": {
+   "montant": 15,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-castel-dolmes-laroque-olmes",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-central-poitiers",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-centre-ptit-gourmet-tonnerre",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-cepages-arbois",
+  "supplement": "gratuit",
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-chalet-mounier-les-deux-alpes",
+  "supplement": {
+   "montant": 12,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "Le tarif comprend un repas."
+ },
+ {
+  "id": "hotel-chantereyne-cherbourg-50",
+  "supplement": {
+   "montant": 12.5,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 2,
+  "categories": null,
+  "chienSeul": "non",
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-chaptal-amboise-37",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-chateau-combourg-35",
+  "supplement": {
+   "montant": 40,
+   "max": null,
+   "unite": "séjour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [
+   "certains-logements"
+  ],
+  "note": "Deux chambres réservées aux propriétaires de chiens."
+ },
+ {
+  "id": "hotel-chateau-de-planquery-planquery-14",
+  "supplement": "gratuit",
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 2,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "Plus sur accord ; 30 € de nettoyage si chien dans le lit."
+ },
+ {
+  "id": "hotel-chateau-des-jacobins-agen-47",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-chene-vert-rocher",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-cheval-blanc-barcelonnette",
+  "supplement": {
+   "montant": 12,
+   "max": 15,
+   "unite": "jour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "12 € ou 15 € selon les sources."
+ },
+ {
+  "id": "hotel-cheval-blanc-cognac",
+  "supplement": {
+   "montant": 6,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-citadelle-port-louis-56",
+  "supplement": {
+   "montant": 15,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-cite-carcassonne-mgallery",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [
+   "pas-restaurant"
+  ],
+  "note": ""
+ },
+ {
+  "id": "hotel-cite-royale-loches-37",
+  "supplement": {
+   "montant": 15,
+   "max": 25,
+   "unite": "nuit"
+  },
+  "poidsMax": 70,
+  "taille": null,
+  "nombreMax": 1,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [
+   "certains-logements"
+  ],
+  "note": "Tarifs divergents : 15 €/nuit ou 25 €/jour."
+ },
+ {
+  "id": "hotel-clos-badan-agencourt",
+  "supplement": {
+   "montant": 10,
+   "max": 12,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "Pas en salle de petit-déjeuner ; terrasse acceptée."
+ },
+ {
+  "id": "hotel-clos-sainte-marie-nevers",
+  "supplement": {
+   "montant": 8,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-colombier-suites-colmar-68",
+  "supplement": {
+   "montant": 25,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-confort-hotel-thouars",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-cote-saint-jacques-joigny",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-de-bordeaux-gramat",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-de-bourgogne-macon-71",
+  "supplement": {
+   "montant": 12,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-de-cambis-avignon",
+  "supplement": {
+   "montant": 10,
+   "max": 18,
+   "unite": "jour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "18 € selon l'hôtel, 10 € selon Best Western."
+ },
+ {
+  "id": "hotel-de-clisson-saint-brieuc-22",
+  "supplement": {
+   "montant": 10,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 1,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-de-france-auch",
+  "supplement": {
+   "montant": 11,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-de-france-loches-37",
+  "supplement": {
+   "montant": 8,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-de-france-mende",
+  "supplement": "gratuit",
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-de-france-montargis-45",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-de-france-pamiers",
+  "supplement": {
+   "montant": 10,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-de-france-rochechouart",
+  "supplement": {
+   "montant": 6,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": "non",
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-de-l-ocean-concarneau-29",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-de-la-baie-ploubazlanec-22",
+  "supplement": {
+   "montant": 8,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-de-la-cite-saint-malo-35",
+  "supplement": {
+   "montant": 10,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-de-la-clape-narbonne-plage",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-de-la-demi-lune-lannemezan",
+  "supplement": {
+   "montant": 5,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [
+   "pas-restaurant"
+  ],
+  "note": ""
+ },
+ {
+  "id": "hotel-de-la-gare-bellac",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-de-la-mer-blonville-sur-mer",
+  "supplement": {
+   "montant": 15,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-de-la-plage-crozon",
+  "supplement": {
+   "montant": 5,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-de-la-plage-dieppe",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": "refusées",
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-de-la-plage-fecamp-76",
+  "supplement": {
+   "montant": 10,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-de-la-plage-soorts-hossegor",
+  "supplement": {
+   "montant": 20,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": "petits",
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-de-la-poste-malbuisson",
+  "supplement": {
+   "montant": 15,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-de-la-poste-mortain-bocage-50",
+  "supplement": {
+   "montant": 9,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-de-la-poste-pontgibaud",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-de-la-poste-valloire",
+  "supplement": {
+   "montant": 8,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-de-leurope-castres",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-de-normandie-arromanches-les-bains",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-de-paris-chatel-guyon",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": "non",
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-deltour-brives-charensac",
+  "supplement": {
+   "montant": 6,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-des-2-golfs-port-leucate",
+  "supplement": {
+   "montant": 8,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 1,
+  "categories": null,
+  "chienSeul": "non",
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-des-bains-granville-50",
+  "supplement": {
+   "montant": 12.5,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-des-cygnes-evian-les-bains",
+  "supplement": "gratuit",
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-des-dromonts-avoriaz",
+  "supplement": {
+   "montant": 30,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 1,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "Pas dans les espaces communs."
+ },
+ {
+  "id": "hotel-des-ducs-alencon-61",
+  "supplement": {
+   "montant": 20,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": 35,
+  "taille": null,
+  "nombreMax": 2,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-des-ducs-dijon-21",
+  "supplement": {
+   "montant": 15,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "Pas dans l'espace petit-déjeuner."
+ },
+ {
+  "id": "hotel-des-pins-lege-cap-ferret",
+  "supplement": {
+   "montant": 15,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-des-princes-chambery",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [
+   "certains-logements"
+  ],
+  "note": ""
+ },
+ {
+  "id": "hotel-deux-forts-salins-les-bains",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-deux-nations-luchon",
+  "supplement": "gratuit",
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-domaine-divonne",
+  "supplement": {
+   "montant": 25,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 1,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [
+   "pas-restaurant"
+  ],
+  "note": ""
+ },
+ {
+  "id": "hotel-domaine-du-reginu-feliceto-2b",
+  "supplement": {
+   "montant": 10,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-domaine-golf-roncemay-chassy",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-domaine-golf-saint-lazare-limoges",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-donjon-domaine-saint-clair-etretat-76",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "Gratuit selon les offices de tourisme, à confirmer."
+ },
+ {
+  "id": "hotel-dormy-house-etretat-76",
+  "supplement": {
+   "montant": 25,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-du-beryl-lons-le-saunier",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-du-casino-saint-valery-en-caux-76",
+  "supplement": {
+   "montant": 16,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-du-centre-tende",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": "non",
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-du-chateau-beynac-et-cazenac",
+  "supplement": {
+   "montant": 8,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-du-chateau-dinan-22",
+  "supplement": {
+   "montant": 15,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-du-cygne-yssingeaux",
+  "supplement": "gratuit",
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-du-fornet-val-d-isere",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-du-futuroscope-chasseneuil-du-poitou",
+  "supplement": "gratuit",
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": "non",
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-du-lion-vesoul",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-du-mail-angers-49",
+  "supplement": {
+   "montant": 15,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-du-mas-vinassan",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-du-midi-palavas-les-flots",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-du-nord-saint-flour",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "4 € selon Auvergne-Rhône-Alpes Tourisme, à confirmer."
+ },
+ {
+  "id": "hotel-du-palais-biarritz",
+  "supplement": {
+   "montant": 65,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": 30,
+  "taille": null,
+  "nombreMax": 1,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [
+   "pas-restaurant",
+   "pas-piscine"
+  ],
+  "note": "Restaurant interdit : La Rotonde ; spa et club impérial aussi."
+ },
+ {
+  "id": "hotel-du-parc-euromedecine-montpellier",
+  "supplement": {
+   "montant": 10,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-du-parc-soorts-hossegor",
+  "supplement": {
+   "montant": 7,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 1,
+  "categories": "refusées",
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-du-parc-yssingeaux",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-du-poete-aix-les-bains",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-du-pont-ascain",
+  "supplement": {
+   "montant": 9,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-du-port-port-la-nouvelle",
+  "supplement": {
+   "montant": 5,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-du-port-sarzeau-56",
+  "supplement": {
+   "montant": 10,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-du-rempart-sancerre-18",
+  "supplement": null,
+  "poidsMax": 10,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-du-saumon-verneuil-sur-avre-27",
+  "supplement": {
+   "montant": 15,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-duc-de-padoue-corte-2b",
+  "supplement": {
+   "montant": 15,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-ducs-nevers",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-echappee-belle-isle-jourdain",
+  "supplement": {
+   "montant": 20,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-ermitage-mont-saint-michel-beauvoir-50",
+  "supplement": {
+   "montant": 29,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-ermitage-saint-cyr-au-mont-d-or-69",
+  "supplement": {
+   "montant": 25,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 2,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "Admis au restaurant si calmes ; espace bien-être interdit."
+ },
+ {
+  "id": "hotel-escale-groix-56",
+  "supplement": {
+   "montant": 10,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-espace-morteau",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-europa-quiberon-56",
+  "supplement": {
+   "montant": 12,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [
+   "pas-restaurant"
+  ],
+  "note": ""
+ },
+ {
+  "id": "hotel-fer-a-cheval-yenne",
+  "supplement": {
+   "montant": 5,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-ferme-de-bourran-rodez",
+  "supplement": {
+   "montant": 5,
+   "max": null,
+   "unite": "séjour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-fesch-spa-ajaccio-2a",
+  "supplement": {
+   "montant": 10,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-flaubert-trouville-sur-mer",
+  "supplement": {
+   "montant": 15,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-formule-1-vesoul",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-galet-bleu-fouras",
+  "supplement": {
+   "montant": 15,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": 5,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-galion-saint-martin-de-re",
+  "supplement": {
+   "montant": 16,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-glann-ar-mor-arzon-56",
+  "supplement": {
+   "montant": 8,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-grand-aigle-villeneuve",
+  "supplement": {
+   "montant": 15,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-grand-cerf-spa-lyons-la-foret-27",
+  "supplement": {
+   "montant": 40,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-grand-cloche-dijon",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-grand-tonneau-or-belfort",
+  "supplement": {
+   "montant": 12.5,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-greet-montagnat",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-henry-ii-beaune",
+  "supplement": {
+   "montant": 20,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-hermitage-royan",
+  "supplement": {
+   "montant": 10,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 2,
+  "categories": "refusées",
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-hostellerie-bellevue-rocamadour",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-ibis-aurillac",
+  "supplement": {
+   "montant": 8,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-ibis-besancon-centre-la-city",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-ibis-besancon-centre-ville",
+  "supplement": {
+   "montant": 5,
+   "max": 10,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "5 € ou 10 € selon la version du site Accor."
+ },
+ {
+  "id": "hotel-ibis-biarritz-anglet-aeroport-anglet",
+  "supplement": {
+   "montant": 8,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "Montant selon l'office de tourisme seulement."
+ },
+ {
+  "id": "hotel-ibis-budget-ajaccio-2a",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-ibis-budget-amberieu-en-bugey",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "5 € par jour selon les offices, à confirmer."
+ },
+ {
+  "id": "hotel-ibis-budget-besancon-centre-gare",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-ibis-budget-pontarlier",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-ibis-budget-vienne-sud",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-ibis-colmar-centre-68",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-ibis-dijon-centre-clemenceau",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-ibis-dijon-gare",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-ibis-dijon-sud-perrigny-les-dijon",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-ibis-montauban",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-ibis-nevers",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": "non",
+  "zones": [
+   "pas-piscine"
+  ],
+  "note": "Interdits dans les cuisines, sur les lits et les meubles."
+ },
+ {
+  "id": "hotel-ibis-nimes-ouest",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-ibis-pontarlier",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-ibis-strasbourg-centre-gare-67",
+  "supplement": {
+   "montant": 10,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "Montant selon les offices, unités divergentes."
+ },
+ {
+  "id": "hotel-ibis-strasbourg-centre-petite-france-67",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-ibis-styles-ajaccio-napoleon-2a",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-ibis-styles-arcachon-gujan-mestras",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-ibis-styles-bayonne-centre-gare",
+  "supplement": {
+   "montant": 12,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-ibis-styles-besancon",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-ibis-styles-bourg-en-bresse-centre",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-ibis-styles-brive-la-gaillarde",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-ibis-styles-carcassonne-la-cite",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-ibis-styles-dijon-nord-valmy",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-ibis-styles-la-rochelle-centre",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-ibis-styles-porto-vecchio-2a",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-ibis-styles-prevessin-geneve-aeroport",
+  "supplement": null,
+  "poidsMax": 10,
+  "taille": null,
+  "nombreMax": 1,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-ibis-styles-saint-gilles-croix-de-vie",
+  "supplement": {
+   "montant": 9,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "Montant selon le portail régional seulement."
+ },
+ {
+  "id": "hotel-ibis-styles-saumur-gare-centre-49",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-ibis-styles-strasbourg-centre-gare-67",
+  "supplement": {
+   "montant": 10,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "Minimum indiqué par l'office de tourisme."
+ },
+ {
+  "id": "hotel-ibis-styles-strasbourg-centre-petite-france-67",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-ibis-vesoul",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-imperial-palace-annecy",
+  "supplement": {
+   "montant": 20,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": "oui",
+  "zones": [],
+  "note": "Admis au restaurant La Table et au Salon."
+ },
+ {
+  "id": "hotel-inn-design-alencon-61",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-inn-design-macon-sance-71",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-ithurria-ainhoa",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": "petits",
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-jacobines-chalon-sur-saone",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-jehan-de-beauce-chartres-28",
+  "supplement": {
+   "montant": 12,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-jules-verne-biarritz",
+  "supplement": {
+   "montant": 15,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "Par séjour ou par nuit selon les sources."
+ },
+ {
+  "id": "hotel-kloys-paimpol-22",
+  "supplement": {
+   "montant": 15,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-kyriad-belfort-centre-gare",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-kyriad-issoudun-36",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 2,
+  "categories": "refusées",
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-kyriad-lannion-perros-guirec-22",
+  "supplement": {
+   "montant": 10,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-kyriad-limoges-centre-gare-atrium",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 2,
+  "categories": "refusées",
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-kyriad-nevers-centre",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-kyriad-niort",
+  "supplement": {
+   "montant": 5,
+   "max": 7,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 2,
+  "categories": "refusées",
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-kyriad-nuits-saint-georges",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-kyriad-pontarlier",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 2,
+  "categories": "refusées",
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-kyriad-prestige-pau",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 2,
+  "categories": "refusées",
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-la-baine-capbreton",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-la-bergerie-saint-pierre-lafeuille",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-la-boule-dor-bressuire",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-la-cachette-arc-1600-bourg-saint-maurice",
+  "supplement": {
+   "montant": 15,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hotel-la-chaumiere-tournon-sur-rhone",
+  "supplement": {
+   "montant": 5,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "Gratuit au restaurant."
+ },
+ {
+  "id": "hotel-la-cognette-issoudun-36",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ }
+]
