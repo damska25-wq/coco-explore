@@ -127,3 +127,5 @@
 - dogwash-washme-pierres-28 : « installée » contre « prévue en 2026 ».
 - Zoomalia Azay-le-Brûlé, Flourens, Barbezieux, Bergerac, Bressuire : dog wash annoncé sans preuve sur la page du magasin.
 - **dogwash-washme-moyenmoutier-88 : supermarché hôte peut-être fermé en juin 2026, à vérifier.**
+- **Doggy Spa Besançon : présenté ouvert, Google Maps « fermé définitivement » — à vérifier en priorité.**
+- Zoomalia Lannemezan, Terrasson-Lavilledieu, Villeneuve-sur-Lot : dog wash annoncé sans preuve sur la page du magasin.
