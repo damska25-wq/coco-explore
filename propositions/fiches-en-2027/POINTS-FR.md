@@ -54,3 +54,6 @@
 - plages-gold-beach-ver-sur-mer-14 : formule sur Arromanches dépassée.
 - plages-granville-50 : Normandie Tourisme « dès le 15 septembre » contre interdiction jusqu'au 15 septembre.
 - **plages-villers-sur-mer-14 : titre et résumé « libre » hors saison alors que l'arrêté de 2021 impose la laisse (à corriger en priorité).**
+- (corrigé le 23/12) Wash.ME Jarnac, La Roche-Chalais, Port-Jérôme : paragraphes non refermés.
+- **plage-le-havre-76 : « baignade des humains autorisée du 1er octobre au 31 mars » semble inversé (à vérifier en priorité).**
+- plage-quiberville-76 : parking, sanitaires et falaises répétés dans deux paragraphes.
