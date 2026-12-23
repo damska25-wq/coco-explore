@@ -93,3 +93,5 @@
 - lac-disaby-beaucens : laisse « recommandée » contre obligatoire.
 - lac-etang-des-bois-vieilles-maisons-sur-joudry-45 : « samedi 30 août 2026 » (dimanche ; date passée).
 - lac-etang-vaux-la-collancelle-58 : sentier 2,2 km (encadré) contre 1,5 km.
+- lac-narlay-le-frasnois-39 : camping interdit contre « petit camping nature » ; répétition « Montagnes du Jura ».
+- lac-hommes-37 : baignade « gratuite toute l'année » contre saison surveillée.
