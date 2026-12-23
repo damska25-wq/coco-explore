@@ -1,0 +1,2522 @@
+[
+{
+"url": "/fiche-lac-saintcassien",
+"title": "Lac de Saint-Cassien avec chien : laisse, baignade interdite",
+"lieu": "Montauroux / Tanneron / Callian (Var)",
+"dep": "83",
+"regle": "toute-annee",
+"chiens": "Autorisés tenus en laisse sur les plages (office de tourisme du Pays de Fayence), y compris la plage surveillée de Tanneron ; laisse obligatoire sur le biotope de Fondurane",
+"resa": false
+},
+{
+"url": "/fiche-lac-au-duc-ploermel-56",
+"title": "Lac au Duc (Ploërmel) avec chien : plage interdite",
+"lieu": "Ploërmel / Taupont (56800)",
+"dep": "56",
+"regle": "zones",
+"chiens": "",
+"resa": false
+},
+{
+"url": "/fiche-etang-cantache-champeaux-35",
+"title": "Étang de la Cantache (Champeaux) avec chien : animaux acceptés",
+"lieu": "Champeaux (35500), secteur de Vitré",
+"dep": "35",
+"regle": "toute-annee",
+"chiens": "Animaux acceptés sur le circuit « Le barrage de la Cantache » (Ille-et-Vilaine Tourisme). Aucune règle de laisse publiée par la source ; le parcours longe une réserve ornithologique, garde ton chien près de toi",
+"resa": false
+},
+{
+"url": "/fiche-lac-etang-des-landes-lussat",
+"title": "Étang des Landes (Lussat) avec chien : sentier balisé en laisse",
+"lieu": "Lussat, Ceyroux",
+"dep": "23",
+"regle": "toute-annee",
+"chiens": "Chiens tenus en laisse obligatoirement, interdiction de quitter les chemins balisés (règlement de la réserve)",
+"resa": false
+},
+{
+"url": "/fiche-lac-melo-restonica-corte-2b",
+"title": "Lac de Melo (Restonica, Corte) : lac glaciaire à 1 711 m",
+"lieu": "Corte (20250), vallée de la Restonica",
+"dep": "2B",
+"regle": "incertain",
+"chiens": "",
+"resa": false
+},
+{
+"url": "/fiche-lac-aqualoisirs-seyssel",
+"title": "Base Aqualoisirs (Seyssel) avec chien : en laisse, interdit dans l'eau",
+"lieu": "Seyssel",
+"dep": "01",
+"regle": "zones",
+"chiens": "« Animaux acceptés », tenus en laisse (Auvergne-Rhône-Alpes Tourisme, fiche renseignée par Haut-Rhône Tourisme). Arrêté municipal du 21 mai 2025 : baignade interdite à tous les animaux dans le plan d'eau aménagé, chiens interdits sur la partie centrale, divaga",
+"resa": false
+},
+{
+"url": "/fiche-etang-tamnies",
+"title": "Étang de Tamniès avec chien : en laisse sur l'herbe, pas à l'eau",
+"lieu": "Tamniès",
+"dep": "24",
+"regle": "zones",
+"chiens": "Accepté en laisse sur les parties en herbe ; baignade du chien dans l'étang non autorisée (commune de Tamniès)",
+"resa": false
+},
+{
+"url": "/fiche-lac-soustons",
+"title": "Lac de Soustons avec chien : en laisse, baignade déconseillée",
+"lieu": "Soustons",
+"dep": "40",
+"regle": "toute-annee",
+"chiens": "Tenus en laisse autour des étangs de Soustons et de l'Étang Blanc (Seignosse), selon « Les mascottes en vacances 2026 » de l'Office de Tourisme Landes Atlantique Sud (version du 13/06/2026) ",
+"resa": false
+},
+{
+"url": "/fiche-lac-de-villefranche-de-panat",
+"title": "Lac de Villefranche-de-Panat avec chien : en laisse, plages interdites",
+"lieu": "Villefranche-de-Panat / Alrance",
+"dep": "12",
+"regle": "zones",
+"chiens": "Tenus en laisse sur le sentier du tour du lac et à la tour de Peyrebrune, interdits sur les plages (Tourisme Aveyron, office de tourisme Pareloup Lévézou). Accès à l'eau facile tout autour du lac",
+"resa": false
+},
+{
+"url": "/fiche-etang-laurenti-donezan",
+"title": "Lac du Laurenti (Donezan) avec chien : en laisse obligatoire",
+"lieu": "Donezan, secteur Le Pla / Mijanès",
+"dep": "09",
+"regle": "toute-annee",
+"chiens": "",
+"resa": false
+},
+{
+"url": "/fiche-lac-fabreges-laruns",
+"title": "Lac de Fabrèges (Laruns) : accès libre, village d'Artouste",
+"lieu": "Laruns",
+"dep": "64",
+"regle": "incertain",
+"chiens": "L'office de tourisme ne publie pas de règle pour le lac, qu'il situe en plein cœur du Parc national, où les chiens sont interdits même en laisse, sauf sur la RD934 (du pont de Socques à la frontière) et ses aires de stationnement connexes, en laisse",
+"resa": false
+},
+{
+"url": "/fiche-lac-des-vaches-pralognan",
+"title": "Lac des Vaches (Pralognan) avec chien : accès interdit (Parc de la Vanoise)",
+"lieu": "Pralognan-la-Vanoise, cœur du Parc national de la Vanoise",
+"dep": "73",
+"regle": "interdit",
+"chiens": "Non acceptés : « Accueil des animaux : non » (office de tourisme de Pralognan) ; les chiens sont interdits dans le cœur du Parc national de la Vanoise, les seules exceptions sont les chiens d'assistance et de troupeau",
+"resa": false
+},
+{
+"url": "/fiche-lac-de-villerest-base-loisirs-chien",
+"title": "Lac de Villerest avec chien : laisse obligatoire",
+"lieu": "Villerest, Commelle-Vernay, Saint-Jean-Saint-Maurice-sur-Loire, Bully, Saint-Priest-la-Roche",
+"dep": "42",
+"regle": "toute-annee",
+"chiens": "",
+"resa": false
+},
+{
+"url": "/fiche-lac-etang-noir-seignosse",
+"title": "Étang Noir (Seignosse) : réserve naturelle et passerelle sur caillebotis",
+"lieu": "Seignosse / Tosse",
+"dep": "40",
+"regle": "incertain",
+"chiens": "Sources officielles divergentes : « animaux non admis » selon Tourisme Landes (comité départemental du tourisme) et Landes Atlantique Sud, « chien autorisé tenu en laisse » selon l'annuaire des acteurs du Département des Landes. Appelle la réserve avant de ven",
+"resa": false
+},
+{
+"url": "/fiche-lac-ansabere-lescun",
+"title": "Lac d'Ansabère (Lescun) avec chien : en laisse, patous",
+"lieu": "Lescun",
+"dep": "64",
+"regle": "toute-annee",
+"chiens": "Laisse obligatoire selon l'office de tourisme des Pyrénées béarnaises ; son guide situe l'interdiction du Parc national au sud de la vallée d'Aspe et au Somport",
+"resa": false
+},
+{
+"url": "/fiche-lac-de-la-thuile",
+"title": "Lac de la Thuile avec chien : tour du lac en laisse",
+"lieu": "La Thuile, Massif des Bauges",
+"dep": "73",
+"regle": "toute-annee",
+"chiens": "Autorisés tenus en laisse ; lâcher de chiens interdit ; ramassage des déjections obligatoire (règlement de la mairie)",
+"resa": false
+},
+{
+"url": "/fiche-lac-panneciere-58",
+"title": "Lac de Pannecière (Montigny-en-Morvan) avec chien : animaux bienvenus",
+"lieu": "Montigny-en-Morvan / Chaumard (58120)",
+"dep": "58",
+"regle": "toute-annee",
+"chiens": "« Animaux bienvenus » sur la fiche Baignade au Lac de Pannecière de l'ADT 58 (relayée par Bourgogne Tourisme et le Parc du Morvan) ; aucune autre précision publiée (laisse, zones, saison). Garde ton chien près de toi, surtout près de l'eau",
+"resa": false
+},
+{
+"url": "/fiche-lac-des-lones-pontcharra",
+"title": "Lac des Lônes (Pontcharra) avec chien : en laisse, interdit de nager",
+"lieu": "Pontcharra, vallée du Grésivaudan",
+"dep": "38",
+"regle": "toute-annee",
+"chiens": "",
+"resa": false
+},
+{
+"url": "/fiche-etang-garbet-aulus-les-bains",
+"title": "Étang du Garbet (Aulus-les-Bains) avec chien : laisse conseillée, patous",
+"lieu": "Aulus-les-Bains, vallée d'Aulus",
+"dep": "09",
+"regle": "toute-annee",
+"chiens": "",
+"resa": false
+},
+{
+"url": "/fiche-lac-mortes-chapelle-des-bois-25",
+"title": "Lac des Mortes (Chapelle-des-Bois) avec chien : laisse, baignade interdite",
+"lieu": "Chapelle-des-Bois (Doubs)",
+"dep": "25",
+"regle": "toute-annee",
+"chiens": "Autorisés mais impérativement en laisse (Montagnes du Jura) ; rester sur les sentiers balisés (communes de Bellefontaine et de Chapelle-des-Bois)",
+"resa": false
+},
+{
+"url": "/fiche-lac-cavayere-carcassonne",
+"title": "Lac de la Cavayère (Carcassonne) avec chien : en laisse, plages interdites",
+"lieu": "Carcassonne",
+"dep": "11",
+"regle": "zones",
+"chiens": "« Les chiens tenus en laisse sont acceptés (sauf sur les plages) » (office de tourisme de Carcassonne). Balade autour du lac de 5 km, environ 1h de marche",
+"resa": false
+},
+{
+"url": "/fiche-lac-de-la-thesauque-nailloux",
+"title": "Lac de la Thésauque (Nailloux) avec chien : en laisse, hors zones nautiques",
+"lieu": "Nailloux",
+"dep": "31",
+"regle": "zones",
+"chiens": "« Animaux admis en dehors des zones d'activités aquatiques, chiens en laisse » (exploitant, Aquaparc Toulouse)",
+"resa": false
+},
+{
+"url": "/fiche-lac-chemille-sur-indrois-37",
+"title": "Lac de Chemillé-sur-Indrois avec chien : acceptés, baignade interdite",
+"lieu": "Chemillé-sur-Indrois (37460), base de loisirs",
+"dep": "37",
+"regle": "toute-annee",
+"chiens": "Animaux acceptés à la base de loisirs, à la base nautique et au parc aventure (Touraine Val de Loire) ; modalités (laisse, espaces) à demander au prestataire. Aucune règle chiens publiée pour la plage : évite-la en saison et garde-le en laisse sur la base",
+"resa": false
+},
+{
+"url": "/fiche-lac-hommes-37",
+"title": "Lac d'Hommes avec chien : en laisse, plage et baignade interdites",
+"lieu": "48 chemin des lacs, 37340 Hommes",
+"dep": "37",
+"regle": "zones",
+"chiens": "Arrêté du Département d'Indre-et-Loire : chiens et autres animaux domestiques tenus en laisse sur le parking, les sentiers et les espaces aménagés ; interdits sur la plage, dans et aux abords du bassin n°4 et dans la zone de baignade ; déjections à ramasser",
+"resa": false
+},
+{
+"url": "/fiche-lac-hourtin-carcans",
+"title": "Lac d'Hourtin-Carcans avec chien : laisse, zones de baignade interdites",
+"lieu": "Hourtin / Carcans",
+"dep": "33",
+"regle": "zones",
+"chiens": "",
+"resa": false
+},
+{
+"url": "/fiche-lac-terre-dauge-pont-leveque-14",
+"title": "Lac de Terre d'Auge (Pont-l'Évêque) avec chien : laisse, plage interdite",
+"lieu": "Pont-l'Évêque (14130)",
+"dep": "14",
+"regle": "zones",
+"chiens": "",
+"resa": false
+},
+{
+"url": "/fiche-plan-eau-villiers-sur-loir-41",
+"title": "Plan d'eau de Villiers-sur-Loir avec chien : laisse obligatoire",
+"lieu": "Villiers-sur-Loir, près de Vendôme",
+"dep": "41",
+"regle": "zones",
+"chiens": "« Les chiens doivent être tenus en laisse » (règlement affiché par Territoires vendômois, gestionnaire). La fiche officielle du ministère de la Santé classe la zone de baignade comme interdite aux animaux. Feux de camp et barbecues interdits",
+"resa": false
+},
+{
+"url": "/fiche-lac-narlay-le-frasnois-39",
+"title": "Lac de Narlay (Le Frasnois) avec chien : laisse, baignade interdite",
+"lieu": "Le Frasnois (Jura)",
+"dep": "39",
+"regle": "toute-annee",
+"chiens": "À tenir en laisse, sur les sentiers balisés (Montagnes du Jura, Jura Tourisme)",
+"resa": false
+},
+{
+"url": "/fiche-lac-du-poursollet-livet-et-gavet",
+"title": "Lac du Poursollet avec chien : laisse obligatoire, zone protégée",
+"lieu": "Livet-et-Gavet / La Morte, massif du Taillefer",
+"dep": "38",
+"regle": "toute-annee",
+"chiens": "Obligatoirement tenus en laisse dans cette zone naturelle protégée, sans sortir des sentiers (office de tourisme de l'Alpe du Grand Serre / Matheysine Tourisme)",
+"resa": false
+},
+{
+"url": "/fiche-lac-de-champos-saint-donat",
+"title": "Lac de Champos (Saint-Donat) avec chien : en laisse, baignade du chien interdite",
+"lieu": "Saint-Donat-sur-l'Herbasse, Drôme des Collines",
+"dep": "26",
+"regle": "toute-annee",
+"chiens": "Admis tenus en laisse et vaccinés ; baignade des chiens et autres animaux formellement interdite dans le lac (règlement intérieur, art. 7 et 9)",
+"resa": false
+},
+{
+"url": "/fiche-lac-plan-eau-saint-genou-36",
+"title": "Plan d'eau de Saint-Genou avec chien : tour du lac, plage interdite",
+"lieu": "36500 Saint-Genou",
+"dep": "36",
+"regle": "zones",
+"chiens": "Interdits sur la plage, autorisés sur la base de loisirs et autour du plan d'eau (site officiel du plan d'eau)",
+"resa": false
+},
+{
+"url": "/fiche-lac-caniel-vittefleur-76",
+"title": "Lac de Caniel (Vittefleur) avec chien : laisse, plage interdite",
+"lieu": "Vittefleur, entre Vittefleur et Cany-Barville",
+"dep": "76",
+"regle": "zones",
+"chiens": "Acceptés sur le site s'ils sont tenus en laisse ; non autorisés sur les activités ni sur la plage (dépliant 2026 de la Communauté de communes)",
+"resa": false
+},
+{
+"url": "/fiche-lac-de-lessy-chien",
+"title": "Lac de Lessy avec chien : en laisse, baignade interdite",
+"lieu": "Massif des Bornes, Glières-Val-de-Borne",
+"dep": "74",
+"regle": "toute-annee",
+"chiens": "Autorisés, en laisse obligatoire en raison des troupeaux (office de tourisme du Grand-Bornand)",
+"resa": false
+},
+{
+"url": "/fiche-lac-deux-amants-lery-poses-27",
+"title": "Lac des Deux Amants (Poses) avec chien : laisse, interdit sur les plages",
+"lieu": "Poses, base de loisirs de Léry-Poses",
+"dep": "27",
+"regle": "zones",
+"chiens": "Chiens autorisés sur le parc, tenus en laisse ; interdits sur les plages et dans les zones de baignade, pour la sécurité et l'hygiène (FAQ du parc)",
+"resa": false
+},
+{
+"url": "/fiche-etang-du-marais-mens",
+"title": "Étang du Marais (Mens) avec chien : acceptés, de préférence en laisse",
+"lieu": "Mens, Trièves",
+"dep": "38",
+"regle": "toute-annee",
+"chiens": "Acceptés, de préférence en laisse (Office de tourisme du Trièves)",
+"resa": false
+},
+{
+"url": "/fiche-lac-creno-soccia-2a",
+"title": "Lac de Creno (Orto) : randonnée depuis Soccia, baignade interdite",
+"lieu": "Orto (20125) — départ du sentier à Soccia",
+"dep": "2A",
+"regle": "incertain",
+"chiens": "Aucune règle chien officielle publiée ; site protégé (Natura 2000, surveillé par le Parc naturel régional de Corse) : garde ton chien en laisse",
+"resa": false
+},
+{
+"url": "/fiche-grand-lac-de-laffrey",
+"title": "Grand Lac de Laffrey avec chien : interdit, espace chiens à côté",
+"lieu": "Laffrey",
+"dep": "38",
+"regle": "interdit",
+"chiens": "Interdits au lac de Laffrey, comme les feux et barbecues (Grenoble Tourisme / Alpes Isère). La plage nord est aussi déclarée « animaux interdits » comme site de baignade. Baignade non surveillée",
+"resa": false
+},
+{
+"url": "/fiche-lac-salagou",
+"title": "Lac du Salagou (Clermont-l'Hérault) avec chien : en laisse",
+"lieu": "Clermont-l'Hérault / Octon / Liausson",
+"dep": "34",
+"regle": "zones",
+"chiens": "En laisse (et muselés selon catégorie) sur l'ensemble du site",
+"resa": false
+},
+{
+"url": "/fiche-lac-guerledan-22",
+"title": "Lac de Guerlédan avec chien : laisse, plage de Beau Rivage interdite l'été",
+"lieu": "Mûr-de-Bretagne / Caurel (22530)",
+"dep": "22",
+"regle": "zones",
+"chiens": "En laisse sur les sentiers ; aucun règlement chien publié par l'office de tourisme ou la commune",
+"resa": false
+},
+{
+"url": "/fiche-lac-du-laouzas-nages",
+"title": "Lac du Laouzas (Nages) avec chien : interdit à la base de loisirs",
+"lieu": "Nages, Haut-Languedoc",
+"dep": "81",
+"regle": "zones",
+"chiens": "Aucune règle officielle publiée pour les rives hors base de loisirs ; garde ton chien en laisse. Un camping voisin signale une zone réservée aux chiens ailleurs sur le lac (non confirmé par la commune)",
+"resa": false
+},
+{
+"url": "/fiche-lac-etang-grenetier-la-machine-58",
+"title": "Étang Grenetier (La Machine) avec chien : animaux bienvenus",
+"lieu": "La Machine (58260)",
+"dep": "58",
+"regle": "toute-annee",
+"chiens": "« Animaux bienvenus » pour la base de loisirs comme pour le camping attenant (portail ADT58)",
+"resa": false
+},
+{
+"url": "/fiche-lac-rille-37",
+"title": "Lac de Rillé : tour du lac balisé et réserve ornithologique",
+"lieu": "1 Digue de Pincemaille – D503, 37340 Rillé",
+"dep": "37",
+"regle": "incertain",
+"chiens": "Pas de règle chiens publiée par la commune, l'office de tourisme ou le Département. La fédération de pêche d'Indre-et-Loire, qui gère la pêche à Pincemaille, indique « les chiens seront tenus en laisse ». Réserve ornithologique, site Natura 2000 et Espace natu",
+"resa": false
+},
+{
+"url": "/fiche-lac-du-mole-chien",
+"title": "Lac du Môle (Ville-en-Sallaz) avec chien : animaux acceptés",
+"lieu": "Ville-en-Sallaz / La Tour",
+"dep": "74",
+"regle": "toute-annee",
+"chiens": "Bienvenus : cité par l'office de tourisme Môle & Brasses comme lieu idéal pour une pause au frais avec son chien, plusieurs accès à l'eau sur les berges en herbe",
+"resa": false
+},
+{
+"url": "/fiche-lac-lastioulles",
+"title": "Lac de Lastioulles (Trémouille) avec chien : interdit sur la plage surveillée",
+"lieu": "Trémouille / Madic",
+"dep": "15",
+"regle": "zones",
+"chiens": "",
+"resa": false
+},
+{
+"url": "/fiche-lac-de-lourdes",
+"title": "Lac de Lourdes avec chien : tour du lac oui, embarcadère interdit",
+"lieu": "Lourdes",
+"dep": "65",
+"regle": "zones",
+"chiens": "Tour du lac autorisé ; chiens interdits, même en laisse, dans la zone de l'embarcadère (pique-nique, aire de jeux, restaurant)",
+"resa": false
+},
+{
+"url": "/fiche-lac-saint-pardoux",
+"title": "Lac de Saint-Pardoux avec chien : en laisse, baignade aux Chabannes",
+"lieu": "Saint-Pardoux-le-Lac, Razès, Compreignac",
+"dep": "87",
+"regle": "zones",
+"chiens": "Autorisé sur tous les sites du lac, à condition d'être tenu en laisse (site officiel du lac)",
+"resa": false
+},
+{
+"url": "/fiche-lac-coulon-monflanquin",
+"title": "Lac de Coulon (Monflanquin) : plan d'eau de pêche au pied de la bastide",
+"lieu": "Monflanquin",
+"dep": "47",
+"regle": "incertain",
+"chiens": "Ni la commune ni l'office de tourisme ne publient de règle sur les chiens. Un annuaire non officiel (lacs-et-etangs-de-france.fr) les indique acceptés : non confirmé. Garde ton chien en laisse, surtout près des pêcheurs",
+"resa": false
+},
+{
+"url": "/fiche-etang-cousseau-lacanau",
+"title": "Étang de Cousseau (Lacanau) avec chien : réserve naturelle, en laisse",
+"lieu": "Lacanau",
+"dep": "33",
+"regle": "toute-annee",
+"chiens": "Admis tenus en laisse, toute l'année : le décret de la réserve interdit les chiens non tenus en laisse (SEPANSO, gestionnaire). Le topoguide officiel du sentier précise que les chiens en laisse sont autorisés sur tout le parcours",
+"resa": false
+},
+{
+"url": "/fiche-lac-bious-artigues-laruns",
+"title": "Lac de Bious-Artigues (Laruns) avec chien : en laisse jusqu'au lac Gentau",
+"lieu": "Laruns (Gabas)",
+"dep": "64",
+"regle": "toute-annee",
+"chiens": "",
+"resa": false
+},
+{
+"url": "/fiche-lac-des-confins-la-clusaz-chien",
+"title": "Lac des Confins (La Clusaz) avec chien : en laisse en continu",
+"lieu": "La Clusaz",
+"dep": "74",
+"regle": "toute-annee",
+"chiens": "Animaux acceptés selon l'office de tourisme de La Clusaz ; sur la fiche du tour du lac, « les chiens doivent être tenus en laisse en continu »",
+"resa": false
+},
+{
+"url": "/fiche-lac-de-luby-cazaubon",
+"title": "Lac de l'Uby (Cazaubon) avec chien : lac oui, parc de loisirs non",
+"lieu": "Cazaubon / Barbotan-les-Thermes",
+"dep": "32",
+"regle": "zones",
+"chiens": "Animaux acceptés autour du lac (Tourisme Gers) ; garde ton chien en laisse",
+"resa": false
+},
+{
+"url": "/fiche-lac-grand-lieu-bouaye-44",
+"title": "Lac de Grand-Lieu (Bouaye) avec chien : laisse sur le sentier de 1 km",
+"lieu": "Bouaye, Maison du Lac de Grand-Lieu",
+"dep": "44",
+"regle": "zones",
+"chiens": "Chiens tenus en laisse admis sur le sentier de 1 km qui relie le centre d'accueil au Pavillon ; refusés, même en laisse, dans le centre d'expositions et dans le Pavillon (règlement intérieur, octobre 2023)",
+"resa": false
+},
+{
+"url": "/fiche-lac-etangs-hollande-perray-78",
+"title": "Étangs de Hollande (Le Perray) avec chien : laisse, réserve naturelle",
+"lieu": "Le Perray-en-Yvelines (78610)",
+"dep": "78",
+"regle": "toute-annee",
+"chiens": "Admis tenus en laisse sur les sentiers de la réserve naturelle nationale des étangs et rigoles d'Yveline (décret n° 2021-404, article 5)",
+"resa": false
+},
+{
+"url": "/fiche-reserve-bout-lac-annecy",
+"title": "Réserve du Bout du Lac d'Annecy (Doussard) avec chien : interdit",
+"lieu": "Doussard, Haute-Savoie",
+"dep": "74",
+"regle": "interdit",
+"chiens": "INTERDITS strictement, même en laisse, dans toute la réserve naturelle du Bout du Lac d'Annecy",
+"resa": false
+},
+{
+"url": "/fiche-lac-feyt-servieres-le-chateau",
+"title": "Lac de Feyt (Servières-le-Château) avec chien : laisse, baignade interdite",
+"lieu": "Servières-le-Château",
+"dep": "19",
+"regle": "zones",
+"chiens": "Laisse obligatoire pour rejoindre la plage par le camping (Tourisme Corrèze)",
+"resa": false
+},
+{
+"url": "/fiche-lac-achard-chamrousse",
+"title": "Lac Achard (Chamrousse) avec chien : laisse obligatoire, baignade interdite",
+"lieu": "Chamrousse, massif de Belledonne",
+"dep": "38",
+"regle": "toute-annee",
+"chiens": "En laisse uniquement, sur les sentiers (Département de l'Isère, office de tourisme de Chamrousse). En été, évite le plateau de l'Arselle avec ton chien : tourbière protégée par arrêté préfectoral",
+"resa": false
+},
+{
+"url": "/fiche-lac-de-la-bancalie-terre-de-bancalie",
+"title": "Lac de la Bancalié (Terre-de-Bancalié) : baignade interdite, tour de 9,8 km",
+"lieu": "Terre-de-Bancalié",
+"dep": "81",
+"regle": "incertain",
+"chiens": "Aucune règle chien spécifique publiée pour le sentier : garde-le en laisse — et jamais de baignade ni d'eau du lac à boire",
+"resa": false
+},
+{
+"url": "/fiche-lac-de-deves-lapalud",
+"title": "Lac de Devès (Lapalud) avec chien : chiens interdits",
+"lieu": "Lapalud, Vaucluse",
+"dep": "84",
+"regle": "interdit",
+"chiens": "Interdits sur l'Espace de loisirs des Girardes (lac du Devès) : « la présence de nos amies les bêtes est interdite » (mairie de Lapalud, règlement intérieur)",
+"resa": false
+},
+{
+"url": "/fiche-etang-baron-buzancais-36",
+"title": "Étang Baron (Buzançais) avec chien : pas de règle publiée, laisse conseillée",
+"lieu": "36500 Buzançais",
+"dep": "36",
+"regle": "incertain",
+"chiens": "Aucune règle propre aux chiens publiée par la commune : garde-le en laisse, près des jeux d'enfants et des pêcheurs",
+"resa": false
+},
+{
+"url": "/fiche-lac-etang-vaux-la-collancelle-58",
+"title": "Étang de Vaux (La Collancelle) avec chien : en laisse sur les sentiers",
+"lieu": "La Collancelle (58110)",
+"dep": "58",
+"regle": "toute-annee",
+"chiens": "Chien tenu en laisse et sur les sentiers : consigne de l'office de tourisme Tannay-Brinon-Corbigny pour les sentiers nature des étangs de Baye, Vaux et la Perchette. Le Département ne publie pas de règlement chiens propre au site",
+"resa": false
+},
+{
+"url": "/fiche-etang-olivier-istres",
+"title": "Étang de l'Olivier (Istres) avec chien : en laisse, baignade interdite",
+"lieu": "Istres, relié à l'étang de Berre par le canal de Cascaveau",
+"dep": "13",
+"regle": "toute-annee",
+"chiens": "Balade possible autour de l'étang avec son chien ; l'office de tourisme d'Istres invite à toujours garder son animal en laisse (brochure Toutourisme), et le site est au cœur de la ville",
+"resa": false
+},
+{
+"url": "/fiche-miribel-jonage-69",
+"title": "Miribel-Jonage (Vaulx-en-Velin) avec chien : laisse, plages interdites",
+"lieu": "Vaulx-en-Velin / Décines-Charpieu / Jonage / Rillieux-la-Pape (69)",
+"dep": "69",
+"regle": "zones",
+"chiens": "",
+"resa": false
+},
+{
+"url": "/fiche-lac-saint-ferreol-revel",
+"title": "Lac de Saint-Ferréol (Revel) avec chien : laisse, baignade interdite",
+"lieu": "Revel",
+"dep": "31",
+"regle": "zones",
+"chiens": "La mairie demande de tenir les chiens en laisse aux abords du lac et de ne pas les laisser entrer dans l'eau ni en boire (communiqué du 21/07/2026)",
+"resa": false
+},
+{
+"url": "/fiche-lac-plan-eau-ferreols-digne-les-bains-04",
+"title": "Plan d'eau des Ferréols (Digne) avec chien : interdit, digue en laisse",
+"lieu": "Digne-les-Bains (04000)",
+"dep": "04",
+"regle": "zones",
+"chiens": "« L'introduction d'animaux est interdite sur le plan d'eau, sauf sur la voie de la digue en bordure de Bléone (piste cyclable) où les animaux domestiques doivent être obligatoirement tenus en laisse : l'usage de la laisse extensible à dérouleur automatique est",
+"resa": false
+},
+{
+"url": "/fiche-rives-sauvages-serre-poncon-prunieres-pontis",
+"title": "Rives de Serre-Ponçon (Prunières) avec chien : tolérés en laisse",
+"lieu": "Prunières et Pontis (Lac de Serre-Ponçon)",
+"dep": "05",
+"regle": "zones",
+"chiens": "Tolérés sur les plages et criques non aménagées et non surveillées, sous réserve des arrêtés municipaux et de la signalisation (office de tourisme de Serre-Ponçon). À Prunières, l'office cite les plages du Riou-Bourdou",
+"resa": false
+},
+{
+"url": "/fiche-lac-chauvet-picherande",
+"title": "Lac Chauvet (Picherande) avec chien : en laisse près des troupeaux",
+"lieu": "Picherande (63113)",
+"dep": "63",
+"regle": "toute-annee",
+"chiens": "« Acceptés : chiens tenus en laisse » (office de tourisme du Massif du Sancy) ; laisse indispensable avec les troupeaux à proximité",
+"resa": false
+},
+{
+"url": "/fiche-lac-rouffiac-angoisse",
+"title": "Lac de Rouffiac (Angoisse) avec chien : interdit sur la zone de baignade",
+"lieu": "Angoisse",
+"dep": "24",
+"regle": "zones",
+"chiens": "Animaux acceptés sur la base de loisirs ; chien interdit sur la zone de baignade, sauf Handichien (Département de la Dordogne)",
+"resa": false
+},
+{
+"url": "/fiche-lac-bariousses-treignac",
+"title": "Lac des Bariousses (Treignac) avec chien : accepté sauf sur la plage",
+"lieu": "Treignac",
+"dep": "19",
+"regle": "zones",
+"chiens": "Acceptés sur le site, sous ta responsabilité, sauf sur la plage (Station Sports Nature Vézère-Monédières, gestionnaire de la base)",
+"resa": false
+},
+{
+"url": "/fiche-lac-bouvante",
+"title": "Lac de Bouvante (Bouvante) : plus grand lac du Vercors, 18 ha",
+"lieu": "Bouvante, Vercors drômois",
+"dep": "26",
+"regle": "incertain",
+"chiens": "Le Parc du Vercors demande de garder les chiens en laisse « pour la tranquillité des troupeaux et de la faune sauvage » ; aucune règle propre au lac n'est publiée par la commune",
+"resa": false
+},
+{
+"url": "/fiche-lac-de-molieres",
+"title": "Lac de Molières avec chien : en laisse, plage et eau interdites",
+"lieu": "Molières",
+"dep": "82",
+"regle": "zones",
+"chiens": "Tenus en laisse, interdits dans l'espace plage et dans l'eau ; un espace ombragé leur est spécifiquement dédié (page de la base de loisirs sur ville-molieres.fr, reprise par l'office de tourisme Quercy Caussadais). Hors saison, accès libre aux promeneurs",
+"resa": false
+},
+{
+"url": "/fiche-plages-lac-nord-biscarrosse",
+"title": "Plages du lac de Biscarrosse avec chien : en laisse, horaires en été",
+"lieu": "Lac de Cazaux-Sanguinet, Biscarrosse (40600)",
+"dep": "40",
+"regle": "saisonnier",
+"chiens": "",
+"resa": false
+},
+{
+"url": "/fiche-base-de-loisirs-saint-nicolas-de-la-grave",
+"title": "Base de loisirs de Saint-Nicolas-de-la-Grave : plan d'eau, sans baignade",
+"lieu": "Saint-Nicolas-de-la-Grave",
+"dep": "82",
+"regle": "incertain",
+"chiens": "« Autorisés en laisse sur l'ensemble de la base de loisirs » (FAQ officielle) ; le règlement intérieur du Département précise que tous les chiens doivent être tenus en laisse sur toute la base et qu'ils sont interdits sur les aires de jeux d'enfants et les esp",
+"resa": false
+},
+{
+"url": "/fiche-lac-jablines-annet-77",
+"title": "Base de Jablines-Annet avec chien : laisse, interdit plages et eau",
+"lieu": "Jablines (77450)",
+"dep": "77",
+"regle": "zones",
+"chiens": "Tenus en laisse sur tout le domaine ; chiens de 1re et 2e catégorie interdits dans l'enceinte",
+"resa": false
+},
+{
+"url": "/fiche-etang-gabriere-linge-36",
+"title": "Étang de la Gabrière (Lingé) avec chien : en laisse, réserves interdites",
+"lieu": "36220 Lingé",
+"dep": "36",
+"regle": "zones",
+"chiens": "Pas de règle propre à l'étang publiée : garde-le en laisse. Interdit, même en laisse, dans les réserves naturelles voisines (Chérine)",
+"resa": false
+},
+{
+"url": "/fiche-lac-vouglans-maisod-39",
+"title": "Lac de Vouglans (Maisod) avec chien : interdit sur les plages surveillées",
+"lieu": "Maisod, Orgelet, La Tour-du-Meix (Jura)",
+"dep": "39",
+"regle": "zones",
+"chiens": "",
+"resa": false
+},
+{
+"url": "/fiche-lac-de-saint-andeol-marchastel",
+"title": "Lac de Saint-Andéol (Marchastel) avec chien : acceptés, baignade interdite",
+"lieu": "Marchastel, Aubrac lozérien",
+"dep": "48",
+"regle": "toute-annee",
+"chiens": "« Animaux acceptés » (fiche Lozère Tourisme du lac). Pas de baignade (voir ci-dessus). La laisse est conseillée pour protéger la faune qui niche au sol et à cause des troupeaux ; des interdictions ponctuelles en période de pâturage sont possibles sur certaines",
+"resa": false
+},
+{
+"url": "/fiche-lac-de-la-plagne-rosuel",
+"title": "Lac de la Plagne (Rosuel) avec chien : laisse, rive gauche seulement",
+"lieu": "Depuis le parking du refuge de Rosuel, Landry / Peisey-Nancroix",
+"dep": "73",
+"regle": "zones",
+"chiens": "Autorisés tenus en laisse de Rosuel jusqu'au refuge d'Entre-le-Lac, à condition de monter en restant rive gauche du Ponturin ; interdits au-delà (cœur du Parc national de la Vanoise)",
+"resa": false
+},
+{
+"url": "/fiche-lac-du-chevril-tignes",
+"title": "Lac du Chevril (Tignes) avec chien : hors Parc national, laisse conseillée",
+"lieu": "Barrage de Tignes, Tignes",
+"dep": "73",
+"regle": "toute-annee",
+"chiens": "Secteur hors Parc national et hors réserves : pas de restriction particulière selon l'office de tourisme de Tignes ; laisse fortement conseillée (troupeaux, faune)",
+"resa": false
+},
+{
+"url": "/fiche-lac-quinson",
+"title": "Lac de Quinson avec chien : en laisse, sentier du Garde Canal interdit",
+"lieu": "Basses Gorges du Verdon",
+"dep": "04",
+"regle": "zones",
+"chiens": "« Chiens obligatoirement en laisse » à la plage de Montmeyan, sur la rive de la retenue (Var Tourisme, juillet 2026). Sentier du Garde Canal (Basses Gorges, départ de Quinson) : chiens interdits, même en laisse (Alpes-de-Haute-Provence Tourisme). Animaux inter",
+"resa": false
+},
+{
+"url": "/fiche-etang-truite-pere-eugene-beaumont-les-valence",
+"title": "La Truite du Père Eugène avec chien : laisse, interdit côté baignade",
+"lieu": "Beaumont-lès-Valence",
+"dep": "26",
+"regle": "zones",
+"chiens": "",
+"resa": false
+},
+{
+"url": "/fiche-lac-de-la-sassiere",
+"title": "Lac de la Sassière (Tignes) avec chien : autorisé en laisse",
+"lieu": "Réserve naturelle nationale de la Grande Sassière, Tignes",
+"dep": "73",
+"regle": "toute-annee",
+"chiens": "Autorisés uniquement tenus en laisse dans la Réserve naturelle nationale de la Grande Sassière (règle distincte du cœur du Parc national, où ils sont interdits)",
+"resa": false
+},
+{
+"url": "/fiche-lacs-plan-amont-plan-aval-aussois",
+"title": "Plans d'Amont et d'Aval (Aussois) avec chien : interdit dans le Parc",
+"lieu": "Aussois",
+"dep": "73",
+"regle": "zones",
+"chiens": "",
+"resa": false
+},
+{
+"url": "/fiche-lac-base-loisirs-brou-28",
+"title": "Base de loisirs de Brou : étangs, parc aquatique et swin-golf",
+"lieu": "28160 Brou",
+"dep": "28",
+"regle": "incertain",
+"chiens": "Ni la ville ni l'office de tourisme ne publient de règle chien pour la base ; une source non officielle indique la laisse obligatoire sur le sentier de promenade et sur le swin-golf",
+"resa": false
+},
+{
+"url": "/fiche-lac-aubusson-auvergne-63",
+"title": "Lac d'Aubusson-d'Auvergne avec chien : en laisse, plage interdite",
+"lieu": "Aubusson-d'Auvergne (63120)",
+"dep": "63",
+"regle": "zones",
+"chiens": "« Les chiens doivent être tenus en laisse et sont interdits sur la plage » (fiche Puy-de-Dôme Tourisme / Maison du Tourisme du Livradois-Forez, mise à jour le 26 août 2026)",
+"resa": false
+},
+{
+"url": "/fiche-lac-graves-lascelle-15",
+"title": "Lac des Graves (Lascelle) : lac du domaine hôtelier, pêche no kill",
+"lieu": "Lascelle",
+"dep": "15",
+"regle": "incertain",
+"chiens": "L'hôtel du domaine accepte les animaux (supplément 8 €/séjour, office de tourisme du Pays d'Aurillac). Pas de règlement publié pour les berges : garde ton chien en laisse et demande la règle à l'accueil",
+"resa": false
+},
+{
+"url": "/fiche-lac-laives-base-nautique-71",
+"title": "Lacs de Laives avec chien : en laisse, zone de plage interdite",
+"lieu": "Laives (71240)",
+"dep": "71",
+"regle": "zones",
+"chiens": "",
+"resa": false
+},
+{
+"url": "/fiche-etang-jemaye-la-jemaye-ponteyraud",
+"title": "Grand Étang de la Jemaye avec chien : site départemental en laisse",
+"lieu": "La Jemaye-Ponteyraud",
+"dep": "24",
+"regle": "toute-annee",
+"chiens": "Animaux tenus en laisse (office de tourisme de la Vallée de l'Isle)",
+"resa": false
+},
+{
+"url": "/fiche-lac-de-lavalette-chien",
+"title": "Lac de Lavalette avec chien : interdit du 1er mai au 15 septembre",
+"lieu": "Lapte et Yssingeaux (43)",
+"dep": "43",
+"regle": "saisonnier",
+"chiens": "Non acceptés sur la base de loisirs du 1er mai au 15 septembre, en raison de problèmes passés de non-respect des règles avec des chiens sur cet espace public",
+"resa": false
+},
+{
+"url": "/fiche-lac-de-la-mirande-allevard",
+"title": "Lac de la Mirande (Allevard) avec chien : bienvenu en laisse",
+"lieu": "Allevard, Belledonne",
+"dep": "38",
+"regle": "toute-annee",
+"chiens": "Bienvenus sous ta vigilance et tenus en laisse (office de tourisme de Belledonne Chartreuse)",
+"resa": false
+},
+{
+"url": "/fiche-lac-montmeillan-montelimar",
+"title": "Lac de Montmeillan (Montélimar) avec chien : autorisé en laisse",
+"lieu": "Montélimar",
+"dep": "26",
+"regle": "toute-annee",
+"chiens": "Tenus en laisse, autorisés sur le site (Montélimar Agglomération)",
+"resa": false
+},
+{
+"url": "/fiche-etang-de-la-bonde-cabrieres-daigues",
+"title": "Étang de la Bonde (Cabrières-d'Aigues) avec chien : autorisé en laisse",
+"lieu": "Cabrières-d'Aigues / La Motte-d'Aigues, Luberon",
+"dep": "84",
+"regle": "toute-annee",
+"chiens": "Acceptés toute l'année ; laisse en principe obligatoire autour de l'étang ; trempette des pattes et baignade complète autorisées (page « Chiens autorisés » du site de l'étang)",
+"resa": false
+},
+{
+"url": "/fiche-lac-sainte-croix",
+"title": "Lac de Sainte-Croix avec chien : laisse, plage Margaridon interdite",
+"lieu": "Frontière Var / Alpes-de-Haute-Provence, ~1h30 de la côte",
+"dep": "83",
+"regle": "zones",
+"chiens": "Aux Salles-sur-Verdon : autorisés en laisse sur toutes les plages sauf Margaridon (zone surveillée) ; ailleurs, règles fixées par chaque commune",
+"resa": false
+},
+{
+"url": "/fiche-lac-etang-chalette-sur-loing-45",
+"title": "Étang de Châlette-sur-Loing avec chien : plage et baignade interdites",
+"lieu": "45120 Châlette-sur-Loing",
+"dep": "45",
+"regle": "zones",
+"chiens": "« L'espace baignade et l'accès à la plage sont strictement interdits aux chiens et animaux domestiques (sauf chien d'aveugle et d'assistance) » (règlement intérieur, page « Baignade surveillée » de la mairie). Le reste de la base de loisirs n'est pas concerné ",
+"resa": false
+},
+{
+"url": "/fiche-serre-poncon",
+"title": "Lac de Serre-Ponçon avec chien : criques tolérées, plages interdites",
+"lieu": "Hautes-Alpes & Alpes-de-Haute-Provence",
+"dep": "05",
+"regle": "zones",
+"chiens": "",
+"resa": false
+},
+{
+"url": "/fiche-base-loisirs-xtrem-village-lamontjoie",
+"title": "X'trem Village (Lamontjoie) avec chien : acceptés, baignade interdite",
+"lieu": "Lamontjoie",
+"dep": "47",
+"regle": "toute-annee",
+"chiens": "« Chiens acceptés » (site officiel xtrem-village.com) ; « animaux bienvenus » sur les fiches Tourisme Lot-et-Garonne du camping et de la pêche",
+"resa": false
+},
+{
+"url": "/fiche-lacs-ayous-laruns",
+"title": "Lacs d'Ayous (Laruns) avec chien : en laisse jusqu'au lac Gentau",
+"lieu": "Laruns (Gabas)",
+"dep": "64",
+"regle": "zones",
+"chiens": "",
+"resa": false
+},
+{
+"url": "/fiche-lac-carces",
+"title": "Lac de Carcès avec chien : animaux interdits autour du lac",
+"lieu": "Provence Verte, ~45 min de la côte",
+"dep": "83",
+"regle": "interdit",
+"chiens": "INTERDITS autour du lac : « animaux de compagnie interdits autour du lac » (réglementation affichée par l'office de tourisme Provence Verte & Verdon)",
+"resa": false
+},
+{
+"url": "/fiche-etangs-de-la-serre",
+"title": "Étangs de la Serre avec chien : laisse obligatoire, baignade interdite",
+"lieu": "Courtenay / Arandon-Passins, Nord-Isère",
+"dep": "38",
+"regle": "toute-annee",
+"chiens": "Acceptés, obligatoirement tenus en laisse (Département de l'Isère)",
+"resa": false
+},
+{
+"url": "/fiche-lac-mouriscot-biarritz",
+"title": "Lac Mouriscot (Biarritz) avec chien : laisse, clairière sans laisse",
+"lieu": "Biarritz",
+"dep": "64",
+"regle": "toute-annee",
+"chiens": "",
+"resa": false
+},
+{
+"url": "/fiche-lac-causse-correzien",
+"title": "Lac du Causse Corrézien avec chien : en laisse, plages de baignade interdites",
+"lieu": "Lissac-sur-Couze",
+"dep": "19",
+"regle": "zones",
+"chiens": "",
+"resa": false
+},
+{
+"url": "/fiche-lac-destaing-val-dazun",
+"title": "Lac d'Estaing avec chien : en laisse, baignade interdite",
+"lieu": "Estaing (Val d'Azun)",
+"dep": "65",
+"regle": "zones",
+"chiens": "Animaux acceptés au lac ; tenus en laisse en zone pastorale ; interdits dans le cœur du Parc national (à environ 30 min de marche selon l'office de tourisme)",
+"resa": false
+},
+{
+"url": "/fiche-lac-boischenu-rochechouart",
+"title": "Plan d'eau de Boischenu (Rochechouart) avec chien : accepté",
+"lieu": "Rochechouart",
+"dep": "87",
+"regle": "toute-annee",
+"chiens": "« Animaux acceptés » (fiche officielle visitlimousin.com)",
+"resa": false
+},
+{
+"url": "/fiche-lac-enghien-enghien-les-bains-95",
+"title": "Lac d'Enghien (Enghien-les-Bains) avec chien : laisse, île interdite",
+"lieu": "Enghien-les-Bains",
+"dep": "95",
+"regle": "zones",
+"chiens": "Animaux acceptés (office de tourisme) ; la Ville rappelle que les chiens doivent être tenus en laisse et que les déjections doivent être ramassées",
+"resa": false
+},
+{
+"url": "/fiche-lac-boucles-seine-moisson-78",
+"title": "Île de loisirs de Moisson : chiens admis en laisse, baignade fermée",
+"lieu": "Moisson (78840)",
+"dep": "78",
+"regle": "incertain",
+"chiens": "Chiens admis tenus en laisse (règlements de pêche de l'île de loisirs, article « Les chiens seront admis, tenus en laisse » ; fiche Terres de Seine : animaux acceptés, chien tenu en laisse). Aucune règle publiée pour la plage elle-même : renseigne-toi à l'accu",
+"resa": false
+},
+{
+"url": "/fiche-etang-souge-41",
+"title": "Étang de Sougé avec chien : animaux acceptés",
+"lieu": "41800 Sougé",
+"dep": "41",
+"regle": "toute-annee",
+"chiens": "« Animaux acceptés » selon les fiches officielles de l'Office de Tourisme de Vendôme et de Val de Loire-Loir-et-Cher, sans précision sur la laisse",
+"resa": false
+},
+{
+"url": "/fiche-lac-sidiailles-18",
+"title": "Lac de Sidiailles avec chien : laisse partout, plage et eau interdites",
+"lieu": "18270 Sidiailles",
+"dep": "18",
+"regle": "zones",
+"chiens": "Laisse obligatoire sur l'ensemble du site ; chiens interdits sur la plage et dans l'eau (règlement intérieur 2026 de la base de loisirs)",
+"resa": false
+},
+{
+"url": "/fiche-plan-eau-ecueille-36",
+"title": "Plan d'eau d'Écueillé (Indre) : étang communal de pêche",
+"lieu": "36240 Écueillé",
+"dep": "36",
+"regle": "incertain",
+"chiens": "Aucune règle propre aux chiens n'est annoncée par la commune pour l'étang : garde-le en laisse près des pêcheurs. L'office de tourisme indique « animaux acceptés » pour le camping La Potinière voisin",
+"resa": false
+},
+{
+"url": "/fiche-lac-sille-sille-le-guillaume-72",
+"title": "Lac de Sillé (Sillé-le-Guillaume) avec chien : laisse, plage interdite",
+"lieu": "Sillé-le-Guillaume, forêt domaniale de Sillé",
+"dep": "72",
+"regle": "zones",
+"chiens": "Animaux acceptés tenus en laisse ; interdits sur la plage et dans l'eau (mairie, office de tourisme). Chiens de 1re catégorie interdits sur le site",
+"resa": false
+},
+{
+"url": "/fiche-lac-christus",
+"title": "Lac de Christus (Saint-Paul-lès-Dax) avec chien : baignade interdite, laisse conseillée",
+"lieu": "Saint-Paul-lès-Dax",
+"dep": "40",
+"regle": "incertain",
+"chiens": "La ville de Saint-Paul-lès-Dax ne publie pas de règle propre aux chiens pour le lac ; garde ton chien en laisse et respecte l'affichage à l'entrée du site",
+"resa": false
+},
+{
+"url": "/fiche-lac-cassiere-aydat-63",
+"title": "Lac de la Cassière (Aydat) avec chien : chiens non acceptés, baignade interdite",
+"lieu": "Aydat (63970)",
+"dep": "63",
+"regle": "interdit",
+"chiens": "",
+"resa": false
+},
+{
+"url": "/fiche-lac-etang-buzancais-esnard-36",
+"title": "Étang de Buzançais (Esnard) : plan d'eau de promenade",
+"lieu": "36500 Buzançais",
+"dep": "36",
+"regle": "incertain",
+"chiens": "Zone de parking appréciée des promeneurs de chiens selon des usagers (park4night) ; la commune ne publie pas de règle propre aux chiens pour ce plan d'eau : garde-le en laisse",
+"resa": false
+},
+{
+"url": "/fiche-lac-tolla-2a",
+"title": "Lac de Tolla : balade sur les berges et centre nautique",
+"lieu": "Tolla (20117)",
+"dep": "2A",
+"regle": "incertain",
+"chiens": "Ni la commune ni l'office de tourisme ne publient de règle chien : garde ton chien en laisse, surtout près des baigneurs et du centre nautique",
+"resa": false
+},
+{
+"url": "/fiche-lac-de-matemale",
+"title": "Lac de Matemale (Capcir) : tour du lac en forêt",
+"lieu": "Matemale / Les Angles, Capcir",
+"dep": "66",
+"regle": "incertain",
+"chiens": "Recommandé par l'office de tourisme des Angles pour une sortie avec ton chien ; certaines zones du lac permettent aux chiens de se baigner. Sur le site, le dépliant de la communauté de communes Pyrénées Catalanes demande de tenir son chien en laisse",
+"resa": false
+},
+{
+"url": "/fiche-lac-de-guery",
+"title": "Lac de Guéry avec chien : en laisse, baignade interdite",
+"lieu": "Orcival / Le Mont-Dore (63)",
+"dep": "63",
+"regle": "toute-annee",
+"chiens": "« Les chiens doivent être tenus en laisse » (office de tourisme Auvergne VolcanSancy), avec des troupeaux aux abords du lac",
+"resa": false
+},
+{
+"url": "/fiche-base-loisirs-orthez-biron",
+"title": "Base de loisirs Orthez-Biron avec chien : laisse, plage interdite",
+"lieu": "Orthez",
+"dep": "64",
+"regle": "zones",
+"chiens": "Autorisés en laisse sur la base de loisirs (parc autour d'un lac de 40 hectares)",
+"resa": false
+},
+{
+"url": "/fiche-lac-ilay-la-chaux-du-dombief-39",
+"title": "Lac d'Ilay (La Chaux-du-Dombief) avec chien : laisse, baignade à vérifier",
+"lieu": "La Chaux-du-Dombief (Jura)",
+"dep": "39",
+"regle": "toute-annee",
+"chiens": "Animaux bienvenus (Montagnes du Jura) ; les chiens doivent être tenus en laisse et ne pas approcher les animaux sauvages",
+"resa": false
+},
+{
+"url": "/fiche-lac-nino-albertacce-2b",
+"title": "Lac de Nino (Albertacce) : lac d'altitude, départ de Poppaghia",
+"lieu": "Albertacce (20224), Parc Naturel Régional de Corse",
+"dep": "2B",
+"regle": "incertain",
+"chiens": "Aucune règle spécifique aux chiens trouvée sur les pages du Parc naturel régional de Corse ni de l'agence du tourisme ; garde le tien en laisse (animaux en liberté autour du lac)",
+"resa": false
+},
+{
+"url": "/fiche-pas-des-ondes-remuzat",
+"title": "Pas des Ondes (Cornillon-sur-l'Oule) : plans d'eau et baignade surveillée",
+"lieu": "Cornillon-sur-l'Oule, Baronnies provençales (près de Rémuzat)",
+"dep": "26",
+"regle": "incertain",
+"chiens": "« Chiens acceptés en laisse » et acceptés au restaurant selon l'office de tourisme des Baronnies (fiche La Drôme Tourisme, mise à jour 08/07/2025) ; « non admis, même tenus en laisse en période estivale » sur les parcours d'orientation selon le Département ; u",
+"resa": false
+},
+{
+"url": "/fiche-lac-de-roybon",
+"title": "Lac de Roybon avec chien : plage interdite en été, côté D20 autorisé",
+"lieu": "Roybon, Chambaran",
+"dep": "38",
+"regle": "zones",
+"chiens": "",
+"resa": false
+},
+{
+"url": "/fiche-lac-plan-eau-forges-masseret",
+"title": "Plan d'eau des Forges (Masseret) : Pavillon Bleu, forêt de 100 ha",
+"lieu": "Masseret-Lamongerie",
+"dep": "19",
+"regle": "incertain",
+"chiens": "",
+"resa": false
+},
+{
+"url": "/fiche-coeur-parc-national-vanoise-chien",
+"title": "Cœur du Parc national de la Vanoise avec chien : accès interdit",
+"lieu": "Massif de la Vanoise (autour de Pralognan-la-Vanoise et Termignon)",
+"dep": "73",
+"regle": "interdit",
+"chiens": "",
+"resa": false
+},
+{
+"url": "/fiche-lac-etang-de-la-vallee-combreux-45",
+"title": "Étang de la Vallée (Combreux) avec chien : laisse, plage interdite",
+"lieu": "45530 Combreux",
+"dep": "45",
+"regle": "zones",
+"chiens": "« La présence d'animaux de compagnie, même tenus en laisse, est interdite sur la plage de sable pendant tout l'été. » En dehors, chiens tolérés uniquement en laisse (office de tourisme Val de Loire Forêt d'Orléans). Depuis le 12 août 2026 et jusqu'à nouvel ord",
+"resa": false
+},
+{
+"url": "/fiche-etang-chevre-la-boueixiere-35",
+"title": "Étang de Chevré (La Bouëxière) avec chien : règle non publiée, laisse conseillée",
+"lieu": "La Bouëxière (35340)",
+"dep": "35",
+"regle": "incertain",
+"chiens": "Aucune règle spécifique publiée par la commune ; garde-le en laisse, le sentier est partagé avec pêcheurs, VTT et familles",
+"resa": false
+},
+{
+"url": "/fiche-lac-aiguebelette",
+"title": "Lac d'Aiguebelette avec chien : plages interdites en été",
+"lieu": "Aiguebelette-le-Lac / Nances / Saint-Alban-de-Montbel / Lépin-le-Lac, Savoie",
+"dep": "73",
+"regle": "saisonnier",
+"chiens": "",
+"resa": false
+},
+{
+"url": "/fiche-lac-val-joyeux-chateau-la-valliere-37",
+"title": "Lac du Val Joyeux, Château-la-Vallière : tour du lac de 6 km, plage surveillée l'été",
+"lieu": "Château-la-Vallière (37330)",
+"dep": "37",
+"regle": "incertain",
+"chiens": "Garde-le en laisse sur le sentier, partagé avec pêcheurs et promeneurs",
+"resa": false
+},
+{
+"url": "/fiche-etang-de-soulcem",
+"title": "Étang de Soulcem (Auzat) avec chien : en laisse, baignade interdite",
+"lieu": "Auzat, vallée du Vicdessos",
+"dep": "09",
+"regle": "zones",
+"chiens": "",
+"resa": false
+},
+{
+"url": "/fiche-lac-artouste-laruns",
+"title": "Lac d'Artouste (Laruns) avec chien : en laisse, télécabine et train acceptés",
+"lieu": "Laruns (Fabrèges)",
+"dep": "64",
+"regle": "toute-annee",
+"chiens": "",
+"resa": false
+},
+{
+"url": "/fiche-lac-palisse-cros-de-georand",
+"title": "Lac de la Palisse (Cros-de-Géorand) avec chien : animaux acceptés",
+"lieu": "La Palisse, 07510 Cros-de-Géorand (Montagne d'Ardèche)",
+"dep": "07",
+"regle": "toute-annee",
+"chiens": "« Animaux acceptés » à l'espace de loisirs et à l'aire de pique-nique, accès libre et gratuit toute l'année (office de tourisme Montagne d'Ardèche)",
+"resa": false
+},
+{
+"url": "/fiche-base-de-loisirs-aigueleze-rivieres",
+"title": "Base de loisirs d'Aiguelèze (Rivières) avec chien : non accepté à la piscine flottante",
+"lieu": "Rivières, Vallée du Tarn",
+"dep": "81",
+"regle": "zones",
+"chiens": "NON acceptés à la baignade aménagée (piscine flottante), selon Tarn Tourisme ; « animaux acceptés » sur la fiche de l'espace de loisirs (Tourisme Occitanie, Toscane Occitane), mais « non » sur la fiche Tarn Tourisme de l'aire de pique-nique",
+"resa": false
+},
+{
+"url": "/fiche-lac-etang-des-aisses-la-ferte-saint-aubin-45",
+"title": "Étang des Aisses (La Ferté-Saint-Aubin)",
+"lieu": "45240 La Ferté-Saint-Aubin",
+"dep": "45",
+"regle": "incertain",
+"chiens": "Ni la commune, ni Tourisme Loiret, ni l'Office de Tourisme des Portes de Sologne ne publient de règle sur les chiens. Laisse conseillée ; respecte les panneaux affichés autour de l'étang",
+"resa": false
+},
+{
+"url": "/fiche-etang-moulin-neuf-argentre-du-plessis-35",
+"title": "Étang du Moulin Neuf (Argentré-du-Plessis) avec chien : en laisse",
+"lieu": "Argentré-du-Plessis (35370)",
+"dep": "35",
+"regle": "incertain",
+"chiens": "Aucune règle propre aux chiens publiée par la commune : garde-le en laisse, comme sur l'ensemble de l'espace public",
+"resa": false
+},
+{
+"url": "/fiche-lac-vassiviere-haute-vienne",
+"title": "Lac de Vassivière (Haute-Vienne) avec chien : laisse, plage d'Auphelle interdite",
+"lieu": "Peyrat-le-Château, Auphelle",
+"dep": "87",
+"regle": "zones",
+"chiens": "Accepté en laisse sur le site du lac, hors plage d'Auphelle (voir ci-dessous)",
+"resa": false
+},
+{
+"url": "/fiche-lac-de-vinca",
+"title": "Lac de Vinça avec chien : tour du lac, plage des Escoumes à éviter",
+"lieu": "La Devèze, Conflent",
+"dep": "66",
+"regle": "incertain",
+"chiens": "Fiche officielle du lac des Escoumes (Tourisme Pyrénées-Orientales) : « animaux non acceptés » ; aucune règle publiée pour le tour du lac ; laisse conseillée, évite la plage et la base de loisirs",
+"resa": false
+},
+{
+"url": "/fiche-lac-lavaud-gelade-royere-de-vassiviere",
+"title": "Lac de Lavaud-Gelade (Royère-de-Vassivière) : balade autour du lac",
+"lieu": "Royère-de-Vassivière, Saint-Marc-à-Loubaud",
+"dep": "23",
+"regle": "incertain",
+"chiens": "Aucune règle officielle publiée (commune, office de tourisme). Le règlement du parcours de pêche à la carpe indique « chiens non autorisés sur le site, ou uniquement tenus en laisse » : garde ton chien en laisse",
+"resa": false
+},
+{
+"url": "/fiche-lac-drennec-sizun-commana-29",
+"title": "Lac du Drennec (Sizun) : tour du lac de 6,4 km et deux plages",
+"lieu": "Sizun / Commana, Monts d'Arrée (29)",
+"dep": "29",
+"regle": "incertain",
+"chiens": "",
+"resa": false
+},
+{
+"url": "/fiche-lac-plage-aqualac-aix-les-bains-73",
+"title": "Plage Aqualac (Aix-les-Bains) avec chien : interdite aux animaux",
+"lieu": "Aix-les-Bains",
+"dep": "73",
+"regle": "interdit",
+"chiens": "Fiche de l'office de tourisme : « Animaux acceptés : Non » ; « les chiens d'assistance ou d'éveil sont acceptés »",
+"resa": false
+},
+{
+"url": "/fiche-lac-de-saint-apollinaire",
+"title": "Lac de Saint-Apollinaire avec chien : balade en laisse, pas de baignade",
+"lieu": "Saint-Apollinaire, Hautes-Alpes",
+"dep": "05",
+"regle": "toute-annee",
+"chiens": "En laisse au bord du lac. L'office de tourisme de Serre-Ponçon demande de ne pas faire baigner son chien dans les lacs d'altitude, milieux fragiles (livret « Serre-Ponçon avec votre chien » 2026)",
+"resa": false
+},
+{
+"url": "/fiche-etangs-apigne-rennes-le-rheu-35",
+"title": "Étangs d'Apigné (Rennes) avec chien : en laisse, évite la plage",
+"lieu": "Rennes / Le Rheu (35650)",
+"dep": "35",
+"regle": "zones",
+"chiens": "",
+"resa": false
+},
+{
+"url": "/fiche-lac-de-naussac",
+"title": "Lac de Naussac (Langogne) avec chien : rives oui, plage interdite",
+"lieu": "Naussac-Fontanes, à côté de Langogne",
+"dep": "48",
+"regle": "zones",
+"chiens": "« Les animaux sont acceptés » sur le lac (fiche Lozère Tourisme), mais « animaux non admis » sur la plage aménagée (fiche Lac de Naussac Plage, office de tourisme de Langogne). Conseil pratique relevé sur emmenetonchien.com : les chiens ne sont pas toujours bi",
+"resa": false
+},
+{
+"url": "/fiche-lac-etang-goulot-lormes-58",
+"title": "Étang du Goulot (Lormes) avec chien : animaux bienvenus, étang à sec",
+"lieu": "Lormes (58140)",
+"dep": "58",
+"regle": "toute-annee",
+"chiens": "« Animaux bienvenus » (office de tourisme Morvan Sommets et Grands Lacs et ADT58) ; la laisse n'est pas précisée par ces fiches, garde-le en laisse par courtoisie",
+"resa": false
+},
+{
+"url": "/fiche-lac-de-pont-de-salars",
+"title": "Lac de Pont-de-Salars avec chien : plages surveillées interdites",
+"lieu": "Pont-de-Salars",
+"dep": "12",
+"regle": "zones",
+"chiens": "Interdits sur les plages surveillées ; « en m'éloignant un peu et en étant très prudent je peux aussi profiter du lac » (Tourisme Aveyron, office de tourisme Pareloup Lévézou)",
+"resa": false
+},
+{
+"url": "/fiche-lac-laroque-timbaut",
+"title": "Lac de Laroque-Timbaut avec chien : animaux bienvenus, baignade interdite",
+"lieu": "Laroque-Timbaut",
+"dep": "47",
+"regle": "toute-annee",
+"chiens": "« Animaux bienvenus : oui » (fiche Tourisme Lot-et-Garonne du lac)",
+"resa": false
+},
+{
+"url": "/fiche-lac-lauzun",
+"title": "Lac de Lauzun avec chien : animaux bienvenus, lac de pêche (47)",
+"lieu": "Lauzun",
+"dep": "47",
+"regle": "toute-annee",
+"chiens": "« Animaux bienvenus : oui » (Tourisme Lot-et-Garonne). Aucune règle publiée sur la baignade des chiens",
+"resa": false
+},
+{
+"url": "/fiche-lac-bois-le-roi-77",
+"title": "Base de loisirs de Bois-le-Roi avec chien : en laisse, plage interdite",
+"lieu": "Bois-le-Roi (77590)",
+"dep": "77",
+"regle": "zones",
+"chiens": "Tenus en laisse en permanence sur toute l'île de loisirs (règlement intérieur, article 7)",
+"resa": false
+},
+{
+"url": "/fiche-lac-de-peyre-grand-bornand-chien",
+"title": "Lac de Peyre (Le Reposoir) avec chien : en laisse, baignade interdite",
+"lieu": "Le Reposoir, au-dessus du col de la Colombière",
+"dep": "74",
+"regle": "toute-annee",
+"chiens": "Admis, mais interdits de divaguer sans laisse dans l'alpage (arrêté municipal du Reposoir, 31/07/2025)",
+"resa": false
+},
+{
+"url": "/fiche-plan-eau-bozel-rives-du-doron",
+"title": "Plan d'eau de Bozel avec chien : laisse, plage et baignade interdites",
+"lieu": "Bozel, Vallée de Bozel",
+"dep": "73",
+"regle": "zones",
+"chiens": "",
+"resa": false
+},
+{
+"url": "/fiche-lac-moncontour-active-park-moncontour-86",
+"title": "Moncontour Active Park (86) avec chien : animaux bienvenus, plage non précisée",
+"lieu": "Moncontour (86330)",
+"dep": "86",
+"regle": "toute-annee",
+"chiens": "",
+"resa": false
+},
+{
+"url": "/fiche-lac-vassiviere-creuse",
+"title": "Lac de Vassivière (Creuse) avec chien : en laisse, interdit sur le sable",
+"lieu": "Royère-de-Vassivière, Broussas, Vauveix",
+"dep": "23",
+"regle": "zones",
+"chiens": "",
+"resa": false
+},
+{
+"url": "/fiche-pont-despagne-lac-de-gaube",
+"title": "Pont d'Espagne et lac de Gaube avec chien : en laisse du 1er mai au 31 oct.",
+"lieu": "Cauterets",
+"dep": "65",
+"regle": "saisonnier",
+"chiens": "",
+"resa": false
+},
+{
+"url": "/fiche-lac-capitello-restonica-corte-2b",
+"title": "Lac de Capitello (Corte) avec chien : en laisse, baignade interdite",
+"lieu": "Corte (20250), vallée de la Restonica",
+"dep": "2B",
+"regle": "toute-annee",
+"chiens": "Consigne du Parc naturel régional de Corse, relayée par l'office de tourisme du Centre Corse : garder les chiens en laisse ; la réglementation de la réserve naturelle ne mentionne pas les chiens",
+"resa": false
+},
+{
+"url": "/fiche-lac-de-la-gimone",
+"title": "Lac de la Gimone (Saint-Blancard) avec chien : animaux acceptés",
+"lieu": "Saint-Blancard / Cap d'Astarac",
+"dep": "32",
+"regle": "toute-annee",
+"chiens": "Animaux acceptés (Tourisme Gers, Haute-Garonne Tourisme) ; aucune règle publiée sur la plage surveillée, garde ton chien en laisse",
+"resa": false
+},
+{
+"url": "/fiche-lac-de-payolle",
+"title": "Lac de Payolle (Campan) avec chien : laisse obligatoire, baignade interdite",
+"lieu": "Campan (vallée de Campan)",
+"dep": "65",
+"regle": "toute-annee",
+"chiens": "Bienvenus, laisse obligatoire (N'PY Grand Tourmalet) : vaches et chevaux vivent en liberté autour du lac",
+"resa": false
+},
+{
+"url": "/fiche-lac-clarens-casteljaloux",
+"title": "Lac de Clarens (Casteljaloux) avec chien : interdit en période de baignade",
+"lieu": "Casteljaloux",
+"dep": "47",
+"regle": "saisonnier",
+"chiens": "« Chiens autorisés tenus en laisse de septembre à mi-juin, mais interdits pendant la période de baignade autorisée. Chevaux interdits. » (Tourisme Lot-et-Garonne et office de tourisme Coteaux et Landes de Gascogne). L'arrêté municipal étend l'interdiction à to",
+"resa": false
+},
+{
+"url": "/fiche-lac-malsaucy-sermamagny-90",
+"title": "Lac du Malsaucy (Sermamagny) avec chien : laisse, plage interdite",
+"lieu": "Sermamagny (90300)",
+"dep": "90",
+"regle": "zones",
+"chiens": "",
+"resa": false
+},
+{
+"url": "/fiche-lac-bouzey-sanchey-88",
+"title": "Lac de Bouzey (Sanchey) avec chien : laisse, plages à éviter l'été",
+"lieu": "Sanchey, Chaumousey, Girancourt, Renauvoid (Vosges)",
+"dep": "88",
+"regle": "zones",
+"chiens": "Animaux acceptés (office de tourisme d'Épinal, Tourisme Vosges) ; la brochure du site demande de tenir son chien en laisse et de rester sur le sentier",
+"resa": false
+},
+{
+"url": "/fiche-etang-cazaux-sanguinet-estey-broustaricq",
+"title": "Lac de Sanguinet (Estey-Broustaricq) : chiens interdits 15 avril-30 sept.",
+"lieu": "Sanguinet",
+"dep": "40",
+"regle": "saisonnier",
+"chiens": "Accès et présence interdits du 15 avril au 30 septembre sur les plages et dans les eaux du lac, du port de l'Estey à la plage du Broustaricq (office de tourisme de Sanguinet)",
+"resa": false
+},
+{
+"url": "/fiche-lac-neufont-le-bugue",
+"title": "Lac de Neufont (Saint-Amand-de-Vergt) avec chien : laisse, sable interdit",
+"lieu": "Saint-Amand-de-Vergt",
+"dep": "24",
+"regle": "zones",
+"chiens": "Tenu en laisse et interdit sur le sable (règlement de baignade du Grand Périgueux du 14 juin 2024, art. 11)",
+"resa": false
+},
+{
+"url": "/fiche-lac-eguzon-crozant",
+"title": "Lac d'Éguzon (Crozant) avec chien : en laisse, 3 chiens maximum",
+"lieu": "Crozant",
+"dep": "23",
+"regle": "toute-annee",
+"chiens": "Toutes tailles acceptées, tenus en laisse, jusqu'à 3 chiens (office de tourisme de la Vallée de la Creuse)",
+"resa": false
+},
+{
+"url": "/fiche-lac-de-parisot",
+"title": "Lac de Parisot avec chien : interdit en juillet-août, laisse hors saison",
+"lieu": "Parisot",
+"dep": "82",
+"regle": "saisonnier",
+"chiens": "Interdits pendant la période d'été (juillet-août) selon la fiche officielle du lac ; chiens interdits à la baignade sur 300 m (communauté de communes)",
+"resa": false
+},
+{
+"url": "/fiche-lac-de-la-muzelle-deux-alpes",
+"title": "Lac de la Muzelle (Les Deux Alpes) avec chien : interdit, même en laisse",
+"lieu": "Les Deux Alpes, Oisans, massif des Écrins",
+"dep": "38",
+"regle": "interdit",
+"chiens": "INTERDITS, même en laisse — le lac est situé en zone cœur du Parc national des Écrins",
+"resa": false
+},
+{
+"url": "/fiche-lac-de-chamboux-saint-martin-de-la-mer",
+"title": "Lac de Chamboux (Saint-Martin-de-la-Mer) : tour du lac en forêt",
+"lieu": "Saint-Martin-de-la-Mer (21210)",
+"dep": "21",
+"regle": "incertain",
+"chiens": "Aucune règle propre aux chiens n'est publiée par l'office de tourisme ni par le Parc du Morvan : garde ton chien en laisse et respecte l'affichage sur place",
+"resa": false
+},
+{
+"url": "/fiche-lac-de-la-rosiere-courchevel",
+"title": "Lac de la Rosière (Courchevel) avec chien : acceptés, laisse conseillée",
+"lieu": "Courchevel (ex-commune de Saint-Bon-Tarentaise)",
+"dep": "73",
+"regle": "toute-annee",
+"chiens": "Animaux acceptés sur les itinéraires du lac selon l'office de tourisme de Courchevel ; « les animaux tenus en laisse sont acceptés » (Activhandi)",
+"resa": false
+},
+{
+"url": "/fiche-lac-jouarres-homps",
+"title": "Lac de Jouarres (Homps) avec chien : interdit en zone de baignade",
+"lieu": "Homps",
+"dep": "11",
+"regle": "zones",
+"chiens": "Interdits dans la zone de baignade (offices de tourisme Corbières Minervois et Minervois au Caroux). Baignade surveillée du 27 juin au 30 août 2026 de 12h30 à 19h30 selon le syndicat gestionnaire (saison terminée ; 2027 à confirmer)",
+"resa": false
+},
+{
+"url": "/fiche-lac-amance-dienville-10",
+"title": "Lac Amance (Dienville) avec chien : une seule zone de baignade autorisée",
+"lieu": "Dienville (Aube)",
+"dep": "10",
+"regle": "zones",
+"chiens": "Tenir les chiens en laisse et rester sur les chemins balisés (fiche du Parc) ; en milieu naturel, laisse obligatoire du 15 avril au 30 juin ; chien sous ta surveillance à moins de 100 m le reste de l'année",
+"resa": false
+},
+{
+"url": "/fiche-lac-mezieres-ecluzelles-28",
+"title": "Plan d'eau de Mézières-Écluzelles avec chien : laisse, pas de baignade",
+"lieu": "18 Ter Rue des Étangs, Mézières-en-Drouais, 28",
+"dep": "28",
+"regle": "toute-annee",
+"chiens": "",
+"resa": false
+},
+{
+"url": "/fiche-lac-de-tignes",
+"title": "Lac de Tignes avec chien : en laisse, baignade interdite",
+"lieu": "Tignes",
+"dep": "73",
+"regle": "toute-annee",
+"chiens": "Laisse obligatoire au cœur de la station (village, tour du lac) selon l'office de tourisme ; hors zones protégées en pleine nature, pas d'obligation mais laisse fortement conseillée",
+"resa": false
+},
+{
+"url": "/fiche-lac-mort-laffrey",
+"title": "Lac Mort (Laffrey) avec chien : tour du lac en laisse, baignade interdite",
+"lieu": "Laffrey, plateau matheysin",
+"dep": "38",
+"regle": "toute-annee",
+"chiens": "Animaux acceptés tenus en laisse sur le circuit du tour du lac (Isère Attractivité / office de tourisme Matheysine)",
+"resa": false
+},
+{
+"url": "/fiche-lac-dagueys-libourne",
+"title": "Lac des Dagueys (Libourne) avec chien : en laisse, plage interdite",
+"lieu": "Libourne",
+"dep": "33",
+"regle": "zones",
+"chiens": "Tenus en laisse sur l'ensemble du site, jamais en divagation (arrêté du maire portant réglementation générale du site des Dagueys)",
+"resa": false
+},
+{
+"url": "/fiche-lac-du-bouchet-chien",
+"title": "Lac du Bouchet (Cayres) avec chien : animaux acceptés",
+"lieu": "Cayres et Le Bouchet-Saint-Nicolas (43510)",
+"dep": "43",
+"regle": "toute-annee",
+"chiens": "« Les animaux sont acceptés » (fiches officielles myhauteloire.fr du lac et de la baignade). Aucune règle écrite trouvée sur la laisse ni sur la baignade des chiens : par respect des baigneurs, garde-le en laisse et hors de la zone surveillée",
+"resa": false
+},
+{
+"url": "/fiche-plan-deau-saint-jean-de-chevelu",
+"title": "Plage du lac de Saint-Jean-de-Chevelu avec chien : interdit",
+"lieu": "Lac de Chevelu, Saint-Jean-de-Chevelu",
+"dep": "73",
+"regle": "interdit",
+"chiens": "Animaux non admis sur le site de la plage (office de tourisme de la Dent du Chat ; le camping des Lacs voisin le rappelle aussi)",
+"resa": false
+},
+{
+"url": "/fiche-lac-de-labarre-foix",
+"title": "Lac de Labarre (Foix) avec chien : en laisse, baignade interdite",
+"lieu": "Foix, vallée de l'Ariège",
+"dep": "09",
+"regle": "toute-annee",
+"chiens": "Acceptés, tenus en laisse — présence de canards en liberté (office de tourisme Foix Ariège Pyrénées)",
+"resa": false
+},
+{
+"url": "/fiche-lac-aydat",
+"title": "Lac d'Aydat avec chien : en laisse, plage surveillée interdite",
+"lieu": "Aydat (63970)",
+"dep": "63",
+"regle": "zones",
+"chiens": "",
+"resa": false
+},
+{
+"url": "/fiche-lac-de-tecou",
+"title": "Lac de Técou avec chien : animaux acceptés, baignade interdite",
+"lieu": "Técou",
+"dep": "81",
+"regle": "toute-annee",
+"chiens": "Animaux acceptés ; sacs à déjections canines mis à disposition tout autour du lac (Tarn pleine nature, Toscane Occitane)",
+"resa": false
+},
+{
+"url": "/fiche-passerelles-himalayennes-monteynard-avignonet",
+"title": "Passerelles de Monteynard-Avignonet avec chien : admis, en laisse",
+"lieu": "Treffort / Mayres-Savel, Trièves",
+"dep": "38",
+"regle": "toute-annee",
+"chiens": "Admis sur les passerelles comme sur le bateau (office de tourisme du Trièves) ; à bord de La Mira : tenus en laisse, billet « adulte + chien » obligatoire (supplément de 2 €), ne pas les baigner avant d'embarquer",
+"resa": false
+},
+{
+"url": "/fiche-lac-de-bethmale",
+"title": "Lac de Bethmale avec chien : en laisse obligatoire, baignade interdite",
+"lieu": "Ayet / Bethmale, Couserans",
+"dep": "09",
+"regle": "toute-annee",
+"chiens": "",
+"resa": false
+},
+{
+"url": "/fiche-lac-cregut-tremouille-15",
+"title": "Lac de la Crégut (Trémouille) avec chien : en laisse, baignade interdite",
+"lieu": "Trémouille",
+"dep": "15",
+"regle": "toute-annee",
+"chiens": "« Animaux acceptés » (Cantal Destination, office de tourisme Sumène Artense) ; chiens tenus en laisse sur le sentier PR 2 « Histoire d'eau »",
+"resa": false
+},
+{
+"url": "/fiche-lac-bellefontaine-bellefontaine-39",
+"title": "Lac de Bellefontaine (Jura) avec chien : laisse, baignade interdite",
+"lieu": "Bellefontaine (Jura)",
+"dep": "39",
+"regle": "toute-annee",
+"chiens": "Autorisés mais impérativement tenus en laisse (Montagnes du Jura) ; la commune demande de rester sur les sentiers balisés et de tenir son chien en laisse",
+"resa": false
+},
+{
+"url": "/fiche-lac-bellebouche-mezieres-36",
+"title": "Étang de Bellebouche (Mézières-en-Brenne) : chiens non acceptés",
+"lieu": "36290 Mézières-en-Brenne",
+"dep": "36",
+"regle": "interdit",
+"chiens": "Non acceptés : « Les animaux ne sont pas acceptés » sur le site naturel et ses observatoires (Parc naturel régional de la Brenne) ; « Accueil des animaux : non » pour la station de loisirs (Communauté de communes Cœur de Brenne)",
+"resa": false
+},
+{
+"url": "/fiche-lac-saint-quentin-en-yvelines-78",
+"title": "Île de loisirs de Saint-Quentin-en-Yvelines avec chien : laisse, pas de baignade",
+"lieu": "Rond-point Éric Tabarly, RD912, Trappes (78190)",
+"dep": "78",
+"regle": "zones",
+"chiens": "Dans la réserve naturelle nationale qui englobe l'étang : chiens admis en laisse sur les sentiers, interdits dans les secteurs clôturés de l'étang de Saint-Quentin (décret n° 2021-404)",
+"resa": false
+},
+{
+"url": "/fiche-lac-du-paty-caromb",
+"title": "Lac du Paty (Caromb) avec chien : en laisse, interdit dans l'eau",
+"lieu": "Caromb, secteur Mont Ventoux",
+"dep": "84",
+"regle": "zones",
+"chiens": "Admis tenus en laisse dans la zone du lac et ses abords, mais interdits dans l'eau (office de tourisme Ventoux-Provence, règlement intérieur communal)",
+"resa": false
+},
+{
+"url": "/fiche-lac-etang-merle-crux-la-ville-58",
+"title": "Étang du Merle (Crux-la-Ville) avec chien : en laisse, sans baignade",
+"lieu": "Crux-la-Ville (58330)",
+"dep": "58",
+"regle": "toute-annee",
+"chiens": "Chiens admis mais tenus en laisse, sous la surveillance constante de leur propriétaire (arrêtés de la mairie)",
+"resa": false
+},
+{
+"url": "/fiche-lac-luitel-sechilienne",
+"title": "Lac Luitel (Séchilienne) : réserve naturelle, tourbière sur caillebotis",
+"lieu": "Séchilienne, massif de Belledonne",
+"dep": "38",
+"regle": "incertain",
+"chiens": "Consignes officielles différentes selon les sources (décret de 1991, Département de l'Isère, ONF) : détail dans l'encadré « À vérifier avant de venir »",
+"resa": false
+},
+{
+"url": "/fiche-etang-des-essarts-saint-simeon-de-bressieux",
+"title": "Étang des Essarts avec chien : laisse obligatoire, pas de baignade",
+"lieu": "Saint-Siméon-de-Bressieux, Chambaran",
+"dep": "38",
+"regle": "toute-annee",
+"chiens": "Acceptés, impérativement tenus en laisse — règlement officiel 2026 de Bièvre Isère Communauté (PDF, bievre-isere.com)",
+"resa": false
+},
+{
+"url": "/fiche-barrage-bimont",
+"title": "Barrage de Bimont (Saint-Marc-Jaumegarde) : baignade interdite",
+"lieu": "Saint-Marc-Jaumegarde",
+"dep": "13",
+"regle": "incertain",
+"chiens": "Pas de règle propre au barrage ; le Grand Site Concors Sainte-Victoire demande de tenir son chien sous sa garde et de respecter la faune, les sentiers et les fermetures. Emporter de l'eau pour lui (une fontaine à l'entrée du barrage, aucun point d'eau dans le ",
+"resa": false
+},
+{
+"url": "/fiche-lac-de-touille-comminges",
+"title": "Lac de Touille (Comminges) : baignade interdite",
+"lieu": "Touille",
+"dep": "31",
+"regle": "incertain",
+"chiens": "Doivent être tenus en laisse (règlement du lac)",
+"resa": false
+},
+{
+"url": "/fiche-lac-sylans-neyrolles",
+"title": "Lac de Sylans (Les Neyrolles) avec chien : bienvenu, laisse conseillée",
+"lieu": "Les Neyrolles",
+"dep": "01",
+"regle": "toute-annee",
+"chiens": "« Les visiteurs avec leur chien sont les bienvenus pour la promenade ou la baignade » (Ain Tourisme, d'après l'office de tourisme du Haut-Bugey). Consignes : ramasser les déjections et tenir son chien en laisse de préférence entre mars et fin juillet, pour la ",
+"resa": false
+},
+{
+"url": "/fiche-lac-de-saint-guerin",
+"title": "Lac de Saint-Guérin (Arêches-Beaufort) avec chien : en laisse",
+"lieu": "Arêches-Beaufort",
+"dep": "73",
+"regle": "toute-annee",
+"chiens": "Animaux acceptés selon la fiche de l'office de tourisme d'Arêches-Beaufort ; « en laisse uniquement » selon Explore Savoie ; aucune règle propre à la passerelle publiée",
+"resa": false
+},
+{
+"url": "/fiche-lac-miroirs-condette-62",
+"title": "Lac des Miroirs (Condette) avec chien : interdit, même en laisse",
+"lieu": "Condette, près du château d'Hardelot",
+"dep": "62",
+"regle": "interdit",
+"chiens": "Pictogramme « chien tenu même en laisse interdit » sur la page du gestionnaire Eden 62 ; voir l'encadré « À vérifier » ci-dessous",
+"resa": false
+},
+{
+"url": "/fiche-lac-val-auron-bourges-18",
+"title": "Lac du Val d'Auron (Bourges) avec chien : tour du lac, plage interdite",
+"lieu": "Bourges (18000)",
+"dep": "18",
+"regle": "zones",
+"chiens": "",
+"resa": false
+},
+{
+"url": "/fiche-lac-du-bourget",
+"title": "Lac du Bourget avec chien : interdit sur les plages surveillées l'été",
+"lieu": "Aix-les-Bains / Le Bourget-du-Lac / Chindrieux / Tresserve / Viviers-du-Lac / Conjux / Brison-Saint-Innocent, Savoie",
+"dep": "73",
+"regle": "zones",
+"chiens": "",
+"resa": false
+},
+{
+"url": "/fiche-lac-devesset",
+"title": "Lac de Devesset avec chien : en laisse, pas à la baignade",
+"lieu": "Devesset, plateau ardéchois",
+"dep": "07",
+"regle": "zones",
+"chiens": "« Animaux non acceptés » à la baignade surveillée (office de tourisme Val'Eyrieux - Ardèche Hautes Vallées). Animaux acceptés, tenus en laisse, sur la base de loisirs et le tour du lac (fiches de l'office de tourisme du Haut-Lignon et d'Auvergne-Rhône-Alpes To",
+"resa": false
+},
+{
+"url": "/fiche-lac-marin-hossegor",
+"title": "Lac marin d'Hossegor avec chien : laisse, plages interdites en été",
+"lieu": "Soorts-Hossegor",
+"dep": "40",
+"regle": "zones",
+"chiens": "",
+"resa": false
+},
+{
+"url": "/fiche-lac-de-roselend",
+"title": "Lac de Roselend avec chien : en laisse, baignade interdite",
+"lieu": "Barrage de Roselend, Beaufort",
+"dep": "73",
+"regle": "toute-annee",
+"chiens": "Animaux acceptés sur le site ; l'office de tourisme rappelle l'obligation de tenir les chiens en laisse en milieu montagnard (troupeaux et chiens de protection en estive)",
+"resa": false
+},
+{
+"url": "/fiche-lac-laroin",
+"title": "Lacs de Laroin (Pau) avec chien : boucle de 4,5 km, en laisse",
+"lieu": "Laroin",
+"dep": "64",
+"regle": "toute-annee",
+"chiens": "",
+"resa": false
+},
+{
+"url": "/fiche-lac-oncet",
+"title": "Lac d'Oncet (Tourmalet) avec chien : en laisse, 6,5 km aller-retour",
+"lieu": "Col du Tourmalet / La Mongie, Bagnères-de-Bigorre",
+"dep": "65",
+"regle": "toute-annee",
+"chiens": "Autorisé en laisse sur cet itinéraire selon l'office de tourisme Tourmalet Pic du Midi (zone pastorale)",
+"resa": false
+},
+{
+"url": "/fiche-lac-chaumecon-58",
+"title": "Lac de Chaumeçon (Brassy) avec chien : animaux bienvenus, baignade non aménagée",
+"lieu": "Brassy / Marigny-l'Église / Saint-Martin-du-Puy (58)",
+"dep": "58",
+"regle": "toute-annee",
+"chiens": "Animaux bienvenus selon la fiche du Parc naturel régional du Morvan et de la Nièvre ; aucune règle de laisse publiée pour le lac, garde ton chien en laisse",
+"resa": false
+},
+{
+"url": "/fiche-lac-de-paladru",
+"title": "Lac de Paladru avec chien : plages interdites, sentiers en laisse",
+"lieu": "Charavines / Le Pin / Montferrat / Paladru, Pays Voironnais",
+"dep": "38",
+"regle": "zones",
+"chiens": "",
+"resa": false
+},
+{
+"url": "/fiche-lac-etang-dordives-45",
+"title": "Étangs de Dordives avec chien : site interdit, même en laisse",
+"lieu": "45680 Dordives",
+"dep": "45",
+"regle": "interdit",
+"chiens": "« Site interdit aux chiens, même tenus en laisse » (page officielle de la commune de Dordives)",
+"resa": false
+},
+{
+"url": "/fiche-lac-baron-desqueyroux-montendre-17",
+"title": "Lac Baron-Desqueyroux (Montendre) avec chien : laisse, baignade interdite",
+"lieu": "Montendre, Haute-Saintonge",
+"dep": "17",
+"regle": "toute-annee",
+"chiens": "Animaux acceptés (office de tourisme Jonzac Haute-Saintonge) ; chiens tenus en laisse et baignade des animaux interdite (règlement du lac adopté par le conseil municipal le 5 juin 2026)",
+"resa": false
+},
+{
+"url": "/fiche-lac-valette-marcillac",
+"title": "Lac de la Valette (Marcillac) avec chien : plages surveillées interdites",
+"lieu": "Marcillac-la-Croisille",
+"dep": "19",
+"regle": "zones",
+"chiens": "",
+"resa": false
+},
+{
+"url": "/fiche-lac-nantua",
+"title": "Lac de Nantua avec chien : en laisse, interdit sur les 2 plages",
+"lieu": "Nantua",
+"dep": "01",
+"regle": "zones",
+"chiens": "Animaux acceptés sur le site (Ain Tourisme) : les chiens sont les bienvenus pour la promenade, déjections ramassées, laisse recommandée de mars à fin juillet ; sur le tour du lac, les chiens sont en laisse à pied (Haut-Bugey Tourisme). Site classé Espace Natur",
+"resa": false
+},
+{
+"url": "/fiche-etangs-de-bassies",
+"title": "Étangs de Bassiès avec chien : laisse obligatoire, baignade interdite",
+"lieu": "Auzat, vallée du Vicdessos",
+"dep": "09",
+"regle": "toute-annee",
+"chiens": "Laisse obligatoire sur les zones d'estives (arrêté municipal d'Auzat du 12 août 2026) ; le Parc naturel régional rappelle aussi la laisse en raison des troupeaux et de la faune sauvage",
+"resa": false
+},
+{
+"url": "/fiche-lac-coiroux-aubazine",
+"title": "Lac de Coiroux (Aubazine) : baignade interdite en 2026",
+"lieu": "Aubazine",
+"dep": "19",
+"regle": "incertain",
+"chiens": "Tenu en laisse : le site du Parc et Golf du Coiroux écrit « chiens autorisés tenus en laisse » ; le guide Toutourisme 2026 de Brive Tourisme précise interdit sur le sable et dans l'eau",
+"resa": false
+},
+{
+"url": "/fiche-lac-etang-chatelets-dreux-28",
+"title": "Étang des Châtelets (Dreux) : pêche et promenade nature",
+"lieu": "Rue des Osmeaux, 28100 Dreux",
+"dep": "28",
+"regle": "incertain",
+"chiens": "Animaux autorisés (office de tourisme du Pays de Dreux) ; aucune règle de laisse publiée, garde-le en laisse près des pêcheurs et des oiseaux ; accès à confirmer (voir « À vérifier »)",
+"resa": false
+},
+{
+"url": "/fiche-etang-touche-rosnay-36",
+"title": "Étang de la Touche (Lingé) : réserve de Chérine, chiens interdits",
+"lieu": "36220 Lingé",
+"dep": "36",
+"regle": "interdit",
+"chiens": "Interdits : l'étang fait partie de la réserve naturelle nationale de Chérine, où « les animaux ne sont pas acceptés » (Parc naturel régional de la Brenne, Communauté de communes Cœur de Brenne)",
+"resa": false
+},
+{
+"url": "/fiche-bord-lac-leman-publier",
+"title": "Bord du lac Léman (Publier) avec chien : interdit 15 juin-15 septembre",
+"lieu": "Publier, Haute-Savoie",
+"dep": "74",
+"regle": "saisonnier",
+"chiens": "Interdits sur les plages et à la baignade du 15 juin au 15 septembre, par arrêté municipal (en vigueur depuis l'été 2025, chiens guides exemptés)",
+"resa": false
+},
+{
+"url": "/fiche-lac-disaby-beaucens",
+"title": "Lac d'Isaby (Beaucens) avec chien : rando en laisse",
+"lieu": "Beaucens",
+"dep": "65",
+"regle": "toute-annee",
+"chiens": "Autorisés sur l'itinéraire, tenus en laisse (zone pastorale)",
+"resa": false
+},
+{
+"url": "/fiche-lac-alfeld-sewen-68",
+"title": "Lac d'Alfeld (Sewen) avec chien : règles à vérifier sur place",
+"lieu": "Sewen (Haut-Rhin)",
+"dep": "68",
+"regle": "incertain",
+"chiens": "Animaux acceptés (Visit Alsace) ou acceptés sous conditions (Massif des Vosges) ; aucune règle de laisse lue sur les pages touristiques",
+"resa": false
+},
+{
+"url": "/fiche-lac-base-loisirs-cantefrene",
+"title": "Parc de Cantefrêne (Ambès) avec chien : balade en laisse",
+"lieu": "Ambès",
+"dep": "33",
+"regle": "toute-annee",
+"chiens": "Tenus en laisse : c'est la règle rappelée par Bordeaux Métropole pour ses parcs et espaces naturels. Un des trois plans d'eau est réservé aux pêcheurs",
+"resa": false
+},
+{
+"url": "/fiche-lac-du-tolerme",
+"title": "Lac du Tolerme avec chien : en laisse, plage interdite en juillet-août",
+"lieu": "Sénaillac-Latronquière, Ségala lotois",
+"dep": "46",
+"regle": "zones",
+"chiens": "Selon la FAQ du site officiel letolerme.fr, les animaux de compagnie sont autorisés au lac, tenus en laisse, et interdits sur la plage en juillet et août. Le sentier de 5 km qui fait le tour du lac est accessible aux piétons, aux cyclistes et aux animaux de co",
+"resa": false
+},
+{
+"url": "/fiche-lac-vert-passy-chien",
+"title": "Lac Vert (Passy) avec chien : en laisse, baignade interdite",
+"lieu": "Plaine-Joux, Passy",
+"dep": "74",
+"regle": "zones",
+"chiens": "Admis, impérativement tenus en laisse (chiens de traîneau présents été comme hiver) — boucle du Lac Vert de 3,1 km",
+"resa": false
+},
+{
+"url": "/fiche-etang-aureilhan",
+"title": "Étang d'Aureilhan (lac de Mimizan) avec chien : en laisse",
+"lieu": "Aureilhan",
+"dep": "40",
+"regle": "incertain",
+"chiens": "Sur le sentier du tour du lac, Mimizan Tourisme et la commune d'Aureilhan demandent de tenir les chiens en laisse",
+"resa": false
+},
+{
+"url": "/fiche-lac-ramee-tournefeuille",
+"title": "Lac de la Ramée (Tournefeuille) avec chien : laisse obligatoire",
+"lieu": "Tournefeuille",
+"dep": "31",
+"regle": "toute-annee",
+"chiens": "Tenus obligatoirement en laisse sur toute la base (arrêté permanent 2016 P09 du maire de Tournefeuille, rappelé par la Ville de Tournefeuille) ; chiens de type dangereux : muselés et tenus en laisse par un majeur",
+"resa": false
+},
+{
+"url": "/fiche-lac-de-la-vogealle-chien",
+"title": "Lac de la Vogealle (Sixt-Fer-à-Cheval) avec chien : interdit (réserve)",
+"lieu": "Sixt-Fer-à-Cheval",
+"dep": "74",
+"regle": "interdit",
+"chiens": "Interdits, même tenus en laisse : le lac est dans la réserve naturelle nationale de Sixt-Fer-à-Cheval/Passy, où le décret de 2019 interdit les animaux domestiques (sauf chiens guides et chiens de troupeau)",
+"resa": false
+},
+{
+"url": "/fiche-lac-de-lastarac",
+"title": "Lac de l'Astarac (Bézues-Bajon) : baignade interdite, site ornithologique",
+"lieu": "Bézues-Bajon / Aussos",
+"dep": "32",
+"regle": "incertain",
+"chiens": "L'arrêté du Président du Département du Gers réglementant l'usage du lac impose de tenir les chiens en laisse de manière permanente (chiens de 1re et 2e catégorie interdits d'accès). Tourisme Gers écrit pourtant de ses Espaces naturels sensibles, dont l'Astara",
+"resa": false
+},
+{
+"url": "/fiche-lac-latapie-clairac",
+"title": "Lac de Latapie (Clairac) avec chien : animaux bienvenus, lac de pêche",
+"lieu": "Clairac",
+"dep": "47",
+"regle": "toute-annee",
+"chiens": "« Animaux bienvenus » (Tourisme Lot-et-Garonne) ; « animaux acceptés » (office de tourisme Val de Garonne). Aucune règle publiée sur la baignade des chiens",
+"resa": false
+},
+{
+"url": "/fiche-lac-saint-etienne-cantales",
+"title": "Lac de Saint-Étienne-Cantalès avec chien : en laisse, hors plages",
+"lieu": "Saint-Gérons / Saint-Santin-Cantalès / Lacapelle-Viescamp",
+"dep": "15",
+"regle": "zones",
+"chiens": "",
+"resa": false
+},
+{
+"url": "/fiche-etang-veronne-sermamagny-90",
+"title": "Étang de la Véronne avec chien : tour de 3,7 km en laisse",
+"lieu": "Sermamagny (90300)",
+"dep": "90",
+"regle": "toute-annee",
+"chiens": "Admis sur le sentier, tenus en laisse : c'est la consigne affichée par le Département sur la fiche du Tour de la Véronne",
+"resa": false
+},
+{
+"url": "/fiche-reserve-aiguilles-rouges-lac-blanc-chien",
+"title": "Aiguilles Rouges et Lac Blanc : chiens interdits même en laisse",
+"lieu": "Massif du Mont-Blanc, Chamonix",
+"dep": "74",
+"regle": "interdit",
+"chiens": "Interdits même en laisse dans toute la réserve naturelle nationale des Aiguilles Rouges, gardes assermentés et amendes en cas d'infraction",
+"resa": false
+},
+{
+"url": "/fiche-lac-chambon-63",
+"title": "Lac Chambon avec chien : tour du lac en laisse, plages interdites",
+"lieu": "Chambon-sur-Lac (63790)",
+"dep": "63",
+"regle": "zones",
+"chiens": "",
+"resa": false
+},
+{
+"url": "/fiche-lac-etang-goule-valigny",
+"title": "Étang de Goule (Valigny) : chien en laisse autorisé sur les sentiers",
+"lieu": "Valigny",
+"dep": "03",
+"regle": "zones",
+"chiens": "Chien en laisse autorisé : la brochure du Département du Cher (mars 2024) affiche la mention « chien en laisse autorisé » sur la carte du site (sentier de l'étang de 6 km, sentier pour tous de 850 m). Le Village Loisirs ne publie pas de règle pour sa plage et ",
+"resa": false
+},
+{
+"url": "/fiche-lac-port-aux-cerises-draveil-91",
+"title": "Port aux Cerises (Draveil) avec chien : en laisse sur tout le site",
+"lieu": "Île de loisirs du Port-aux-Cerises, Draveil",
+"dep": "91",
+"regle": "toute-annee",
+"chiens": "Chiens tenus en laisse dans l'ensemble de l'île de loisirs (site officiel du Port aux Cerises)",
+"resa": false
+},
+{
+"url": "/fiche-lac-etang-baye-bazolles-58",
+"title": "Étang de Baye (Bazolles) : 75 ha, plage et baignade surveillée l'été",
+"lieu": "Bazolles (58110)",
+"dep": "58",
+"regle": "incertain",
+"chiens": "Le portail Bourgogne-Franche-Comté Tourisme (ADT58) indique « animaux bienvenus » pour la baignade de l'étang de Baye. Lors de l'épisode de cyanobactéries de juillet 2025, le Département de la Nièvre a conseillé d'interdire l'accès des chiens au plan d'eau, et",
+"resa": false
+},
+{
+"url": "/fiche-base-de-loisirs-de-brioudes-muret",
+"title": "Base de loisirs de Brioudes (Muret) : parcours santé dans les bois",
+"lieu": "Muret",
+"dep": "31",
+"regle": "incertain",
+"chiens": "Ni la mairie ni l'office de tourisme ne publient de règle chien pour ce site ; La Dépêche (août 2024) écrit que les chiens doivent y être tenus en laisse",
+"resa": false
+},
+{
+"url": "/fiche-etang-boulet-feins-35",
+"title": "Étang du Boulet (Feins) avec chien : en laisse sur le site, plage interdite",
+"lieu": "Feins (35440)",
+"dep": "35",
+"regle": "zones",
+"chiens": "« Les chiens sont interdits sur la plage, mais autorisés sur le site, en laisse » (Domaine de Boulet, géré par la communauté de communes Val d'Ille-Aubigné). Site Natura 2000 partagé avec pêcheurs, cyclistes et cavaliers",
+"resa": false
+},
+{
+"url": "/fiche-lac-de-balcere-les-angles",
+"title": "Lac de Balcère (Les Angles) avec chien : acceptés, laisse obligatoire, baignade interdite",
+"lieu": "Les Angles, Cerdagne",
+"dep": "66",
+"regle": "toute-annee",
+"chiens": "Animaux acceptés selon l'office de tourisme ; chiens tenus en laisse et baignade interdite selon la fédération de pêche des Pyrénées-Orientales ; balade facile de 6 km (1h45, 60 m de dénivelé, balisage jaune)",
+"resa": false
+},
+{
+"url": "/fiche-lac-genin-charix",
+"title": "Lac Genin (Charix) avec chien : bienvenu, laisse conseillée mars-juillet",
+"lieu": "Charix",
+"dep": "01",
+"regle": "toute-annee",
+"chiens": "« Les visiteurs avec leur chien sont les bienvenus pour la promenade ou la baignade » (Ain Tourisme, d'après l'office de tourisme du Haut-Bugey). Consignes : rester sur les sentiers (Espace Naturel Sensible), ramasser les déjections, laisse conseillée entre ma",
+"resa": false
+},
+{
+"url": "/fiche-lac-du-lauzon",
+"title": "Lac du Lauzon avec chien : interdit du 15 juin au 15 septembre",
+"lieu": "Lus-la-Croix-Haute, vallon de la Jarjatte, 2 000 m d'altitude",
+"dep": "26",
+"regle": "saisonnier",
+"chiens": "",
+"resa": false
+},
+{
+"url": "/fiche-etang-de-lers",
+"title": "Étang de Lers (Le Port) avec chien : autorisé, laisse conseillée",
+"lieu": "Le Port, Couserans",
+"dep": "09",
+"regle": "toute-annee",
+"chiens": "« Animaux acceptés » (Ariège Pyrénées Tourisme, office de tourisme Couserans Pyrénées). Le site est une estive où pâturent vaches, moutons et chevaux l'été : garde ton chien en laisse, surtout près des troupeaux et des chiens de protection",
+"resa": false
+},
+{
+"url": "/fiche-lac-val-joly-eppe-sauvage-59",
+"title": "Lac du Val Joly (Eppe-Sauvage) avec chien : admis, baignade interdite",
+"lieu": "Eppe-Sauvage, Avesnois",
+"dep": "59",
+"regle": "toute-annee",
+"chiens": "« Animaux admis sur la station et dans les hébergements » (plan officiel de la station, juin 2026) ; laisse exigée dans les cottages (Avesnois Tourisme)",
+"resa": false
+},
+{
+"url": "/fiche-lac-de-passy-chien",
+"title": "Lac de Passy avec chien : interdit sauf un secteur précis",
+"lieu": "Base de loisirs des Iles, Passy",
+"dep": "74",
+"regle": "zones",
+"chiens": "Laisse obligatoire sur toute la base de loisirs et les parkings ; interdits même en laisse sur la plage (sable et herbe), dans les criques et sur les rives du lac",
+"resa": false
+},
+{
+"url": "/fiche-lac-de-pareloup",
+"title": "Lac de Pareloup avec chien : plages surveillées interdites, laisse ailleurs",
+"lieu": "Salles-Curan / Arvieu",
+"dep": "12",
+"regle": "saisonnier",
+"chiens": "Interdits sur les 3 plages surveillées en juillet-août (Arvieu-Pareloup, Vernhes I et II) ; « le lac est grand, je peux trouver d'autres endroits pour en profiter », précise Tourisme Aveyron. Plages des Vernhes surveillées tous les jours pendant les vacances s",
+"resa": false
+},
+{
+"url": "/fiche-lac-etang-des-bois-vieilles-maisons-sur-joudry-45",
+"title": "Étang des Bois (Vieilles-Maisons) avec chien : en laisse, hors plage",
+"lieu": "45260 Vieilles-Maisons-sur-Joudry",
+"dep": "45",
+"regle": "zones",
+"chiens": "« Animaux acceptés tenus en laisse (hors zone de baignade et plage) » (dépliant 2026 des bases de loisirs du Département du Loiret)",
+"resa": false
+},
+{
+"url": "/fiche-etang-mer-rouge-rosnay-36",
+"title": "Étang de la Mer Rouge (Rosnay) : le plus grand étang de la Brenne",
+"lieu": "36300 Rosnay",
+"dep": "36",
+"regle": "incertain",
+"chiens": "Pas de règle publiée pour ces itinéraires : garde-le en laisse (oiseaux nicheurs dans les roselières). Les réserves naturelles de Brenne sont interdites aux chiens",
+"resa": false
+},
+{
+"url": "/fiche-lac-sapins-cublize-69",
+"title": "Lac des Sapins (Cublize) avec chien : laisse, plage et eau interdites",
+"lieu": "Cublize (69550)",
+"dep": "69",
+"regle": "zones",
+"chiens": "",
+"resa": false
+},
+{
+"url": "/fiche-lac-lacanau",
+"title": "Lac de Lacanau avec chien : laisse, deux plages surveillées interdites",
+"lieu": "Lacanau",
+"dep": "33",
+"regle": "zones",
+"chiens": "",
+"resa": false
+},
+{
+"url": "/fiche-lac-etang-du-ravoir-ouzouer-sur-loire-45",
+"title": "Étang du Ravoir (Ouzouer-sur-Loire) avec chien : en laisse",
+"lieu": "45570 Ouzouer-sur-Loire",
+"dep": "45",
+"regle": "toute-annee",
+"chiens": "L'office de tourisme du Val de Sully indique que les chiens sont bienvenus, tenus en laisse. S'y ajoute la règle nationale des forêts domaniales : laisse obligatoire du 15 avril au 30 juin en dehors des allées forestières (arrêté du 16 mars 1955, amende forfai",
+"resa": false
+},
+{
+"url": "/fiche-lac-virlay-18",
+"title": "Lac de Virlay (Saint-Amand-Montrond) avec chien : animaux acceptés",
+"lieu": "Route de Bourges, Saint-Amand-Montrond",
+"dep": "18",
+"regle": "toute-annee",
+"chiens": "« Accueil animaux : oui » selon Berry Province ; la ville ne publie pas de règle de laisse pour le tour du lac, garde ton chien en laisse en raison de la faune protégée",
+"resa": false
+},
+{
+"url": "/fiche-lac-ramiers-vernoux",
+"title": "Lac aux Ramiers (Vernoux) avec chien : plage interdite, rives acceptées",
+"lieu": "Vernoux-en-Vivarais",
+"dep": "07",
+"regle": "zones",
+"chiens": "",
+"resa": false
+},
+{
+"url": "/fiche-lac-etang-chapoton-41",
+"title": "Étang Chapoton (Cormenon) avec chien : acceptés, baignade interdite",
+"lieu": "41170 Cormenon",
+"dep": "41",
+"regle": "toute-annee",
+"chiens": "« Animaux acceptés » selon la fiche officielle de l'ADT Val de Loire - Loir-et-Cher (sans précision sur la laisse). Baignade, feux, pêche en barque, filets et lignes de fond interdits",
+"resa": false
+},
+{
+"url": "/fiche-lac-arjuzanx",
+"title": "Lac d'Arjuzanx (Morcenx-la-Nouvelle) avec chien : laisse, plage interdite",
+"lieu": "Morcenx-la-Nouvelle",
+"dep": "40",
+"regle": "zones",
+"chiens": "Admis uniquement tenus en laisse, sur les itinéraires et espaces ouverts aux piétons (décret n° 2022-1213 de création de la réserve naturelle nationale) ; l'accès du public est limité aux chemins balisés",
+"resa": false
+},
+{
+"url": "/fiche-lac-courtille-gueret",
+"title": "Plan d'eau de Courtille (Guéret) avec chien : animaux acceptés, tour du lac",
+"lieu": "Guéret",
+"dep": "23",
+"regle": "toute-annee",
+"chiens": "Animaux acceptés d'après Tourisme Creuse (fiches de la base de loisirs et du camping de Courtille). La Ville de Guéret ne publie pas de règlement chien pour le site : garde-le en laisse sur le chemin et à l'écart de la plage aménagée en saison",
+"resa": false
+},
+{
+"url": "/fiche-lac-de-crop-laval-en-belledonne",
+"title": "Lac de Crop (Laval-en-Belledonne) avec chien : rando en laisse",
+"lieu": "Laval-en-Belledonne, massif de Belledonne",
+"dep": "38",
+"regle": "toute-annee",
+"chiens": "Animaux acceptés, en laisse (offices de tourisme Belledonne Chartreuse / Isère Outdoor)",
+"resa": false
+},
+{
+"url": "/fiche-lac-vens-saint-etienne-de-tinee-06",
+"title": "Lacs de Vens (Saint-Étienne-de-Tinée) avec chien : interdit même en laisse",
+"lieu": "Saint-Étienne-de-Tinée, parc national du Mercantour",
+"dep": "06",
+"regle": "interdit",
+"chiens": "Interdits, même tenus en laisse ou portés sur soi, dans le cœur du parc national du Mercantour (réglementation du parc). Exceptions : chiens de troupeau, chiens guides ou d'assistance, chiens des résidents de hameaux accessibles en voiture",
+"resa": false
+},
+{
+"url": "/fiche-site-pointe-messery",
+"title": "Site de la Pointe (Messery) avec chien : accès au lac de 19h à 8h l'été",
+"lieu": "Messery, Haute-Savoie",
+"dep": "74",
+"regle": "saisonnier",
+"chiens": "",
+"resa": false
+},
+{
+"url": "/fiche-lac-revest",
+"title": "Lac du Revest (Le Revest-les-Eaux) avec chien : laisse, baignade interdite",
+"lieu": "Le Revest-les-Eaux, à 20 min de Toulon",
+"dep": "83",
+"regle": "toute-annee",
+"chiens": "« Chiens tenus en laisse acceptés, baignade interdite » (office de tourisme Provence Méditerranée, fiche mise à jour le 04/02/2026) ; la baignade est interdite aux chiens aussi",
+"resa": false
+},
+{
+"url": "/fiche-lac-des-bonnets-muret",
+"title": "Lac des Bonnets (Muret) avec chien : chiens interdits sur la plage",
+"lieu": "Muret",
+"dep": "31",
+"regle": "zones",
+"chiens": "",
+"resa": false
+},
+{
+"url": "/fiche-plan-eau-colombier-anse-69",
+"title": "Plan d'eau du Colombier (Anse) avec chien : laisse, presqu'île interdite",
+"lieu": "Anse (69480)",
+"dep": "69",
+"regle": "zones",
+"chiens": "",
+"resa": false
+},
+{
+"url": "/fiche-plan-deau-noe-argentan-61",
+"title": "Plan d'eau de la Noé (Argentan) avec chien : animaux acceptés",
+"lieu": "34 Rue de la Noë, 61200 Argentan",
+"dep": "61",
+"regle": "toute-annee",
+"chiens": "Animaux acceptés (fiche Orne Tourisme) ; aucune règle de laisse publiée dans les sources lues, laisse conseillée dans un parc fréquenté",
+"resa": false
+},
+{
+"url": "/fiche-etang-bleu-rabat-les-trois-seigneurs",
+"title": "Étang Bleu (Rabat-les-Trois-Seigneurs) avec chien : acceptés, laisse obligatoire",
+"lieu": "Rabat-les-Trois-Seigneurs, massif des Trois-Seigneurs",
+"dep": "09",
+"regle": "toute-annee",
+"chiens": "« Animaux acceptés » ; les chiens doivent obligatoirement être tenus en laisse en raison de la présence de troupeaux (office de tourisme des Pyrénées Ariégeoises et Ariège Pyrénées Tourisme)",
+"resa": false
+},
+{
+"url": "/fiche-lac-de-razisse-teillet",
+"title": "Lac de Razisse (Teillet) : baignade interdite",
+"lieu": "Teillet",
+"dep": "81",
+"regle": "incertain",
+"chiens": "Aucune règle chien publiée pour le lac : garde ton chien en laisse et respecte l'affichage",
+"resa": false
+},
+{
+"url": "/fiche-lac-genos-loudenvielle",
+"title": "Lac de Génos-Loudenvielle (65) : tour du lac de 3,7 km, vallée du Louron",
+"lieu": "Génos / Loudenvielle (vallée du Louron)",
+"dep": "65",
+"regle": "incertain",
+"chiens": "Pas de règle chien publiée par la commune ni l'office de tourisme ; laisse conseillée sur ce site très fréquenté",
+"resa": false
+},
+{
+"url": "/fiche-lac-d-arvouin-chien",
+"title": "Lac d'Arvouin (La Chapelle-d'Abondance) avec chien : laisse obligatoire",
+"lieu": "La Chapelle-d'Abondance",
+"dep": "74",
+"regle": "toute-annee",
+"chiens": "Laisse obligatoire, en raison des troupeaux et de la faune sauvage (offices de tourisme Portes du Soleil / Leman Mountains Explore) ; le lac est dans le site protégé des Cornettes de Bise (arrêté de protection de biotope, Natura 2000)",
+"resa": false
+},
+{
+"url": "/fiche-lac-etang-ramade-flayat",
+"title": "Étang de la Ramade (Flayat) : plage non surveillée, pêche, camping Lacustra",
+"lieu": "Flayat",
+"dep": "23",
+"regle": "incertain",
+"chiens": "Règle à confirmer : « animaux acceptés » (Tourisme Creuse), « animaux en laisse » (fiche Lacustra Loisirs de l'office de tourisme des Combrailles), mais « animaux acceptés : non » sur la page de l'étang du même office, côté Giat",
+"resa": false
+},
+{
+"url": "/fiche-lac-de-servieres-orcival",
+"title": "Lac de Servières (Orcival) avec chien : en laisse, baignade interdite",
+"lieu": "Orcival (63)",
+"dep": "63",
+"regle": "toute-annee",
+"chiens": "Autorisé tenu en laisse (office de tourisme Auvergne VolcanSancy), en raison de la présence de troupeaux",
+"resa": false
+},
+{
+"url": "/fiche-lac-de-gers-chien",
+"title": "Lac de Gers (Samoëns) avec chien : rando en laisse",
+"lieu": "Samoëns / Sixt-Fer-à-Cheval",
+"dep": "74",
+"regle": "toute-annee",
+"chiens": "Admis en laisse sur l'itinéraire depuis Lédédian (office de tourisme de Samoëns / Haut-Giffre) ; la Combe de Gers est un secteur de faune sauvage et d'alpage",
+"resa": false
+},
+{
+"url": "/fiche-etang-de-lemps-optevoz",
+"title": "Étang de Lemps (Optevoz) avec chien : laisse obligatoire (cistude)",
+"lieu": "Optevoz / Saint-Baudille-de-la-Tour, Isle Crémieu",
+"dep": "38",
+"regle": "toute-annee",
+"chiens": "Acceptés, impérativement tenus en laisse sur l'ensemble du site (Département de l'Isère)",
+"resa": false
+},
+{
+"url": "/fiche-lac-age-bourg-dhem",
+"title": "Lac de l'Age (Le Bourg-d'Hem) avec chien : interdit zone de baignade",
+"lieu": "Le Bourg-d'Hem",
+"dep": "23",
+"regle": "zones",
+"chiens": "L'arrêté n'admet ni chiens ni autres animaux dans la baignade surveillée, même en laisse (article 12) ; chiens tenus en laisse admis au camping municipal de l'Age",
+"resa": false
+},
+{
+"url": "/fiche-lac-tremelin-iffendic-35",
+"title": "Lac de Trémelin (Iffendic) avec chien : laisse, plage interdite",
+"lieu": "Iffendic (35750)",
+"dep": "35",
+"regle": "zones",
+"chiens": "Bienvenus à condition d'être tenus en laisse (Tourisme Bretagne, Guide de Brocéliande)",
+"resa": false
+},
+{
+"url": "/fiche-lac-annecy-plages-municipales",
+"title": "Lac d'Annecy avec chien : plages municipales interdites",
+"lieu": "Annecy / Talloires / Menthon-Saint-Bernard / Sevrier / Saint-Jorioz / Doussard, Haute-Savoie",
+"dep": "74",
+"regle": "zones",
+"chiens": "",
+"resa": false
+},
+{
+"url": "/fiche-lac-pavin",
+"title": "Lac Pavin (Besse) avec chien : en laisse, baignade interdite",
+"lieu": "Besse-et-Saint-Anastaise (63610)",
+"dep": "63",
+"regle": "toute-annee",
+"chiens": "",
+"resa": false
+},
+{
+"url": "/fiche-lac-izourt-vicdessos",
+"title": "Lac d'Izourt (Auzat) avec chien : laisse en estive, baignade interdite",
+"lieu": "Auzat / Vicdessos, haute vallée du Vicdessos",
+"dep": "09",
+"regle": "toute-annee",
+"chiens": "« Animaux acceptés » sur la fiche officielle de l'itinéraire. L'arrêté municipal d'Auzat d'août 2026 impose la laisse sur les zones d'estive et interdit aux animaux l'accès aux zones de baignade",
+"resa": false
+},
+{
+"url": "/fiche-lac-des-olivettes-vailhan",
+"title": "Lac des Olivettes (Vailhan) avec chien : laisse obligatoire",
+"lieu": "Vailhan, 34320",
+"dep": "34",
+"regle": "toute-annee",
+"chiens": "En laisse sur le Sentier des Olivettes (rando qui fait le tour du lac)",
+"resa": false
+},
+{
+"url": "/fiche-lac-vesoul-vaivre-70",
+"title": "Lac de Vesoul-Vaivre avec chien : en laisse, Ludolac interdit",
+"lieu": "Vaivre-et-Montoille / Vesoul, Haute-Saône",
+"dep": "70",
+"regle": "zones",
+"chiens": "",
+"resa": false
+},
+{
+"url": "/fiche-lac-zone-loisirs-arrou-28",
+"title": "Zone de loisirs d'Arrou, Vald'Yerre : base de loisirs au bord de l'Yerre",
+"lieu": "Rue du Pont de Pierre, Arrou, 28290 Val d'Yerre",
+"dep": "28",
+"regle": "incertain",
+"chiens": "Animaux non autorisés pendant la visite, sauf chiens guides ou d'assistance, selon la fiche française du CRT Val de Loire et celle d'Eure-et-Loir Tourisme ; la fiche de Grand Châteaudun Tourisme ne dit rien. Règle la plus stricte gardée : appelle la mairie ava",
+"resa": false
+},
+{
+"url": "/fiche-plan-deau-usson-en-forez",
+"title": "Plan d'eau d'Usson-en-Forez avec chien : interdit en période de baignade",
+"lieu": "Usson-en-Forez",
+"dep": "42",
+"regle": "saisonnier",
+"chiens": "",
+"resa": false
+},
+{
+"url": "/fiche-lac-esparron",
+"title": "Lac d'Esparron (Esparron-de-Verdon) avec chien : en laisse",
+"lieu": "Basses Gorges du Verdon",
+"dep": "04",
+"regle": "zones",
+"chiens": "Plage Saint-Julien (rive varoise, Saint-Julien-le-Montagnier) : chiens obligatoirement en laisse, accès à l'eau interdit, déjections à ramasser (Provence Verte et Verdon Tourisme, mise à jour du 07/07/2026). Zone de baignade aménagée et surveillée d'Esparron-d",
+"resa": false
+},
+{
+"url": "/fiche-lac-de-villefort",
+"title": "Lac de Villefort avec chien : animaux non admis sur la plage",
+"lieu": "Villefort, Cévennes lozériennes",
+"dep": "48",
+"regle": "zones",
+"chiens": "Animaux non admis sur la plage surveillée (office de tourisme). Pour le reste du tour du lac, aucune règle officielle lue : un guide non officiel indique la laisse obligatoire",
+"resa": false
+},
+{
+"url": "/fiche-lac-etang-trevoix-ollainville-91",
+"title": "Étang de Trévoix (Ollainville) avec chien : en laisse, baignade interdite",
+"lieu": "Étang de Trévoix, Ollainville",
+"dep": "91",
+"regle": "toute-annee",
+"chiens": "Admis tenus en laisse : le règlement des espaces naturels du syndicat de la vallée de l'Orge impose la laisse aux chiens et demande de ramasser leurs déjections",
+"resa": false
+},
+{
+"url": "/fiche-lac-castillon",
+"title": "Lac de Castillon (Castellane) avec chien : laisse, pas de zone surveillée",
+"lieu": "Nord de Castellane",
+"dep": "04",
+"regle": "zones",
+"chiens": "Plage du Plan (Saint-André-les-Alpes) : chiens tenus en laisse autorisés sur la plage, baignade des chiens interdite dans la zone surveillée (arrêté n° 2011.41). Plage du Touron (Saint-Julien-du-Verdon) : chiens interdits sur la plage et dans la zone surveillé",
+"resa": false
+},
+{
+"url": "/fiche-lac-du-mont-cenis",
+"title": "Lac du Mont Cenis avec chien : sentiers autorisés hors Parc national",
+"lieu": "Val-Cenis / Lanslebourg-Mont-Cenis, Haute Maurienne",
+"dep": "73",
+"regle": "toute-annee",
+"chiens": "Admis sur les itinéraires hors Parc national ; l'office de tourisme demande de garder ton chien en laisse par respect pour la faune sauvage",
+"resa": false
+},
+{
+"url": "/fiche-lac-bleu-leognan",
+"title": "Lac Bleu (Léognan) avec chien : balade en laisse en forêt",
+"lieu": "Léognan",
+"dep": "33",
+"regle": "toute-annee",
+"chiens": "En laisse : la mairie de Léognan l'indique pour les événements du Lac Bleu (« nos amis les chiens sont acceptés si tenus en laisse »). Baignade interdite selon Bordeaux Tourisme",
+"resa": false
+},
+{
+"url": "/fiche-lac-des-montagnes-mazamet",
+"title": "Lac des Montagnès (Mazamet) avec chien : en laisse, plages interdites",
+"lieu": "Mazamet, Montagne Noire",
+"dep": "81",
+"regle": "zones",
+"chiens": "",
+"resa": false
+},
+{
+"url": "/fiche-etang-loubiere-vesdun-18",
+"title": "Étang de la Loubière (Vesdun) : pêche privée réservée aux pêcheurs, chien en laisse",
+"lieu": "Entre Vesdun et Saulzais-le-Potier, 18360",
+"dep": "18",
+"regle": "toute-annee",
+"chiens": "Acceptés tenus en laisse, sans déranger les autres pêcheurs, déjections à ramasser ; chiens de 1re catégorie muselés et papiers en règle (règlement Nauticarp)",
+"resa": false
+},
+{
+"url": "/fiche-lac-arfeuille-saint-yrieix",
+"title": "Lac d'Arfeuille (Saint-Yrieix-la-Perche) avec chien : animaux acceptés",
+"lieu": "Saint-Yrieix-la-Perche",
+"dep": "87",
+"regle": "toute-annee",
+"chiens": "« Animaux acceptés » (fiches officielles visitlimousin.com et PNR Périgord-Limousin) ; laisse conseillée près des zones de baignade et d'activités",
+"resa": false
+},
+{
+"url": "/fiche-etang-leon",
+"title": "Étang de Léon avec chien : deux plages ouvertes en laisse",
+"lieu": "Léon",
+"dep": "40",
+"regle": "zones",
+"chiens": "Plage de Léon (côté sud) : autorisée aux chiens tenus en laisse. Plage de Vielle (côté nord) : autorisée aux chiens en laisse, sauf dans la zone de baignade réglementée (Côte Landes Nature Tourisme)",
+"resa": false
+},
+{
+"url": "/fiche-lac-daumesnil-paris-12",
+"title": "Lac Daumesnil (Paris 12e) avec chien : laisse obligatoire",
+"lieu": "Lac Daumesnil, Bois de Vincennes, 12e",
+"dep": "75",
+"regle": "toute-annee",
+"chiens": "Autorisés tenus en laisse (règlement général des bois de Boulogne et de Vincennes) ; chiens de 2e catégorie muselés, chiens de 1re catégorie interdits",
+"resa": false
+},
+{
+"url": "/fiche-lac-saint-andre-grand-lac",
+"title": "Lac Saint-André, Porte-de-Savoie : sentier du tour du lac et zones de baignade",
+"lieu": "Porte-de-Savoie (Les Marches), Cœur de Savoie",
+"dep": "73",
+"regle": "incertain",
+"chiens": "",
+"resa": false
+},
+{
+"url": "/fiche-lac-de-grangent-base-nautique-saint-victor-sur-loire",
+"title": "Lac de Grangent (Saint-Victor-sur-Loire) avec chien : plage interdite",
+"lieu": "Saint-Victor-sur-Loire (Saint-Étienne), Chambles, Caloire, Unieux, Saint-Maurice-en-Gourgois",
+"dep": "42",
+"regle": "zones",
+"chiens": "",
+"resa": false
+},
+{
+"url": "/fiche-lac-du-merle-lacrouzette",
+"title": "Lac du Merle (Sidobre) avec chien : en laisse, baignade interdite",
+"lieu": "Lacrouzette, Sidobre",
+"dep": "81",
+"regle": "toute-annee",
+"chiens": "Acceptés, en laisse uniquement sur l'aire de pique-nique (office de tourisme Sidobre Vals & Plateaux) ; laisse demandée sur tout le territoire du Sidobre",
+"resa": false
+}
+]

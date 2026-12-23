@@ -1,0 +1,133 @@
+# Rapport — guide Corse (23/12/2026)
+
+Fichier : `propositions/guides-regionaux-2026-12/guide-corse-chien.njk` (order 35, hors site, sans build ni git).
+
+## Chiffres
+- Corps : environ 2 140 mots (plus FAQ, environ 245 mots).
+- 108 liens dans le corps, 107 adresses internes distinctes, toutes présentes dans `_site/` ; guides liés présents dans `src/guides/`.
+- 24 sources.
+
+## Sources ajoutées hors fiches (lues le 23/12/2026, la plupart en extraits de recherche)
+PNR Corse (GR 20), CFC (FAQ), Collectivité de Corse (bus interurbains), A Berlina (page ouverte), préfectures 2A et 2B (massifs, carte), office de Porto-Vecchio (FAQ plages), Balagne Corsica (FAQ plages), Bonifacio (plan 2026), décrets Scandola et Bouches de Bonifacio, ARS Corse, ESCCAP.
+
+## À relire avant publication
+- Arrêtés de plages 2027 (Ajaccio, Balagne, Porto-Vecchio, Lecci, Zonza, Propriano : arrêté 2026-017 valable pour 2026). Les règles de Lecci, Zonza, Cavu et Bruzzi reposent sur la seule FAQ de l'office de Porto-Vecchio.
+- Balagne : la FAQ de l'office dit les animaux interdits sur les plages « en Balagne » sans citer les arrêtés ; les Agriates (Ostriconi, commune de Palasca) restent présentées comme non tranchées.
+- Bonifacio : le plan 2026 dit les chiens « tolérés en laisse » sur les plages de la réserve mais porte aussi une mention « chiens interdits » dont la zone n'est pas précisée (carte à ouvrir) ; arrêté du 17/03/2014 non relu.
+- Bus : le règlement interurbain de la Collectivité (version 2021 retrouvée, à confirmer comme version en vigueur) n'admet que les petits animaux ; son application à la navette C13 de la Restonica n'est pas établie. Réseau de Bastia : aucune règle trouvée.
+- Train : FAQ CFC en copie du 30/10/2026 ; tarif demi-place à vérifier.
+- Ferry : montants d'octobre 2026 repris du guide ferry, grilles 2027 à relire.
+- Massifs : arrêtés 2027 (dates, massifs) ; Haute-Corse citée d'après l'arrêté 2026.
+- Scandola : décret de 1975 lu en extrait ; une révision du décret est évoquée (2024-2025).
+- Hébergements et restaurants : suppléments et saisons 2027 (tarifs repris des fiches, non relus aujourd'hui). Pensions : sources minces pour Calli Canin (annuaires seuls) et Centre Canin du Cap Corse (répertoire), à vérifier ou retirer.
+- Dogwash de Bastia, Mezzavia et Baléone : annonces non datées du réseau, fonctionnement à confirmer.
+- Corte n'a pas de page ville ; pas de page catégorie dogwash ni toiletteurs en Haute-Corse.
+
+## Liens internes
+- /ajaccio-avec-son-chien
+- /balade-chien-corse-du-sud
+- /balade-chien-haute-corse
+- /bastia-avec-son-chien
+- /bonifacio-avec-son-chien
+- /calvi-avec-son-chien
+- /departement-corse-du-sud
+- /departement-haute-corse
+- /fiche-activite-citadelle-bastia-2b
+- /fiche-activite-citadelle-bonifacio-2a
+- /fiche-activite-citadelle-calvi-2b
+- /fiche-activite-excursion-scandola-bateau-2a
+- /fiche-activite-filitosa-sollacaro-2a
+- /fiche-activite-sentier-douaniers-cap-corse-2b
+- /fiche-activite-vieux-port-bastia-2b
+- /fiche-balade-aiguilles-bavella-trou-bombe-2a
+- /fiche-balade-calanches-piana-2a
+- /fiche-balade-capu-laurosu-propriano-2a
+- /fiche-balade-casteddu-di-tappa-porto-vecchio-2a
+- /fiche-balade-piscia-di-ghjaddu-porto-vecchio-2a
+- /fiche-balade-pointe-parata-sanguinaires-ajaccio-2a
+- /fiche-balade-rando-13-boucle-ile-rousse-2b
+- /fiche-balade-sentier-douaniers-revellata-calvi-2b
+- /fiche-camping-alivi-di-a-restonica-corte-2b
+- /fiche-camping-benista-porticcio-2a
+- /fiche-camping-dolce-vita-calvi-2b
+- /fiche-camping-merendella-san-nicolao-2b
+- /fiche-camping-pitrera-village-porto-vecchio-2a
+- /fiche-camping-san-damiano-biguglia-2b
+- /fiche-camping-u-stazzu-macinaggio-2b
+- /fiche-crique-pietra-ile-rousse-2b
+- /fiche-desert-agriates-saleccia-2b
+- /fiche-dogsitter-balagnanimo-feliceto-2b
+- /fiche-dogsitter-calli-canin-porto-vecchio-2a
+- /fiche-dogsitter-cap-corse-pietracorbara-2b
+- /fiche-dogsitter-domaine-du-gibier-appietto-2a
+- /fiche-dogsitter-foret-du-melu-corte-2b
+- /fiche-dogwash-esso-ferrandi-le-chalet-bastia-2b
+- /fiche-dogwash-grand-ajaccio-baleone-sarrola-carcopino-2a
+- /fiche-dogwash-mezzavia-ajaccio-2a
+- /fiche-dogwash-travu-wash-ventiseri-2b
+- /fiche-foret-vizzavona-2b
+- /fiche-gite-repaire-des-pirates-pietrosella-2a
+- /fiche-hebergement-best-western-santa-maria-ile-rousse-2b
+- /fiche-hebergement-hotel-roc-e-mare-propriano-2a
+- /fiche-hotel-a-cheda-bonifacio-2a
+- /fiche-hotel-amare-corsica-propriano-2a
+- /fiche-hotel-casa-bianca-calvi-2b
+- /fiche-hotel-castel-brando-erbalunga-brando-2b
+- /fiche-hotel-des-gouverneurs-bastia-2b
+- /fiche-hotel-duc-de-padoue-corte-2b
+- /fiche-hotel-fesch-spa-ajaccio-2a
+- /fiche-hotel-moderne-porto-vecchio-2a
+- /fiche-hotel-pozzo-di-borgo-ajaccio-2a
+- /fiche-hotel-restaurant-spa-e-caselle-venaco-2b
+- /fiche-lac-capitello-restonica-corte-2b
+- /fiche-lac-creno-soccia-2a
+- /fiche-lac-melo-restonica-corte-2b
+- /fiche-lac-nino-albertacce-2b
+- /fiche-lac-vasques-gravona-carbuccia-2a
+- /fiche-plage-argent-coti-chiavari-2a
+- /fiche-plage-barcaggio-ersa-2b
+- /fiche-plage-bodri-2b
+- /fiche-plage-capo-di-feno-ajaccio-2a
+- /fiche-plage-cupabia-coti-chiavari-2a
+- /fiche-plage-lido-propriano-2a
+- /fiche-plage-macinaggio-rogliano-2b
+- /fiche-plage-marana-lucciana-2b
+- /fiche-plage-nonza-2b
+- /fiche-plage-palombaggia-santa-giulia-porto-vecchio-2a
+- /fiche-plage-porticcio-capitello-2a
+- /fiche-plage-ricanto-ajaccio-2a
+- /fiche-plage-rondinara-bonifacio-2a
+- /fiche-plage-tamarone-rogliano-2b
+- /fiche-plage-verghia-coti-chiavari-2a
+- /fiche-reserve-etang-biguglia-2b
+- /fiche-restaurant-a-terrazza-ajaccio-2a
+- /fiche-restaurant-aria-nova-bonifacio-2a
+- /fiche-restaurant-bouillon-bastiais-bastia-2b
+- /fiche-restaurant-chez-dume-calvi-2b
+- /fiche-restaurant-escale-bonifacio-2a
+- /fiche-restaurant-flagrant-delice-ile-rousse-2b
+- /fiche-restaurant-le-20123-ajaccio-2a
+- /fiche-restaurant-le-petit-chose-porto-vecchio-2a
+- /fiche-restaurant-sun-beach-calvi-2b
+- /fiche-restaurant-tempi-fa-propriano-2a
+- /fiche-veterinaire-orta-corte-2b
+- /fiche-veterinaire-vallees-ajaccio-2a
+- /guide-chenilles-processionnaires-chien
+- /guide-ferry-chien
+- /guide-randonnee-regles-chien
+- /guide-regles-plages-chien
+- /guide-train-chien
+- /guide-urgence-veterinaire-chien
+- /guide-voiture-chien
+- /hebergement-chien-corse-du-sud
+- /hebergement-chien-haute-corse
+- /l-ile-rousse-avec-son-chien
+- /plage-chien-corse-du-sud
+- /plage-chien-haute-corse
+- /porto-vecchio-avec-son-chien
+- /propriano-avec-son-chien
+- /restaurant-chien-corse-du-sud
+- /restaurant-chien-haute-corse
+- /toiletteur-chien-corse-du-sud
+- /veterinaire-chien-corse-du-sud
+- /veterinaire-chien-haute-corse

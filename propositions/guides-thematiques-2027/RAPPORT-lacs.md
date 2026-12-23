@@ -1,0 +1,139 @@
+# Rapport : guide lacs (rédigé le 23/12/2026, stocké hors site)
+
+- Fichier : `propositions/guides-thematiques-2027/guide-lacs-chien.njk` (order 34, permalink guide-lacs-chien.html)
+- Environ 2 000 mots dans le corps, plus 6 questions de FAQ (environ 290 mots)
+- 80 liens internes (78 adresses différentes), toutes vérifiées (_site pour les fiches et pages, src/guides pour les guides)
+- 33 sources. Pas de build ni de git ; affichage non testé dans le site.
+
+## Points à relire avant publication
+
+- Dates et arrêtés 2027 de toutes les plages de lac (les périodes citées sont celles publiées en 2026).
+- Saint-Ferréol : interdiction liée aux cyanobactéries « jusqu'à nouvel arrêté » (dernier état lu : août 2026).
+- Lac de Guerlédan : règle de Beau Rivage 2027 non publiée (rappel de la commune et presse, pas d'arrêté lu).
+- Lac de Lacanau : le guide cite la période de l'arrêté (1er avril-30 novembre) ; le guide d'été 2026 de la commune annonce 1er mai-1er novembre.
+- Lavalette : la FAQ de la base dit aussi que « le site en général est interdit aux chiens » ; règle hors saison à confirmer.
+- Lac d'Aydat écarté de la sélection (fiche Puy-de-Dôme Tourisme « chiens interdits » contre tour du lac autorisé) ; Ilay écarté (baignade : pages officielles divergentes).
+- Lac du Bourget : plage pour chiens de Mémard non citée par Grand Lac, donc non mentionnée ; la suspicion de 2025 n'a pas de date de levée précise dans le texte.
+- Lac de Bouzey : l'interdiction des plages surveillées vient d'un site non officiel (formulé « évite »).
+- Vouglans : une fiche du ministère de la Santé classerait Bellecin « autorisé aux animaux » (vu seulement via un blog, non repris) ; à vérifier.
+- Cyanobactéries : ARS, ANSES et préfecture lues en copie ou en extraits (dates dans les sources) ; FAQ ANSES à ouvrir en entier (phrase sur les cyanobactéries de fond). Vérifier le numéro du CNITV.
+- Sources « extraits de recherche » à ouvrir avant publication. Plusieurs lacs de la sélection (Thuile, Roselend, Sassière, Monteynard, Bethmale, Bious, Estaing, Balcère, Guéry, Servières, Vassivière, Naussac, Narlay, Genin, Bouzey, Sainte-Croix, Bonde, Revest, Aiguebelette, Mouriscot) reposent sur les sources de leur fiche, non toutes reprises dans le frontmatter.
+- Gilet pour chien (paddle, bateau) : aucune source officielle trouvée, non traité.
+- À faire à la publication : copier dans `src/guides/`, relier depuis `src/_data/guidesByCat.js` (catégorie lac-chien).
+
+## Liens internes utilisés
+
+- /aix-les-bains-avec-son-chien
+- /annecy-avec-son-chien
+- /departement-ain
+- /departement-hautes-alpes
+- /departement-herault
+- /departement-jura
+- /departement-var
+- /departement-vosges
+- /fiche-etang-cazaux-sanguinet-estey-broustaricq
+- /fiche-etang-cousseau-lacanau
+- /fiche-etang-de-la-bonde-cabrieres-daigues
+- /fiche-etang-leon
+- /fiche-lac-aiguebelette
+- /fiche-lac-annecy-plages-municipales
+- /fiche-lac-bious-artigues-laruns
+- /fiche-lac-bouzey-sanchey-88
+- /fiche-lac-carces
+- /fiche-lac-chambon-63
+- /fiche-lac-de-balcere-les-angles
+- /fiche-lac-de-bethmale
+- /fiche-lac-de-guery
+- /fiche-lac-de-la-muzelle-deux-alpes
+- /fiche-lac-de-la-sassiere
+- /fiche-lac-de-la-thuile
+- /fiche-lac-de-lavalette-chien
+- /fiche-lac-de-lourdes
+- /fiche-lac-de-naussac
+- /fiche-lac-de-payolle
+- /fiche-lac-de-roselend
+- /fiche-lac-de-saint-apollinaire
+- /fiche-lac-de-servieres-orcival
+- /fiche-lac-des-confins-la-clusaz-chien
+- /fiche-lac-des-vaches-pralognan
+- /fiche-lac-destaing-val-dazun
+- /fiche-lac-du-bourget
+- /fiche-lac-du-lauzon
+- /fiche-lac-genin-charix
+- /fiche-lac-guerledan-22
+- /fiche-lac-lacanau
+- /fiche-lac-malsaucy-sermamagny-90
+- /fiche-lac-mouriscot-biarritz
+- /fiche-lac-nantua
+- /fiche-lac-narlay-le-frasnois-39
+- /fiche-lac-pavin
+- /fiche-lac-revest
+- /fiche-lac-saint-ferreol-revel
+- /fiche-lac-saintcassien
+- /fiche-lac-sainte-croix
+- /fiche-lac-salagou
+- /fiche-lac-soustons
+- /fiche-lac-tremelin-iffendic-35
+- /fiche-lac-vassiviere-haute-vienne
+- /fiche-lac-vens-saint-etienne-de-tinee-06
+- /fiche-lac-vouglans-maisod-39
+- /fiche-passerelles-himalayennes-monteynard-avignonet
+- /fiche-reserve-aiguilles-rouges-lac-blanc-chien
+- /fiche-reserve-bout-lac-annecy
+- /fiche-serre-poncon
+- /guide-parcs-nationaux-chien
+- /guide-randonnee-regles-chien
+- /guide-regles-plages-chien
+- /guide-urgence-veterinaire-chien
+- /lac-chien
+- /lac-chien-alpes-de-haute-provence
+- /lac-chien-ariege
+- /lac-chien-correze
+- /lac-chien-drome
+- /lac-chien-gironde
+- /lac-chien-haute-garonne
+- /lac-chien-haute-savoie
+- /lac-chien-hautes-pyrenees
+- /lac-chien-ille-et-vilaine
+- /lac-chien-isere
+- /lac-chien-landes
+- /lac-chien-puy-de-dome
+- /lac-chien-pyrenees-atlantiques
+- /lac-chien-savoie
+- /lac-chien-tarn
+
+## Sources
+
+- ANSES — Les cyanobactéries en questions (copie du 15/09/2026) : https://www.anses.fr/fr/content/les-cyanobacteries-en-questions
+- ANSES — Foire aux questions relative aux cyanobactéries et aux cyanotoxines (extraits de recherche du 23/12/2026) : https://sitesv2.anses.fr/fr/system/files/FAQ%20Cyanobacte%CC%81ries_cyanotoxines_VF2.pdf
+- ARS Auvergne-Rhône-Alpes — Cyanobactéries : comment se baigner en toute sécurité ? (copie du 15/12/2026) : https://www.auvergne-rhone-alpes.ars.sante.fr/cyanobacteries-comment-se-baigner-en-toute-securite
+- Préfecture de Vaucluse — Suspicion de cyanobactéries sur le lac de Devès, 03/08/2026 (copie du 17/12/2026) : https://www.vaucluse.gouv.fr/Actualites/Salle-de-presse/Communiques-de-Presse/2026/Aout/Suspicion-de-cyanobacteries-sur-le-lac-de-Deves-a-Lapalud
+- Ministère de la Santé — Eaux de baignade : algues microscopiques et cyanobactéries (copie du 22/12/2026) : https://baignades.sante.gouv.fr/baignades/editorial/fr/sante/algues.html
+- Service-Public.fr — Peut-on promener son chien sans laisse ? (source reprise du guide des plages) : https://www.service-public.gouv.fr/particuliers/vosdroits/F35062
+- Parc national du Mercantour — La réglementation (extraits de recherche du 23/12/2026) : https://www.mercantour-parcnational.fr/fr/le-parc-national-du-mercantour/la-reglementation
+- Parc national de la Vanoise — La réglementation du cœur (copie du 13/12/2025) : https://www.vanoise-parcnational.fr/fr/parc-national-de-la-vanoise/la-reglementation-du-coeur
+- Parc national des Écrins — Animaux domestiques (copie du 12/12/2026) : https://www.ecrins-parcnational.fr/animaux-domestiques
+- Parc national des Pyrénées — Animaux domestiques (extrait lu le 19/12/2026) : https://www.pyrenees-parcnational.fr/fr/le-parc-national-des-pyrenees/la-reglementation/animaux-domestiques
+- Office de tourisme du Lac d'Annecy — Que faire au lac d'Annecy avec un chien ? (copie du 19/11/2026) : https://www.lac-annecy.com/idees-de-sejour/que-faire-au-lac-d-annecy-avec-un-chien
+- Office de tourisme des Sources du lac d'Annecy — Avec son chien (lu le 14/11/2026 ; réponse écrite à Coco Explore, mail du 10/12/2026) : https://www.sources-lac-annecy.com/decouvrir/idees-sejours/avec-son-chien/
+- Préfecture de la Savoie — Levée de la suspicion de cyanobactéries dans le lac du Bourget (source reprise de la page du lac) : https://www.savoie.gouv.fr/Actualites/Actualites/Levee-de-la-suspicion-de-presence-de-cyanobacteries-dans-le-lac-du-Bourget
+- Ville de Revel — Cyanobactéries au lac de Saint-Ferréol, 21/07/2026 (lue le 25/11/2026) : https://www.mairie-revel.fr/cyanobacteries-au-lac-de-saint-ferreol
+- Ville de Revel — Baignade et activités nautiques à Saint-Ferréol (lue le 25/11/2026) : https://www.mairie-revel.fr/baignade-et-activites-nautiques-a-saint-ferreol
+- Commune de Sanguinet — Plages et baignade (extraits de recherche du 23/12/2026) : https://www.ville-sanguinet.fr/se-divertir/lac/plages-et-baignade
+- Base de loisirs du lac de Lavalette — Foire aux questions (lue le 14/11/2026) : https://www.basedeloisirsdelavalette.fr/
+- Diois Tourisme — Le lac du Lauzon (extraits de recherche du 23/12/2026) : https://www.diois-tourisme.com/fiches/le-lac-du-lauzon-6582004
+- Site du lac de Trémelin — Foire aux questions (extraits de recherche du 23/12/2026) : https://www.lacdetremelin.com/faq-lac-de-tremelin
+- Office de tourisme Provence Verte — Lac Sainte-Suzanne, lac de Carcès (extraits de recherche du 23/12/2026) : https://www.la-provence-verte.net/ot_brignoles/baignade-carces-lac-de-carces_579.html
+- SEPANSO — Réserve naturelle de l'étang de Cousseau (extraits de recherche du 23/12/2026) : https://www.sepanso.org/gestion-de-reserves-naturelles-nationales/la-reserve-naturelle-de-letang-de-cousseau
+- Office de tourisme de Serre-Ponçon — Serre-Ponçon avec votre chien, guide 2026 (lu le 14/11/2026) : https://www.serreponcon.com/app/uploads/2026/10/serre-poncon-avec-votre-chien-2026-compressed.pdf
+- N'PY — Lac de Payolle (lue le 02/12/2026) : https://www.n-py.com/fr/ete/grand-tourmalet/lac-payolle
+- Office de tourisme de Lourdes — Le lac de Lourdes (lue le 20/11/2026) : https://www.lourdes-infotourisme.com/explorer/faire-le-plein-dactivites-de-pleine-nature/le-lac-de-lourdes-la-nature-a-plein-poumons
+- Massif du Sancy — Lac Chambon (extraits de recherche du 23/12/2026) : https://www.sancy.com/fr/fiche/patrimoine-naturel/lac-chambon-site-naturel-murol_TFO4821443
+- Massif du Sancy — Lac Pavin (extraits de recherche du 23/12/2026) : https://www.sancy.com/fr/fiche/patrimoine-naturel/lac-pavin-besse-et-saint-anastaise_TFO4637593
+- Montagnes du Jura — Le lac de Vouglans (lu le 22/11/2026) : https://www.montagnes-du-jura.fr/lacs-cascades-et-sources-dans-les-montagnes-du-jura/les-lacs-du-jura-innombrables-et-varies/le-lac-de-vouglans/
+- Haut-Bugey Tourisme — Lac de Nantua (extraits de recherche du 23/12/2026) : https://www.hautbugey-tourisme.com/patrimoine-naturel/lac-de-nantua
+- Département du Territoire de Belfort — Malsaucy, infos pratiques (extraits de recherche du 23/12/2026) : https://www.territoiredebelfort.fr/infos-pratiques
+- Côte Landes Nature Tourisme — Lac de Léon, plage de Vielle (extraits de recherche du 23/12/2026) : https://www.cotelandesnaturetourisme.com/destination/les-7-plages-de-cote-landes-nature-et-le-surf-dans-les-landes/lac-de-leon-plage-de-vielle-cote-nord
+- Ville de Lacanau — Arrêté réglementant la circulation des chiens (extraits de recherche du 23/12/2026) : https://www.lacanau.fr/wp-content/uploads/2020/12/arrete-chiens-avec-plans-1.pdf
+- Office de tourisme du Pays de Fayence — Baignade surveillée au lac de Saint-Cassien (extraits de recherche du 23/12/2026) : https://www.paysdefayence.com/profiter-sur-place/lac-de-saint-cassien/baignade-surveillee
+- Destination Salagou — Le lac du Salagou (extraits de recherche du 23/12/2026) : https://www.destination-salagou.fr/le-lac-du-salagou
