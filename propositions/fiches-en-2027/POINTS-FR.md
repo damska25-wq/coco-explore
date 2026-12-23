@@ -25,3 +25,7 @@
 - etang-aureilhan : surveillance jusqu'au 31 août (Sur place) contre 30 août (texte).
 - lac-soustons : `toute-annee` alors qu'une page de l'office dit « animaux interdits du 1er mai au 30 septembre » (lac marin).
 - le-teich-sentier-littoral : « boucle d'environ 8 km aller-retour ».
+- plage-gouillauds-bois-plage-en-re : Gros Jonc interdite « 1er mai-15 sept » contre « 1er avril-30 sept ».
+- dogwash-toutoupropre-la-flotte : « Culquoiles » contre « Culquoilés ».
+- plages-saint-georges-de-didonne : arrêtés ARR_001/003 (texte) contre ARR_002 (sources).
+- plage-chatelaillon : fin le 30/10 (arrêté) contre 31/10 (profil), sans doute signalé.
