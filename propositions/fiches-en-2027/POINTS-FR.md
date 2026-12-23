@@ -41,3 +41,8 @@
 - plage-lerret-kerlouan-29 : baignade interdite depuis 2016 seulement dans l'encadré.
 - dogwash-planet-animal-auray-56 : « pas de téléphone publié » mais téléphone donné.
 - mer-blanche-polders-mousterlin-benodet-29 : arrêté de Bénodet toute l'année, encadré incomplet.
+- dogwash-tom-co-dinan-22 : ouverture « octobre 2023 » (actu.fr) contre 3 mai 2023 (Le Télégramme).
+- anse-guesclin-saint-coulomb-35 : « arrêté de juin 2023 » contre arrêté du 31/05/2024 cité.
+- plages-pordic-plouha-22 : Petit Havre « interdit 10h-19h » contre conseil de ne pas y aller l'été.
+- plages-greves-paimpol-22, lac-guerledan-22 : jargon dans les Sources (« déjà cité dans cette fiche ») ; Saint-Quay sans date.
+- etang-boulet-feins-35 (pas de carte Sources), plages-baie-mont-saint-michel-35 (Cherrueix sans date).
