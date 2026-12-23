@@ -1,0 +1,202 @@
+# Guide « Les Pyrénées avec son chien » : rapport (23/12/2026)
+
+Fichier : `propositions/guides-regionaux-2026-12/guide-pyrenees-chien.njk` (hors site, order 31). Aucun build ni git.
+
+## Chiffres
+- Texte : 2351 mots, plus 262 mots de FAQ (6 questions).
+- Liens internes : 150 (149 distincts), tous présents dans `_site` au 23/12/2026.
+- Sources : 22.
+
+## Sources
+- Parc national des Pyrénées — Animaux domestiques (copie du 14/12/2026) : https://www.pyrenees-parcnational.fr/fr/le-parc-national-des-pyrenees/la-reglementation/animaux-domestiques
+- Parc national des Pyrénées — Conseils et bonnes pratiques (copie du 22/12/2026) : https://pyrenees-parcnational.fr/conseils-et-bonnes-pratiques
+- Vallées de Gavarnie — Le cirque de Gavarnie par le chemin principal (extraits de recherche du 23/12/2026) : https://rando.valleesdegavarnie.com/trek/27122-Le-cirque-de-Gavarnie-par-le-chemin-principal
+- Vallées de Gavarnie — Bonnes pratiques, réserve du Néouvielle (extraits de recherche du 23/12/2026) : https://rando.valleesdegavarnie.com/information/25-Bonnes-pratiques
+- Office de tourisme de Cauterets — Se balader avec un chien (lu le 19/12/2026) : https://www.cauterets.com/se-balader-avec-un-chien
+- Office de tourisme de Cauterets — Pont d'Espagne (lu le 19/12/2026) : https://www.cauterets.com/nos-tops/le-pont-despagne
+- Rando Conflent Canigó — Réglementation (extraits de recherche du 23/12/2026) : https://rando.tourisme-canigo.com/information/8-Reglementation
+- Département des Pyrénées-Orientales — Tour du Canigó (extraits de recherche du 23/12/2026) : https://rando66.fr/fr/trek/2059-Tour-du-Canigo--GR%C2%AEP
+- Département des Pyrénées-Orientales — Le site classé du lac des Bouillouses (extraits de recherche du 23/12/2026) : https://www.ledepartement66.fr/dossier/le-lac-des-bouillouses
+- Artouste — Foire aux questions (extraits de recherche du 23/12/2026) : https://artouste.fr/ete/fr/foire-aux-questions
+- Train de la Rhune — FAQ (extraits de recherche du 23/12/2026) : https://www.rhune.com/fr/faq
+- Office de tourisme de Lourdes — Le lac de Lourdes (extraits de recherche du 23/12/2026) : https://www.lourdes-infotourisme.com/explorer/faire-le-plein-dactivites-de-pleine-nature/le-lac-de-lourdes-la-nature-a-plein-poumons
+- Ville de Lourdes — Lac de Lourdes, les bons gestes de l'été (extraits de recherche du 23/12/2026) : https://www.lourdes.fr/lac-de-lourdes-les-bons-gestes-de-lete/
+- Tourmalet Pic du Midi — Le lac de Payolle (extraits de recherche du 23/12/2026) : https://www.tourmaletpicdumidi.com/decouvrir/lac-de-payolle
+- Ville de Revel — Baignade et activités nautiques à Saint-Ferréol (lu le 25/11/2026) : https://www.mairie-revel.fr/baignade-et-activites-nautiques-a-saint-ferreol
+- Préfecture des Pyrénées-Atlantiques — Chiens de protection (extraits de recherche du 23/12/2026) : https://www.pyrenees-atlantiques.gouv.fr/Actions-de-l-Etat/Agriculture-foret-et-developpement-rural/Les-aides-agricoles/Pastoralisme-et-especes-en-lien-avec-le-pastoralisme/Protection/Chiens-de-protection
+- Département des Hautes-Pyrénées — Prévention montagne, les essentiels (extraits de recherche du 23/12/2026) : https://www.hautespyrenees.fr/actualite/culture-patrimoine-sport/prevention-montagne-les-essentiels-a-transmettre
+- N'PY — Emmener son chien au ski dans les Pyrénées (lu le 19/12/2026) : https://n-py.com/fr/blog/emmener-chien-ski-pyrenees
+- Haute-Garonne Montagne — FAQ Luchon-Superbagnères (lu le 19/12/2026) : https://www.haute-garonne-montagne.com/faq-luchon-superbagneres
+- liO Train SNCF Occitanie — Voyager avec son animal de compagnie (extraits de recherche du 23/12/2026) : https://www.ter.sncf.com/occitanie/tarifs-cartes/billet-animal
+- TER Nouvelle-Aquitaine — Billet animal (copie du 20/12/2026, lue le 22/12/2026) : https://www.ter.sncf.com/nouvelle-aquitaine/tarifs-cartes/tarifs-speciaux/billet-animal
+- ANSES — Chenilles processionnaires : gare aux poils urticants ! (source reprise du guide des chenilles) : https://www.anses.fr/fr/content/chenilles-processionnaires-gare-aux-poils-urticants
+
+Plusieurs pages ont été retrouvées par la recherche (« extraits de recherche du 23/12/2026 », recherche ensuite bloquée par une limite de débit) : ouvrir chaque lien une fois avant publication.
+
+## Points incertains à relire avant publication
+- Pont d'Espagne : 31 octobre (office de Cauterets, fiche) contre 30 octobre (page « Conseils » du Parc), divergence dite dans le texte ; horaires et ouverture des remontées 2027.
+- Chemin de la Mâture : éboulement signalé par une source (fiche du 30/03/2026), absent de l'autre.
+- Lac de Matemale : l'office des Angles dit que des zones permettent aux chiens d'aller à l'eau ; arrêté préfectoral du 11/09/2026 (presse) sur la baignade dans les lacs Carlit-Capcir, périmètre exact non lu.
+- Auzat (arrêté d'août 2026 sans date de fin), Bassiès (accès fermés après incendie), Saint-Ferréol (cyanobactéries 2026) : à revérifier au printemps 2027.
+- Pic du Jer : sentier de la gare inférieure fermé, sans date de réouverture.
+- Tarifs 2027 : Rhune (6,50 € en 2026), Font-Romeu (2 € été 2026), Luchon (3 €), liO, TER Nouvelle-Aquitaine, hébergements.
+- liO : page lue en extraits ; les exceptions à l'interdiction dans les autocars n'ont pas été lues.
+- Stations : reprises du guide des stations (saison 2026-2027) ; Saint-Lary et Font-Romeu à confirmer.
+- Urgences 24h/24 : reprises des titres des fiches vétérinaires.
+- Tisséo, Idelis, Txik Txak, TLP, Sankéo, Cauterets : repris de `src/_data/villesTransports.json` (sources non recopiées dans le frontmatter, elles sont sur les pages ville).
+- Patous : « lâcher la laisse » (préfecture 64), cohérent avec le guide randonnée (Mercantour : détacher).
+
+## À la publication
+- Copier dans `src/guides/pyrenees-chien.njk`, relier depuis `guidesByCat.js` et les pages département.
+- Pas de page lacs ni dogwash pour les Pyrénées-Orientales (ni dogwash 64, 65, 09) : non liées.
+
+## Liens internes utilisés
+- /bagneres-de-luchon-avec-son-chien
+- /balade-chien-ariege
+- /balade-chien-haute-garonne
+- /balade-chien-hautes-pyrenees
+- /balade-chien-pyrenees-atlantiques
+- /balade-chien-pyrenees-orientales
+- /biarritz-avec-son-chien
+- /cauterets-avec-son-chien
+- /fiche-activite-pension-elucines-oloron
+- /fiche-activite-plateau-de-beille
+- /fiche-activite-remontees-ete-font-romeu
+- /fiche-activite-ski-raquette-chien-font-romeu-66
+- /fiche-balade-beout-lourdes
+- /fiche-balade-cambasque-pont-de-sahucs-cauterets
+- /fiche-balade-canigou-patous
+- /fiche-balade-chateau-de-montsegur-09
+- /fiche-balade-chemin-mature-etsaut
+- /fiche-balade-cirque-du-lys-ilheou-cauterets
+- /fiche-balade-col-aubisque-eaux-bonnes
+- /fiche-balade-comminges-luchonnais-patous
+- /fiche-balade-foret-iraty-larrau
+- /fiche-balade-gorges-holzarte-larrau
+- /fiche-balade-jardin-massey-tarbes
+- /fiche-balade-lac-bouillouses-cerdagne
+- /fiche-balade-pic-du-jer-lourdes
+- /fiche-balade-rhune-sare-ascain
+- /fiche-balade-superbagneres-par-la-cremaillere-luchon
+- /fiche-balade-tour-massane-argeles
+- /fiche-balade-vallee-fruitiere-lac-estom-cauterets
+- /fiche-balade-voie-verte-des-gaves-lourdes
+- /fiche-bar-la-bergerie-gavarnie
+- /fiche-base-loisirs-orthez-biron
+- /fiche-camping-des-gaves-laruns
+- /fiche-camping-du-loup-lourdes
+- /fiche-camping-huttopia-font-romeu
+- /fiche-camping-la-bergerie-gavarnie
+- /fiche-camping-lauzart-lescun-64
+- /fiche-camping-le-couledous-aulus-les-bains
+- /fiche-cascade-ars-aulus-les-bains
+- /fiche-cascade-du-garet
+- /fiche-chambre-hotes-pic-anie-lescun-64
+- /fiche-cirque-de-gavarnie
+- /fiche-cirque-de-troumouse
+- /fiche-col-aspin-plo-del-naou
+- /fiche-col-de-louillat-laroque-des-alberes
+- /fiche-dogsitter-hotel-des-pattounes-tostat
+- /fiche-dogwash-jardiland-perpignan-66
+- /fiche-dogwash-o-wash-tarbes
+- /fiche-dogwash-zoomalia-foix-09
+- /fiche-dogwash-zoomalia-lannemezan
+- /fiche-dogwash-zoomalia-lourdes-65
+- /fiche-etang-bleu-rabat-les-trois-seigneurs
+- /fiche-etang-de-lers
+- /fiche-etang-de-soulcem
+- /fiche-etang-garbet-aulus-les-bains
+- /fiche-etang-laurenti-donezan
+- /fiche-etangs-de-bassies
+- /fiche-gite-petit-chalet-en-aure-saint-lary-soulan
+- /fiche-gorges-de-la-frau
+- /fiche-hebergement-castel-de-la-pique-luchon
+- /fiche-hebergement-hotel-carlit-font-romeu
+- /fiche-hebergement-hotel-la-pinede-amelie-les-bains
+- /fiche-hebergement-hotel-le-grand-tetras-font-romeu
+- /fiche-hebergement-hotel-louvre-vincenette-lourdes
+- /fiche-hebergement-logis-hotel-le-commerce-mirepoix
+- /fiche-hebergement-mercure-ax-les-thermes
+- /fiche-hotel-deux-nations-luchon
+- /fiche-hotel-du-pont-ascain
+- /fiche-hotel-ithurria-ainhoa
+- /fiche-hotel-les-edelweiss-cauterets
+- /fiche-hotel-mercure-saint-lary-soulan
+- /fiche-hotel-ossau-laruns
+- /fiche-hotel-ramuntcho-saint-jean-pied-de-port
+- /fiche-hotel-residence-le-lys-cauterets
+- /fiche-lac-ansabere-lescun
+- /fiche-lac-artouste-laruns
+- /fiche-lac-bious-artigues-laruns
+- /fiche-lac-de-balcere-les-angles
+- /fiche-lac-de-bethmale
+- /fiche-lac-de-labarre-foix
+- /fiche-lac-de-lourdes
+- /fiche-lac-de-matemale
+- /fiche-lac-de-payolle
+- /fiche-lac-de-vinca
+- /fiche-lac-destaing-val-dazun
+- /fiche-lac-disaby-beaucens
+- /fiche-lac-doo-comminges
+- /fiche-lac-fabreges-laruns
+- /fiche-lac-genos-loudenvielle
+- /fiche-lac-izourt-vicdessos
+- /fiche-lac-laroin
+- /fiche-lac-oncet
+- /fiche-lac-saint-ferreol-revel
+- /fiche-lacs-ayous-laruns
+- /fiche-pension-partez-tranquille-65-bagneres
+- /fiche-piscine-du-mondony-arles-sur-tech
+- /fiche-plateau-benou
+- /fiche-pont-despagne-lac-de-gaube
+- /fiche-residence-val-de-roland-luz-saint-sauveur
+- /fiche-restaurant-coeur-de-luchon-bagneres-de-luchon
+- /fiche-restaurant-comptoir-gourmand-pyreneen-saint-lary-soulan
+- /fiche-restaurant-jardin-ceret
+- /fiche-restaurant-le-chaudron-saint-jean-pied-de-port
+- /fiche-restaurant-le-passe-temps-foix
+- /fiche-restaurant-le-trou-du-fut-cauterets
+- /fiche-restaurant-mr-vagabond-lourdes
+- /fiche-restaurant-petite-fringale-ax-les-thermes
+- /fiche-saint-martin-du-canigou
+- /fiche-veterinaire-7-vallees-argeles-gazost
+- /fiche-veterinaire-anselme-arrieu-saint-gaudens
+- /fiche-veterinaire-chat-perche-montjoie-en-couserans
+- /fiche-veterinaire-du-valier-saint-girons
+- /fiche-veterinaire-gypaete-lannemezan
+- /fiche-veterinaire-luchon-peltier
+- /fiche-veterinaire-neovet-croix-bleue-perpignan
+- /fiche-veterinaire-pyrevet-targassonne
+- /foix-avec-son-chien
+- /font-romeu-avec-son-chien
+- /garde-pension-chien-ariege
+- /garde-pension-chien-hautes-pyrenees
+- /garde-pension-chien-pyrenees-atlantiques
+- /guide-checklist-vacances-chien
+- /guide-chenilles-processionnaires-chien
+- /guide-hiver-neige-chien
+- /guide-parcs-nationaux-chien
+- /guide-randonnee-regles-chien
+- /guide-stations-ski-chien
+- /guide-train-chien
+- /guide-urgence-veterinaire-chien
+- /hebergement-chien-ariege
+- /hebergement-chien-haute-garonne
+- /hebergement-chien-hautes-pyrenees
+- /hebergement-chien-pyrenees-atlantiques
+- /hebergement-chien-pyrenees-orientales
+- /lac-chien-ariege
+- /lac-chien-haute-garonne
+- /lac-chien-hautes-pyrenees
+- /lac-chien-pyrenees-atlantiques
+- /lourdes-avec-son-chien
+- /pau-avec-son-chien
+- /perpignan-avec-son-chien
+- /plage-chien-pyrenees-atlantiques
+- /plage-chien-pyrenees-orientales
+- /restaurant-chien-ariege
+- /restaurant-chien-hautes-pyrenees
+- /restaurant-chien-pyrenees-orientales
+- /saint-lary-soulan-avec-son-chien
+- /tarbes-avec-son-chien
+- /toulouse-avec-son-chien

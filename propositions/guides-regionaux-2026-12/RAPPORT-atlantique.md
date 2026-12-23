@@ -1,0 +1,169 @@
+# Rapport : guide « La côte Atlantique avec son chien » (23/12/2026)
+
+Fichier : propositions/guides-regionaux-2026-12/guide-atlantique-chien.njk (order 32, hors site, sans build ni git).
+
+## Chiffres
+- 2407 mots dans le corps, 145 liens internes (145 différents), FAQ de 6 questions, 20 sources.
+- Contrôles faits : en-tête YAML lisible, titre 60 caractères, description 143, toutes les pages liées présentes dans _site/ (fiches et guides aussi dans src/), balises HTML équilibrées. Pas de build.
+
+## Liens internes
+- /arcachon-avec-son-chien
+- /biscarrosse-avec-son-chien
+- /bordeaux-avec-son-chien
+- /departement-charente-maritime
+- /departement-gironde
+- /departement-landes
+- /departement-vendee
+- /dogwash-chien-charente-maritime
+- /dogwash-chien-gironde
+- /dogwash-chien-landes
+- /dogwash-chien-vendee
+- /fiche-activite-caniparc-lac-metairie-royan-17
+- /fiche-activite-compagnie-vendeenne-saint-gilles-croix-de-vie-85
+- /fiche-activite-espace-liberte-parc-delmas-la-rochelle
+- /fiche-activite-navettes-uba-arcachon-cap-ferret
+- /fiche-activite-parc-canin-mireuil-la-rochelle
+- /fiche-andernos-les-bains-plage-interdite
+- /fiche-ars-en-re-plages
+- /fiche-baie-bonne-anse-la-palmyre
+- /fiche-balade-bois-de-la-chaise-noirmoutier-85
+- /fiche-balade-corderie-royale-rochefort
+- /fiche-balade-courant-huchet
+- /fiche-balade-ecomusee-marqueze
+- /fiche-balade-embarcadere-venise-verte-mazeau-85
+- /fiche-balade-foret-coubre-tremblade
+- /fiche-balade-foret-domaniale-pays-de-monts-85
+- /fiche-balade-foret-mervent-vouvant-lac-mervent-85
+- /fiche-balade-grande-plage-sables-olonne-85
+- /fiche-balade-marais-de-tasdon-la-rochelle
+- /fiche-balade-phare-chassiron-saint-denis-oleron
+- /fiche-balade-plages-daviere-paree-jonc-tonnelles-85
+- /fiche-balade-plages-granges-sauveterre-sables-olonne-85
+- /fiche-balade-plages-regates-braie-notre-dame-monts-85
+- /fiche-balade-remparts-saint-martin-de-re
+- /fiche-balade-secteur-sud-plage-mouettes-saint-hilaire-de-riez-85
+- /fiche-balade-sentier-douaniers-ile-yeu-85
+- /fiche-balade-sentier-littoral-andernos
+- /fiche-biscarrosse-plage-ocean
+- /fiche-camping-airotel-ocean-lacanau
+- /fiche-camping-club-plage-sud-biscarrosse
+- /fiche-camping-etang-blanc-seignosse
+- /fiche-camping-europa-givrand
+- /fiche-camping-ile-blanche-la-flotte-en-re
+- /fiche-capbreton-plages
+- /fiche-conche-des-baleines-saint-clement
+- /fiche-dogwash-jardiland-angoulins
+- /fiche-dogwash-jardiland-la-teste-de-buch
+- /fiche-dogwash-toutoupropre-la-flotte
+- /fiche-dogwash-washme-notre-dame-de-monts-85
+- /fiche-dogwash-zoomalia-mimizan
+- /fiche-dune-du-pilat
+- /fiche-etang-cazaux-sanguinet-estey-broustaricq
+- /fiche-etang-cousseau-lacanau
+- /fiche-etang-leon
+- /fiche-grande-plage-ile-aix
+- /fiche-grande-plage-saint-trojan-oleron
+- /fiche-hebergement-70-hectares-et-locean-seignosse-40
+- /fiche-hebergement-atlantique-hotel-saint-jean-de-monts-85
+- /fiche-hebergement-hotel-point-france-arcachon
+- /fiche-hebergement-hotel-vertime-sables-olonne-85
+- /fiche-hebergement-ibis-styles-sables-olonne-85
+- /fiche-hossegor-plages
+- /fiche-hotel-du-parc-soorts-hossegor
+- /fiche-hotel-galion-saint-martin-de-re
+- /fiche-hotel-hermitage-royan
+- /fiche-labenne-ocean-plages
+- /fiche-lac-domaine-hostens
+- /fiche-lac-hourtin-carcans
+- /fiche-lacanau-ocean-plages
+- /fiche-le-teich-sentier-littoral
+- /fiche-lege-cap-ferret-plages-interdites
+- /fiche-les-portes-en-re-plages
+- /fiche-messanges-plages
+- /fiche-mimizan-plages
+- /fiche-moliets-plages
+- /fiche-ondres-plages
+- /fiche-plage-arcachon
+- /fiche-plage-ares
+- /fiche-plage-beau-rivage-sanguinet
+- /fiche-plage-bourcefranc-le-chapus
+- /fiche-plage-carcans-plage
+- /fiche-plage-chatelaillon
+- /fiche-plage-de-la-cible-saint-martin-de-re
+- /fiche-plage-grande-plage-saint-gilles-croix-de-vie-85
+- /fiche-plage-hourtin-plage
+- /fiche-plage-hume-gujan-mestras
+- /fiche-plage-lanton
+- /fiche-plage-perre-senegalais-pointe-du-devin-noirmoutier-85
+- /fiche-plage-platere-angoulins
+- /fiche-plage-salie-sud-pyla
+- /fiche-plage-soulac-sur-mer
+- /fiche-plage-teste-de-buch
+- /fiche-plages-royan
+- /fiche-plages-saint-georges-de-didonne
+- /fiche-plages-saint-palais-sur-mer
+- /fiche-residence-domaine-du-ferret-lege-cap-ferret
+- /fiche-restaurant-au-bon-coin-du-lac-mimizan-40
+- /fiche-restaurant-aux-vieux-crampons-la-rochelle
+- /fiche-restaurant-bel-m-fouras
+- /fiche-restaurant-blossom-bordeaux
+- /fiche-restaurant-brasserie-des-anges-saint-palais-sur-mer-17
+- /fiche-restaurant-cabane-24-cap-ferret
+- /fiche-restaurant-cotriade-sables-olonne-85
+- /fiche-restaurant-green-cantine-soorts-hossegor
+- /fiche-restaurant-la-payotte-lacanau
+- /fiche-restaurant-la-petite-table-capbreton
+- /fiche-restaurant-rafio-noirmoutier-85
+- /fiche-restaurant-robinson-saint-jean-de-monts-85
+- /fiche-seignosse-plages
+- /fiche-veterinaire-amiral-les-herbiers-85
+- /fiche-veterinaire-anicura-aquivet-merignac
+- /fiche-veterinaire-anicura-saint-roch-la-rochelle
+- /fiche-veterinaire-cote-sud-landes-capbreton
+- /fiche-veterinaire-embruns-sables-olonne-85
+- /fiche-veterinaire-vplus-saint-andre-de-cubzac
+- /fiche-villa-herbert-chambres-d-hotes-andernos-les-bains
+- /garde-pension-chien-charente-maritime
+- /garde-pension-chien-gironde
+- /garde-pension-chien-landes
+- /garde-pension-chien-vendee
+- /guide-chenilles-processionnaires-chien
+- /guide-ferry-chien
+- /guide-regles-plages-chien
+- /guide-train-chien
+- /guide-urgence-veterinaire-chien
+- /hebergement-chien-charente-maritime
+- /hebergement-chien-gironde
+- /hebergement-chien-landes
+- /hebergement-chien-vendee
+- /la-roche-sur-yon-avec-son-chien
+- /la-rochelle-avec-son-chien
+- /lac-chien-landes
+- /les-sables-d-olonne-avec-son-chien
+- /parc-canin
+- /plage-chien-charente-maritime
+- /plage-chien-gironde
+- /plage-chien-landes
+- /plage-chien-vendee
+- /restaurant-chien-charente-maritime
+- /restaurant-chien-gironde
+- /restaurant-chien-landes
+- /restaurant-chien-vendee
+- /royan-avec-son-chien
+- /saint-jean-de-monts-avec-son-chien
+- /soorts-hossegor-avec-son-chien
+
+## Sources ajoutées (en plus de celles reprises des fiches et des guides)
+- Lues ou vues le 23/12/2026 (extraits de recherche) : guide 2026 « chien » de l'île de Noirmoutier (règles de L'Épine, La Guérinière, Barbâtre), office de tourisme de l'île de Ré, décret 2017-945 du banc d'Arguin (Légifrance), réglementation animaux de Biscarrosse.
+- Préfecture des Landes (vigilance orange, copie du 09/09/2026) et préfecture de la Gironde (vigilance rouge, copie du 12/11/2026).
+- Les URL des arrêtés et pages municipales ont été retrouvées par recherche (les fiches ne donnent pas de liens) ; la date « lu le » est celle de la fiche.
+
+## À relire avant publication
+- Dates de saison 2027 de toutes les plages (les arrêtés cités sont ceux de 2026).
+- Tarifs 2027 : bateaux (Yeu 15,30 €, Aix 5 €, UBA 2 €), TER, hébergements (suppléments chien).
+- Divergences signalées ou à trancher : Les Portes-en-Ré (arrêté 10 h-19 h 30, office 9 h-20 h), Hossegor, Capbreton, Arcachon (novembre), Lanton, Hourtin-Plage, Saint-Gilles (périodes de surveillance), Labenne (l'office dit interdit pendant la surveillance, l'arrêté seulement en zone réglementée).
+- Plages volontairement absentes faute de règle claire : La Tranche-sur-Mer, Gouillauds (Bois-Plage-en-Ré : office contre mairie), Saumonards et Écussière (Oléron), Montalivet, Le Verdon, Vieux-Boucau, Brétignolles (Petit Pont).
+- Messanges, Mimizan : règle tirée des offices de tourisme, arrêté non trouvé. Lège-Cap-Ferret et Andernos : interdiction toute l'année, à revérifier.
+- Feux de forêt : les mesures citées sont celles d'arrêtés 2026 ; le règlement 2027 peut changer.
+- Tiques : simple renvoi au vétérinaire, le guide tiques/leishmaniose n'est pas encore en ligne (ajouter le lien à sa publication). Lien chaleur à ajouter de même.
+- Guides de printemps et guidesByCat.js / pages département : relier à la publication.
