@@ -11,3 +11,6 @@
 - plage-embouchure-torreilles : conseil vers Le Racou (bain des chiens interdit 9h30-19h) ; « pataugeage » contre « baignade dans l'Agly ».
 - Liens vers balade-parc-lez-montpellier-34 : ancre « Domaine de Méric » (Animalis Lattes) contre « parc du Lez » (Jardiland Lattes).
 - lac-de-vinca : lieu « La Devèze, Conflent » contre Vinça.
+- grande-plage-miramar-biarritz : Côte des Basques « plus incertaine hors week-end », non repris ailleurs.
+- plages-bidart : interdiction 1er juin-30 septembre attribuée à l'office dans l'encadré, à l'arrêté 2020-163 dans le texte.
+- (corrigé le 23/12) dogwash-washme-pont-saint-esprit-30 : paragraphe non refermé.
