@@ -79,3 +79,5 @@
 - etang-loubiere-vesdun-18 : code postal 18245 contre 18360.
 - base-loisirs-xtrem-village-lamontjoie : accroche avec jet-ski alors que la base nautique est fermée jusqu'en juin 2027.
 - trou-de-la-lune-ibie : cardTag « Saint-Maurice-d'Ibie » contre Lagorce.
+- lac-achard-chamrousse : teaser « laisse sur le plateau de l'Arselle » contre conseil de ne pas y aller.
+- (corrigé le 23/12) lac-boischenu-rochechouart : « conseil de notre part » → « simple conseil de prudence » (EN à aligner).
