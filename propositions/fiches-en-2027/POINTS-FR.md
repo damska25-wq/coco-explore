@@ -108,3 +108,7 @@
 - dogwash-bulles-dogs-puteaux-92 : avis 2026 « en panne » non sourcés, statut « accessible ».
 - dogwash-croc-beaute-monistrol-sur-loire : formule confuse sur les jours/horaires.
 - dogwash-carrefour-ormesson-sur-marne-94 : « bord du lac et de la Marne » non sourcé.
+- 21 fiches avec un photoUsername contenant un espace (lien du crédit Unsplash cassé) : liste dans photo-username-espace.txt.
+- dogwash-jardiland-lieusaint-77 : tarif donné mais conseil « renseigne-toi sur le prix ».
+- dogwash-jardiland-limoges-sud : classée Dogwash sans libre-service.
+- dogwash-esthetichien-saint-chely-dapcher : libre-service affirmé au titre mais non confirmé.
