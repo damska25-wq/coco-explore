@@ -1,0 +1,13 @@
+# Points relevés sur les fiches FR pendant la traduction (à reprendre, rien changé sans source)
+
+- plage-anse-du-vieux-moulin-grimaud : accès des chiens 21h-6h l'été, mais le conseil de Coco parle de baignade « hors des horaires autorisés ».
+- Cavalaire (Dauphins, Grande Plage) : règle attribuée à l'office alors que la source est cavalairesurmer.fr (site de la commune).
+- Teddy Wash Marseille : adresse 13006 contre « 8e arrondissement ».
+- Plage de Verghia : conseil de Coco « eau classée excellente », non sourcé.
+- La Marana : titre FR neutre, `regleChien: incertain`, « animaux acceptés » selon l'Agence du tourisme.
+- Lacs de Melo et Capitello : règles différentes pour une même consigne du Parc.
+- Balaruc-les-Bains : h1 « chiens interdits » malgré deux consignes contradictoires.
+- lac-de-balcere-les-angles, lac-de-matemale : « Cerdagne » au lieu de « Capcir ».
+- plage-embouchure-torreilles : conseil vers Le Racou (bain des chiens interdit 9h30-19h) ; « pataugeage » contre « baignade dans l'Agly ».
+- Liens vers balade-parc-lez-montpellier-34 : ancre « Domaine de Méric » (Animalis Lattes) contre « parc du Lez » (Jardiland Lattes).
+- lac-de-vinca : lieu « La Devèze, Conflent » contre Vinça.
