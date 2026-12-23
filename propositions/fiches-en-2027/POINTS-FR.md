@@ -81,3 +81,8 @@
 - trou-de-la-lune-ibie : cardTag « Saint-Maurice-d'Ibie » contre Lagorce.
 - lac-achard-chamrousse : teaser « laisse sur le plateau de l'Arselle » contre conseil de ne pas y aller.
 - (corrigé le 23/12) lac-boischenu-rochechouart : « conseil de notre part » → « simple conseil de prudence » (EN à aligner).
+- lac-de-lavalette-chien : baignade surveillée juillet-août (infos) contre zone fermée jusqu'à l'été 2027 (texte).
+- lac-de-la-mirande-allevard : 1,5 ha contre 1,7 ha.
+- lac-de-guery : cardTag Rochefort-Montagne contre Orcival / Le Mont-Dore.
+- lac-de-champos-saint-donat : 15 ha contre 40 ha dont 15 de loisirs.
+- lac-de-lourdes : travaux de 6 semaines depuis fin octobre 2026, à revérifier.
