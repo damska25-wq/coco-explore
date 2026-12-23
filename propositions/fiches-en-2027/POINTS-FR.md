@@ -68,3 +68,6 @@
 - lac-de-la-plagne-rosuel : « Ponturin » contre « Ponthurin ».
 - site-pointe-messery : Beauregard présentée accessible 20h-9h (réponse de la mairie de Chens attendue).
 - dogwash-animalis-publier : classée Dogwash sans libre-service confirmé.
+- Saint-Pierre (974) : interdiction 8h-18h (balade-plage-etang-sale-974, Linfo 2023) contre interdiction à toute heure (balade-plage-roches-noires-974, presse 2021).
+- balade-plages-sainte-anne-972 : Serenitrip cité dans l'encadré seulement.
+- balade-grande-anse-deshaies-971 : « environ 2 km » contre « plus de 2 km ».
