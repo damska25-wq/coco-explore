@@ -22,3 +22,6 @@
 - dogwash-youpi-dog-talence : titre « Toiletteur Talence » en catégorie Dogwash ; horaires infos/texte différents ; « non relues » puis « lues le 13/11 ».
 - lac-base-loisirs-cantefrene : « Cantefrêne » et « Cantefrène ».
 - conche-des-baleines-saint-clement : surveillance « juillet-août » contre « 4 juillet-30 août ».
+- etang-aureilhan : surveillance jusqu'au 31 août (Sur place) contre 30 août (texte).
+- lac-soustons : `toute-annee` alors qu'une page de l'office dit « animaux interdits du 1er mai au 30 septembre » (lac marin).
+- le-teich-sentier-littoral : « boucle d'environ 8 km aller-retour ».
