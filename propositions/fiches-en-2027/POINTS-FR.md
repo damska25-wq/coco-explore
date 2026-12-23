@@ -50,3 +50,7 @@
 - Pirou présenté « en laisse toute l'année » dans 4 fiches voisines (Saint-Germain-sur-Ay, Hauteville, Agon-Coutainville, Blainville) alors que sa fiche signale une interdiction possible l'été (cale Louis Robert).
 - plage-saint-germain-sur-ay-50 : titre « en laisse l'été » sans la zone de baignade interdite.
 - dogwash-jardiland-cesson-sevigne-35 : pas de carte Sources.
+- plages-omaha-beach-vierville-colleville-14 : source « Plage et poste de secours » dite non relue dans la fiche Saint-Laurent ; interdiction 12h-19h hors zone surveillée absente.
+- plages-gold-beach-ver-sur-mer-14 : formule sur Arromanches dépassée.
+- plages-granville-50 : Normandie Tourisme « dès le 15 septembre » contre interdiction jusqu'au 15 septembre.
+- **plages-villers-sur-mer-14 : titre et résumé « libre » hors saison alors que l'arrêté de 2021 impose la laisse (à corriger en priorité).**
