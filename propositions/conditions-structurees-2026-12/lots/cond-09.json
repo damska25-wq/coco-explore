@@ -1,0 +1,1440 @@
+[
+{
+"id": "hotel-vauban-avallon",
+"titre": "Cit'Hôtel d'Avallon Vauban, Avallon : chien accepté",
+"lignes": {
+"Chiens": "Animaux acceptés moyennant un supplément de 10 € — confirmé par les deux sites officiels de l'établissement (citotel-avallon.fr et avallonhotelvauban.com)"
+}
+},
+{
+"id": "hotel-ventoux-provence-malaucene",
+"titre": "Hôtel Ventoux Provence, Malaucène : petit chien accepté, supplément 10 €/nuit",
+"lignes": {
+"Chiens": "Petits chiens seulement (« ayant l'habitude de voyager ») ; refusés dans les suites, admis dans les chambres de l'hôtel et les maisons — conditions des tarifs du site de l'hôtel ; panier personnel, laisse dans l'enceinte, pas de salle de petit-déjeuner (fiche de l'office de tourisme)",
+"Supplément": "10 € par nuit — conditions générales de l'hôtel, page Tarifs"
+}
+},
+{
+"id": "hotel-verger-maelvi-grimaud",
+"titre": "Le Verger Maelvi, Grimaud : chien accepté",
+"lignes": {
+"Chiens": "Animaux de compagnie acceptés et bienvenus (site de l'hôtel, office de tourisme de Grimaud, Visit Var) ; supplément et conditions à confirmer à la réservation"
+}
+},
+{
+"id": "hotel-version-maquis-bonifacio-2a",
+"titre": "Hôtel & Spa Version Maquis, Bonifacio : chien accepté",
+"lignes": {
+"Animaux": "« Animaux acceptés » dans les équipements des deux hôtels (site officiel) ; aucune condition de taille, de nombre ou de laisse publiée sur le site",
+"Supplément": "À confirmer auprès de l'hôtel à la réservation"
+}
+},
+{
+"id": "hotel-victoire-vence",
+"titre": "Hôtel La Victoire, Vence : chien accepté",
+"lignes": {
+"Chiens": "Acceptés avec supplément — « Animaux de compagnie acceptés (supplément) », page Services du site officiel hotel-victoire.com ; 10 € indiqués par l'office de tourisme (unité à confirmer), à préciser à la réservation"
+}
+},
+{
+"id": "hotel-vieille-auberge-barbezieux",
+"titre": "La Vieille Auberge, Barbezieux-Saint-Hilaire : chien accepté",
+"lignes": {
+"Chiens": "« Les chiens sont admis » et « les animaux sont acceptés » sur le site de l'établissement ; l'office de tourisme Sud Charente affiche « chiens acceptés » ; supplément éventuel à demander à l'hôtel"
+}
+},
+{
+"id": "hotel-vieux-morvan-chateau-chinon",
+"titre": "Au Vieux Morvan, Château-Chinon : chien accepté",
+"lignes": {
+"Chiens": "« Animaux bienvenus » selon Bourgogne-Franche-Comté Tourisme et le Parc du Morvan, « animaux acceptés » sur Logis Hôtels (gratuit au restaurant, payant à l'hôtel)"
+}
+},
+{
+"id": "hotel-villa-duflot-perpignan",
+"titre": "Hôtel La Villa Duflot, Perpignan : chien accepté",
+"lignes": {
+"Chiens": "Acceptés d'après l'office de tourisme de Perpignan (hôtel et restaurant). Un document d'informations clients du site de l'hôtel, daté de 2020, indique 15 € par nuit et par animal, chiens en laisse, jamais seuls en chambre, interdits au spa et dans les chambres Mini Suite Jacuzzi et Executive"
+}
+},
+{
+"id": "hotel-villa-fleurie-beaune",
+"titre": "Hôtel La Villa Fleurie, Beaune : chien accepté",
+"lignes": {
+"Chiens": "« Animaux domestiques » : 12 € dans la grille des services (site officiel). La durée de facturation (par nuit ou par séjour), la taille et le nombre d'animaux : à demander à la réservation"
+}
+},
+{
+"id": "hotel-wilson-dijon",
+"titre": "Hôtel Wilson, Dijon : chien accepté, supplément 15 €/nuit",
+"lignes": {
+"Chiens": "Animaux acceptés (page Tarifs & Offres de l'hôtel) ; taille et nombre à confirmer à la réservation",
+"Supplément": "15 € la nuit (page Tarifs & Offres de l'hôtel : « Animaux acceptés : 15 euros la nuit »)"
+}
+},
+{
+"id": "hotel-you-are-deauville-14",
+"titre": "Hôtel You Are, Deauville : chien accepté",
+"lignes": {
+"Chiens": "Animaux acceptés (« Nous acceptons les animaux » sur le site de l'hôtel ; inDeauville et Normandie Tourisme) ; supplément, nombre d'animaux et règles dans les parties communes à confirmer à la réservation",
+"Supplément": "À confirmer à la réservation auprès de l'hôtel"
+}
+},
+{
+"id": "hotel-zadig-aurillac",
+"titre": "Hôtel Zadig, Aurillac : chien accepté",
+"lignes": {
+"Chiens": "Acceptés dans une seule chambre de l'hôtel (Auvergne-Rhône-Alpes Tourisme)",
+"Supplément": "10 € par jour (Auvergne-Rhône-Alpes Tourisme)",
+"Conditions chiens": "Une seule chambre de l'hôtel accepte les chiens : à réserver en appelant l'hôtel (04 15 32 03 09) ; jardin ouvert aux clients à tout moment de la journée (site officiel)"
+}
+},
+{
+"id": "hotel-zenitude-beziers-centre",
+"titre": "Zenitude Hôtel-Résidence Béziers Centre : chien accepté",
+"lignes": {
+"Supplément": "5 € par nuit, 30 € par semaine, 60 € par mois selon la page de la résidence ; 8 € par nuit ou 40 € par semaine selon l'offre « Séjournez avec vos animaux » du groupe et l'office de tourisme"
+}
+},
+{
+"id": "hotelf1-lyon-gerland-venissieux",
+"titre": "hotelF1 Lyon Gerland, Vénissieux : chien accepté",
+"lignes": {
+"Chiens": "Accepté",
+"Supplément": "Prévu par Accor, montant non précisé sur sa page (à demander à la réservation)"
+}
+},
+{
+"id": "hotellerie-cheval-blanc-sainte-maure-de-touraine-37",
+"titre": "Logis Hôtellerie du Cheval Blanc, Sainte-Maure-de-Touraine : chien accepté",
+"lignes": {
+"Animaux": "Acceptés (office de tourisme Touraine Val de Loire, Logis Hôtels : « payant ») ; montant à confirmer à la réservation"
+}
+},
+{
+"id": "hotellerie-saint-yves-chartres-28",
+"titre": "Hôtellerie Saint-Yves, Chartres : chien accepté",
+"lignes": {
+"Chien": "Animaux acceptés d'après Eure-et-Loir Tourisme ; supplément, nombre d'animaux et chambres concernées à confirmer à la réservation (02 37 88 37 40)"
+}
+},
+{
+"id": "huttopia-bourg-saint-maurice",
+"titre": "Camping Huttopia, Bourg-Saint-Maurice : chien accepté, 1 par emplacement",
+"lignes": {
+"Chiens": "1 seul animal par hébergement ou emplacement, vacciné, tenu en laisse, déjections ramassées"
+}
+},
+{
+"id": "ibis-blois-centre-chateau-blois-41",
+"titre": "Hôtel ibis Blois Centre Château : chien accepté",
+"lignes": {
+"Chiens": "Acceptés (Accor) — supplément animal à partir de 10 €, unité non précisée (office de tourisme Blois Chambord)"
+}
+},
+{
+"id": "ibis-bourges-centre-18",
+"titre": "ibis Bourges Centre, Bourges : chien accepté",
+"lignes": {
+"Chiens": "Animaux acceptés (Accor, Berry Province) ; nombre de chiens et conditions à confirmer auprès de l'hôtel"
+}
+},
+{
+"id": "ibis-budget-aubenas",
+"titre": "ibis budget Aubenas, Aubenas : chien accepté",
+"lignes": {
+"Chiens": "Accepté, avec supplément"
+}
+},
+{
+"id": "ibis-budget-caen-centre-gare-14",
+"titre": "ibis budget Caen Centre Gare, Caen : chien accepté",
+"lignes": {
+"Chiens": "« Animaux acceptés » (office de tourisme Caen la mer et Normandie Tourisme) ; supplément non publié"
+}
+},
+{
+"id": "ibis-budget-carcassonne-cite",
+"titre": "ibis budget Carcassonne La Cité : chien accepté",
+"lignes": {
+"Chiens": "« Animaux acceptés » dans les services de la fiche Accor et de la fiche de l'office de tourisme de Carcassonne",
+"Supplément": "« Supplément animaux : 5 € » (office de tourisme de Carcassonne et ADT de l'Aude, tarifs 2026) ; l'unité (par nuit ou par séjour) n'est pas précisée, « à partir de 5 € » sur le site Canal du Midi"
+}
+},
+{
+"id": "ibis-budget-cosne-sur-loire",
+"titre": "Ibis Budget Cosne-sur-Loire, Cosne-Cours-sur-Loire : chien accepté",
+"lignes": {
+"Chiens": "Animaux de compagnie acceptés (page officielle Accor)"
+}
+},
+{
+"id": "ibis-budget-fecamp-76",
+"titre": "Hôtel ibis budget Fécamp : chien accepté",
+"lignes": {
+"Chiens": "« Animaux acceptés » (Fécamp Tourisme, Normandie Tourisme, Seine-Maritime Tourisme)"
+}
+},
+{
+"id": "ibis-budget-le-puy-en-velay",
+"titre": "Ibis Budget Le Puy-en-Velay : chien accepté",
+"lignes": {
+"Chiens": "« Animaux acceptés » (page Accor de l'hôtel et office de tourisme du Puy-en-Velay)"
+}
+},
+{
+"id": "ibis-budget-lisieux-14",
+"titre": "ibis budget Lisieux : chien accepté",
+"lignes": {
+"Chiens": "Acceptés avec supplément (Normandie Tourisme, exploitant de l'hôtel)"
+}
+},
+{
+"id": "ibis-budget-poitiers-nord-futuroscope-chasseneuil-du-poitou",
+"titre": "Ibis Budget Poitiers Nord Futuroscope, Chasseneuil-du-Poitou : chien accepté",
+"lignes": {
+"Chiens": "Animaux acceptés (Accor, Futuroscope, Visit Poitiers), uniquement en présence de leur maître et sous conditions"
+}
+},
+{
+"id": "ibis-budget-redon-35",
+"titre": "Ibis Budget Redon : chien accepté",
+"lignes": {
+"Chiens": "« Nos amis les animaux sont les bienvenus » (Accor) ; « animaux acceptés » (office de tourisme du Pays de Redon)"
+}
+},
+{
+"id": "ibis-budget-romorantin-romorantin-lanthenay-41",
+"titre": "ibis budget Romorantin, Romorantin-Lanthenay : chien accepté",
+"lignes": {
+"Chiens": "Animaux acceptés (page officielle Accor)"
+}
+},
+{
+"id": "ibis-budget-tarbes",
+"titre": "ibis budget Tarbes : chien accepté",
+"lignes": {
+"Chiens": "Animaux acceptés (page officielle Accor et office de tourisme de Tarbes) ; l'hôtel dit accueillir aussi les voyageurs avec leurs animaux",
+"Supplément": "Montant non publié sur la page Accor ni sur la fiche de l'office de tourisme de Tarbes ; Hautes-Pyrénées Tourisme indique « supplément 5 €/jour/animal » (fiche non datée de cette année)"
+}
+},
+{
+"id": "ibis-chalon-sur-saone-europe",
+"titre": "Ibis Chalon-sur-Saône Europe : chien accepté",
+"lignes": {
+"Chiens": "« Animaux acceptés » dans les services de l'hôtel sur sa page Accor. Supplément, nombre et taille des animaux : non publiés"
+}
+},
+{
+"id": "ibis-chartres-ouest-luce-28",
+"titre": "ibis Chartres Ouest, Lucé : chien accepté",
+"lignes": {
+"Chien": "Animaux acceptés (page officielle Accor), supplément non publié par l'hôtel"
+}
+},
+{
+"id": "ibis-falaise-coeur-de-normandie-14",
+"titre": "ibis Falaise Cœur de Normandie, Falaise : chien accepté",
+"lignes": {
+"Chiens": "Animaux acceptés (Normandie Tourisme et Calvados Attractivité)"
+}
+},
+{
+"id": "ibis-grenoble-centre-bastille",
+"titre": "Ibis Grenoble Centre Bastille : chien accepté",
+"lignes": {
+"Chiens": "Animaux acceptés (page de l'hôtel sur all.accor.com, rubrique services ; office de tourisme Grenoble Alpes)"
+}
+},
+{
+"id": "ibis-lannion-cote-granit-rose-22",
+"titre": "ibis Lannion Côte de Granit Rose : chien accepté",
+"lignes": {
+"Chiens": "« Animaux acceptés » (Accor, Côtes d'Armor Destination) ; supplément, taille et nombre non publiés"
+}
+},
+{
+"id": "ibis-lyon-villefranche-sur-saone-limas",
+"titre": "Ibis Lyon Villefranche-sur-Saône, Limas : chien accepté",
+"lignes": {
+"Chiens": "Acceptés — « Animaux acceptés » dans les services de la fiche officielle Accor de l'hôtel, selon la politique pet-friendly ibis. Restaurant Courtepaille sur place : accepterait aussi les chiens selon des avis clients et emmenetonchien.com, mais non confirmé par une source officielle sur ce point précis"
+}
+},
+{
+"id": "ibis-pontivy-centre-bretagne-56",
+"titre": "ibis Styles Pontivy Centre Bretagne : chien accepté",
+"lignes": {
+"Animaux": "Acceptés (« Animaux acceptés » sur la page Accor de l'hôtel)",
+"Supplément": "Non publié par la page Accor de l'hôtel ; la politique « pet-friendly » ibis prévoit un supplément selon l'hôtel"
+}
+},
+{
+"id": "ibis-saint-etienne-la-terrasse",
+"titre": "ibis Saint-Étienne La Terrasse, Saint-Étienne : chien accepté",
+"lignes": {
+"Chiens": "Animaux acceptés (page officielle Accor et Saint-Étienne Tourisme)"
+}
+},
+{
+"id": "ibis-styles-bourges-18",
+"titre": "ibis Styles Bourges : chien accepté",
+"lignes": {
+"Chiens": "« Animaux acceptés » (site Accor) ; supplément non publié par la page de l'hôtel"
+}
+},
+{
+"id": "ibis-styles-caen-centre-gare-14",
+"titre": "ibis Styles Caen Centre Gare, Caen : chien accepté",
+"lignes": {
+"Chiens": "Animaux acceptés (fiche officielle Accor, rubrique « Services de l'hôtel », et office de tourisme Caen la mer)",
+"Supplément": "Non publié par l'hôtel ni par Accor : à demander avant de réserver"
+}
+},
+{
+"id": "ibis-styles-centre-saint-brieuc-22",
+"titre": "ibis Styles Centre, Saint-Brieuc : chien accepté",
+"lignes": {
+"Chiens": "Animaux acceptés (site officiel Accor) ; supplément à confirmer"
+}
+},
+{
+"id": "ibis-styles-contres-cheverny-contres-41",
+"titre": "ibis Styles Contres Cheverny, Contres : chien accepté",
+"lignes": {
+"Chiens": "Animaux acceptés (page officielle Accor)"
+}
+},
+{
+"id": "ibis-styles-lavaur",
+"titre": "Ibis Styles Toulouse Lavaur, Lavaur : chien accepté",
+"lignes": {
+"Chiens": "Animaux acceptés (page officielle Accor), supplément non publié"
+}
+},
+{
+"id": "ibis-styles-le-puy-en-velay",
+"titre": "ibis Styles Le Puy-en-Velay : chien accepté, supplément 8 €/jour",
+"lignes": {
+"Chiens": "Animaux acceptés (page Accor de l'hôtel et fiches des offices de tourisme), selon la politique « pet-friendly » des hôtels ibis : laisse dans les parties communes, pas sur les meubles, pas sans surveillance en chambre",
+"Supplément": "8 € par jour (fiche Auvergne-Rhône-Alpes Tourisme) ; la page Accor de l'hôtel ne donne pas de montant"
+}
+},
+{
+"id": "ibis-styles-lyon-villeurbanne-parc-de-la-tete-dor",
+"titre": "Ibis Styles Lyon Villeurbanne Parc de la Tête d'Or : chien accepté",
+"lignes": {
+"Chiens": "Animaux acceptés (page Accor de l'hôtel) ; la politique pet-friendly ibis prévoit un supplément selon l'hôtel ; montant, taille et nombre non publiés pour cet hôtel"
+}
+},
+{
+"id": "ibis-styles-moulins-centre",
+"titre": "ibis Styles Moulins Centre : chien accepté",
+"lignes": {
+"Chiens": "Animaux acceptés : le site officiel Accor (all.accor.com) liste « Animaux acceptés » dans les services de l'hôtel et l'office de tourisme de Moulins indique « Les animaux sont acceptés » ; nombre et taille maximum non publiés"
+}
+},
+{
+"id": "ibis-styles-quiberon-centre-56",
+"titre": "Ibis Styles Quiberon Centre : chien accepté",
+"lignes": {
+"Chiens": "« Animaux acceptés » (page de l'hôtel sur le site Accor)",
+"Supplément": "Non publié sur la page de l'hôtel : à demander à la réservation"
+}
+},
+{
+"id": "ibis-styles-toulouse-blagnac",
+"titre": "ibis Styles Toulouse Blagnac Aéroport : chien accepté",
+"lignes": {
+"Chiens": "Animaux acceptés (fiche officielle Accor de l'hôtel et Toulouse Tourisme) ; nombre et poids maximum non publiés par l'hôtel",
+"Supplément": "Facturé sur la chambre selon la politique de l'hôtel, montant non publié ; kit de bienvenue prévu par la politique « Pet-Friendly » ibis (stocks variables selon l'hôtel)"
+}
+},
+{
+"id": "ibis-vitre-centre-35",
+"titre": "ibis Vitré Centre : chien accepté",
+"lignes": {
+"Animaux": "« Animaux acceptés » dans les services de l'hôtel (page Accor) ; supplément facturé selon la politique de l'hôtel"
+}
+},
+{
+"id": "jam-session-les-deux-alpes",
+"titre": "Jam Session, Les Deux Alpes : chien accepté",
+"lignes": {
+"Chiens": "Le site officiel skihoteldeuxalpes.com (page « hotel », rubrique « Can I bring my dog? Maybe. ») indique : « Jam Session loves animals. If you want to bring your dog with you, contact the reception first. There are limited rooms available for pets. » Chien accepté dans un nombre limité de chambres, sur demande préalable auprès de la réception",
+"Supplément": "À confirmer à la réservation auprès de la réception"
+}
+},
+{
+"id": "koh-i-nor-val-thorens",
+"titre": "Koh-I Nor, Val Thorens : chien accepté",
+"lignes": {
+"Chiens": "Acceptés : la page d'accueil du site officiel porte la mention « animaux acceptés ». Hôtel : supplément de 25 €/jour (fiche de réservation de l'office de tourisme de Val Thorens)"
+}
+},
+{
+"id": "kyriad-bourges-sud-18",
+"titre": "Kyriad Bourges Sud : chien accepté",
+"lignes": {
+"Chien": "Animaux de compagnie admis (site de l'hôtel) ; chaîne Kyriad : chiens hors catégories 1 et 2 et chats, 2 animaux au maximum par chambre, certificat de vaccination antirabique valide exigé, supplément par animal et par nuit dont le montant est à demander à l'hôtel",
+"Supplément": "Supplément par animal et par nuit selon la chaîne Kyriad ; montant non publié, à demander à l'hôtel"
+}
+},
+{
+"id": "kyriad-clermont-sud-pardieu",
+"titre": "Hôtel Kyriad Clermont Sud La Pardieu, Clermont-Ferrand : chien accepté",
+"lignes": {
+"Chiens": "Le site de l'hôtel indique que les hôtels Kyriad de Clermont-Ferrand acceptent les chats et les chiens, hors catégories 1 et 2",
+"Supplément": "10 à 15 €, d'après la fiche de l'office de tourisme (puydedome-tourisme.com / Clermont Auvergne Volcans, mise à jour le 23/04/2026) ; l'unité n'est pas précisée et un site de réservation indique 5 €"
+}
+},
+{
+"id": "kyriad-direct-lure",
+"titre": "Hôtel Kyriad Direct Lure : chien accepté",
+"lignes": {
+"Supplément": "Un supplément par animal et par nuit est facturé (FAQ Kyriad) ; montant non publié pour cet hôtel"
+}
+},
+{
+"id": "kyriad-direct-roanne",
+"titre": "Kyriad Direct Roanne, Roanne : chien accepté",
+"lignes": {
+"Chiens": "« Animaux bienvenus » sur le site de l'hôtel ; supplément de 5 € (fiche Loire Tourisme), unité non précisée"
+}
+},
+{
+"id": "kyriad-prestige-perpignan",
+"titre": "Hôtel Kyriad Prestige Centre del Mon, Perpignan : chien accepté",
+"lignes": {
+"Chiens": "Admis avec supplément par animal et par nuit (Tourisme Pyrénées-Orientales et office de Perpignan : « animaux acceptés » ; règles Kyriad : 2 animaux maximum par chambre, certificat antirabique, catégories 1 et 2 exclues) ; montant non publié"
+}
+},
+{
+"id": "kyriad-prestige-vannes-56",
+"titre": "Hôtel Kyriad Prestige Vannes Centre, Vannes : chien accepté",
+"lignes": {
+"Animaux": "Chiens (hors catégories 1 et 2) et chats acceptés, 2 animaux maximum par chambre, certificat antirabique valide exigé",
+"Supplément": "Un supplément par animal et par nuit (politique Kyriad) ; 12 € par jour d'après Golfe du Morbihan Vannes Tourisme (fiche mise à jour le 29/08/2026), 8 € par jour d'après la plateforme HRS : à confirmer auprès de l'hôtel"
+}
+},
+{
+"id": "kyriad-tregueux-22",
+"titre": "Hôtel Kyriad, Trégueux : chien accepté",
+"lignes": {
+"Chiens": "Acceptés avec supplément (montant non publié sur la page de l'hôtel) ; chiens hors catégories 1 et 2, deux animaux maximum par chambre, certificat antirabique (politique Kyriad)"
+}
+},
+{
+"id": "la-bastide-de-grignan",
+"titre": "La Bastide de Grignan, hôtel, Grignan : chien accepté",
+"lignes": {
+"Chiens": "Animaux acceptés ; « Animaux acceptés (20 €) » sur le site de l'hôtel, « Animaux : 20 € » sur la fiche de l'office de tourisme ; unité à confirmer à la réservation"
+}
+},
+{
+"id": "la-breizhidence-combourg-35",
+"titre": "Gîtes et chambres d'hôtes La Breizhidence, Combourg : chien accepté",
+"lignes": {
+"Animaux": "Bienvenus — les propriétaires présentent eux-mêmes leurs chiens et chats sur le site. Règlement intérieur (site officiel, lu le 19/11/2026) : pas d'accès aux lits, chaises, canapés et fauteuils ; déjections à ramasser sur le terrain du gîte ; l'animal ne doit être ni laissé en liberté ni enfermé dans le gîte en l'absence de ses maîtres",
+"Supplément": "À confirmer auprès des propriétaires à la réservation"
+}
+},
+{
+"id": "la-villa-kara-romans-sur-isere",
+"titre": "Hôtel La Villa Kara, Romans-sur-Isère : chien accepté, supplément 20 €/nuit",
+"lignes": {
+"Chiens": "Acceptés, 15 kg maximum, supplément de 20 € par nuit, dans 2 chambres seulement : une « Essentielle » et une « Signature », au rez-de-chaussée (fiches Valence Romans Tourisme et Auvergne-Rhône-Alpes Tourisme ; texte de l'hôtel sur sa page de réservation)"
+}
+},
+{
+"id": "la-voile-dor-plurien-22",
+"titre": "Hôtel La Voile d'Or, Plurien : chien accepté",
+"lignes": {
+"Chiens": "Petits chiens admis en chambres avec balcon ou terrasse ; taille limite à confirmer auprès de l'hôtel (02 96 41 42 49)",
+"Supplément": "8 €/jour"
+}
+},
+{
+"id": "le-berthoir-chambres-hotes-pelussin",
+"titre": "Chambres d’hôtes Le Berthoir, Pélussin : chien accepté",
+"lignes": {
+"Chiens": "Animaux acceptés. Cour fermée sur place (équipement listé par le site officiel), qui fait office de terrain/jardin clos"
+}
+},
+{
+"id": "le-camus-belonchamp",
+"titre": "Le Camus, Belonchamp : chien accepté",
+"lignes": {
+"Chiens": "Acceptés, selon l'office de tourisme officiel"
+}
+},
+{
+"id": "le-clos-marie-langeais-37",
+"titre": "Chambre d’hôtes Le Clos Marie, Langeais : chien accepté",
+"lignes": {
+"Chien": "Accepté (Touraine Val de Loire) : « chiens propres acceptés avec supplément » selon l'annonce de l'établissement ; montant à confirmer à la réservation"
+}
+},
+{
+"id": "le-clos-relais-chateaux-verneuil-sur-avre-27",
+"titre": "Hôtel Le Clos, Verneuil-sur-Avre : chien accepté",
+"lignes": {
+"Animaux": "Acceptés (Normandie Tourisme : « les animaux sont autorisés »)"
+}
+},
+{
+"id": "le-colombet-nyons",
+"titre": "Le Colombet, Nyons : chien accepté",
+"lignes": {
+"Chiens": "Animaux acceptés avec supplément (office de tourisme de la Drôme provençale et Drôme Tourisme)",
+"Supplément": "Selon l'office de tourisme de la Drôme provençale (dromeprovencale.fr), un supplément est appliqué pour l'accueil de ton chien, sans en préciser le montant"
+}
+},
+{
+"id": "le-m-hotel-spa-honfleur-14",
+"titre": "Le M Hôtel & Spa, Honfleur : chien accepté",
+"lignes": {
+"Chiens": "« Les animaux sont acceptés » (Normandie Tourisme et Calvados Attractivité) ; le site de l'hôtel ne détaille pas l'accueil des chiens",
+"Supplément": "À confirmer auprès de l'hôtel avant de réserver"
+}
+},
+{
+"id": "le-mas-normand-ver-sur-mer-14",
+"titre": "Chambres d’hôtes Le Mas Normand, Ver-sur-Mer : chien accepté, sauf une chambre",
+"lignes": {
+"Chiens": "Acceptés",
+"Supplément": "À partir de 7 €"
+}
+},
+{
+"id": "le-nautica-perros-guirec-22",
+"titre": "Hôtel Le Nautica, Perros-Guirec : chien accepté, supplément 15 €/nuit",
+"lignes": {
+"Chiens": "Acceptés : « vos animaux de compagnie sont les bienvenus », avec accord préalable de la direction ; laisse obligatoire dans les parties communes ; chien non laissé seul dans la chambre sans surveillance (conditions de réservation)",
+"Supplément": "15 € par nuit selon la foire aux questions du site de l'hôtel ; l'office de tourisme indique « à partir de 10 € »"
+}
+},
+{
+"id": "le-nid-beaujolais-quincie-en-beaujolais",
+"titre": "Le Nid Beaujolais, Quincié-en-Beaujolais : chien accepté",
+"lignes": {
+"Chiens": "Acceptés avec supplément ; un seul animal au maximum en chambres d'hôtes (Gîtes de France) ; caution de 800 € pour le gîte",
+"Supplément": "Gîtes de France : 5 € par jour et par animal pour le gîte, 10 € par jour et par animal pour les chambres d'hôtes ; l'office de tourisme du Beaujolais indique « de 5 à 10 € par jour »"
+}
+},
+{
+"id": "le-plat-detain-brou-28",
+"titre": "Hôtel Le Plat d’Étain, Brou : chien accepté",
+"lignes": {
+"Chien": "Animaux de compagnie acceptés d'après le site de l'hôtel (« vos compagnons à quatre pattes sont les bienvenus ») ; supplément à confirmer à la réservation"
+}
+},
+{
+"id": "le-relais-des-bergers-saint-martin-en-haut",
+"titre": "Hôtel Le Relais des Bergers, Saint-Martin-en-Haut : chien accepté",
+"lignes": {
+"Chiens": "Animaux acceptés (office de tourisme des Monts du Lyonnais) ; supplément éventuel à confirmer à la réservation"
+}
+},
+{
+"id": "le-yule-hotel-spa-val-disere",
+"titre": "Le Yule Hotel & Spa, Val-d'Isère : hôtel 5 étoiles, chien accepté",
+"lignes": {
+"Chiens": "« Animaux acceptés » sur la fiche de l'office de tourisme de Val-d'Isère ; supplément et conditions à confirmer à la réservation"
+}
+},
+{
+"id": "les-embruns-trouville-14",
+"titre": "Hôtel Les Embruns, Trouville-sur-Mer : chien accepté",
+"lignes": {
+"Chiens": "« Les animaux sont acceptés » pour l'hôtel et pour le restaurant selon l'office de tourisme de Trouville-sur-Mer et Normandie Tourisme ; le site de l'hôtel ne parle pas des animaux sur les pages lues",
+"Supplément": "À confirmer à la réservation"
+}
+},
+{
+"id": "les-galets-blancs-le-conquet",
+"titre": "Gîte Les Galets Blancs, Le Conquet : chien accepté",
+"lignes": {
+"Chiens": "Animaux acceptés (site officiel) ; forfait animal de 10 € par jour, à partir de 70 € pour 7 jours"
+}
+},
+{
+"id": "les-hauts-de-chenonceaux-37",
+"titre": "Gîte Les Hauts de Chenonceaux, Chenonceaux : chien accepté",
+"lignes": {
+"Chien": "Animaux autorisés gratuitement, 2 maximum (Gîtes de France)"
+}
+},
+{
+"id": "les-horizons-d-huez-alpe-d-huez",
+"titre": "Les Horizons d'Huez (Pierre et Vacances), Alpe d'Huez : chien accepté selon logement, supplément 12 €/nuit",
+"lignes": {
+"Chiens": "« Animaux admis (selon hébergement) » sur la page de la résidence ; passeport de l'animal exigé, chiens de catégorie 1 ou 2 non acceptés, chiens tenus en laisse dans les parties communes et interdits aux abords des piscines (FAQ Pierre et Vacances)"
+}
+},
+{
+"id": "les-jardins-de-beauval-saint-aignan-41",
+"titre": "Hôtel Les Jardins de Beauval, Saint-Aignan : chien accepté, supplément 20 €/nuit",
+"lignes": {
+"Chien": "Accepté : « animal de compagnie (+ 20 €) », 20 € par nuit et par animal, selon la page de l'hôtel sur zoobeauval.com"
+}
+},
+{
+"id": "les-pagodes-de-beauval-saint-aignan-41",
+"titre": "Hôtel Les Pagodes de Beauval, Saint-Aignan : chien accepté, supplément 20 €/nuit",
+"lignes": {
+"Chien": "Animal de compagnie accepté, 20 € par nuit et par animal (page officielle de l'hôtel sur zoobeauval.com) ; chiens guides et chiens d'assistance exonérés ; espèce, nombre et taille à confirmer à la réservation"
+}
+},
+{
+"id": "logis-coquelicot-riom-es-montagnes",
+"titre": "Logis Coquelicot, Riom-ès-Montagnes : chien accepté",
+"lignes": {
+"Chiens": "Acceptés (fiche de l'office de tourisme du Pays Gentiane)"
+}
+},
+{
+"id": "logis-hotel-bretagne-dol-de-bretagne-35",
+"titre": "Hôtel de Bretagne, Dol-de-Bretagne : chien accepté",
+"lignes": {
+"Animaux": "Admis sur demande ; le site de l'hôtel indique qu'un supplément peut s'appliquer, sans montant"
+}
+},
+{
+"id": "logis-hotel-commerce-la-canourgue",
+"titre": "Logis Hôtel du Commerce, La Canourgue : chien accepté",
+"lignes": {
+"Chiens": "Acceptés sur simple demande (site de l'hôtel, Lozère Tourisme) ; fiche Logis : animaux gratuits"
+}
+},
+{
+"id": "logis-hotel-du-chateau-tour-en-sologne-41",
+"titre": "Hôtel du Château, Tour-en-Sologne : chien accepté, supplément 5 €/jour",
+"lignes": {
+"Chiens": "Animaux acceptés (site officiel de l'hôtel)"
+}
+},
+{
+"id": "logis-hotel-henry-puy-leveque",
+"titre": "Logis Hôtel Henry, Puy-l'Évêque : chien accepté",
+"lignes": {
+"Chiens": "Acceptés dans l'hôtel et dans le restaurant (Lot Tourisme) ; le site de l'hôtel précise « animaux bienvenus (avec supplément) », sans montant"
+}
+},
+{
+"id": "logis-hotel-la-peyrade-cajarc",
+"titre": "Logis Hôtel-Restaurant La Peyrade, Cajarc : chien accepté",
+"lignes": {
+"Chiens": "Animaux acceptés avec supplément (fiche Logis Hotels), montant non publié en euros ; le site de l'hôtel ne détaille pas sa politique"
+}
+},
+{
+"id": "logis-hotel-le-bilboquet-le-puy-en-velay",
+"titre": "Hôtel Le Bilboquet, Le Puy-en-Velay : chien accepté",
+"lignes": {
+"Chiens": "Animaux acceptés avec supplément (site de l'hôtel, office de tourisme du Puy-en-Velay)"
+}
+},
+{
+"id": "logis-hotel-restaurant-du-parc-cransac",
+"titre": "Logis Hôtel-Restaurant du Parc, Cransac : chien accepté",
+"lignes": {
+"Chiens": "Animaux acceptés gratuitement (page d'accueil du site de l'hôtel) ; acceptés aussi au restaurant (Tourisme Aveyron)"
+}
+},
+{
+"id": "logis-hotel-restaurant-les-pasteliers-lavaur",
+"titre": "Hôtel-Restaurant Les Pasteliers, Lavaur : chien accepté en laisse, sans supplément",
+"lignes": {
+"Chiens": "Animaux acceptés en laisse uniquement, sans supplément (fiches de l'office de tourisme du Pays de Cocagne et de Tarn Tourisme, fiche Logis)"
+}
+},
+{
+"id": "logis-hotel-saint-joseph-sancoins-18",
+"titre": "Logis Hôtel Saint-Joseph, Sancoins : chien accepté",
+"lignes": {
+"Chien": "Animaux bienvenus selon le site de l'hôtel ; « Animaux acceptés : gratuit » sur la fiche Logis Hôtels (hôtel et restaurant). Aucune limite de taille ou de nombre publiée"
+}
+},
+{
+"id": "logis-hotel-tribunal-mortagne-au-perche-61",
+"titre": "Logis Hôtel du Tribunal, Mortagne-au-Perche : chien accepté",
+"lignes": {
+"Chiens": "Animaux de compagnie acceptés, supplément de 15 € par nuit (site officiel)"
+}
+},
+{
+"id": "logis-hotel-victor-hugo-saint-cere",
+"titre": "Logis Hôtel Victor Hugo, Saint-Céré : chien accepté",
+"lignes": {
+"Chiens": "Gratuits au restaurant, avec un supplément à l'hôtel : 6 € d'après le site de l'hôtel, un montant différent affiché par la fiche Logis Hôtels (voir l'encadré)"
+}
+},
+{
+"id": "logis-hotel-voyageurs-malzieu-ville",
+"titre": "Logis Hôtel des Voyageurs, Le Malzieu-Ville : chien accepté",
+"lignes": {
+"Chiens": "Animaux acceptés (Lozère Tourisme) ; gratuits au restaurant et payants à l'hôtel selon la fiche Logis Hôtels, sans montant en euros lisible"
+}
+},
+{
+"id": "logis-latitude-ouest-locronan",
+"titre": "Hôtel Latitude Ouest, Locronan : chien accepté",
+"lignes": {
+"Chiens": "Acceptés sur demande (site officiel) ; supplément annoncé : 10 € par jour et par animal sur la page de présentation, 6 € par séjour sur la page tarifs plus ancienne"
+}
+},
+{
+"id": "logis-puits-dore-richelieu-37",
+"titre": "Logis Hôtel Le Puits Doré, Richelieu : chien accepté",
+"lignes": {
+"Animaux": "Admis, d'après le site de l'hôtel"
+}
+},
+{
+"id": "logis-saint-guirec-plage-perros-guirec-22",
+"titre": "Hôtel Saint-Guirec et de la Plage, Perros-Guirec : chien accepté",
+"lignes": {
+"Chiens": "Admis gratuitement (site de l'hôtel et Logis Hôtels)"
+}
+},
+{
+"id": "maison-des-croisades-aigues-mortes",
+"titre": "Maison des Croisades, Aigues-Mortes : chien accepté, supplément 10 €/nuit",
+"lignes": {
+"Chiens": "Acceptés, à condition d'être propres et de ne pas aboyer de façon intempestive",
+"Supplément": "10 € par nuit et par animal, selon le site de l'hôtel"
+}
+},
+{
+"id": "maison-palmiers-homps",
+"titre": "Chambres d’hôtes La Maison des Palmiers, Homps : chien accepté",
+"lignes": {
+"Chiens": "Animaux acceptés (site de la maison, offices de tourisme) ; supplément par nuit, montant à confirmer à la réservation"
+}
+},
+{
+"id": "maison-pierre-valerie-honfleur-14",
+"titre": "Meublé de Pierre et Valérie Sainte-Catherine, Honfleur : chien accepté",
+"lignes": {
+"Chiens": "Animaux de compagnie acceptés (site officiel) ; nombre, taille et supplément à confirmer à la réservation"
+}
+},
+{
+"id": "maison-plume-villequier-76",
+"titre": "La Maison Plûme, Villequier : chien accepté, supplément 20 €/nuit",
+"lignes": {
+"Chiens": "Animaux de moins de 15 kg, calmes et tenus en laisse (conditions générales de vente). Supplément de 20 € par nuit, à choisir dans les options de la réservation"
+}
+},
+{
+"id": "maison-saint-nicolas-vexin-sur-epte-27",
+"titre": "Gîte La Maison Saint Nicolas, Vexin-sur-Epte : chien accepté sans supplément",
+"lignes": {
+"Animaux": "Acceptés gratuitement, dans la limite de 2 animaux"
+}
+},
+{
+"id": "maison-uzes-chien-accepte",
+"titre": "Hôtel La Maison d'Uzès : chien accepté",
+"lignes": {
+"Chiens": "Petits animaux acceptés d'après la FAQ du site de l'hôtel (à signaler à la réservation) ; Tourisme Gard et l'office de tourisme d'Uzès Pont du Gard confirment l'accueil des animaux",
+"Supplément": "25 € par animal et par jour selon la FAQ et la page « Informations » du site de l'hôtel ; Tourisme Gard indique 15 € par nuitée et par animal. Zones accessibles et restaurant : à confirmer à la réservation"
+}
+},
+{
+"id": "mama-shelter-rennes-35",
+"titre": "Hôtel Mama Shelter Rennes : chien accepté",
+"lignes": {
+"Chiens": "Acceptés sans frais d'après la FAQ officielle de l'hôtel (mamashelter.com/rennes/faq, lue le 25/11/2026) : sans dépôt, sans carnet de vaccination ni cage exigés ; admis dans les parties communes, les salles de conférence, la cour, la salle de petit-déjeuner et le restaurant ; interdits au Gallery Bar, au bar Boîte en Verre, au Mam's Bar, à la piscine, au spa et à la salle de sport"
+}
+},
+{
+"id": "manoir-arpenans",
+"titre": "Chambres d’hôtes Le Manoir d’Arpenans, Arpenans : chien accepté",
+"lignes": {
+"Chiens": "Animaux acceptés (fiche Haute-Saône Tourisme) ; la propriété abrite lapins, chiens, chats, poules et chevaux"
+}
+},
+{
+"id": "manoir-de-kerbot-sarzeau-56",
+"titre": "Hôtel Le Manoir de Kerbot, Sarzeau : chien accepté",
+"lignes": {
+"Chiens": "Acceptés à l'hôtel avec supplément et au restaurant ; interdits au spa (FAQ et CGV du site officiel)"
+}
+},
+{
+"id": "manoir-du-lys-juvigny-val-dandaine-61",
+"titre": "Le Manoir du Lys, Juvigny-Val-d’Andaine : chien accepté, hôtel 4 étoiles",
+"lignes": {
+"Chiens": "Animaux acceptés avec supplément, kit de bienvenue pour les chiens, chiens acceptés au restaurant (FAQ du site de l'hôtel) ; taille et nombre de chiens à confirmer à la réservation",
+"Supplément": "20 € selon Orne Tourisme, montant à confirmer à la réservation"
+}
+},
+{
+"id": "manoir-du-sphinx-perros-guirec-22",
+"titre": "Hôtel Les Bassans, Perros-Guirec : chien accepté",
+"lignes": {
+"Chiens": "Animaux de compagnie acceptés sans supplément ; accueil « dog-friendly » : prévenir de sa venue et donner le nom du chien à la réservation (site de l'hôtel)"
+}
+},
+{
+"id": "mas-de-vence",
+"titre": "Mas de Vence, Vence : chien accepté",
+"lignes": {
+"Chiens": "Admis à l'hôtel (site officiel) ; les animaux sont à signaler à la réservation (office de tourisme)"
+}
+},
+{
+"id": "matyzmontagne-la-bourboule",
+"titre": "Chambres d’hôtes Matyzmontagne, La Bourboule : chien accepté",
+"lignes": {
+"Chiens": "Acceptés : l'établissement figure parmi les hébergeurs de la marque Toutou Sancy de l'office de tourisme du massif du Sancy"
+}
+},
+{
+"id": "mercure-blois-centre-blois-41",
+"titre": "Hôtel Mercure Blois Centre : chien accepté",
+"lignes": {
+"Chiens": "Animaux acceptés (page Accor de l'hôtel et fiche de l'office de tourisme Blois Chambord) — supplément non publié"
+}
+},
+{
+"id": "mercure-caen-cote-de-nacre-14",
+"titre": "Mercure Caen Côte de Nacre, Hérouville-Saint-Clair : chien accepté",
+"lignes": {
+"Chiens": "Admis",
+"Supplément": "Non publié par l'hôtel : à demander à la réservation"
+}
+},
+{
+"id": "mercure-chambery-centre",
+"titre": "Mercure Chambéry Centre : chien accepté",
+"lignes": {
+"Chiens": "« Animaux acceptés » (Accor) ; « animaux avec supplément » et 14 € dans la grille de l'office de tourisme (tarifs 2025 donnés à titre indicatif, durée non précisée)"
+}
+},
+{
+"id": "mercure-le-havre-bassin-commerce-76",
+"titre": "Mercure Le Havre Centre Bassin du Commerce : chien accepté",
+"lignes": {
+"Animaux": "Acceptés selon Accor ; taille et nombre non précisés"
+}
+},
+{
+"id": "mercure-luxeuil-les-bains-hexagone",
+"titre": "Mercure Hexagone, Luxeuil-les-Bains : chien accepté",
+"lignes": {
+"Chiens": "Animaux acceptés (fiche Haute-Saône Tourisme) ; supplément non publié par l'hôtel"
+}
+},
+{
+"id": "mercure-lyon-centre-charpennes-parc-de-la-tete-dor",
+"titre": "Mercure Lyon Centre Charpennes, Villeurbanne : chien accepté",
+"lignes": {
+"Chiens": "« Animaux acceptés » (site Accor) et « Animaux avec supplément » (office de tourisme de Lyon) ; montant, taille et nombre non publiés par ces sources"
+}
+},
+{
+"id": "mercure-orleans-centre-45",
+"titre": "Mercure Orléans Centre : chien accepté",
+"lignes": {
+"Chiens": "« Animaux acceptés » dans les services de l'hôtel (page Accor) ; taille et nombre non précisés",
+"Supplément": "Non publié sur la page Accor : à demander à l'hôtel"
+}
+},
+{
+"id": "mercure-orleans-portes-sologne-ardon-45",
+"titre": "Mercure Orléans Portes de Sologne, Ardon : chien accepté",
+"lignes": {
+"Chiens": "Animaux acceptés (fiche d'Orléans Val de Loire Tourisme) ; supplément et nombre d'animaux non publiés par l'hôtel"
+}
+},
+{
+"id": "mercure-roscoff-bord-de-mer",
+"titre": "Hôtel Mercure Roscoff Bord de Mer : chien accepté",
+"lignes": {
+"Chiens": "« Animaux acceptés » (site Accor) ; supplément animal indiqué par l'office de tourisme de Roscoff",
+"Supplément": "Montant variable selon les pages de l'office de tourisme de Roscoff : « à partir de 20 € » sur la fiche en français, « from 15,00 € » sur la fiche en anglais, 15 € dans sa liste d'hébergements 2026"
+}
+},
+{
+"id": "mercure-villefranche-sur-saone",
+"titre": "Mercure Villefranche-sur-Saône, Villefranche-sur-Saône : chien accepté",
+"lignes": {
+"Chiens": "Animaux acceptés (site Accor de l'hôtel), avec un supplément de 15 € selon les fiches des offices de tourisme"
+}
+},
+{
+"id": "moulin-de-cambelong-conques",
+"titre": "Moulin de Cambelong, Conques : chien accepté",
+"lignes": {
+"Chiens": "Bienvenus à l'hôtel, sous réserve d'un supplément de 10 € par jour et par animal (page Contact du site officiel) ; la page Hôtel & séjour indique « Nos amis les animaux : 10 € / nuit »"
+}
+},
+{
+"id": "moulin-de-petoulle-charenton-du-cher-18",
+"titre": "Chambres d'hôtes Moulin de Petoulle, Charenton-du-Cher : chien accepté",
+"lignes": {
+"Animaux": "Chien accepté ; 15 € indiqués sur le tarif du site",
+"Conditions chiens": "15 € dans les extras du tarif (« Is your dog joining you? ») ; unité, taille et nombre de chiens à confirmer à la réservation ; fiche Gîtes de France : « les animaux sont acceptés »"
+}
+},
+{
+"id": "moulin-fouret-saint-aubin-le-vertueux-27",
+"titre": "Hôtel Le Moulin Fouret, Saint-Aubin-le-Vertueux : chien accepté",
+"lignes": {
+"Chiens": "« L'établissement accepte les animaux de compagnie » (site officiel) ; conditions et supplément éventuel à confirmer à la réservation"
+}
+},
+{
+"id": "najeti-magnaneraie-villeneuve-avignon",
+"titre": "Najeti Hôtel La Magnaneraie, Villeneuve-lès-Avignon : chien accepté",
+"lignes": {
+"Chiens": "Acceptés",
+"Supplément": "15 € par nuit et par animal selon la FAQ du site officiel magnaneraie.najeti.fr, qui précise que les animaux doivent être tenus en laisse dans le restaurant ; « animaux acceptés 15 €/nuit » aussi sur les fiches de Gard Tourisme et de l'office de tourisme d'Avignon"
+}
+},
+{
+"id": "nimotel-nimes",
+"titre": "Nîmotel, Nîmes : chien accepté",
+"lignes": {
+"Chiens": "Acceptés (chiens d'assistance gratuits)",
+"Supplément": "À confirmer à la réservation : la fiche Logis Hôtels (réseau de l'hôtel) indique un accueil des animaux payant à l'hôtel, gratuit au restaurant"
+}
+},
+{
+"id": "novotel-blois-centre-val-de-loire-blois-41",
+"titre": "Novotel Blois Centre Val de Loire, Blois : chien accepté",
+"lignes": {
+"Chiens": "« Animaux acceptés » (Accor, KER Hospitality, Val de Loire - Loir-et-Cher) ; supplément et limites non publiés sur la page Accor"
+}
+},
+{
+"id": "novotel-chartres-28",
+"titre": "Novotel Chartres : chien accepté",
+"lignes": {
+"Chiens": "Animaux acceptés d'après la page Accor de l'hôtel et la fiche de l'office de tourisme de Chartres ; supplément non publié par ces deux pages"
+}
+},
+{
+"id": "novotel-clermont-ferrand-brezet",
+"titre": "Novotel Clermont-Ferrand Le Brézet : chien accepté",
+"lignes": {
+"Chiens": "« Chiens autorisés » (Puy-de-Dôme Tourisme) ; « Animaux acceptés » (Accor)",
+"Supplément": "« Animaux : 18 € » dans la grille de Puy-de-Dôme Tourisme (unité non précisée) ; Hotels.com annonce 15 € par animal et par nuit : montant à confirmer auprès de l'hôtel"
+}
+},
+{
+"id": "novotel-deauville-plage-14",
+"titre": "Novotel Deauville Plage : chien accepté",
+"lignes": {
+"Chiens": "Animaux acceptés (page Accor de l'hôtel, inDeauville, office de tourisme de Trouville-sur-Mer) ; aucune limite de poids publiée",
+"Supplément": "« Supplément animal » de 15 € (inDeauville et office de tourisme de Trouville-sur-Mer), sans unité précisée ; la page Accor ne donne pas de montant"
+}
+},
+{
+"id": "novotel-poitiers-site-du-futuroscope-chasseneuil-du-poitou",
+"titre": "Novotel Poitiers Futuroscope, Chasseneuil-du-Poitou : chien accepté",
+"lignes": {
+"Chiens": "« Animaux acceptés » sur la page Accor de l'hôtel ; « Animaux bienvenus » sur les fiches de Tourisme Vienne et de Visit Poitiers. Supplément, taille et nombre non publiés"
+}
+},
+{
+"id": "novotel-saint-brieuc-centre-gare-22",
+"titre": "Novotel Saint-Brieuc Centre Gare : chien accepté",
+"lignes": {
+"Chiens": "Acceptés"
+}
+},
+{
+"id": "novotel-saint-etienne-centre-gare-chateaucreux",
+"titre": "Novotel Saint-Étienne Centre Gare : chien accepté",
+"lignes": {
+"Chiens": "Animaux acceptés (service listé par Accor et par Loire Tourisme)"
+}
+},
+{
+"id": "novotel-suites-rouen-normandie-76",
+"titre": "Novotel Suites Rouen Normandie : chien accepté",
+"lignes": {
+"Chiens": "Chiens bienvenus (site de l'hôtel et page Accor) ; « toutou bar » à l'entrée et kit chien dans la suite. Nombre et taille non publiés par l'hôtel : un annuaire spécialisé indique 2 chiens au maximum et chiens catégorisés refusés"
+}
+},
+{
+"id": "oceania-vannes-centre-56",
+"titre": "Hôtel Escale Oceania Vannes Centre : chien accepté, supplément 20 €/nuit",
+"lignes": {
+"Chiens": "Chiens et chats acceptés, 1 animal par chambre au maximum ; en laisse, toujours accompagné (y compris dans la chambre), calme et propre",
+"Supplément": "20 €/nuit"
+}
+},
+{
+"id": "odalys-mille-soleils-font-romeu",
+"titre": "Résidence Odalys Mille Soleils, Font-Romeu : chien accepté",
+"lignes": {
+"Chiens": "Admis, à préciser à la réservation — 80 €/animal/séjour (7 nuits et plus) ou 16 €/nuit (moins de 7 nuits)"
+}
+},
+{
+"id": "originals-boutique-hotel-perros-22",
+"titre": "The Originals Boutique, Hôtel de Perros, Perros-Guirec : chien accepté",
+"lignes": {
+"Animaux": "« Animaux acceptés » ; admis sur demande (site officiel The Originals)",
+"Supplément": "11 € par jour (FAQ du site officiel The Originals)"
+}
+},
+{
+"id": "petit-bleu-bourg-de-visa",
+"titre": "Chambres d'hôtes Le Petit Bleu, Bourg-de-Visa : chien accepté, supplément 10 €/nuit",
+"lignes": {
+"Chiens": "Animaux admis en accord avec les hôtes, 10 €/nuit (site de l'établissement)"
+}
+},
+{
+"id": "petit-coq-aux-champs-campigny-27",
+"titre": "Hôtel Le Petit Coq aux Champs, Campigny : chien accepté",
+"lignes": {
+"Chiens": "« Animaux de compagnie bienvenus » avec un supplément de 15 € ; unité (nuit ou séjour), taille et nombre à confirmer à la réservation"
+}
+},
+{
+"id": "premiere-classe-chalon-sur-saone",
+"titre": "Première Classe Chalon-sur-Saône : chien accepté",
+"lignes": {
+"Chiens": "Chiens acceptés (hors catégories 1 et 2), 2 animaux par chambre maximum, certificat antirabique valide exigé, supplément par animal et par nuit selon l'hôtel (page officielle de la chaîne)"
+}
+},
+{
+"id": "premiere-classe-dreux-28",
+"titre": "Première Classe Dreux : chien accepté sur demande, 2 maximum",
+"lignes": {
+"Chien": "Accepté (hors chiens de catégories 1 et 2), chats acceptés aussi, maximum 2 animaux par chambre, certificat antirabique requis (page officielle premiereclasse.com)"
+}
+},
+{
+"id": "premiere-classe-poitiers-futuroscope-chasseneuil-du-poitou",
+"titre": "Première Classe Futuroscope, Chasseneuil-du-Poitou : chien accepté",
+"lignes": {
+"Chiens": "Acceptés (symbole « Animaux bienvenus » sur la page de l'hôtel) : 2 animaux par chambre au maximum, hors chiens de catégories 1 et 2 ; option « Animal de compagnie » à ajouter à la réservation",
+"Supplément": "Facturé par animal et par nuit, montant propre à l'hôtel (5 € par animal et par nuit d'après Trip.com, non repris par Première Classe)"
+}
+},
+{
+"id": "premiere-classe-tregueux-22",
+"titre": "Hôtel Première Classe, Trégueux : chien accepté",
+"lignes": {
+"Chiens": "Acceptés (page de l'hôtel : « espaces adaptés aux animaux de compagnie » ; politique animaux de la marque)",
+"Supplément": "Un supplément par animal et par nuit s'applique selon la politique de la marque ; le montant n'est pas publié, à demander à l'hôtel"
+}
+},
+{
+"id": "refuge-et-yourte-de-rochard-beceleuf",
+"titre": "Refuge et Yourte de Rochard, Béceleuf : chien accepté",
+"lignes": {
+"Chiens": "Signalés acceptés par Deux-Sèvres Tourisme ; conditions à confirmer auprès de l'association"
+}
+},
+{
+"id": "relais-bernard-loiseau-saulieu",
+"titre": "Relais Bernard Loiseau, Saulieu : chien accepté",
+"lignes": {
+"Supplément": "Tarif sur demande selon le site officiel : montant à confirmer auprès de l'hôtel"
+}
+},
+{
+"id": "relais-d-auvergne-caussade",
+"titre": "Hôtel routier Le Relais d'Auvergne, Caussade : chien accepté",
+"lignes": {
+"Chiens": "Animaux acceptés, à préciser au moment de la réservation (office de tourisme du Tarn-et-Garonne, Occitanie Tourisme)"
+}
+},
+{
+"id": "relais-de-la-loire-montlivault-41",
+"titre": "Hôtel Relais de la Loire, Montlivault : chien accepté, 2 chiens maximum par chambre",
+"lignes": {
+"Chiens": "Acceptés (site officiel de l'hôtel) : 2 chiens maximum par chambre, présence à signaler à la réservation, gamelle et tapis de couchage fournis sur demande ; supplément de 15 € (nuit ou séjour : à confirmer à la réservation)"
+}
+},
+{
+"id": "relais-de-la-poste-pithiviers-45",
+"titre": "Hôtel Le Relais de la Poste, Pithiviers : chien accepté",
+"lignes": {
+"Chien": "Chien et chat acceptés pour 15 € d'après la grille tarifaire du site officiel (page Hôtel, rubrique « Animaux », relue le 08/12/2026) ; durée facturée (nuit ou séjour) à confirmer à la réservation"
+}
+},
+{
+"id": "relais-des-garrigues-grisolles",
+"titre": "Logis Le Relais des Garrigues, Grisolles : chien accepté",
+"lignes": {
+"Chiens": "Chien accepté, à préciser au moment de la réservation (Tarn-et-Garonne Tourisme) ; admis aussi au restaurant, gratuitement (Logis Hôtels)"
+}
+},
+{
+"id": "residence-almes-1-tignes",
+"titre": "Résidence Almes 1, Tignes : chien accepté",
+"lignes": {
+"Chiens": "« Animaux acceptés : 1 animal maximum par appartement, 100 €/animal/séjour » (page officielle de la résidence)"
+}
+},
+{
+"id": "residence-arts-et-vie-serre-chevalier-le-monetier-les-bains",
+"titre": "Résidence Arts et Vie, Le Monêtier-les-Bains : chien accepté",
+"lignes": {
+"Chiens": "Admis dans les logements uniquement (sauf chiens de 1re catégorie), certificat antirabique et carnet de santé à jour, 25 € par jour et par animal à régler à l'arrivée ; interdits dans les espaces extérieurs et les parties communes (page officielle)"
+}
+},
+{
+"id": "residence-benista-ile-rousse-2b",
+"titre": "Résidence Benista, L'Île-Rousse : chien accepté",
+"lignes": {
+"Chiens": "Ligne « Animaux de compagnie » dans les services avec suppléments de la page Tarifs du site officiel ; nombre d'animaux, race et conditions à confirmer à la réservation",
+"Supplément": "80 à 100 € par séjour selon la taille de l'animal (page Tarifs du site officiel)"
+}
+},
+{
+"id": "residence-chateau-jouarres-azille",
+"titre": "Résidence du Château de Jouarres, Azille : chien accepté",
+"lignes": {
+"Chiens": "Acceptés (offices de tourisme de l'Aude et du Grand Carcassonne). Le site officiel de la résidence (page Services sur place) indique : « Des frais de 45 € / semaine s'appliquent pour les animaux de compagnie (à indiquer au moment de la réservation en ligne) »",
+"Conditions chiens": "45 € par semaine ; nombre d'animaux, taille, catégories de chiens et tarif pour un séjour court : à confirmer par écrit à la réservation au 04 68 40 45 00"
+}
+},
+{
+"id": "residence-des-thermes-bagneres-de-bigorre",
+"titre": "Résidence des Thermes, Bagnères-de-Bigorre : chien accepté",
+"lignes": {
+"Chiens": "Acceptés sous certaines conditions et avec supplément (site officiel) : animaux domestiques de petite taille, dans un nombre limité de logements, à signaler à la réservation et tenus en laisse dans les parties communes (conditions générales de vente). Tarif à la nuitée selon Hautes-Pyrénées Tourisme ; montant à demander à la réservation"
+}
+},
+{
+"id": "residence-domaine-du-ferret-lege-cap-ferret",
+"titre": "Résidence Domaine du Ferret, Lège-Cap-Ferret : chien accepté",
+"lignes": {
+"Chiens": "« Les animaux de compagnie sont acceptés au Domaine du Ferret moyennant un supplément de 12 € par jour et par animal. Leur présence doit être signalée avant l'arrivée » (FAQ du domaine)"
+}
+},
+{
+"id": "residence-du-parc-soorts-hossegor",
+"titre": "Résidence du Parc, Soorts-Hossegor : chien accepté, supplément 7 €/nuit",
+"lignes": {
+"Chiens": "« Un animal admis » ; tenu en laisse, en dehors des espaces communs ; carnet de vaccination obligatoire ; chiens de 1re et 2e catégories non admis ; un seul animal par logement (page de la résidence sur parcours-vacances.fr)"
+}
+},
+{
+"id": "residence-goelia-les-gourbets-mimizan",
+"titre": "Goélia Les Gourbets, Mimizan : petit chien accepté, 1 par logement",
+"lignes": {
+"Chiens": "« Les petits animaux domestiques sont acceptés tenus en laisse » ; 1 seul animal par logement ; à signaler à l'inscription ; certificat antirabique obligatoire ; chiens d'attaque et de 2e catégorie interdits (page de la résidence sur goelia.com)"
+}
+},
+{
+"id": "residence-la-salamandre-rabastens",
+"titre": "Résidence La Salamandre, Rabastens : chien accepté",
+"lignes": {
+"Chiens": "Animaux acceptés avec supplément (office de tourisme La Toscane Occitane, fiche mise à jour le 25/09/2026) ; dans le gîte Keessie, chiens admis seulement en cage et tenus en laisse sur la propriété"
+}
+},
+{
+"id": "residence-lagocean-vieux-boucau-les-bains",
+"titre": "Résidence Lagocéan, Vieux-Boucau : chien accepté, supplément 10 €/jour",
+"lignes": {
+"Chiens": "Seuls certains appartements acceptent les animaux (« Animaux admis ») ; 2 animaux maximum par logement, chats et chiens hors catégories 1 et 2, tatoués ou pucés, vaccinés, carnet de vaccination à emporter (pages Immocéan)"
+}
+},
+{
+"id": "residence-lagrange-chalets-de-l-adet-saint-lary-soulan",
+"titre": "Résidence Les Chalets de l'Adet, Saint-Lary-Soulan : chien accepté",
+"lignes": {
+"Chiens": "« Animaux 10 €/animal/nuit ; 59 €/animal/semaine (2 maximum par logement, à régler dès la réservation) » (page de la résidence sur le site de Lagrange Vacances)"
+}
+},
+{
+"id": "residence-lagrange-domaine-de-l-ardoisiere-vielle-aure",
+"titre": "Résidence Le Domaine de l'Ardoisière, Vielle-Aure : chien accepté",
+"lignes": {
+"Chiens": "« Animaux 10 €/animal/nuit ; 59 €/animal/semaine (2 maximum par logement, à régler dès la réservation) » (page de la résidence sur le site de Lagrange Vacances)"
+}
+},
+{
+"id": "residence-le-scarlett-palavas-les-flots",
+"titre": "Résidence Le Scarlett, Palavas-les-Flots : chien accepté, supplément 10 €/nuit",
+"lignes": {
+"Chiens": "Animaux acceptés, 2 maximum par logement, à régler dès la réservation (page de la résidence sur le site de Lagrange Vacances)"
+}
+},
+{
+"id": "residence-les-lauriers-roses-cap-d-agde",
+"titre": "Résidence Les Lauriers Roses, Cap d'Agde : chien accepté, 10 €/nuit",
+"lignes": {
+"Chiens": "« Un animal est admis par logement avec un supplément de 10 € par nuit » ; animal tenu en laisse sur l'ensemble du site ; interdit dans le pavillon central, sur la terrasse du restaurant, au bar, au salon et à la piscine (site officiel SOWELL)"
+}
+},
+{
+"id": "residence-lisa-maria-favone-2a",
+"titre": "Résidence Lisa Maria, Favone : chien accepté",
+"lignes": {
+"Animaux": "Animaux acceptés avec supplément : la page de la résidence sur le site officiel Vacancéole (vacanceole.com) affiche « Animal accepté (en supp.) » et « Animaux admis » sur ses maisons.",
+"Supplément": "Supplément en sus du loyer (site officiel Vacancéole) ; montant à confirmer à la réservation"
+}
+},
+{
+"id": "residence-metropole-luxeuil-les-bains",
+"titre": "Résidence Garden & City, Luxeuil-les-Bains : chien accepté",
+"lignes": {
+"Chiens": "Animal accepté : le site officiel de la résidence, dans sa liste de services à la carte, indique 12 €/jour, 60 €/semaine ou 90 €/mois. Haute-Saône Tourisme confirme « animaux acceptés »"
+}
+},
+{
+"id": "residence-odalys-rochebrune-les-cimes-orcieres",
+"titre": "Résidence Odalys Rochebrune Les Cimes, Orcières : chien accepté",
+"lignes": {
+"Chiens": "« Animaux admis (à préciser à la réservation) : 80 €/animal/séjour (7 nuits et +) - 16 €/nuit (moins de 7 nuits) » ; carnet de vaccination à jour et tatouage ; chien tenu en laisse dans l'enceinte et aux abords de la résidence (page officielle d'Odalys)"
+}
+},
+{
+"id": "residence-odalys-soleil-d-aure-saint-lary-soulan",
+"titre": "Résidence Odalys Le Soleil d'Aure, Saint-Lary-Soulan : chien accepté",
+"lignes": {
+"Chiens": "« Animaux admis (à préciser à la réservation) : 80 €/animal/séjour (7 nuits et +) - 16 €/nuit (moins de 7 nuits) » ; carnet de vaccination à jour et tatouage ; chien tenu en laisse dans l'enceinte de la résidence (page officielle d'Odalys)"
+}
+},
+{
+"id": "residence-orhoitza-hendaye",
+"titre": "Hôtel Vacances Bleues Orhoïtza, Hendaye : chien accepté, supplément 15 €/nuit",
+"lignes": {
+"Chiens": "Chiens et chats de moins de 8 kg admis, parmi les services avec supplément (site officiel) ; 15 € par nuit pour un animal de moins de 8 kg (grille tarifaire 2027 de l'hôtel)"
+}
+},
+{
+"id": "residence-reine-marine-saint-malo-35",
+"titre": "Résidence Reine Marine, Saint-Malo : chien accepté",
+"lignes": {
+"Chiens": "Animal tenu en laisse bienvenu (site officiel, services à la carte) ; supplément à confirmer à la réservation"
+}
+},
+{
+"id": "residence-rives-de-laure-saint-lary-soulan",
+"titre": "Résidence Les Rives de l’Aure, Saint-Lary-Soulan : chien accepté",
+"lignes": {
+"Chiens": "« Animaux acceptés » sur la fiche de l'office de tourisme de Saint-Lary ; règle générale Pierre & Vacances : sur présentation du passeport, chiens de catégorie 1 et 2 refusés",
+"Supplément": "Règle générale Pierre & Vacances : 12 € par animal et par jour (séjours de 1 à 6 nuits), 75 € par animal et par semaine ; la résidence peut appliquer une politique différente"
+}
+},
+{
+"id": "residence-royal-bearn-salies-de-bearn",
+"titre": "Résidence Royal Béarn, Salies-de-Béarn : chien accepté",
+"lignes": {
+"Chiens": "Animaux acceptés (Agence Tourisme 64) ; conditions et éventuel supplément à confirmer auprès de la résidence"
+}
+},
+{
+"id": "residence-san-roccu-saint-florent-2b",
+"titre": "Résidence San Roccu, Saint-Florent : chien accepté",
+"lignes": {
+"Chiens": "« Oui, nous accueillons les animaux de compagnie » (FAQ du site officiel)",
+"Supplément": "Un supplément s'applique ; son montant est communiqué au moment de la réservation (FAQ du site officiel)"
+}
+},
+{
+"id": "residence-stella-marina-macinaggio-2b",
+"titre": "Résidence Stella Marina, Macinaggio : chien accepté",
+"lignes": {
+"Chiens": "« Les gentils animaux sont acceptés » (page d'accueil du site officiel) ; supplément, nombre et taille à confirmer à la réservation"
+}
+},
+{
+"id": "residence-sunelia-logis-d-orres-les-orres",
+"titre": "Résidence Sunêlia Les Logis d'Orres, Les Orres : chien accepté",
+"lignes": {
+"Chiens": "« Nous acceptons nos amis les animaux (supplément de 10 €/jour/animal) » ; résidence labellisée « Emmène ton chien » (site officiel de la résidence)"
+}
+},
+{
+"id": "residence-vacanceole-sognu-di-rena-san-nicolao-2b",
+"titre": "Résidence Vacancéole Sognu di Rena, San-Nicolao : chien accepté, supplément 12 €/nuit ou 65 €/semaine",
+"lignes": {
+"Chiens": "Page officielle Vacancéole : « Animaux admis » sur chaque type de logement et « Animal accepté (en supp.) » ; supplément de 65 € par semaine ou 12 € par nuit, 1 seul animal par logement, chiens de catégories 1 et 2 interdits, laisse obligatoire dans les parties communes, déjections ramassées (page Vacancéole des locations avec animaux)"
+}
+},
+{
+"id": "residence-val-de-roland-luz-saint-sauveur",
+"titre": "Résidence Val de Roland, Luz-Saint-Sauveur : chien accepté",
+"lignes": {
+"Chiens": "« Les animaux sont acceptés contre un supplément (6 € par jour) » (site officiel de la résidence)"
+}
+},
+{
+"id": "residence-vvf-port-leucate",
+"titre": "Résidence VVF Port-Leucate, Leucate : chien accepté",
+"lignes": {
+"Chiens": "Animaux acceptés (page de la résidence) ; participation de 6 €/nuit/animal à la réservation sur vvf.fr ou par téléphone, 8 € sur place ; chiens de catégories 1 et 2 non acceptés (page animaux de VVF)"
+}
+},
+{
+"id": "royal-hotel-nimes",
+"titre": "Royal Hôtel, Nîmes : chien accepté",
+"lignes": {
+"Chiens": "Animaux acceptés (site officiel, office de tourisme de Nîmes)"
+}
+},
+{
+"id": "saint-georges-hotel-spa-chalon-sur-saone",
+"titre": "Saint-Georges Hôtel & Spa, Chalon-sur-Saône : chien accepté",
+"lignes": {
+"Chiens": "Accepté (site officiel, office de tourisme) ; « sous conditions » selon Destination Saône-et-Loire ",
+"Supplément": "15 € par jour (site officiel)",
+"Conditions chiens": "Animal de compagnie : 15 €/jour, indiqué parmi les services payants de la page Dormir ; chambres concernées, nombre et taille des chiens à confirmer à la réservation"
+}
+},
+{
+"id": "sofitel-quiberon-thalassa-56",
+"titre": "Sofitel Quiberon Thalassa Sea & Spa : chien accepté",
+"lignes": {
+"Animaux": "Bienvenus dans le resort — confirmé par le site officiel",
+"Conditions chiens": "25 €/animal/jour (formulaire de séjour du site officiel, qui demande le nombre d'animaux) ; interdit au restaurant et à l'Institut ; limite de taille ou de nombre à confirmer à la réservation"
+}
+},
+{
+"id": "spa-marin-val-andre-pleneuf-22",
+"titre": "Spa Marin du Val André Thalasso Resort, Pléneuf-Val-André : chien accepté",
+"lignes": {
+"Chiens": "Chiens et chats acceptés dans les chambres, appartements, couloirs et halls, en laisse. Restaurant et centre de soins interdits. Limite de taille ou de nombre non publiée par l'établissement",
+"Supplément": "16 €/nuit (FAQ de l'établissement)"
+}
+},
+{
+"id": "sure-hotel-best-western-argentan-61",
+"titre": "Sure Hotel by Best Western Argentan : chien accepté",
+"lignes": {
+"Chiens": "Acceptés (Best Western, Orne Tourisme, Normandie Tourisme)"
+}
+},
+{
+"id": "tenue-du-fougeray-sammarcolles",
+"titre": "Tenue du Fougeray, Sammarçolles : chien accepté",
+"lignes": {
+"Chiens": "« Animaux admis » sur le site de la maison et confirmés par l'office de tourisme du Pays Loudunais ; supplément éventuel à demander à la réservation"
+}
+},
+{
+"id": "ti-al-lannec-trebeurden-22",
+"titre": "Hôtel Ti Al Lannec, Trébeurden : chien accepté",
+"lignes": {
+"Chiens": "« Animaux acceptés » sur les fiches de l'office de tourisme de la Côte de Granit Rose et de Côtes d'Armor Destination ; conditions détaillées à confirmer à la réservation",
+"Supplément": "15 € pour un animal de compagnie d'après la fiche de l'office de tourisme (tarif 2026) ; unité (nuit ou séjour) à confirmer à la réservation"
+}
+},
+{
+"id": "tribe-lyon-croix-rousse-caluire-et-cuire",
+"titre": "Hôtel TRIBE Lyon Croix-Rousse, Caluire-et-Cuire : chien accepté",
+"lignes": {
+"Chiens": "Accepté : 19 € pour tout le séjour (tarif 2026), avec gamelle d'eau et biscuits offerts ; taxe de séjour non incluse",
+"Conditions chiens": "19 € pour tout le séjour (tarif 2026), gamelle d'eau et biscuits offerts ; limite de taille ou de nombre à confirmer à la réservation"
+}
+},
+{
+"id": "trinite-hotel-la-trinite-sur-mer-56",
+"titre": "Trinité Hôtel, La Trinité-sur-Mer : chien accepté",
+"lignes": {
+"Chien": "Animaux acceptés (office de tourisme Baie de Quiberon) ; à annoncer à la réservation",
+"Supplément": "Animal de compagnie 8 € selon l'office de tourisme (fiche mise à jour en janvier 2026) ; unité (nuit ou séjour) à confirmer à la réservation"
+}
+},
+{
+"id": "troglodelice-azay-le-rideau-37",
+"titre": "Chambre d’hôtes Troglodélice, Azay-le-Rideau : chien accepté",
+"lignes": {
+"Chien": "Animaux acceptés (fiche de l'agence de tourisme Touraine Val de Loire) ; supplément et conditions à demander à la réservation"
+}
+},
+{
+"id": "vacanceole-cap-camargue-grau-du-roi",
+"titre": "Vacancéole Résidence Cap Camargue, Le Grau-du-Roi : chien accepté, supplément 12 €/nuit ou 65 €/semaine",
+"lignes": {
+"Chiens": "Animaux admis dans les appartements (mention « Animaux admis » sur vacanceole.com) ; 1 seul animal par logement, chiens de catégories 1 et 2 interdits, laisse obligatoire dans les parties communes, déjections ramassées, logement laissé propre"
+}
+},
+{
+"id": "villa-alienor-les-andelys-27",
+"titre": "Chambres d’hôtes Villa Aliénor, Les Andelys : chien accepté",
+"lignes": {
+"Animaux": "Acceptés (fiches Normandie Tourisme et Nouvelle-Normandie Tourisme)",
+"Supplément": "15 € selon Normandie Tourisme et Nouvelle-Normandie Tourisme ; unité (nuit ou séjour) à confirmer à la réservation"
+}
+},
+{
+"id": "villa-herbert-chambres-d-hotes-andernos-les-bains",
+"titre": "Villa Herbert chambres d'hôtes, Andernos-les-Bains : chien accepté",
+"lignes": {
+"Chiens": "« Animaux (Gratuit) : les animaux sont acceptés mais avec quelques règles » : besoins à l'extérieur de la propriété, laisse dans la propriété, interdits à la salle du petit-déjeuner et autour de la piscine (site de la maison d'hôtes)"
+}
+},
+{
+"id": "villa-le-bois-joli-la-bourboule",
+"titre": "Villa Le Bois Joli, La Bourboule : chien accepté",
+"lignes": {
+"Chiens": "Accepté"
+}
+},
+{
+"id": "village-club-mileade-samatan",
+"titre": "Village Club Miléade, Samatan : chien accepté, supplément 84 €/semaine par animal",
+"lignes": {
+"Supplément": "84 € par semaine et par animal (article 8 des conditions générales de vente Miléade), plus un éventuel supplément hébergement locatif selon la formule de séjour"
+}
+},
+{
+"id": "village-gites-bouviers-saint-paul-le-froid",
+"titre": "Village de Gîtes des Bouviers, Saint-Paul-le-Froid : chien accepté, supplément 8 €/nuit",
+"lignes": {
+"Chiens": "Animaux acceptés avec supplément, 2 compagnons au maximum par logement (FAQ du site officiel lesbouviers.com ; fiches Lozère Tourisme : « les animaux sont acceptés »)",
+"Supplément": "8 € par nuit et par animal (FAQ officielle) ; non compris dans le prix du séjour"
+}
+},
+{
+"id": "village-huttopia-senonches-28",
+"titre": "Village Huttopia Senonches : chien accepté",
+"lignes": {
+"Chien": "Accepté, maximum 1 animal par hébergement ou emplacement, vacciné, tenu en laisse, déjections ramassées ; chiens de catégories 1 et 2 et animaux agressifs refusés (FAQ officielle europe.huttopia.com)",
+"Supplément": "Option payante par jour de séjour, à choisir à l'étape 2 de la réservation ; montant non publié sur la FAQ officielle"
+}
+},
+{
+"id": "village-montana-val-thorens",
+"titre": "Village Montana, Val Thorens : chien accepté",
+"lignes": {
+"Chiens": "Acceptés sauf catégories 1 et 2, sous réserve d'acceptation préalable ; carnet de vaccination à jour, pouvant être demandé à l'arrivée",
+"Supplément": "25 € par nuit et par animal l'hiver, 15 € par nuit l'été (réglé à la réservation)"
+}
+},
+{
+"id": "vvf-amboise-chateaux-loire-37",
+"titre": "VVF Amboise Les Châteaux de la Loire, Amboise : chien accepté",
+"lignes": {
+"Animaux": "Animaux acceptés selon la période ; 6 €/animal/nuit réservé avec le séjour (8 € sur place) ; chiens de catégorie 1 et 2 refusés (vvf.fr) ; 1 animal par logement selon une agence partenaire"
+}
+},
+{
+"id": "vvf-club-essentiel-lac-de-vouglans-maisod",
+"titre": "VVF Club Essentiel Le Lac de Vouglans, Maisod : chien accepté",
+"lignes": {
+"Chiens": "Animaux acceptés au village de Maisod (« conditions dans Infos pratiques », vvf.fr) ; chiens de catégories 1 et 2 et animaux dangereux refusés (politique du réseau VVF). Hors espaces communs et en laisse, carnet de vaccination à présenter, un seul animal par logement (fiche Parcours Vacances, réseau auquel appartient VVF)",
+"Supplément": "Tarif VVF : 6 € par nuit et par animal en prévente (site ou téléphone), 8 € par nuit sur place. Le montant de la fiche Maisod n'est pas détaillé sur vvf.fr"
+}
+},
+{
+"id": "vvf-saint-lary-soulan",
+"titre": "VVF Saint-Lary-Soulan Hautes-Pyrénées : chien accepté",
+"lignes": {
+"Chiens": "Animaux acceptés d'après le site VVF, conditions détaillées dans « Infos pratiques » ; chiens de catégories 1 et 2 interdits d'après un site de réservation",
+"Supplément": "8 €/nuit selon la fiche de l'office de tourisme des Hautes-Pyrénées, à confirmer à la réservation (une ancienne annonce indiquait 6 €/nuit)"
+}
+},
+{
+"id": "yelloh-village-domaine-de-l-oree-les-sables-d-olonne",
+"titre": "Yelloh! Village Domaine de l'Orée, Les Sables-d'Olonne : chien accepté",
+"lignes": {
+"Chiens": "« Nos amis les animaux sont acceptés dans tous les hébergements (hors Premium) » ; chiens tenus en laisse, pucés et vaccinés, à déclarer à la réservation avec carnet de vaccination présenté à l'arrivée ; chiens de catégories 1 et 2 refusés ; animaux interdits dans l'espace baignade ; sacs gratuits à la réception (pages « Services » et « Informations pratiques » du site officiel)"
+}
+}
+]

@@ -1,0 +1,18 @@
+MISSION (site Coco Explore, dépôt /home/user/coco-explore) : ranger dans des champs séparés les conditions d'accueil des chiens des hébergements, à partir du TEXTE DÉJÀ ÉCRIT dans leurs fiches. Aucune recherche web, aucune modification de fichier du site, pas de build, pas de git.
+
+ENTRÉE : le fichier {LOT} (JSON : liste d'objets {id, titre, lignes}) ; « lignes » contient les lignes d'information de la fiche sur les chiens (Chiens, Conditions chiens, Supplément, Animaux). Le titre peut contenir le supplément (« supplément 10 €/nuit »).
+
+SORTIE : écris (outil Write) le fichier {SORTIE}, un JSON : liste d'objets, un par fiche, dans le même ordre, avec EXACTEMENT ces clés :
+- "id" : l'id d'entrée ;
+- "supplement" : null si rien n'est dit ; "gratuit" si le texte dit clairement sans supplément / gratuit / offert ; sinon un objet {"montant": nombre (le plus bas si fourchette), "max": nombre ou null (le plus haut si fourchette), "unite": "nuit" | "jour" | "séjour" | "semaine" | "inconnue"} ; « payant, montant non publié » → {"montant": null, "max": null, "unite": "inconnue"} ;
+- "poidsMax" : nombre en kg si le texte donne un poids maximal (ex. « moins de 10 kg » → 10), sinon null ;
+- "taille" : "petits" si le texte limite aux petits chiens sans poids précis, "petits-moyens" si petits et moyens, sinon null ;
+- "nombreMax" : nombre maximal de chiens par chambre/logement si le texte le donne, sinon null ;
+- "categories" : "refusées" si les chiens de 1re ET/OU 2e catégorie sont refusés (préciser dans "note" si seule la 1re), "acceptées" si le texte dit qu'elles sont acceptées, sinon null ;
+- "chienSeul" : "non" si le chien ne doit jamais rester seul dans le logement, "oui" si c'est permis, "conditions" si permis sous conditions, sinon null ;
+- "zones" : liste courte de restrictions explicites parmi "emplacements-seulement", "pas-restaurant", "pas-piscine", "certains-logements", ou [] ;
+- "note" : une phrase très courte (≤ 15 mots) seulement si une précision importante ne rentre pas dans les champs, sinon "".
+
+RÈGLES ABSOLUES : ne mets une valeur que si le texte la dit clairement. « à confirmer », « non publié », « selon disponibilité » → null. Ne déduis rien d'un autre champ. En cas de doute, null. Respecte l'unité écrite (par jour ≠ par nuit). Les montants sont des nombres (pas de « € »).
+
+CONTRÔLE : à la fin, relis ton fichier avec python3 -c "import json;d=json.load(open('{SORTIE}'));print(len(d))" et vérifie que le nombre égale celui de l'entrée. RAPPORT final en 3 lignes : nombre traité, nombre avec au moins un champ non nul, cas difficiles (5 au plus).
