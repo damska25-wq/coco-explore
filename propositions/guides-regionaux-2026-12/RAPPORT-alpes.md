@@ -1,0 +1,226 @@
+# Guide « Les Alpes avec son chien » : rapport (23/12/2026)
+
+Fichier : `propositions/guides-regionaux-2026-12/guide-alpes-chien.njk` (hors site, order 30). Aucun build ni git.
+
+## Chiffres
+- Texte : 2219 mots, plus 250 mots de FAQ (6 questions).
+- Liens internes : 170 (168 distincts), tous présents dans `_site` au 23/12/2026.
+- Sources : 28.
+
+## Sources ajoutées
+- Parc national de la Vanoise — La réglementation du cœur (copie du 13/12/2025) : https://www.vanoise-parcnational.fr/fr/parc-national-de-la-vanoise/la-reglementation-du-coeur
+- Parc national de la Vanoise — Venir avec mon chien (lu le 15/11/2026) : https://www.vanoise-parcnational.fr/fr/des-decouvertes/sejourner-dans-le-parc/venir-avec-mon-chien
+- Parc national de la Vanoise — FAQ sur les chiens dans le cœur (lue le 15/11/2026) : https://vanoise-parcnational.fr/sites/vanoise/files/2026-10/faq-chien.pdf.pdf
+- Parc national des Écrins — Animaux domestiques (copie du 12/12/2026) : https://www.ecrins-parcnational.fr/animaux-domestiques
+- Parc national des Écrins — Les chiens de compagnie en alpage, 24/07/2024 (copie du 01/10/2026) : https://www.ecrins-parcnational.fr/actualite/chiens-compagnie-alpage
+- Préfecture de la Haute-Savoie — Les gestes face aux chiens de protection, mise à jour du 05/05/2026 (extraits de recherche du 23/12/2026) : https://www.haute-savoie.gouv.fr/Actions-de-l-Etat/Vos-loisirs/Montagne-en-ete/Chiens-de-protection-des-troupeaux-patou
+- Asters, CEN de Haute-Savoie — Réglementation des réserves naturelles (extraits de recherche du 23/12/2026) : https://www.cen-haute-savoie.org/les-reserves-naturelles/reglementation
+- Parc naturel régional du Queyras — Les chiens dans le Parc (lu le 19/11/2026) : https://www.pnr-queyras.fr/les-chiens-dans-le-parc-du-queyras
+- Office de tourisme du Lac d'Annecy — Que faire au lac d'Annecy avec un chien ? (copie du 19/11/2026) : https://www.lac-annecy.com/idees-de-sejour/que-faire-au-lac-d-annecy-avec-un-chien
+- Office de tourisme des Sources du lac d'Annecy — Avec son chien (lu le 14/11/2026 ; réponse écrite à Coco Explore, mail du 10/12/2026) : https://www.sources-lac-annecy.com/decouvrir/idees-sejours/avec-son-chien/
+- Lac d'Aiguebelette — Que faire avec son chien (extraits de recherche du 23/12/2026) : https://www.lac-aiguebelette.com/que-faire-avec-un-chien
+- Grand Lac — Plages du lac du Bourget (lu le 02/12/2026) : https://grand-lac.fr/au-quotidien/services-a-la-population/plages
+- Thonon Léman Tourisme — Le Léman avec son chien (lu le 14/11/2026) : https://www.destination-leman.com/vacances-destination-leman-thonon-chien-plage
+- Mairie d'Excenevex — Règlement et vivre ensemble (lu le 14/11/2026) : https://www.excenevex.fr/mon-quotidien/infos-pratiques/reglement-et-vivre-ensemble
+- Ville de Publier — Accès des chiens au lac à partir du 15 juin, arrêté 2025-202 (lu le 15/11/2026) : https://www.ville-publier.fr/la-baignade-des-chiens-reglementee-a-partir-du-15-juin
+- Mairie de Messery — Arrêté n° 2025-091-PLAGES (lu le 15/11/2026) : https://www.messery.fr/wp-content/uploads/2026/04/chien-baignade.pdf
+- Office de tourisme de Serre-Ponçon — Serre-Ponçon avec votre chien, guide 2026 (lu le 14/11/2026) : https://www.serreponcon.com/app/uploads/2026/10/serre-poncon-avec-votre-chien-2026-compressed.pdf
+- Ville d'Embrun — Espace de liberté canine au plan d'eau (lu le 15/11/2026) : https://www.ville-embrun.fr/actualites/espace-liberte-canine-plan-deau
+- Chartreuse Tourisme — FAQ du cirque de Saint-Même (lue le 19/11/2026) : https://www.chartreuse-tourisme.com/destination/les-incontournables/ete/les-cascades-du-cirque-de-st-meme/faq-cirque-de-st-meme-foire-aux-questions
+- Office de tourisme des Arcs — Les Arcs avec son chien (lu le 19/11/2026) : https://www.lesarcs.com/les-arcs-avec-son-chien
+- Compagnie du Mont-Blanc — La Flégère, accès et plans (lu le 19/11/2026) : https://domaineschamonix.montblancnaturalresort.com/fr/acces-et-plans/flegere
+- Compagnie des Bateaux du lac d'Annecy — Vacances à Annecy avec votre animal de compagnie (lu le 26/11/2026) : https://www.bateaux-annecy.com/vacances-annecy-avec-animal-de-compagnie
+- Sibra — Règlement des bus et cars, mise à jour du 01/07/2026 (copie du 19/12/2026) : https://www.sibra.fr/app/uploads/2026/07/Reglement_BUS_CARS_CGV_01072026_3.pdf
+- Synchro-bus Chambéry — Règlement d'exploitation 2019-2024 (copie du 22/08/2026) : https://storage.googleapis.com/is-wp-3-prod/uploads-prod/2021/12/Reglement-dexploitation-Synchro-bus-DSP-2019-2024.pdf
+- Chamonix Mobilité — Règlement intérieur des bus (copie du 08/12/2026) : https://www.chamonix-mobilite.com/en/reglement-interieur
+- SNCF Voyageurs — Voyagez avec votre animal domestique (mis à jour le 02/11/2026) : https://www.sncf-voyageurs.com/fr/voyagez-avec-nous/preparez-votre-voyage/voyagez-avec-votre-animal-domestique/
+- ANSES — Chenilles processionnaires : gare aux poils urticants ! (source reprise du guide des chenilles) : https://www.anses.fr/fr/content/chenilles-processionnaires-gare-aux-poils-urticants
+- Ministère de l'Agriculture — Guide pratique « Cet été, ayez les bons réflexes pour prendre soin de votre animal de compagnie » (PDF, source reprise du guide voiture) : https://agriculture.gouv.fr/telecharger/127083
+
+Les libellés « lu le » reprennent la date de lecture indiquée par les fiches ; plusieurs URL ont été retrouvées le 23/12/2026 par la recherche (les fiches ne donnent souvent que le titre de la page) : ouvrir chaque lien une fois avant publication.
+
+## À relire avant publication
+- Dates et horaires de plage 2027 : Messery (arrêté de 2025), Excenevex, Publier, Anthy, Aiguebelette, Bourget, Serre-Ponçon.
+- Plage des Eaux Douces (Crots) : baignade interdite « jusqu'à nouvel ordre » depuis le 21/08/2026, à revérifier.
+- Plage pour chiens de Mémard : citée par l'office d'Aix, absente de la page Grand Lac.
+- Tarifs 2027 : hébergements, bateaux d'Annecy (5 €), train (SNCF 5 € contre 7 € dans le guide Serre-Ponçon 2026), Vanoise (135 €, repris du guide parcs nationaux).
+- Bus : règlement Synchro-bus de 2019-2024 ; Chamonix, Sibra à revérifier.
+- Remontées : saisons d'été 2027 non publiées ; Tignes contradictoire ; Val d'Isère (page de 2023).
+- Urgences 24h/24 : reprises des titres des fiches vétérinaires, à reconfirmer.
+- Hivernal : Val Thorens et Le Grand-Bornand d'après les blocs et fiches de la saison 2025-2026 ou 2026-2027.
+- Face aux patous en cas de contact : les Écrins disent de lâcher la laisse sans détacher ; le guide randonnée cite le Mercantour qui conseille de détacher. À harmoniser si besoin.
+
+## Pistes repérées (non intégrées, pas de fiche)
+- Plage de Beauregard à Chens-sur-Léman : chiens admis de 20h à 9h dans une zone balisée selon Thonon Léman Tourisme (https://thonon-leman-tourisme.com/le-lac-leman/les-plages) : fiche à créer.
+- Pas de page `/plage-chien-savoie`, `/plage-chien-hautes-alpes`, `/lac-chien-hautes-alpes`, `/garde-pension-chien-hautes-alpes` ni de page dogwash par département pour la région.
+- À la publication : copier dans `src/guides/alpes-chien.njk`, relier depuis `guidesByCat.js` et les pages département.
+
+## Liens internes utilisés
+- /aix-les-bains-avec-son-chien
+- /annecy-avec-son-chien
+- /balade-chien-haute-savoie
+- /balade-chien-hautes-alpes
+- /balade-chien-savoie
+- /briancon-avec-son-chien
+- /chambery-avec-son-chien
+- /chamonix-mont-blanc-avec-son-chien
+- /departement-haute-savoie
+- /departement-hautes-alpes
+- /departement-savoie
+- /dogwash-chien
+- /embrun-avec-son-chien
+- /fiche-activite-aiguille-du-midi-chamonix
+- /fiche-activite-bateaux-lac-annecy
+- /fiche-activite-brevent-chamonix
+- /fiche-activite-caniparc-colovry-annecy
+- /fiche-activite-grand-massif-express-samoens
+- /fiche-activite-mer-de-glace-montenvers-chamonix
+- /fiche-activite-navettes-aravisbus-la-clusaz
+- /fiche-activite-navettes-gratuites-les-menuires-73
+- /fiche-activite-parc-gambade-annemasse
+- /fiche-activite-randonnee-massif-bauges
+- /fiche-activite-regles-chiens-parc-queyras
+- /fiche-activite-remontees-ete-les-arcs
+- /fiche-activite-remontees-ete-val-disere
+- /fiche-activite-remontees-laclusaz
+- /fiche-activite-semnoz-telemix-annecy
+- /fiche-activite-telecabine-flegere-chamonix
+- /fiche-activite-telecabines-les-gets
+- /fiche-activite-tramway-mont-blanc-saint-gervais
+- /fiche-baie-de-chanteloube-chorges
+- /fiche-balade-cascade-fontcouverte-nevache
+- /fiche-balade-circuit-trois-lacs-semnoz-annecy
+- /fiche-balade-cirque-de-saint-meme
+- /fiche-balade-croix-du-nivolet-la-feclaz
+- /fiche-balade-fort-des-salettes-briancon
+- /fiche-balade-lac-des-gaillands-chamonix
+- /fiche-balade-lac-miroir-ceillac
+- /fiche-balade-parc-de-la-pepiniere-gap
+- /fiche-balade-petit-balcon-sud-argentiere-les-tines-chamonix
+- /fiche-balade-plan-deau-embrun
+- /fiche-balade-promenade-du-lac-aix-les-bains-73
+- /fiche-balade-reserve-plan-de-tueda-hiver-meribel-73
+- /fiche-balade-rives-lac-paquier-annecy
+- /fiche-balade-voie-verte-lac-annecy
+- /fiche-bord-lac-leman-publier
+- /fiche-camping-du-sierroz-aix-les-bains
+- /fiche-camping-huttopia-claree-val-des-pres
+- /fiche-camping-lideal-lathuile
+- /fiche-cascade-du-dard-chamonix-chien
+- /fiche-cascade-du-rouget-sixt-chien
+- /fiche-chalet-hotel-le-prieure-chamonix
+- /fiche-chambres-hotes-la-maison-de-marie-doussard
+- /fiche-coeur-parc-national-vanoise-chien
+- /fiche-dogwash-animalis-annemasse-ville-la-grand-74
+- /fiche-dogwash-jardiland-drumettaz-clarafond-73
+- /fiche-dogwash-la-truffe-poudree-albertville
+- /fiche-dogwash-les-chiens-douches-albertville
+- /fiche-dogwash-savoie-libre-service-arbin
+- /fiche-domaine-rovoree-chataigniere
+- /fiche-ecrins
+- /fiche-espace-liberte-canine-embrun
+- /fiche-gorges-de-la-diosaz-chien
+- /fiche-gorges-du-fier-chien
+- /fiche-gorges-pont-du-diable-la-vernaz-chien
+- /fiche-hebergement-araucaria-hotel-spa-plagne-centre-73
+- /fiche-hebergement-auberge-paix-briancon
+- /fiche-hebergement-chalets-villard-saint-veran
+- /fiche-hebergement-hotel-la-vanoise-tignes
+- /fiche-hebergement-hotel-le-blizzard-val-disere
+- /fiche-hebergement-ibis-gap-centre-gap
+- /fiche-hotel-alpina-eclectic-spa-chamonix
+- /fiche-hotel-beau-rivage-aix-les-bains
+- /fiche-hotel-de-la-poste-valloire
+- /fiche-hotel-des-cygnes-evian-les-bains
+- /fiche-hotel-imperial-palace-annecy
+- /fiche-hotel-la-feline-blanche-saint-gervais-les-bains
+- /fiche-hotel-le-dahu-argentiere
+- /fiche-hotel-marina-adelphia-aix-les-bains
+- /fiche-hotel-rivage-hotel-spa-annecy
+- /fiche-lac-aiguebelette
+- /fiche-lac-annecy-plages-municipales
+- /fiche-lac-de-la-sassiere
+- /fiche-lac-de-la-thuile
+- /fiche-lac-de-la-vogealle-chien
+- /fiche-lac-de-lessy-chien
+- /fiche-lac-de-passy-chien
+- /fiche-lac-de-roselend
+- /fiche-lac-de-saint-guerin
+- /fiche-lac-de-tignes
+- /fiche-lac-des-confins-la-clusaz-chien
+- /fiche-lac-du-bourget
+- /fiche-lac-du-mole-chien
+- /fiche-lac-du-mont-cenis
+- /fiche-lac-plage-aqualac-aix-les-bains-73
+- /fiche-lac-vert-passy-chien
+- /fiche-lacs-plan-amont-plan-aval-aussois
+- /fiche-mercure-chambery-centre
+- /fiche-plage-corzent-thonon
+- /fiche-plage-eaux-douces-crots
+- /fiche-plage-glieres-doussard
+- /fiche-plage-municipale-excenevex
+- /fiche-plage-sciez-sur-leman
+- /fiche-plages-anthy-sur-leman
+- /fiche-plan-deau-saint-jean-de-chevelu
+- /fiche-plateau-glieres-sentier-maquisards-chien
+- /fiche-reserve-aiguilles-rouges-lac-blanc-chien
+- /fiche-reserve-bout-lac-annecy
+- /fiche-reserve-naturelle-sixt-fer-a-cheval-chien
+- /fiche-residence-les-thermes-cote-chalet-thonon-les-bains
+- /fiche-restaurant-bistrok-gap
+- /fiche-restaurant-brasserie-de-laquarium-aix-les-bains
+- /fiche-restaurant-ebo-annecy-le-vieux
+- /fiche-restaurant-gavroche-briancon
+- /fiche-restaurant-l-arti-tignes
+- /fiche-restaurant-la-bouillotte-grand-bornand
+- /fiche-restaurant-le-1647-beauregard-la-clusaz
+- /fiche-restaurant-le-haven-annecy
+- /fiche-restaurant-le-monchu-chamonix
+- /fiche-restaurant-le-refuge-la-plagne
+- /fiche-restaurant-les-3l-embrun
+- /fiche-restaurant-les-halles-chambery
+- /fiche-restaurant-les-marronniers-thonon-les-bains
+- /fiche-restaurant-petite-fontaine-megeve
+- /fiche-restaurant-regain-guillestre
+- /fiche-rives-sauvages-serre-poncon-prunieres-pontis
+- /fiche-roc-de-chere-talloires-montmin-chien
+- /fiche-saint-jorioz-interdiction-plage
+- /fiche-saleve-sentier-orjobet-chien
+- /fiche-serre-poncon
+- /fiche-site-pointe-messery
+- /fiche-veterinaire-3-vallees-moutiers
+- /fiche-veterinaire-alpes-sallanches
+- /fiche-veterinaire-chv-saint-martin-allonzier-la-caille
+- /fiche-veterinaire-ecrins-gap
+- /fiche-veterinaire-hutins-saint-julien-en-genevois
+- /fiche-veterinaire-maison-urgences-alpine-montmelian
+- /fiche-veterinaire-saint-roch-gap
+- /fiche-veterinaire-saleve-cruseilles
+- /fiche-veterinaire-vetomontagne-saint-jean-de-sixt
+- /garde-pension-chien-haute-savoie
+- /garde-pension-chien-savoie
+- /guide-chenilles-processionnaires-chien
+- /guide-hiver-neige-chien
+- /guide-parcs-nationaux-chien
+- /guide-randonnee-regles-chien
+- /guide-regles-plages-chien
+- /guide-stations-ski-chien
+- /guide-train-chien
+- /guide-urgence-veterinaire-chien
+- /hebergement-chien-haute-savoie
+- /hebergement-chien-hautes-alpes
+- /hebergement-chien-savoie
+- /lac-chien-haute-savoie
+- /lac-chien-savoie
+- /les-arcs-avec-son-chien
+- /megeve-avec-son-chien
+- /morzine-avec-son-chien
+- /restaurant-chien-haute-savoie
+- /restaurant-chien-hautes-alpes
+- /restaurant-chien-savoie
+- /toiletteur-chien-haute-savoie
+- /toiletteur-chien-hautes-alpes
+- /toiletteur-chien-savoie
+- /veterinaire-chien-haute-savoie
+- /veterinaire-chien-hautes-alpes
+- /veterinaire-chien-savoie
