@@ -91,3 +91,5 @@
 - lac-de-parisot : horaire le dimanche contre samedi, dimanche et fériés.
 - lac-du-bouchet-chien : tour de 3 km en 2-3 h.
 - lac-disaby-beaucens : laisse « recommandée » contre obligatoire.
+- lac-etang-des-bois-vieilles-maisons-sur-joudry-45 : « samedi 30 août 2026 » (dimanche ; date passée).
+- lac-etang-vaux-la-collancelle-58 : sentier 2,2 km (encadré) contre 1,5 km.
