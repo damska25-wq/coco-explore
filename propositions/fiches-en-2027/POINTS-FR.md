@@ -14,3 +14,7 @@
 - grande-plage-miramar-biarritz : Côte des Basques « plus incertaine hors week-end », non repris ailleurs.
 - plages-bidart : interdiction 1er juin-30 septembre attribuée à l'office dans l'encadré, à l'arrêté 2020-163 dans le texte.
 - (corrigé le 23/12) dogwash-washme-pont-saint-esprit-30 : paragraphe non refermé.
+- lac-bious-artigues-laruns : « dans le cœur du Parc national » (chiens interdits) contre point de départ avec chien (fiche lacs d'Ayous).
+- vieux-boucau-plages : surveillance dès le 1er mai (infos) contre 4 avril (texte) ; Comité du Tourisme « tolère » contre « animaux non autorisés ».
+- messanges-plages (plage Sud) : « quelques centaines de mètres » contre « une vingtaine de minutes à pied ».
+- lac-fabreges-laruns : « en plein cœur du Parc » contre « Parc national voisin ».
