@@ -1,0 +1,15 @@
+MISSION (site Coco Explore, dépôt /home/user/coco-explore) : nous sommes le 23/12/2026. Les fiches listées dans le fichier {LOT} contiennent des dates de décembre 2026 (ou fin novembre) DÉJÀ PASSÉES (périodes « du … au 18 décembre », « fermé jusqu'au 20/12 », événements terminés). Reformule ces passages pour qu'ils restent justes aujourd'hui.
+
+MÉTHODE, pour chaque fichier :
+1. Ouvre le fichier (Read) et repère chaque mention de date passée (avant le 23/12/2026), dans le frontmatter (infoItems, description, cardTeaser, faq) et dans bodyHtml.
+2. Cas courants :
+   - Horaires par période dont une période est terminée (« du 2 novembre au 18 décembre 2026 : … ; du 19 décembre au … : … ») : retire la période terminée et garde les suivantes telles qu'elles sont écrites.
+   - Fermeture terminée (« fermé du 23 novembre au 18 décembre 2026 », « réouverture le 19 décembre ») : retire la phrase ou écris simplement que le lieu a rouvert le JJ/MM si la fiche l'annonçait (sans inventer d'horaires).
+   - Événement terminé (« Noël magique du 19 au 21 décembre ») : retire la mention.
+   - Fermeture en cours qui dure au-delà du 23/12 : ne change rien.
+   - Si le passage n'a plus de sens sans la date et que la règle actuelle n'est pas dans la fiche : écris « Horaires de la saison suivante : voir le site de l'établissement » (ou une phrase neutre équivalente), sans inventer.
+3. NE TOUCHE PAS aux dates de lecture des sources (« lu le … », « copie du … », « mail du … », dates d'arrêtés), ni aux tarifs, ni au reste du texte. Ne change jamais le titre sauf s'il contient une date passée.
+4. Si une version anglaise existe (src/en/fiches/<même nom>-en.njk), fais la même correction en anglais.
+5. Pas de recherche web, pas de build, pas de git. Outil Edit seulement sur ces fichiers. Pas de « je / nous », tutoiement si tu ajoutes une phrase pour le lecteur.
+
+RAPPORT final (court) : fichiers modifiés, avec pour chacun une ligne « avant → après » résumée ; fichiers laissés tels quels et pourquoi.
