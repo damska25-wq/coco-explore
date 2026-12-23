@@ -57,3 +57,7 @@
 - (corrigé le 23/12) Wash.ME Jarnac, La Roche-Chalais, Port-Jérôme : paragraphes non refermés.
 - **plage-le-havre-76 : « baignade des humains autorisée du 1er octobre au 31 mars » semble inversé (à vérifier en priorité).**
 - plage-quiberville-76 : parking, sanitaires et falaises répétés dans deux paragraphes.
+- balade-plage-dunes-touquet-62 : position de la Baie de Canche incohérente (nord/sud).
+- balade-plage-aux-oies-wimereux-62 : plage principale interdite toute l'année contre tolérance du 1er oct. au 14 avril (autre fiche).
+- balade-plage-leffrinckoucke-59 : Bray-Dunes jusqu'au 30 sept. (carte 2022) contre 31 oct. (fiche Bray-Dunes).
+- dogwash-jardiland-amiens-80 : avis du 05/11/2026 évoquant une fermeture prochaine, à vérifier.
