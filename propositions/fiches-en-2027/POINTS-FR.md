@@ -103,3 +103,8 @@
 - dogwash-animalis-cesson-77 : titre « libre-service » sur la foi d'annuaires seuls.
 - passerelles-himalayennes-monteynard-avignonet : fausse divergence 8 € + 2 € = 10 €.
 - lac-zone-loisirs-arrou-28 : « Val d'Yerre » contre « Vald'Yerre ».
+- dogwash-compagnie-07-privas : « présente elle-même » sans page officielle ; « Recherche faite le… » (jargon).
+- dogwash-doggybain-issoire : conseil « monnaie ou carte » sans paiement publié.
+- dogwash-bulles-dogs-puteaux-92 : avis 2026 « en panne » non sourcés, statut « accessible ».
+- dogwash-croc-beaute-monistrol-sur-loire : formule confuse sur les jours/horaires.
+- dogwash-carrefour-ormesson-sur-marne-94 : « bord du lac et de la Marne » non sourcé.
