@@ -112,3 +112,8 @@
 - dogwash-jardiland-lieusaint-77 : tarif donné mais conseil « renseigne-toi sur le prix ».
 - dogwash-jardiland-limoges-sud : classée Dogwash sans libre-service.
 - dogwash-esthetichien-saint-chely-dapcher : libre-service affirmé au titre mais non confirmé.
+- dogwash-jardiland-saint-clement-89 : coupure 12h-14h (page) contre 9h30-19h (téléphone).
+- (corrigé le 23/12) dogwash-jardiland-toulouse-montaudran-31 : accord « offrent ».
+- dogwash-loki-wash-pontarlier : numéro 16 ou 15.
+- dogwash-point-vert-nature-et-culture-isle : « chemin du Meynieux » contre « chemin Meynieux ».
+- dogwash-my-doggy-wash-lyon : icône ciseaux sur la ligne Tarifs.
