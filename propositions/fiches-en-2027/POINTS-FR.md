@@ -29,3 +29,8 @@
 - dogwash-toutoupropre-la-flotte : « Culquoiles » contre « Culquoilés ».
 - plages-saint-georges-de-didonne : arrêtés ARR_001/003 (texte) contre ARR_002 (sources).
 - plage-chatelaillon : fin le 30/10 (arrêté) contre 31/10 (profil), sans doute signalé.
+- Wash.ME Notre-Dame-de-Monts : numéro 9 (actu.fr, non cité en source) contre 14.
+- Grande Plage de Saint-Nazaire : « sous la garde de leur maître » contre « en laisse toute l'année ».
+- Noëveillard (Pornic) : « tire-à-l'eau » pour « tiralo ».
+- Zoomalia Luçon : lecture des annuaires non datée.
+- Plages de La Tranche-sur-Mer : « Corps des Gardes » contre « Corps de Garde ».
