@@ -34,3 +34,10 @@
 - Noëveillard (Pornic) : « tire-à-l'eau » pour « tiralo ».
 - Zoomalia Luçon : lecture des annuaires non datée.
 - Plages de La Tranche-sur-Mer : « Corps des Gardes » contre « Corps de Garde ».
+- (corrigé le 23/12) Jardiland Guipavas, Essey-lès-Nancy, Gometz-le-Châtel : guillemets échappés dans le texte (icônes cassées).
+- plages-pays-bigouden-29 : Loctudy 1er juin contre 1er mai (fiche plage-loctudy-29).
+- lac-drennec-sizun-commana-29 : 6,4 km contre 6,4-7,5 km ; 113 ha contre 110 ha.
+- dogwash-zoomalia-guipavas-29 : Google Maps « définitivement fermé » selon la fiche Google citée — à vérifier en priorité.
+- plage-lerret-kerlouan-29 : baignade interdite depuis 2016 seulement dans l'encadré.
+- dogwash-planet-animal-auray-56 : « pas de téléphone publié » mais téléphone donné.
+- mer-blanche-polders-mousterlin-benodet-29 : arrêté de Bénodet toute l'année, encadré incomplet.
