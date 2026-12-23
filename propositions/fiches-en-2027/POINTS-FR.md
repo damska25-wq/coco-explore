@@ -124,3 +124,6 @@
 - dogwash-tom-co-chinon-37 : horaires 2022 en description ; « iCleanDogwash » non sourcé dans l'accroche.
 - dogwash-station-replonges-01 : « à toute heure » contre 7h-20h.
 - dogwash-tomandco-mantes-buchelay-78 (et Coignières) : « horaires issus d'annuaires » sans horaires.
+- dogwash-washme-pierres-28 : « installée » contre « prévue en 2026 ».
+- Zoomalia Azay-le-Brûlé, Flourens, Barbezieux, Bergerac, Bressuire : dog wash annoncé sans preuve sur la page du magasin.
+- **dogwash-washme-moyenmoutier-88 : supermarché hôte peut-être fermé en juin 2026, à vérifier.**
