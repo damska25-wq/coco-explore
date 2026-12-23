@@ -1,0 +1,3501 @@
+[
+ {
+  "id": "hebergement-camping-les-sables-blancs-concarneau-29",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "Aucun coût supplémentaire annoncé pour les locations."
+ },
+ {
+  "id": "hebergement-camping-liez-peigney-52",
+  "supplement": {
+   "montant": 6,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 2,
+  "categories": "refusées",
+  "chienSeul": null,
+  "zones": [
+   "pas-piscine"
+  ],
+  "note": ""
+ },
+ {
+  "id": "hebergement-camping-lodging-le-lac-lacanau",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [
+   "pas-piscine"
+  ],
+  "note": "Généralement un chien en hébergement ; appeler pour deux."
+ },
+ {
+  "id": "hebergement-camping-longue-rive-gray-70",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 1,
+  "categories": "refusées",
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-camping-mimosas-lavandou",
+  "supplement": {
+   "montant": 4,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": "refusées",
+  "chienSeul": "non",
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-camping-mont-olympe-charleville-mezieres-08",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-camping-montpellier-plage-palavas",
+  "supplement": {
+   "montant": 1.5,
+   "max": 3,
+   "unite": "jour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 1,
+  "categories": "refusées",
+  "chienSeul": null,
+  "zones": [
+   "certains-logements"
+  ],
+  "note": "En mobil-home : sur décision de la direction, 6 €/nuit."
+ },
+ {
+  "id": "hebergement-camping-moredena-morannes-49",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": "refusées",
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-camping-municipal-de-la-source-wissant-62",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": "refusées",
+  "chienSeul": null,
+  "zones": [
+   "emplacements-seulement"
+  ],
+  "note": ""
+ },
+ {
+  "id": "hebergement-camping-municipal-soissons-02",
+  "supplement": {
+   "montant": 1.5,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "Tarif lu sur la grille 2024, unité non précisée."
+ },
+ {
+  "id": "hebergement-camping-naiades-08",
+  "supplement": {
+   "montant": 3,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": 25,
+  "taille": null,
+  "nombreMax": 1,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [
+   "pas-piscine"
+  ],
+  "note": "Un seul chien par location."
+ },
+ {
+  "id": "hebergement-camping-nonsard-madine-55",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [
+   "certains-logements"
+  ],
+  "note": "Interdits dans les roulottes et l'hébergement collectif."
+ },
+ {
+  "id": "hebergement-camping-olbia-hyeres",
+  "supplement": {
+   "montant": 4.5,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": "refusées",
+  "chienSeul": null,
+  "zones": [
+   "emplacements-seulement"
+  ],
+  "note": ""
+ },
+ {
+  "id": "hebergement-camping-paradis-belle-dune-berck-62",
+  "supplement": {
+   "montant": 12,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 3,
+  "categories": "refusées",
+  "chienSeul": "non",
+  "zones": [
+   "pas-piscine"
+  ],
+  "note": ""
+ },
+ {
+  "id": "hebergement-camping-paradis-sea-green-talmont-saint-hilaire-85",
+  "supplement": {
+   "montant": 7,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 2,
+  "categories": "refusées",
+  "chienSeul": "non",
+  "zones": [],
+  "note": "7 €/jour pour l'ensemble des animaux ; poids : sources contradictoires."
+ },
+ {
+  "id": "hebergement-camping-parc-fecht-munster-68",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 1,
+  "categories": "refusées",
+  "chienSeul": "non",
+  "zones": [],
+  "note": "Tarif Homair 7,60 ou 10 €/nuit, montant exact à confirmer."
+ },
+ {
+  "id": "hebergement-camping-parc-roches-saint-cheron-91",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 1,
+  "categories": "refusées",
+  "chienSeul": "non",
+  "zones": [],
+  "note": "Tarif Homair 7,60 ou 10 €/nuit, montant exact à confirmer."
+ },
+ {
+  "id": "hebergement-camping-paree-chalons-notre-dame-de-monts-85",
+  "supplement": {
+   "montant": 1.5,
+   "max": 2.5,
+   "unite": "jour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-camping-pascalinette-londe-maures",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 2,
+  "categories": "refusées",
+  "chienSeul": null,
+  "zones": [
+   "pas-piscine"
+  ],
+  "note": "Non admis au « Coin des Copains »."
+ },
+ {
+  "id": "hebergement-camping-plage-des-tonnelles-saint-jean-de-monts-85",
+  "supplement": {
+   "montant": 35,
+   "max": 42,
+   "unite": "semaine"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 2,
+  "categories": "refusées",
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-camping-port-cheri-pornic-44",
+  "supplement": {
+   "montant": 5,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": null,
+  "taille": "petits",
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-camping-port-moricq-angles-85",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 3,
+  "categories": "refusées",
+  "chienSeul": null,
+  "zones": [],
+  "note": "Catégories 1 et 2 admises en basse saison sous conditions."
+ },
+ {
+  "id": "hebergement-camping-port-sable-arzon-56",
+  "supplement": {
+   "montant": 2.8,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 3,
+  "categories": "refusées",
+  "chienSeul": null,
+  "zones": [
+   "emplacements-seulement"
+  ],
+  "note": "Seule la 1re catégorie est refusée ; 2e avec permis."
+ },
+ {
+  "id": "hebergement-camping-rapides-phade-montherme-08",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-camping-rayonnement-rochefort",
+  "supplement": {
+   "montant": 2,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": "refusées",
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-camping-riquewihr-68",
+  "supplement": {
+   "montant": 3,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": "non",
+  "zones": [],
+  "note": "Promenade des chiens interdite dans le camping."
+ },
+ {
+  "id": "hebergement-camping-saint-michel-erquy-22",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 3,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "Trois par emplacement, deux par mobil-home."
+ },
+ {
+  "id": "hebergement-camping-sandaya-maisons-laffitte-78",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 2,
+  "categories": "refusées",
+  "chienSeul": "non",
+  "zones": [],
+  "note": "Forfait indicatif Sandaya 5 ou 8 €/nuit, à confirmer."
+ },
+ {
+  "id": "hebergement-camping-seasonova-foret-sille-le-guillaume-72",
+  "supplement": null,
+  "poidsMax": 30,
+  "taille": null,
+  "nombreMax": 2,
+  "categories": "refusées",
+  "chienSeul": null,
+  "zones": [
+   "certains-logements"
+  ],
+  "note": ""
+ },
+ {
+  "id": "hebergement-camping-seasonova-plages-loire-rochefort-sur-loire-49",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": "refusées",
+  "chienSeul": null,
+  "zones": [
+   "certains-logements",
+   "pas-piscine"
+  ],
+  "note": "2 ou 3 €/nuit selon un visiteur, non confirmé."
+ },
+ {
+  "id": "hebergement-camping-siblu-bois-dormant-saint-jean-de-monts-85",
+  "supplement": {
+   "montant": 6,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 2,
+  "categories": "refusées",
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-camping-siblu-bois-masson-saint-jean-de-monts-85",
+  "supplement": {
+   "montant": 6,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 2,
+  "categories": "refusées",
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-camping-slow-village-pornic-44",
+  "supplement": {
+   "montant": 8,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": "refusées",
+  "chienSeul": "non",
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-camping-trois-chateaux-eguisheim-68",
+  "supplement": {
+   "montant": 3,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "Emplacement, période de Noël 2026 ; rien indiqué en mobil-home."
+ },
+ {
+  "id": "hebergement-camping-vallon-de-l-ehn-obernai-67",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": "refusées",
+  "chienSeul": null,
+  "zones": [
+   "certains-logements"
+  ],
+  "note": "Non admis dans les chalets."
+ },
+ {
+  "id": "hebergement-camping-violettes-faute-sur-mer-85",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 2,
+  "categories": "refusées",
+  "chienSeul": null,
+  "zones": [
+   "pas-piscine"
+  ],
+  "note": ""
+ },
+ {
+  "id": "hebergement-camping-walric-saint-valery-sur-somme-80",
+  "supplement": {
+   "montant": 6,
+   "max": 8,
+   "unite": "jour"
+  },
+  "poidsMax": 10,
+  "taille": null,
+  "nombreMax": 1,
+  "categories": "refusées",
+  "chienSeul": null,
+  "zones": [
+   "certains-logements"
+  ],
+  "note": "Un seul animal en location."
+ },
+ {
+  "id": "hebergement-campo-di-fiori-calvi-2b",
+  "supplement": {
+   "montant": 70,
+   "max": null,
+   "unite": "séjour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-cap-hornu-saint-valery-sur-somme-80",
+  "supplement": {
+   "montant": 15,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-carre-beauchene-sainte-maxime",
+  "supplement": {
+   "montant": 10,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 2,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "Ou 59 € par animal et par semaine."
+ },
+ {
+  "id": "hebergement-castel-de-la-pique-luchon",
+  "supplement": "gratuit",
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-centre-univers-cannes",
+  "supplement": {
+   "montant": 20,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-cerise-grand-hotel-plage-royan",
+  "supplement": {
+   "montant": 12,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "35 €/semaine, 70 €/mois."
+ },
+ {
+  "id": "hebergement-chalet-du-mont-vallon-les-menuires-73",
+  "supplement": {
+   "montant": 15,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "15 €/jour indiqué pour l'été."
+ },
+ {
+  "id": "hebergement-chalets-grand-hotel-chantemerle",
+  "supplement": {
+   "montant": 15,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-chalets-villard-saint-veran",
+  "supplement": {
+   "montant": 10,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [
+   "certains-logements"
+  ],
+  "note": "Exclus des chambres et studio « Comfort & Health »."
+ },
+ {
+  "id": "hebergement-chambre-hotes-metairie-auchay-sur-vendee-85",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-chambres-hotes-consenvoye-55",
+  "supplement": {
+   "montant": 7,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-chapitre-remiremont-88",
+  "supplement": {
+   "montant": 20,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-chateau-bois-guibert-bonneval-28",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-chateau-cagnard-cagnes-sur-mer",
+  "supplement": {
+   "montant": 20,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 2,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-chateau-dargens-les-arcs-sur-argens",
+  "supplement": {
+   "montant": 15,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 2,
+  "categories": "refusées",
+  "chienSeul": null,
+  "zones": [],
+  "note": "Supplément par chambre."
+ },
+ {
+  "id": "hebergement-chateau-de-mazan-mazan",
+  "supplement": {
+   "montant": 15,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-chateau-des-forges-angers-49",
+  "supplement": {
+   "montant": 12,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-chateau-le-bouis-gruissan",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "Sources divergentes : 15 ou 25 € ; une page limite à 15 kg."
+ },
+ {
+  "id": "hebergement-chateau-rose-grimaud",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-chaussee-briancon",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "Sources divergentes : supplément selon l'hôtel, gratuit selon Logis."
+ },
+ {
+  "id": "hebergement-chemin-neuf-greoux-les-bains",
+  "supplement": {
+   "montant": 10,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-chene-vert-bollene",
+  "supplement": {
+   "montant": 10,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "Gratuit au restaurant."
+ },
+ {
+  "id": "hebergement-chene-vert-chateau-gontier-53",
+  "supplement": {
+   "montant": 8,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "Tarif indiqué pour le Petit Gîte seulement."
+ },
+ {
+  "id": "hebergement-chenes-sisteron",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 2,
+  "categories": "acceptées",
+  "chienSeul": null,
+  "zones": [],
+  "note": "6 ou 8 €/jour selon la source ; catégorie 1 selon l'office."
+ },
+ {
+  "id": "hebergement-cheval-blanc-giffaumont-51",
+  "supplement": {
+   "montant": 12,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": "non",
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-chevaliers-laon-02",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-chevre-dor-eze",
+  "supplement": {
+   "montant": 25,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": 25,
+  "taille": "petits-moyens",
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "Limite de 25 kg indiquée par PACA Tourisme."
+ },
+ {
+  "id": "hebergement-chez-franz-allos",
+  "supplement": "gratuit",
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-chez-patou-laval-53",
+  "supplement": {
+   "montant": 10,
+   "max": null,
+   "unite": "séjour"
+  },
+  "poidsMax": null,
+  "taille": "petits",
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "Sur demande préalable et accord de l'hôte."
+ },
+ {
+  "id": "hebergement-cit-hotel-stimotel-agen",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-city-residence-avignon",
+  "supplement": {
+   "montant": 5,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": "petits",
+  "nombreMax": null,
+  "categories": "refusées",
+  "chienSeul": null,
+  "zones": [
+   "pas-restaurant",
+   "pas-piscine"
+  ],
+  "note": "Règles du réseau, à confirmer pour la résidence ; catégorie 2 muselée."
+ },
+ {
+  "id": "hebergement-cleida-plampinet-nevache",
+  "supplement": {
+   "montant": 3,
+   "max": 10,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-clement-ader-muret",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-clos-d-eguisheim-pierre-vacances-eguisheim-68",
+  "supplement": {
+   "montant": 12,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": "refusées",
+  "chienSeul": null,
+  "zones": [
+   "pas-piscine"
+  ],
+  "note": "75 € la semaine ; peut varier selon la résidence."
+ },
+ {
+  "id": "hebergement-clos-de-la-vouge-vougeot",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-clos-des-merveilles-rognes",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "Accord préalable des hôtes obligatoire."
+ },
+ {
+  "id": "hebergement-clos-des-vignes-ramatuelle",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-clos-saint-saourde-beaumes-de-venise",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-combe-fleurie-saint-bonnet-en-champsaur",
+  "supplement": {
+   "montant": 5,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-comfort-hotel-etampes-91",
+  "supplement": {
+   "montant": 5,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-comfort-rungis-94",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-connetable-saint-bonnet-en-champsaur",
+  "supplement": {
+   "montant": 10,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-coq-hotel-cogolin",
+  "supplement": {
+   "montant": 10,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-cote-garonne-tonneins",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [
+   "pas-restaurant"
+  ],
+  "note": ""
+ },
+ {
+  "id": "hebergement-cottages-varois-sollies-toucas",
+  "supplement": {
+   "montant": 12,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 1,
+  "categories": "refusées",
+  "chienSeul": null,
+  "zones": [],
+  "note": "Ou 65 € par semaine."
+ },
+ {
+  "id": "hebergement-cour-d-alsace-obernai-67",
+  "supplement": {
+   "montant": 15,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-couronne-riquewihr-68",
+  "supplement": {
+   "montant": 8,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-cristal-hotel-saumur-49",
+  "supplement": {
+   "montant": 8,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-cru-queyras-vit-aiguilles",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 1,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "Caution animal de 500 €."
+ },
+ {
+  "id": "hebergement-dauphins-saint-cyr",
+  "supplement": {
+   "montant": 13,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "Ou 65 € par semaine."
+ },
+ {
+  "id": "hebergement-davy-crockett-ranch-77",
+  "supplement": {
+   "montant": 30,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 1,
+  "categories": "refusées",
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-delcloy-saint-jean-cap-ferrat",
+  "supplement": {
+   "montant": 14,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": 8,
+  "taille": null,
+  "nombreMax": 1,
+  "categories": "refusées",
+  "chienSeul": null,
+  "zones": [
+   "certains-logements"
+  ],
+  "note": ""
+ },
+ {
+  "id": "hebergement-demeures-varennes-jarcy-91",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 1,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [
+   "pas-restaurant"
+  ],
+  "note": "Sources divergentes : 15 €/jour ou 8 €/nuit ; spa interdit."
+ },
+ {
+  "id": "hebergement-deux-clefs-turckheim-68",
+  "supplement": {
+   "montant": 10,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-deux-rocs-seillans",
+  "supplement": {
+   "montant": 20,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [
+   "pas-restaurant"
+  ],
+  "note": "Au restaurant, terrasse uniquement."
+ },
+ {
+  "id": "hebergement-diligence-obernai-67",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "25 €/jour annoncé, montant et unité à confirmer."
+ },
+ {
+  "id": "hebergement-domaine-bellevue-neufmoutiers-77",
+  "supplement": "gratuit",
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 2,
+  "categories": "refusées",
+  "chienSeul": null,
+  "zones": [
+   "certains-logements"
+  ],
+  "note": ""
+ },
+ {
+  "id": "hebergement-domaine-de-bassilour-bidart-64",
+  "supplement": {
+   "montant": 10,
+   "max": 15,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "1er chien 15 € la 1re nuit puis 10 € ; suivants 8 €."
+ },
+ {
+  "id": "hebergement-domaine-de-la-dombes-saint-paul-de-varax",
+  "supplement": {
+   "montant": 4,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": "refusées",
+  "chienSeul": null,
+  "zones": [],
+  "note": "4 € sur emplacement nu ; tarif des locatifs à confirmer."
+ },
+ {
+  "id": "hebergement-domaine-de-venascle-moustiers-sainte-marie",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-domaine-du-chateau-epinal-88",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-domaine-lac-neguenou-prayssas",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 2,
+  "categories": "refusées",
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-domaine-les-crayeres-reims-51",
+  "supplement": {
+   "montant": 50,
+   "max": null,
+   "unite": "séjour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-domaine-mer-hyeres",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": "refusées",
+  "chienSeul": null,
+  "zones": [],
+  "note": "Seule la 1re catégorie est refusée ; 2e muselée."
+ },
+ {
+  "id": "hebergement-domaine-roquerousse-salon-de-provence",
+  "supplement": {
+   "montant": 10,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": "petits",
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [
+   "pas-restaurant",
+   "pas-piscine"
+  ],
+  "note": ""
+ },
+ {
+  "id": "hebergement-domaine-vanneaux-presles-95",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [
+   "pas-restaurant"
+  ],
+  "note": "Spa également interdit."
+ },
+ {
+  "id": "hebergement-dramont-agay",
+  "supplement": {
+   "montant": 7,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": "refusées",
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-eclipse-belle-etoile-cayenne-973",
+  "supplement": {
+   "montant": 45,
+   "max": null,
+   "unite": "séjour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 1,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-edelweiss-briancon",
+  "supplement": {
+   "montant": 5,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-edelweiss-vallouise",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "Sources divergentes : 3 ou 4 €/jour."
+ },
+ {
+  "id": "hebergement-eden-lac-savines-le-lac",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-eklo-lille-59",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": 10,
+  "taille": null,
+  "nombreMax": 1,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [
+   "certains-logements",
+   "pas-restaurant"
+  ],
+  "note": "Chambre privative uniquement ; pas en salle de petit-déjeuner."
+ },
+ {
+  "id": "hebergement-eklo-montpellier",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": 10,
+  "taille": null,
+  "nombreMax": 1,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [
+   "certains-logements",
+   "pas-restaurant"
+  ],
+  "note": "Chambre privative uniquement ; pas en salle de petit-déjeuner."
+ },
+ {
+  "id": "hebergement-elixir-grasse",
+  "supplement": {
+   "montant": 15,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-emeria-dinard-35",
+  "supplement": {
+   "montant": 23,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-engilberge-pelvoux-ailefroide",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-enzo-hotels-trappes-78",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-equipe-molines-en-queyras",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "12 €/jour annoncé, montant et unité à confirmer."
+ },
+ {
+  "id": "hebergement-escale-baie-somme-cayeux-sur-mer-80",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-eskale-guyane-remire-montjoly-973",
+  "supplement": {
+   "montant": 15,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-espassole-thuir",
+  "supplement": {
+   "montant": 4,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-esplanade-rians",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-etangs-bassee-gravon-77",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [
+   "certains-logements"
+  ],
+  "note": ""
+ },
+ {
+  "id": "hebergement-etangs-moulin-suzy-02",
+  "supplement": {
+   "montant": 3.5,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "Cabanes, roulottes et chariots : à confirmer."
+ },
+ {
+  "id": "hebergement-evancy-etoile-des-dunes-bray-dunes-59",
+  "supplement": {
+   "montant": 12,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-exsel-victoria-saint-pierre-974",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": 10,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [
+   "certains-logements",
+   "pas-piscine"
+  ],
+  "note": "Chambre au rez-de-chaussée ; admis au restaurant en laisse."
+ },
+ {
+  "id": "hebergement-farandole-sanary",
+  "supplement": {
+   "montant": 30,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-fasthotel-compiegne-60",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-ferme-du-pape-eguisheim-68",
+  "supplement": {
+   "montant": 10,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-ferme-ruelles-moigny-ecole-91",
+  "supplement": {
+   "montant": 7,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-flamants-roses-canet",
+  "supplement": {
+   "montant": 20,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-fleur-des-alpes-la-brigue",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-folie-barbizon-77",
+  "supplement": {
+   "montant": 25,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-fort-falabraque-seltz-67",
+  "supplement": {
+   "montant": 35,
+   "max": 42,
+   "unite": "semaine"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 2,
+  "categories": "refusées",
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-forum-carpentras",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-galets-bandol",
+  "supplement": {
+   "montant": 10,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-gassendi-colmars-les-alpes",
+  "supplement": "gratuit",
+  "poidsMax": null,
+  "taille": "petits",
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-gentleman-la-fleche-72",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [
+   "certains-logements"
+  ],
+  "note": "Sur demande préalable, en « chambre signature »."
+ },
+ {
+  "id": "hebergement-gil-de-france-cap-agde",
+  "supplement": {
+   "montant": 15,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-gioberney-chapelle-en-valgaudemar",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-gite-au-gray-des-flots-gray-70",
+  "supplement": {
+   "montant": 10,
+   "max": null,
+   "unite": "séjour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-gite-beaulieu-wimereux-62",
+  "supplement": {
+   "montant": 5,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "Nombre de chiens sans limite."
+ },
+ {
+  "id": "hebergement-gite-bocage-giffaumont-51",
+  "supplement": "gratuit",
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 2,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-gite-canivotte-saint-mars-77",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "Sans supplément selon un tiers, à confirmer ; caution 100 €."
+ },
+ {
+  "id": "hebergement-gite-casa-luna-coudray-macouard-49",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "Sources divergentes : gratuit ou avec supplément."
+ },
+ {
+  "id": "hebergement-gite-coquelicots-vernon-27",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-gite-ferrage-saint-jeannet",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 1,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-gite-jamivoi-chapelle-en-valgaudemar",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-gite-jeux-de-billes-houdan-78",
+  "supplement": "gratuit",
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-gite-la-planette-la-romieu",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-gite-marotte-beaumont-en-beine-02",
+  "supplement": "gratuit",
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-gite-melezes-chapelle-en-valgaudemar",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-gite-nassibou-cilaos-974",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-gite-oree-du-faubourg-vendome-41",
+  "supplement": "gratuit",
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-gite-petit-chavon-simiane-la-rotonde",
+  "supplement": "gratuit",
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 2,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-gite-pied-chateau-sedan-08",
+  "supplement": "gratuit",
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 2,
+  "categories": "acceptées",
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-gite-vieux-cafe-lairoux-85",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "Accès limité au rez-de-chaussée."
+ },
+ {
+  "id": "hebergement-gites-baie-remparts-saint-valery-sur-somme-80",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 4,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-gites-chambres-hotes-les-chantenees-la-bresse-88",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-gites-lac-montauroux",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-gites-le-petit-voyageur-sainte-anne-971",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-gites-petit-moulin-verberie-60",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-glaizette-argentiere-la-bessee",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-goelia-aquaresort-nerac",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": "petits",
+  "nombreMax": 1,
+  "categories": "refusées",
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-goelia-chalets-de-wengen-la-plagne-73",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": "petits",
+  "nombreMax": 1,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "Sources divergentes : 7 à 9 €/nuit ou 49 €/semaine."
+ },
+ {
+  "id": "hebergement-goelia-demeures-lac-casteljaloux",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": "petits",
+  "nombreMax": 1,
+  "categories": "refusées",
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-goelia-les-balcons-des-pecheurs-mimizan-40",
+  "supplement": {
+   "montant": 7,
+   "max": 9,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": "petits",
+  "nombreMax": 1,
+  "categories": "refusées",
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-golden-tulip-martigues",
+  "supplement": {
+   "montant": 10,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-golfe-cogolin",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": 15,
+  "taille": null,
+  "nombreMax": null,
+  "categories": "refusées",
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-grand-hotel-bain-comps-sur-artuby",
+  "supplement": "gratuit",
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-grand-hotel-cap-ferrat",
+  "supplement": null,
+  "poidsMax": 7,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "Limite de poids selon le CRT Côte d'Azur."
+ },
+ {
+  "id": "hebergement-grand-hotel-courchevel",
+  "supplement": {
+   "montant": 40,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 2,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "Deux chiens de moins de 10 kg, ou un plus lourd."
+ },
+ {
+  "id": "hebergement-grand-hotel-henri-isle-sur-la-sorgue",
+  "supplement": {
+   "montant": 15,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-grand-hotel-le-touquet-62",
+  "supplement": {
+   "montant": 25,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "Spa interdit."
+ },
+ {
+  "id": "hebergement-grand-hotel-spa-gerardmer-88",
+  "supplement": {
+   "montant": 26,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-grand-hotel-valenciennes-59",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-greet-reims-tinqueux-51",
+  "supplement": {
+   "montant": 10,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": 30,
+  "taille": null,
+  "nombreMax": 2,
+  "categories": "refusées",
+  "chienSeul": null,
+  "zones": [],
+  "note": "Supplément par chambre."
+ },
+ {
+  "id": "hebergement-guintrand-bedoin",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hameau-du-kashmir-val-thorens-73",
+  "supplement": {
+   "montant": 91,
+   "max": 161,
+   "unite": "semaine"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "Un ou deux animaux selon la source ; tarif selon la saison."
+ },
+ {
+  "id": "hebergement-haubette-meurville-10",
+  "supplement": {
+   "montant": 7,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 2,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-havre-bleu-beaulieu",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": 30,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "Sources divergentes : 10 €/nuit ou 12 €/jour."
+ },
+ {
+  "id": "hebergement-hera-villeneuve-94",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hermitage-eze",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hippotel-touquet-62",
+  "supplement": {
+   "montant": 5,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "Aucune limite de nombre, taille ou race ; aucun espace interdit."
+ },
+ {
+  "id": "hebergement-holiday-inn-express-roissy-95",
+  "supplement": {
+   "montant": 20,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "Non admis dans le bar principal."
+ },
+ {
+  "id": "hebergement-holiday-inn-roissy-95",
+  "supplement": {
+   "montant": 20,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": 25,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-holiday-inn-touquet-62",
+  "supplement": {
+   "montant": 20,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 2,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hostellerie-du-chatel-les-billettes-77",
+  "supplement": "gratuit",
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hostellerie-du-passeur-les-eyzies",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hotel-a-stretta-propriano-2a",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hotel-acadie-eragny-95",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hotel-acajou-argeles-sur-mer-66",
+  "supplement": {
+   "montant": 5,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": "refusées",
+  "chienSeul": null,
+  "zones": [],
+  "note": "Caution de 50 €."
+ },
+ {
+  "id": "hebergement-hotel-akena-chalons-en-champagne-51",
+  "supplement": {
+   "montant": 10,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": 10,
+  "taille": null,
+  "nombreMax": 1,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hotel-akena-nantes-atlantis-44",
+  "supplement": {
+   "montant": 10,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hotel-akena-reze-aeroport-44",
+  "supplement": {
+   "montant": 10,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "Poids maximal divergent : 10 ou 15 kg."
+ },
+ {
+  "id": "hebergement-hotel-alchimy-albi",
+  "supplement": {
+   "montant": 12,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "Accepté seulement sur autorisation préalable."
+ },
+ {
+  "id": "hebergement-hotel-amaudo-saint-francois-971",
+  "supplement": {
+   "montant": 10,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": "petits",
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [
+   "pas-restaurant"
+  ],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hotel-armateur-moissac",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hotel-arts-mona-lisa-wimereux-62",
+  "supplement": {
+   "montant": 10,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hotel-aster-briey-54",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hotel-astrid-sanctuaires-lourdes",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hotel-autre-mer-noirmoutier-85",
+  "supplement": {
+   "montant": 8,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": 10,
+  "taille": null,
+  "nombreMax": 1,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "Poids et nombre selon un annuaire canin."
+ },
+ {
+  "id": "hebergement-hotel-baie-de-somme-crotoy-80",
+  "supplement": {
+   "montant": 7,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hotel-beau-rivage-gerardmer-88",
+  "supplement": {
+   "montant": 40,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 1,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hotel-beau-site-malbuisson-25",
+  "supplement": {
+   "montant": 15,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hotel-belova-remire-montjoly-973",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hotel-bleu-azur-argeles-sur-mer-66",
+  "supplement": {
+   "montant": 8,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": 10,
+  "taille": null,
+  "nombreMax": 1,
+  "categories": null,
+  "chienSeul": "non",
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hotel-bretagne-gorron-53",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hotel-bretonnerie-paris-4",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hotel-camille-gare-lyon-paris-12",
+  "supplement": {
+   "montant": 20,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": 10,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "Des plateformes indiquent 15 € par nuit."
+ },
+ {
+  "id": "hebergement-hotel-canella-beach-le-gosier-971",
+  "supplement": {
+   "montant": 11,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": 5,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [
+   "pas-restaurant"
+  ],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hotel-carlit-font-romeu",
+  "supplement": {
+   "montant": 10,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hotel-cathedrale-metz-57",
+  "supplement": {
+   "montant": 10,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hotel-celisol-cerdagne-bourg-madame",
+  "supplement": {
+   "montant": 7,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": 8,
+  "taille": null,
+  "nombreMax": 1,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": "Poids et nombre selon Booking.com."
+ },
+ {
+  "id": "hebergement-hotel-centre-plage-argeles-sur-mer-66",
+  "supplement": {
+   "montant": 11,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 1,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [
+   "pas-restaurant"
+  ],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hotel-cesar-charleville-08",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hotel-chalet-des-roches-la-bresse-88",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hotel-chamois-lodge-les-deux-alpes",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hotel-clef-des-champs-morzine",
+  "supplement": {
+   "montant": 70,
+   "max": null,
+   "unite": "semaine"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [
+   "pas-restaurant"
+  ],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hotel-cloche-dor-verdun-55",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hotel-club-le-risoux-bois-d-amont-39",
+  "supplement": {
+   "montant": 20,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [
+   "pas-restaurant",
+   "pas-piscine"
+  ],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hotel-colmar-vignes-eguisheim-68",
+  "supplement": {
+   "montant": 10,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hotel-couleurs-sud-charleville-08",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hotel-d-avaugour-dinan-22",
+  "supplement": {
+   "montant": 15,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hotel-de-france-bergerac-24",
+  "supplement": {
+   "montant": 12,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hotel-de-france-chinon-37",
+  "supplement": {
+   "montant": 15,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": 15,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hotel-de-l-ours-coulommiers-77",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hotel-de-la-fontaine-nice",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hotel-de-la-gare-eygliers",
+  "supplement": {
+   "montant": 15,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hotel-de-la-gare-roche-sur-yon-85",
+  "supplement": {
+   "montant": 7,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hotel-de-la-gare-troyes-10",
+  "supplement": {
+   "montant": 15,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hotel-de-la-marine-saint-herblain-44",
+  "supplement": {
+   "montant": 10,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": "non",
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hotel-de-la-paix-gerardmer-88",
+  "supplement": {
+   "montant": 20,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": 1,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hotel-de-la-placette-barcelonnette",
+  "supplement": {
+   "montant": 8,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hotel-de-la-plage-mahogany-cassis",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hotel-de-la-plage-saint-jean-de-luz",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hotel-de-la-plage-wissant-62",
+  "supplement": {
+   "montant": 15,
+   "max": null,
+   "unite": "jour"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": "non",
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hotel-de-la-poste-langres-52",
+  "supplement": {
+   "montant": null,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hotel-de-la-tour-ribeauville-68",
+  "supplement": {
+   "montant": 10,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hotel-de-paris-sete",
+  "supplement": {
+   "montant": 20,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hotel-de-toiras-saint-martin-de-re",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hotel-de-troyes-10",
+  "supplement": {
+   "montant": 10,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hotel-des-bains-et-des-gorges-amelie-les-bains",
+  "supplement": "gratuit",
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hotel-des-rochers-marvejols",
+  "supplement": null,
+  "poidsMax": 10,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hotel-des-roys-versailles-78",
+  "supplement": {
+   "montant": 12,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": 30,
+  "taille": null,
+  "nombreMax": 1,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hotel-des-savoies-lyon",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hotel-des-templiers-collioure",
+  "supplement": "gratuit",
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hotel-du-cirque-troyes-10",
+  "supplement": {
+   "montant": 10,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hotel-du-clocher-rodez",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hotel-du-lauragais-villefranche-de-lauragais",
+  "supplement": {
+   "montant": 6,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hotel-du-midi-rodez",
+  "supplement": {
+   "montant": 5,
+   "max": null,
+   "unite": "inconnue"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": "conditions",
+  "zones": [],
+  "note": "Ne pas rester trop longtemps seul en chambre."
+ },
+ {
+  "id": "hebergement-hotel-du-mouton-ribeauville-68",
+  "supplement": null,
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ },
+ {
+  "id": "hebergement-hotel-du-musee-granville-50",
+  "supplement": {
+   "montant": 15,
+   "max": null,
+   "unite": "nuit"
+  },
+  "poidsMax": null,
+  "taille": null,
+  "nombreMax": null,
+  "categories": null,
+  "chienSeul": null,
+  "zones": [],
+  "note": ""
+ }
+]
