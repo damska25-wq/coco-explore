@@ -1,0 +1,16 @@
+MISSION : rédiger le guide « {TITRE} » de Coco Explore (guide gratuit pour voyager et sortir avec son chien en France, site Eleventy). Le guide est STOCKÉ HORS DU SITE, pour une publication au printemps 2027 : écris seulement propositions/guides-printemps-2027/{FICHIER}.njk et propositions/guides-printemps-2027/RAPPORT-{COURT}.md. Ne touche à rien d'autre (pas de src/, pas de build, pas de git).
+
+FORMAT : copie la structure de src/guides/chenilles-processionnaires-chien.njk (layout guide.njk, permalink, permalinkPath: {PERMALINK}.html, title ≤ 65 caractères, description ≤ 160, h1, kicker: "Santé", order: {ORDER}, updated: "2026-12-23", readingTime, sources (label + url), related, faq de 5-6 questions, bodyHtml). Lis aussi src/guides/urgence-veterinaire-chien.njk et src/guides/voiture-chien.njk (partie chaleur) pour le ton et pour ne pas te contredire avec eux.
+
+SUJET : {SUJET}
+
+SOURCES : uniquement des sources officielles ou scientifiques reconnues, que tu ouvres toi-même avec mcp__Parallel_Search__web_search et web_fetch (à charger avec ToolSearch) : ministère de l'Agriculture, ANSES, Santé publique France, Météo-France (vigilance canicule), écoles nationales vétérinaires (VetAgro Sup, ENVT, Oniris, EnvA), Ordre des vétérinaires, ESCCAP France, Institut Pasteur, ARS, préfectures, SNVEL, Centre antipoison vétérinaire (CAPAE-Ouest, CNITV). Pas de blogs, d'animaleries, de marques de produits ni de sites d'assurance. Chaque source : « lu le 23/12/2026 » si tu as ouvert la page aujourd'hui, « copie du JJ/MM/AAAA » si l'outil renvoie une copie datée plus ancienne.
+
+RÈGLES ABSOLUES :
+- Rien d'inventé : chaque fait (température, symptôme, zone, saison, geste) vient d'une source que tu as lue. Si une information n'est pas trouvée, ne l'écris pas.
+- Santé : donne les bons gestes et les signes d'alerte, et renvoie toujours au vétérinaire pour le traitement. Jamais de nom de médicament, de dose, de marque de produit antiparasitaire, de produit à acheter ni de recommandation commerciale. Écris « demande à ton vétérinaire quelle protection convient à ton chien ».
+- Lien avec le voyage et la sortie : situations concrètes (balade, plage, voiture, randonnée, séjour dans le Sud, retour de vacances), avec des liens vers les pages du site qui existent dans _site/ : /guide-urgence-veterinaire-chien, /guide-voiture-chien, /guide-randonnee-regles-chien, /guide-regles-plages-chien, /guide-chenilles-processionnaires-chien, /guide-checklist-vacances-chien, /veterinaire-chien-var et autres pages vétérinaire par département, /autour-de-moi. Vérifie l'existence de chaque fichier .html avant de mettre un lien.
+- Tutoiement du lecteur ; pas de « je / nous », pas de jargon de travail ; le mot « confiance » est interdit.
+- Environ 1 500 à 2 200 mots ; phrases simples ; HTML simple (h2, h3, p, ul/li, strong, liens internes sans .html). Un encadré « Le conseil de Coco » (div class="callout") au plus, à la première personne de Coco, une chienne.
+
+RAPPORT : nombre de mots, sources lues (avec date), liens internes, points à revoir avant publication.
