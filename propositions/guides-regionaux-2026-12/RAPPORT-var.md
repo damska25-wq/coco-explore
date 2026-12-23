@@ -1,0 +1,172 @@
+# Guide « Le Var avec son chien » : rapport (23/12/2026)
+
+Fichier : `propositions/guides-regionaux-2026-12/guide-var-chien.njk` (hors site, order 25). Aucun build ni git.
+
+## Chiffres
+- Texte : 2185 mots, plus 259 mots de FAQ (6 questions).
+- Liens internes : 117 (tous présents dans `_site` au 23/12/2026).
+- Sources : 30.
+
+## Liens internes utilisés
+- /balade-chien-var
+- /bandol-avec-son-chien
+- /departement-var
+- /dogwash-chien-var
+- /fiche-activite-caniludique-grand-jardin-lavandou
+- /fiche-activite-jardin-chiens-virgiles-sainte-maxime
+- /fiche-activite-parc-bois-maurin-bandol
+- /fiche-activite-tlv-tvm-hyeres
+- /fiche-activite-transports-chien-grimaud
+- /fiche-activite-vedettes-iles-or-lavandou
+- /fiche-anse-tabarly-toulon
+- /fiche-balade-cap-camarat-ramatuelle
+- /fiche-balade-cap-dramont-saint-raphael
+- /fiche-balade-cap-lardier
+- /fiche-balade-etangs-villepey-frejus
+- /fiche-balade-foret-maures-collobrieres
+- /fiche-balade-giens
+- /fiche-balade-ile-du-gaou-six-fours
+- /fiche-balade-mont-faron
+- /fiche-balade-plaine-des-maures
+- /fiche-balade-saint-cyr-bandol
+- /fiche-balade-sainte-baume
+- /fiche-balade-sentier-douaniers-mitre-toulon-83
+- /fiche-balade-sentier-du-littoral-six-fours-chiens-interdits
+- /fiche-bandol
+- /fiche-bonne-terrasse
+- /fiche-bonporteau
+- /fiche-bormes-les-mimosas
+- /fiche-camping-golfe-saint-tropez
+- /fiche-camping-oasis-du-verdon-aups
+- /fiche-camping-plage-argens
+- /fiche-canadel
+- /fiche-cani-parc-mourillon-toulon
+- /fiche-cascade-sillans
+- /fiche-dogwash-jardiland-frejus-83
+- /fiche-dogwash-port-hyeres
+- /fiche-dogwash-saint-cyr-sur-mer
+- /fiche-dogwash-six-fours-les-plages
+- /fiche-dogwash-toutou-douche-cogolin
+- /fiche-escalet
+- /fiche-frejus-argens
+- /fiche-gorges-caramy
+- /fiche-grande-plage-cavalaire
+- /fiche-hebergement-bb-seyne
+- /fiche-hebergement-camping-mimosas-lavandou
+- /fiche-hebergement-camping-pascalinette-londe-maures
+- /fiche-hebergement-dramont-agay
+- /fiche-hebergement-farandole-sanary
+- /fiche-hebergement-galets-bandol
+- /fiche-hebergement-grand-hotel-bain-comps-sur-artuby
+- /fiche-hebergement-hotel-la-bienvenue-croix-valmer
+- /fiche-hebergement-hotel-provence-draguignan
+- /fiche-hebergement-le-provencal-aups
+- /fiche-hotel-messardiere
+- /fiche-hyeres-merou
+- /fiche-la-seyne-toutou-beach
+- /fiche-lac-carces
+- /fiche-lac-revest
+- /fiche-lac-saintcassien
+- /fiche-lac-sainte-croix
+- /fiche-le-pradet-caniplouf
+- /fiche-mourillon-toulon
+- /fiche-pampelonne
+- /fiche-pipady-toulon
+- /fiche-plage-actinies-issambres-roquebrune-sur-argens
+- /fiche-plage-cabasson-bormes-les-mimosas
+- /fiche-plage-cap-taillat
+- /fiche-plage-cavaliere-lavandou
+- /fiche-plage-eclaireurs-issambres-roquebrune-sur-argens
+- /fiche-plage-gigaro-croix-valmer
+- /fiche-plage-gouron-bormes-les-mimosas
+- /fiche-plage-gros-pin-grimaud
+- /fiche-plage-marines-cogolin
+- /fiche-plage-pacha-frejus
+- /fiche-plage-port-grimaud-nord-grimaud
+- /fiche-plage-saint-raphael-agay-boulouris-chiens-interdits
+- /fiche-plage-salins-saint-tropez
+- /fiche-plage-treizain-gassin
+- /fiche-pointe-des-sardinaux-sainte-maxime
+- /fiche-restaurant-cafe-cezanne-lavandou
+- /fiche-restaurant-feel-food-toulon
+- /fiche-restaurant-grand-pin-port-grimaud
+- /fiche-restaurant-jardins-helios-six-fours
+- /fiche-restaurant-jeannette-giens-hyeres
+- /fiche-restaurant-le-molotov-sanary
+- /fiche-restaurant-luna-agay
+- /fiche-restaurant-maquis-seillans
+- /fiche-restaurant-navigateur-toulon
+- /fiche-restaurant-petit-provencal-chouchous-aups
+- /fiche-restaurant-petite-fringale-porquerolles
+- /fiche-restaurant-thym-sauvage-grimaud
+- /fiche-saint-raphael-beaurivage
+- /fiche-sainte-maxime
+- /fiche-six-fours
+- /fiche-vallon-sourn-correns-chateauvert
+- /fiche-veterinaire-clauvade-cuers
+- /fiche-veterinaire-uvdelta-puget-sur-argens
+- /frejus-avec-son-chien
+- /garde-pension-chien-var
+- /guide-chenilles-processionnaires-chien
+- /guide-ferry-chien
+- /guide-parcs-nationaux-chien
+- /guide-randonnee-regles-chien
+- /guide-regles-plages-chien
+- /guide-train-chien
+- /guide-urgence-veterinaire-chien
+- /guide-voiture-chien
+- /hebergement-chien-var
+- /hyeres-avec-son-chien
+- /plage-chien-var
+- /restaurant-chien-var
+- /saint-raphael-avec-son-chien
+- /saint-tropez-avec-son-chien
+- /sainte-maxime-avec-son-chien
+- /toiletteur-chien-var
+- /toulon-avec-son-chien
+- /veterinaire-chien-var
+
+## Sources ajoutées
+- Préfecture du Var — Carte d'accès aux massifs (lu le 23/12/2026) : https://www.var.gouv.fr/Actions-de-l-Etat/Foret/Fermeture-des-massifs-en-ete/Carte-d-acces-aux-massifs
+- Ville de Toulon — Règlement des plages du Mourillon, article 14 (extraits de recherche du 23/12/2026) : https://toulon.fr/plages-du-mourillon
+- Ville de Toulon — Caniplage de Pipady, 31/07/2026 (extraits de recherche du 23/12/2026) : https://toulon.fr/actualites/josee-massi-inaugure-la-caniplage-de-pipady
+- Ville de Toulon — Toulon, ville amie des chiens (extraits de recherche du 23/12/2026) : https://toulon.fr/sites/default/files/2025-11/Lieux%20d%C3%A9di%C3%A9s%20aux%20chiens.pdf
+- Métropole Toulon Provence Méditerranée — Topoguide du sentier du littoral (extraits de recherche du 23/12/2026) : https://metropoletpm.fr/sites/default/files/2026-07/topoguide_sentier_du_littoral_2023-ok.pdf
+- Ville d'Hyères — Une plage accessible aux chiens (extraits de recherche du 23/12/2026) : https://hyeres.fr/une-plage-accessible-aux-chiens-a-hyeres
+- Ville de Bandol — Les plages (lu le 15/11/2026) : https://www.bandol.fr/mairie/la-ville/les-plages
+- Ville de Six-Fours-les-Plages — Plage Amie des Animaux (lu le 14/11/2026) : https://www.ville-six-fours.fr/ma-ville/infos-pratiques/plage-amie-des-animaux
+- Ville de La Seyne-sur-Mer — Toutou Beach (lu le 20/11/2026) : https://www.la-seyne.fr/decouvrir-la-ville/littoral/plages/toutou-beach
+- Ville de Saint-Tropez — Arrêté n° 1828/2026 du 6 juillet 2026 (lu le 14/11/2026) : https://www.saint-tropez.fr/wp-content/uploads/2026/07/A1828-CHIENS-PLAGES.pdf
+- Office de tourisme de Ramatuelle — Les chiens sont-ils admis sur les plages ? (lu le 20/11/2026) : https://www.ramatuelle-tourisme.com/fr/vos-questions-nos-reponses/les-chiens-sont-ils-admis-sur-les-plages
+- Ville de Cavalaire-sur-Mer — Les plages (lu le 20/11/2026) : https://www.cavalairesurmer.fr/les-ingredients-du-bonheur/vagues-de-detente/les-plages
+- Ville de Cavalaire-sur-Mer — Brochure Destination 2026-2027 (lu le 20/11/2026) : https://www.cavalairesurmer.fr/wp-content/uploads/2026/06/Destination-Cavalaire-2026-2027-Web.pdf
+- La Croix Valmer Tourisme — FAQ (lu le 14/11/2026 ; réponse écrite à Coco Explore, mail du 09/12/2026) : https://www.lacroixvalmertourisme.com/fr/faq
+- Grimaud Tourisme — Mon chien à la plage (lu le 14/11/2026) : https://www.grimaud-provence.com/inspirez-vous/vacances-avec-mon-chien-grimaud-golfe-de-saint-tropez/plage-grimaud-chien-golfe-saint-tropez
+- Ville de Sainte-Maxime — Nos projets pour les animaux (lu le 15/11/2026) : https://www.sainte-maxime.fr/ma-ville/cadre-de-vie/developpement-durable/bien-etre-animal/nos-projets-pour-les-animaux
+- Ville de Bormes-les-Mimosas — Les animaux domestiques (lu le 13/11/2026) : https://www.ville-bormes.fr/ma-ville/environnement/biodiversite-vie-sauvage-et-nuisibles/animaux-domestiques
+- Estérel Côte d'Azur — Avoir un chien en Estérel Côte d'Azur (lu le 19/11/2026) : https://www.esterel-cotedazur.com/visiter/informations-pratiques/avoir-un-chien-frejus-saint-raphael
+- Office de tourisme de Fréjus — Plages pour les chiens (lu le 15/11/2026) : https://www.frejus.fr/decouvrir/les-plages/plages-pour-les-chiens
+- Parc national de Port-Cros et Porquerolles — Réglementation en cœurs de parc (copie du 01/10/2026) : https://www.portcros-parcnational.fr/fr/le-parc-national-de-port-cros/la-reglementation/reglementation-terre-dans-le-parc-national-de-0
+- TLV-TVM — FAQ (copie du 08/12/2026) : https://www.tlv-tvm.com/contact-faq
+- Vedettes Îles d'Or — FAQ (copie du 17/12/2026) : https://www.vedettesilesdor.fr/faq
+- Île des Embiez — Conditions générales de vente et de transport (copie du 17/12/2026) : https://www.iledesembiez.com/conditions-generales-vente/
+- Île des Embiez — Tarifs de la traversée (copie du 24/11/2026) : https://www.iledesembiez.com/venir/billetterie/tarifs-traversee
+- Réseau Mistral — J'utilise les bus et bateaux-bus (copie du 17/12/2026) : https://www.reseaumistral.com/jutilise-les-bus-et-bateaux-bus
+- ZOU! — Voyager avec son animal (extraits de recherche du 23/12/2026) : https://zou.maregionsud.fr/voyager-avec-son-animal
+- Les Bateaux Verts — FAQ (lu le 15/11/2026) : https://www.bateauxverts.com
+- SNCF Voyageurs — Voyagez avec votre animal domestique (mis à jour le 02/11/2026) : https://www.sncf-voyageurs.com/fr/voyagez-avec-nous/preparez-votre-voyage/voyagez-avec-votre-animal-domestique/
+- Ministère de l'Agriculture — PDF « Cet été, ayez les bons réflexes » : https://agriculture.gouv.fr/telecharger/127083
+- Provence-Alpes-Côte d'Azur Tourisme — Plages et criques de l'île des Embiez (copie du 17/12/2026) : https://provence-alpes-cotedazur.com/que-faire/detente-et-loisirs/toutes-les-activites-detente-et-loisirs/les-plages-et-criques-de-lile-des-embiez-six-fours-les-plages-fr-5088356
+
+## À relire avant publication
+- Dates d'été 2027 : arrêtés des plages (Saint-Tropez, Cogolin, Cavalaire, La Croix-Valmer, Grimaud, Rayol, Fréjus, Saint-Raphaël Beaurivage, Hyères, Six-Fours, La Seyne) et carte des massifs (dates 2026 citées).
+- Tarifs : hébergements, TER (5 €), bus ZOU! (2,50 €), traversée des Embiez, stations de lavage.
+- Saint-Tropez : aucune règle publiée hors 16/07-15/09 ; l'office affiche encore une interdiction.
+- Cavalaire : page de la commune (6h-22h) et brochure (6h-21h) divergentes.
+- Sentier du littoral à Toulon : dépliant de la Ville et topoguide métropolitain contradictoires.
+- Port-Cros, Le Levant, Porquerolles : parc, compagnies et topoguide ne disent pas la même chose.
+- Pipady remplacera à terme l'anse Tabarly ; Mont Faron : téléphérique fermé jusqu'au 01/02/2027 ; Vallon Sourn fermé.
+- Sources « extraits de recherche » (Toulon, métropole, Hyères, ZOU!) : ouvrir les pages avant publication. Source Bateaux Verts : adresse d'accueil du site, à remplacer par l'adresse exacte de la FAQ.
+- Petit train et Bateaux Verts : saisons 2026 terminées, dates 2027 à vérifier.
+- Ministère de l'Agriculture (chaleur en voiture) : PDF repris du guide voiture, non rouvert aujourd'hui.
+- « Puces et tiques : demande à ton vétérinaire une protection » : conseil général, sans source propre.

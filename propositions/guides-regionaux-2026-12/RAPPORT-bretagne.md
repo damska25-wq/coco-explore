@@ -1,0 +1,201 @@
+# Rapport : guide « La Bretagne avec son chien » (23/12/2026)
+
+Fichier : guide-bretagne-chien.njk (stocké hors site, order 26). Aucun build ni git.
+
+## Mesures
+- Texte : environ 2 330 mots (hors FAQ).
+- Liens internes : 157 (155 adresses distinctes), toutes présentes dans _site/.
+
+## Sources ajoutées au frontmatter
+- Ville de Saint-Malo — Arrêté 2024-DSP/AC/001 des plages (lu le 14/11/2026) : https://www.saint-malo.fr/wp-content/uploads/2023/11/2024-DSP-AC-001-REGLEMENTATION-DES-PLAGES.pdf
+- Ville de Dinard — Arrêté n° 2024/415 des plages (lu le 14/11/2026) : https://www.ville-dinard.fr/wp-content/uploads/2025/07/2024.415-ARRETE-DES-PLAGES.pdf
+- Ville de Quiberon — Plages et cani-plages (lu le 15/11/2026) : https://www.ville-quiberon.fr/cani-plages-a-quiberon/
+- Mairie de Plougastel-Daoulas — Arrêté ADMGEN/2026/092, chiens sur les plages (lu le 14/11/2026) : https://ville-plougastel.bzh/wp-content/uploads/2026/09/ADMGEN2026_092_AccesChiens_Plages.pdf
+- Ville de Crozon — L'animal en ville et sur la plage (lu le 14/11/2026) : https://www.crozon.bzh/soyons-citoyen/lanimal-en-ville-et-sur-la-plage
+- Penn Ar Bed — Animaux de compagnie (lu le 19/12/2026) : https://pennarbed.breizhgo.bzh/preparer-sa-traversee/animaux-de-compagnie
+- BreizhGo Océane — Tarifs passagers aller-retour, valables jusqu'au 3 janvier 2027 (lu le 22/12/2026) : https://oceane.breizhgo.bzh/tarifs-passagers-aller-retour
+- ARS Bretagne — Les algues vertes (copie du 10/12/2026) : https://www.bretagne.ars.sante.fr/les-algues-vertes
+- SNCF Voyageurs — Voyagez avec votre animal domestique (mis à jour le 02/11/2026) : https://www.sncf-voyageurs.com/fr/voyagez-avec-nous/preparez-votre-voyage/voyagez-avec-votre-animal-domestique/
+- Vedettes de Bréhat — Règlement d'exploitation au 1er avril 2026 : https://www.vedettesdebrehat.com/IMG/pdf/reglement_d_exploitation_1er_avril_2026.pdf
+- Vedettes de l'île de Batz — Horaires et tarifs 2026 (lu le 19/12/2026) : https://www.vedettes-ile-de-batz.com/horaires-traversees-roscoff-ile-de-batz/tarifs-navette-ile-bretagne-nord
+- Compagnie Corsaire — Foire aux questions (copie du 15/12/2026, lue le 22/12/2026) : https://compagniecorsaire.com/infos-pratiques/faq
+- IziLo — Guide de toutes les mobilités 2025-2026 (lu le 19/12/2026) : https://s3.eu-west-1.amazonaws.com/files.izilo.bzh/s3fs-public/documents/IziLo_Guide-mobilites_2025-2026.pdf
+- STAR — Les animaux sont-ils autorisés sur le réseau STAR ? (extraits de recherche du 20/12/2026) : https://www.star.fr/foire-aux-questions?question=les-animaux-sont-ils-autorises-sur-le-reseau-star
+- Kicéo — Bien voyager (copie du 09/12/2026) : https://www.kiceo.fr/bien-voyager
+- QUB — Conseils pour bien voyager (copie du 11/12/2026) : https://www.qub.bzh/vous-qub/conseils-pour-bien-voyager-qub
+- TUB — Besoin d'aide ? (copie du 17/12/2026) : http://www.tub.bzh/contacts/besoin-daide
+- Office de tourisme de Belle-Île-en-Mer — Une île qui a du chien (lu le 19/11/2026) : https://www.belle-ile.com/decouvrir/une-escale-au-top/une-ile-qui-a-du-chien
+- Pointe du Raz — Informations pratiques (lu le 13/11/2026) : https://pointeduraz.net/fr/content/informations-pratiques
+
+La page de l'ARS Bretagne (algues vertes) a été ouverte le 23/12/2026 ; l'outil a rendu une copie du 10/12/2026. Les autres dates sont reprises des fiches et des guides.
+
+## À relire avant publication
+- Règles de plage : arrêtés relevés en 2026, à revérifier avant la saison 2027.
+- Tarifs de bateau 2026 (Bréhat, Batz, Ouessant, Glénan) ; BreizhGo (Groix, Belle-Île) valable jusqu'au 03/01/2027 ; TER 7 € ; Port Blanc : grille 2027 ; autres suppléments d'hébergement.
+- Groix : règle contradictoire (réponse de la mairie attendue ; question envoyée le 22/12).
+- Cap Fréhel : GR 34 fermé à l'est du cap (état du 30/10/2026).
+- Fort La Latte : source sans adresse dans la fiche, non ajoutée au frontmatter ; à compléter.
+- Saint-Malo MAT, Compagnie Corsaire : repris du guide des week-ends sans voiture ; source MAT non ajoutée.
+- Plusieurs sources de fiches et guides citées dans le texte (autres mairies et offices) ne sont pas reprises dans le frontmatter : elles figurent sur les fiches liées.
+- Aire de la Briantais : accès annoncé par la seule partie basse « jusqu'au printemps » (communiqué du 12/12/2025), non mentionné dans le guide.
+- Dinan : Tom&Co Quévert écarté (station absente de la liste de l'enseigne).
+- Brocéliande : peu de matière (lac de Trémelin seulement).
+- Tiques : non traitées, aucune source relevée pour la région.
+- Brest : pas de bloc transports ni de page ville.
+
+## Liens internes
+- /balade-chien-cotes-darmor
+- /balade-chien-finistere
+- /balade-chien-ille-et-vilaine
+- /balade-chien-morbihan
+- /crozon-avec-son-chien
+- /departement-cotes-darmor
+- /departement-finistere
+- /departement-ille-et-vilaine
+- /departement-morbihan
+- /dogwash-chien-finistere
+- /dogwash-chien-ille-et-vilaine
+- /dogwash-chien-morbihan
+- /fiche-abri-des-flots-dinard-35
+- /fiche-activite-alignements-carnac-56
+- /fiche-activite-caniparc-kermesquel-vannes-56
+- /fiche-activite-compagnie-du-golfe-vannes-56
+- /fiche-activite-detente-canine-lorient-56
+- /fiche-activite-parc-stanco-lannion-22
+- /fiche-activite-prairies-saint-martin-rennes-35
+- /fiche-archipel-glenan-29
+- /fiche-balade-aire-liberte-chiens-briantais-saint-malo-35
+- /fiche-balade-bois-du-porzou-concarneau-29
+- /fiche-balade-cap-frehel-fort-la-latte-22
+- /fiche-balade-cote-sauvage-quiberon-56
+- /fiche-balade-domaine-suscinio-sarzeau-56
+- /fiche-balade-ile-de-brehat-22
+- /fiche-balade-monts-arree-roch-trevezel-29
+- /fiche-balade-petit-mont-fogeo-arzon-56
+- /fiche-balade-pointe-du-grouin-cancale-35
+- /fiche-balade-sentier-des-douaniers-ploumanach-perros-guirec-22
+- /fiche-belle-ile-en-mer-traversee-plages-56
+- /fiche-best-western-duguesclin-saint-brieuc-22
+- /fiche-best-western-hotel-des-voyageurs-fougeres-35
+- /fiche-bw-le-roof-vannes-56
+- /fiche-camping-cite-aleth-saint-malo-35
+- /fiche-camping-goviro-quiberon-56
+- /fiche-camping-la-pointe-de-roscoff-29
+- /fiche-camping-port-blanc-dinard-35
+- /fiche-caniplages-quiberon-56
+- /fiche-creperie-chez-sandrine-groix-56
+- /fiche-diana-hotel-spa-carnac-56
+- /fiche-dogwash-jardiland-guipavas-29
+- /fiche-dogwash-jardiland-saint-malo-35
+- /fiche-dogwash-keltia-cie-pluguffan-29
+- /fiche-dogwash-planet-animal-auray-56
+- /fiche-dogwash-terranimo-la-richardais-35
+- /fiche-dogwash-terranimo-taden-22
+- /fiche-dogwash-tom-co-lanester-56
+- /fiche-dogwash-washme-ploermel-56
+- /fiche-dogwash-wouash-rennes-35
+- /fiche-escale-oceania-saint-malo-35
+- /fiche-essentiel-rennes-35
+- /fiche-gr34-presquile-crozon-29
+- /fiche-hebergement-oceania-quimper
+- /fiche-hotel-kloys-paimpol-22
+- /fiche-hotel-le-bretagne-huelgoat
+- /fiche-hotel-le-patio-de-victor-lorient-56
+- /fiche-hotel-les-bains-de-mer-benodet-29
+- /fiche-hotel-les-costans-perros-guirec-22
+- /fiche-hotel-restaurant-de-la-marne-paimpol-22
+- /fiche-houat-hoedic-traversee-plages-56
+- /fiche-ile-aux-moines-plages-56
+- /fiche-ile-batz-traversee-bateau-chien-roscoff-29
+- /fiche-ile-d-arz-plages-56
+- /fiche-ile-de-groix-plages-56
+- /fiche-iles-ouessant-molene-sein-penn-ar-bed-29
+- /fiche-l-armen-pointe-du-raz-plogoff
+- /fiche-la-base-lorient-56
+- /fiche-lac-guerledan-22
+- /fiche-lac-tremelin-iffendic-35
+- /fiche-larbalaise-saint-brieuc-22
+- /fiche-le-benetin-saint-malo-35
+- /fiche-logis-saint-guirec-plage-perros-guirec-22
+- /fiche-mama-shelter-rennes-35
+- /fiche-parc-gayeulles-rennes-35
+- /fiche-parc-thabor-rennes-35
+- /fiche-plage-arcades-perros-guirec-22
+- /fiche-plage-grande-plage-longchamp-saint-lunaire-35
+- /fiche-plage-grandville-hillion-22
+- /fiche-plage-guimorais-mites-saint-coulomb-35
+- /fiche-plage-isnain-saint-quay-portrieux-22
+- /fiche-plage-laita-bas-pouldu-clohars-carnoet-29
+- /fiche-plage-lividic-plouneour-brignogan-29
+- /fiche-plage-lostmarch-crozon-29
+- /fiche-plage-mane-gwen-plouharnel-56
+- /fiche-plage-morgat-crozon-29
+- /fiche-plage-notenno-trebeurden-22
+- /fiche-plage-tertre-pele-saint-briac-35
+- /fiche-plages-arzon-port-navalo-56
+- /fiche-plages-baie-mont-saint-michel-35
+- /fiche-plages-binic-etables-sur-mer-22
+- /fiche-plages-cancale-pointe-du-grouin-35
+- /fiche-plages-coq-saint-gilles-benodet-29
+- /fiche-plages-criques-plougastel-daoulas-29
+- /fiche-plages-dinard-35
+- /fiche-plages-erquy-22
+- /fiche-plages-greves-paimpol-22
+- /fiche-plages-la-trinite-sur-mer-56
+- /fiche-plages-pays-bigouden-29
+- /fiche-plages-perros-guirec-22
+- /fiche-plages-pleneuf-val-andre-22
+- /fiche-plages-rosaires-plerin-22
+- /fiche-plages-saint-malo-35
+- /fiche-plages-sarzeau-56
+- /fiche-pointe-du-raz-sentiers-29
+- /fiche-remparts-gr34-saint-malo-35
+- /fiche-restaurant-au-rocher-de-cancale-35
+- /fiche-restaurant-bistrot-le-34-morgat-crozon
+- /fiche-restaurant-cafe-du-port-roscoff-29
+- /fiche-restaurant-chez-tonton-guy-paimpol-22
+- /fiche-restaurant-l-ocean-vannes-56
+- /fiche-restaurant-la-coquille-concarneau-29
+- /fiche-restaurant-la-stalla-erquy-22
+- /fiche-restaurant-ossa-ploumanach-perros-guirec-22
+- /fiche-restaurant-tchou-tchou-quiberon-56
+- /fiche-veterinaire-ami-vet-janze-35
+- /fiche-veterinaire-elorn-landerneau
+- /fiche-veterinaire-islandais-paimpol-22
+- /fiche-veterinaire-st-michel-carnac-56
+- /garde-pension-chien-cotes-darmor
+- /garde-pension-chien-finistere
+- /garde-pension-chien-ille-et-vilaine
+- /garde-pension-chien-morbihan
+- /guide-chenilles-processionnaires-chien
+- /guide-ferry-chien
+- /guide-randonnee-regles-chien
+- /guide-regles-plages-chien
+- /guide-train-chien
+- /guide-urgence-veterinaire-chien
+- /guide-weekends-sans-voiture-chien
+- /hebergement-chien-cotes-darmor
+- /hebergement-chien-finistere
+- /hebergement-chien-ille-et-vilaine
+- /hebergement-chien-morbihan
+- /lorient-avec-son-chien
+- /perros-guirec-avec-son-chien
+- /plage-chien-cotes-darmor
+- /plage-chien-finistere
+- /plage-chien-hiver
+- /plage-chien-ille-et-vilaine
+- /plage-chien-morbihan
+- /quiberon-avec-son-chien
+- /quimper-avec-son-chien
+- /rennes-avec-son-chien
+- /restaurant-chien-cotes-darmor
+- /restaurant-chien-finistere
+- /restaurant-chien-ille-et-vilaine
+- /restaurant-chien-morbihan
+- /saint-brieuc-avec-son-chien
+- /saint-malo-avec-son-chien
+- /vannes-avec-son-chien
+- /veterinaire-chien-cotes-darmor
+- /veterinaire-chien-finistere
+- /veterinaire-chien-ille-et-vilaine
+- /veterinaire-chien-morbihan

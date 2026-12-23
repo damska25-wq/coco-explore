@@ -1,0 +1,25 @@
+MISSION : rédiger le guide régional « {REGION} avec son chien » de Coco Explore (guide pour voyager avec son chien en France, site Eleventy). Le guide est STOCKÉ HORS DU SITE (ne rien mettre dans src/) : écris seulement le fichier propositions/guides-regionaux-2026-12/{FICHIER}.njk et un rapport propositions/guides-regionaux-2026-12/RAPPORT-{REGION_COURT}.md. Pas de build, pas de git.
+
+MODÈLE DE FORMAT : lis src/guides/weekends-sans-voiture-chien.njk (frontmatter : layout guide.njk, permalink, permalinkPath, title ≤ 65 caractères, description ≤ 160, h1, kicker: "Région", order: {ORDER}, updated: "2026-12-23", readingTime, sources (label + url), related, faq (5-6 questions), bodyHtml). Lis aussi src/guides/regles-plages-chien.njk pour le ton. permalinkPath : {PERMALINK}.html.
+
+MATIÈRE : la liste de toutes nos fiches de la région est dans propositions/guides-regionaux-2026-12/fiches-{REGION_COURT}.json (url, catégorie, titre, commune, département, règle chiens des plages et lacs « regle », ligne « chiens », teaser). Ouvre les fiches (src/fiches/<nom>.njk, le nom = url sans « / ») que tu cites pour vérifier ce que tu écris. Pages existantes à relier : pages ville « /<ville>-avec-son-chien » (vérifie qu'elles existent dans _site/), pages catégorie × département (ex. /plage-chien-var, /hebergement-chien-finistere, /dogwash-chien-morbihan, /veterinaire-chien-...), pages département (/departement-var, /departement-finistere…), guides existants (/guide-regles-plages-chien, /guide-ferry-chien, /guide-parcs-nationaux-chien, /guide-randonnee-regles-chien, /guide-urgence-veterinaire-chien, /guide-chenilles-processionnaires-chien…). Blocs transports des pages ville : src/_data/villesTransports.json. Ne mets un lien que vers une page qui existe dans _site/ (vérifie le fichier .html).
+
+CONTENU ATTENDU (guide utile, concret, pas de remplissage, environ 2 000 à 3 000 mots) :
+1. Introduction courte : ce qui change dans la région pour un propriétaire de chien (règles des plages l'été, parcs nationaux, îles, chaleur ou marées…).
+2. Les plages : règle générale de la saison, puis les plages ouvertes aux chiens toute l'année et celles ouvertes hors saison, par secteur, avec lien vers chaque fiche. Uniquement d'après le champ regleChien et la fiche (jamais de supposition). Lien vers la page plages du département.
+3. Balades et grands sites : une sélection (8 à 15) des balades les plus marquantes avec la règle chiens (laisse, zones interdites, saisons) ; parcs nationaux / réserves / îles avec leur règle officielle (ex. Var : Port-Cros, Porquerolles, massif des Maures, Estérel, risque incendie et accès aux massifs l'été ; Bretagne : îles, sentier des douaniers GR 34, réserves).
+4. Dormir et manger : une sélection d'hébergements et restaurants qui accueillent vraiment les chiens (titre « chien accepté »), avec la condition principale (supplément, taille), quelques-uns par secteur ; renvoi vers les pages catégorie × département.
+5. Services : dogwash, parcs canins, vétérinaires (citer « urgences 24h/24 » seulement si le titre de la fiche le dit), pensions ; renvoi vers les pages catégorie.
+6. Se déplacer : bus des grandes villes (d'après villesTransports.json), bateaux vers les îles (d'après /guide-ferry-chien et les fiches), train (TER régional : vérifie le tarif dans src/guides/train-chien.njk).
+7. Saisons et vigilance : chaleur, chenilles processionnaires, tiques, risque incendie (Var), marées et algues vertes (Bretagne) : seulement ce que disent nos fiches, nos guides ou une source officielle que tu lis.
+8. FAQ de 5-6 questions courtes.
+
+RÈGLES ABSOLUES :
+- Rien d'inventé. Chaque fait vient d'une fiche, d'un guide du site ou d'une source officielle que tu lis toi-même (outils mcp__Parallel_Search__web_search / web_fetch, à charger avec ToolSearch). Sources du frontmatter : les sources officielles réellement utilisées, reprises des fiches avec la date de lecture que la fiche indique (« lu le JJ/MM/AAAA »), ou « lu le 23/12/2026 » seulement si tu ouvres la page toi-même aujourd'hui (si l'outil renvoie une copie ancienne, écris « copie du JJ/MM/AAAA »).
+- Si deux sources divergent, dis-le une fois et simplement. Quand une règle n'est pas publiée, dis « règle non publiée » plutôt que de deviner.
+- Tutoiement du lecteur. Pas de « je / nous / nos recherches », pas de jargon de travail (confiance, round, lot, fiche ancienne). Le mot « confiance » est interdit.
+- Ne cite jamais un établissement qui refuse les chiens comme recommandation ; une plage interdite peut être citée seulement pour prévenir.
+- Phrases simples, pas de listes interminables : 3 à 6 adresses par secteur suffisent.
+- HTML simple : h2, h3, p, ul/li, strong, a href="/..." (liens internes sans .html).
+
+RAPPORT : nombre de mots, liste des liens internes utilisés, sources ajoutées, points incertains à relire avant publication (dates de saison 2027, tarifs).
