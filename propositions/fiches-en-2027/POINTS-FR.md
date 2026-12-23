@@ -117,3 +117,10 @@
 - dogwash-loki-wash-pontarlier : numéro 16 ou 15.
 - dogwash-point-vert-nature-et-culture-isle : « chemin du Meynieux » contre « chemin Meynieux ».
 - dogwash-my-doggy-wash-lyon : icône ciseaux sur la ligne Tarifs.
+- (corrigé le 23/12) dogwash-wash-et-waf-paris-12 : description et accroche alignées sur la fermeture (registre) ; **suppression à proposer à l'utilisateur** ; EN à aligner.
+- (corrigé le 23/12) dogwash-troquet-poilus-erstein-67 : fil d'Ariane « Dogwash », anniversaire passé reformulé ; EN à aligner.
+- dogwash-truffaut-chambray-les-tours-37 : « Petite Madelaine » contre « Ma Petite Madelaine ».
+- dogwash-tomco-dreux-28 : pas de carte Sources.
+- dogwash-tom-co-chinon-37 : horaires 2022 en description ; « iCleanDogwash » non sourcé dans l'accroche.
+- dogwash-station-replonges-01 : « à toute heure » contre 7h-20h.
+- dogwash-tomandco-mantes-buchelay-78 (et Coignières) : « horaires issus d'annuaires » sans horaires.
