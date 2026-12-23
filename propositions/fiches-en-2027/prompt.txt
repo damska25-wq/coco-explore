@@ -1,0 +1,16 @@
+MISSION (site Coco Explore, dépôt /home/user/coco-explore) : écrire la version ANGLAISE de chaque fiche française de la liste {LOT}, stockée HORS DU SITE pour une publication progressive.
+
+MODÈLE : lis d'abord src/en/fiches/camping-plage-argens-en.njk et src/fiches/camping-plage-argens.njk (version FR) pour voir exactement comment une fiche EN est construite (mêmes champs, mêmes faits).
+
+POUR CHAQUE FICHE src/fiches/<nom>.njk de la liste, écris (outil Write) propositions/fiches-en-2027/{DOSSIER}/<nom>-en.njk avec :
+- permalink: "{{ permalinkPath }}" ; permalinkPath: en/<permalinkPath de la FR, même nom de fichier> ; altLangUrl: "<permalinkPath FR sans .html>" ; lang: "en" ;
+- slug: "<slug FR>-en" ; avisSlug identique à la FR ; tous les autres champs repris (heroImage, ogImage, photoUsername, photoName, order, lat, lng, departement, siteWeb, regleChien, breadcrumbCatId, cardPictos, layout fiche.njk…) ;
+- traduits en anglais naturel et fluide (public : touristes britanniques, belges, néerlandais, allemands) : title, description, h1 si besoin, tag et breadcrumbCatLabel (Beach / Lake / Dog wash, comme dans les fiches EN existantes : vérifie avec grep -h "^tag:\|^breadcrumbCatLabel:" src/en/fiches/*.njk | sort | uniq -c), cardTag, cardTitle, cardTeaser, breadcrumbLast, labels et valeurs des infoItems, bodyHtml entier ;
+- la ligne infoItems « Confiance » éventuelle : garder le label tel quel, valeur traduite ;
+- MÊMES FAITS, rien ajouté, rien retiré ; garder noms propres, adresses, téléphones, montants (format €7, 7 am-8 pm) ; titres au format des fiches EN existantes (« <Beach> (<Town>) with dogs: <rule> ») ;
+- liens internes du bodyHtml : un lien vers /fiche-xxx reste vers la page FR SAUF si src/en/fiches/<nom>-en.njk existe (alors /en/fiche-xxx) ; ne crée jamais de lien vers une fiche EN de ton dossier ;
+- carte Sources : mêmes sources, « (read on DD/MM/YYYY) » avec les MÊMES dates que la FR (« lue le » → « read on », « copie du » → « copy of », « extraits de recherche du » → « search excerpts of ») ;
+- « Le conseil de Coco » → « Coco's tip » (voix de Coco à la 1re personne gardée) ; « À vérifier » → « To check » ;
+- pas de guillemet droit " dans les valeurs YAML (utiliser ' ou « » traduits en “ ”) ; aucune recherche web ; aucune modification de src/ ; pas de build ni de git.
+
+CONTRÔLE : node propositions/pilote-sur-place/yamlcheck.mjs <chaque fichier écrit> (silencieux = OK). RAPPORT : nombre de fiches écrites, problèmes rencontrés (5 au plus).
