@@ -86,3 +86,8 @@
 - lac-de-guery : cardTag Rochefort-Montagne contre Orcival / Le Mont-Dore.
 - lac-de-champos-saint-donat : 15 ha contre 40 ha dont 15 de loisirs.
 - lac-de-lourdes : travaux de 6 semaines depuis fin octobre 2026, à revérifier.
+- lac-de-servieres-orcival : 30 min contre 45-50 min.
+- lac-de-villerest-base-loisirs-chien : 371 places contre 108 + 234.
+- lac-de-parisot : horaire le dimanche contre samedi, dimanche et fériés.
+- lac-du-bouchet-chien : tour de 3 km en 2-3 h.
+- lac-disaby-beaucens : laisse « recommandée » contre obligatoire.
