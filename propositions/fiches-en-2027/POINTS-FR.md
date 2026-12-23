@@ -95,3 +95,7 @@
 - lac-etang-vaux-la-collancelle-58 : sentier 2,2 km (encadré) contre 1,5 km.
 - lac-narlay-le-frasnois-39 : camping interdit contre « petit camping nature » ; répétition « Montagnes du Jura ».
 - lac-hommes-37 : baignade « gratuite toute l'année » contre saison surveillée.
+- lac-plan-eau-saint-genou-36 : 30 ha contre 36 ha.
+- lac-saint-quentin-en-yvelines-78 : « aucune règle publiée » contre règlement intérieur cité.
+- lac-saint-etienne-cantales : Saint-Santin-Cantalès contre Saint-Étienne-Cantalès.
+- lac-sylans-neyrolles : description « balade et baignade » contre baignade déconseillée/interdite.
