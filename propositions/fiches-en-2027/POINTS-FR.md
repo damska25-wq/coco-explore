@@ -71,3 +71,8 @@
 - Saint-Pierre (974) : interdiction 8h-18h (balade-plage-etang-sale-974, Linfo 2023) contre interdiction à toute heure (balade-plage-roches-noires-974, presse 2021).
 - balade-plages-sainte-anne-972 : Serenitrip cité dans l'encadré seulement.
 - balade-grande-anse-deshaies-971 : « environ 2 km » contre « plus de 2 km ».
+- plage-theoule-eyrieux : tag « Plage surveillée » alors que non surveillée.
+- plage-sauze-saint-martin-ardeche : surveillée (office) contre absente de la liste des 3 plages surveillées.
+- plage-lignon-chambon-sur-lignon-chien : trois horaires de surveillance différents.
+- plage-eaux-douces-crots, plage-rives-de-beaugency-45 : paragraphes répétés ; Beaugency « lu précédemment » sans date.
+- plage-pont-arc-vallon : « la plage la plus large » (= période).
