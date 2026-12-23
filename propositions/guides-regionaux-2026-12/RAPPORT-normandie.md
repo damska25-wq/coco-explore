@@ -1,0 +1,194 @@
+# Rapport : guide Normandie (23/12/2026)
+
+Fichier : `guide-normandie-chien.njk` (order 36). Corps : environ 2 250 mots, 174 liens internes différents, 26 sources, 6 questions. Titre 58 caractères, description 142. Liens vérifiés dans `_site/`, guides dans `src/guides/`. Pas de build ni de git.
+
+## Sources ajoutées hors des fiches (lues ou repérées le 23/12/2026)
+ABMC (règle animaux), Commonwealth War Graves Commission, Bayeux Bessin Tourisme (La Cambe), Mémorial de Caen (règlement), musée d'Utah Beach, Giverny (site officiel), règlement NOMAD Car, office de tourisme du Mont-Saint-Michel (liste des plages de la baie). Plusieurs sont des copies ou des extraits de recherche, datés comme tels dans le frontmatter.
+
+## Points à relire avant publication
+- Arrêtés de plages 2027 (tous les horaires cités viennent de 2026 ou avant).
+- Plages : Saint-Laurent (Omaha) et Arromanches sans texte officiel clair ; Pirou (cale Louis Robert) et Bréhal (dates divergentes, Bréhal non classé dans le guide) ; Saint-Valery-en-Caux, Yport, Port-en-Bessin, Veulettes, Colleville-Montgomery, Fécamp (zone canine, statut d'été non confirmé) non classés.
+- Trouville « toute l'année, avant 10 h et après 19 h » : règle de l'office, arrêté 2018-59 non ouvert.
+- Vaucottes, Grainval, Octeville : pas d'arrêté lu (brochure d'office 2024).
+- Office du Mont-Saint-Michel : liste des plages de la baie (Genêts, Champeaux, Dragey, Saint-Jean-le-Thomas) sans arrêtés lus.
+- Cimetière de La Cambe : règle tirée de l'office de tourisme, non du Volksbund.
+- Lac de Terre d'Auge : arrêté cyanobactéries du 13/08/2026 à vérifier au printemps.
+- Tarifs 2027 : suppléments des hébergements, Chausey (12,50 €), chenil du Mont (8,60 €), TER (3,50 €, repris du guide train), bateaux de Cherbourg et Honfleur.
+- La Marine (Barneville) : une page de l'office dit les chiens refusés.
+- Roche d'Oëtre : fermeture pour chasse à reconfirmer.
+- Au printemps : source « Vedettes Jolie France » (page de 2024) et sources des bus (copies).
+
+## Liens internes
+- /guide-regles-plages-chien
+- /fiche-plage-octeville-sur-mer-76
+- /fiche-plage-saint-leonard-fecamp-76
+- /fiche-plage-vaucottes-vattetot-sur-mer-76
+- /fiche-plage-berneval-le-grand-76
+- /fiche-plage-sainte-adresse-76
+- /fiche-balade-dunes-pointe-de-cabourg-14
+- /fiche-plages-cabourg-14
+- /fiche-plage-blainville-sur-mer-50
+- /fiche-plage-saline-cherbourg-en-cotentin-50
+- /fiche-plage-saint-germain-sur-ay-50
+- /fiche-plages-trouville-sur-mer-14
+- /fiche-plages-deauville-14
+- /fiche-plages-villers-sur-mer-14
+- /fiche-plages-houlgate-14
+- /fiche-plages-riva-bella-ouistreham-14
+- /fiche-balade-promenade-de-la-paix-riva-bella-ouistreham-14
+- /fiche-plages-juno-beach-courseulles-sur-mer-14
+- /fiche-plage-gouville-sur-mer-50
+- /fiche-plages-barneville-carteret-50
+- /fiche-plage-pirou-50
+- /fiche-plage-le-havre-76
+- /fiche-plage-dieppe-76
+- /fiche-plage-le-treport-76
+- /fiche-plage-antifer-saint-jouin-bruneval-76
+- /fiche-plage-varengeville-sur-mer-76
+- /fiche-plage-pourville-hautot-sur-mer-76
+- /fiche-plage-sainte-marguerite-sur-mer-76
+- /fiche-plages-honfleur-vasouy-14
+- /fiche-plages-gold-beach-ver-sur-mer-14
+- /fiche-plages-gold-beach-asnelles-14
+- /fiche-plages-querqueville-cherbourg-50
+- /fiche-plage-collignon-cherbourg-en-cotentin-50
+- /fiche-plage-jullouville-50
+- /fiche-plage-hauteville-sur-mer-50
+- /fiche-plage-saint-pair-sur-mer-50
+- /fiche-plages-granville-50
+- /fiche-plages-agon-coutainville-50
+- /fiche-plage-etretat-76
+- /fiche-plage-veules-les-roses-76
+- /fiche-plages-gold-beach-arromanches-14
+- /fiche-plages-omaha-beach-vierville-colleville-14
+- /fiche-plages-omaha-beach-saint-laurent-sur-mer-14
+- /plage-chien-seine-maritime
+- /plage-chien-calvados
+- /plage-chien-manche
+- /plage-chien-hiver
+- /fiche-balade-falaises-amont-aval-etretat-76
+- /fiche-balade-sentier-douaniers-gr21-76
+- /fiche-balade-parc-des-falaises-le-havre-76
+- /fiche-activite-jardins-etretat-76
+- /etretat-avec-son-chien
+- /fiche-balade-planches-deauville-14
+- /fiche-balade-promenade-savignac-trouville-14
+- /fiche-balade-promenade-marcel-proust-cabourg-14
+- /fiche-balade-cote-de-grace-honfleur-14
+- /deauville-avec-son-chien
+- /trouville-sur-mer-avec-son-chien
+- /honfleur-avec-son-chien
+- /cabourg-avec-son-chien
+- /fiche-balade-pointe-de-la-hague-nez-de-jobourg-50
+- /fiche-dunes-hatainville-50
+- /fiche-cap-lihou-pointe-du-roc-granville-50
+- /fiche-balade-gorges-vire-cascade-mortain-50
+- /fiche-iles-chausey-50
+- /guide-ferry-chien
+- /fiche-activite-mont-saint-michel-village-digue-50
+- /fiche-traversee-baie-mont-saint-michel-50
+- /fiche-balade-roche-oetre-gorges-rouvre-61
+- /fiche-balade-suisse-normande-gorges-orne-14
+- /fiche-balade-foret-ecouves-61
+- /fiche-balade-etang-herse-perche-61
+- /fiche-activite-manoir-courboyer-noce-61
+- /fiche-lac-terre-dauge-pont-leveque-14
+- /fiche-balade-foret-lyons-la-foret-27
+- /fiche-activite-chateau-gaillard-les-andelys-27
+- /fiche-activite-chateau-bizy-vernon-27
+- /fiche-balade-boucle-jumieges-76
+- /balade-chien-calvados
+- /balade-chien-manche
+- /balade-chien-seine-maritime
+- /balade-chien-eure
+- /balade-chien-orne
+- /fiche-hotel-dormy-house-etretat-76
+- /fiche-hotel-rayon-vert-etretat-76
+- /fiche-hotel-de-la-plage-dieppe
+- /fiche-hotel-flaubert-trouville-sur-mer
+- /fiche-hotel-le-trophee-deauville-14
+- /fiche-hotel-absinthe-honfleur-14
+- /fiche-grand-hotel-cabourg-mgallery-14
+- /fiche-le-mas-normand-ver-sur-mer-14
+- /fiche-hotel-novotel-bayeux
+- /fiche-hebergement-hotel-du-musee-granville-50
+- /fiche-hotel-patton-avranches-50
+- /fiche-hotel-la-marine-barneville-carteret-50
+- /fiche-hotel-o-gayot-bagnoles-de-lorne-61
+- /fiche-au-site-normand-clecy-14
+- /fiche-logis-hotel-tribunal-mortagne-au-perche-61
+- /fiche-hotel-grand-cerf-spa-lyons-la-foret-27
+- /fiche-hotel-litteraire-gustave-flaubert-rouen-76
+- /hebergement-chien-seine-maritime
+- /hebergement-chien-calvados
+- /hebergement-chien-manche
+- /hebergement-chien-eure
+- /hebergement-chien-orne
+- /fiche-le-romain-etretat-76
+- /fiche-restaurant-creperie-le-tae-fecamp-76
+- /fiche-le-new-haven-dieppe-76
+- /fiche-restaurant-les-vapeurs-trouville-14
+- /fiche-restaurant-marinette-trouville-14
+- /fiche-le-vieux-honfleur-14
+- /fiche-le-baligan-cabourg-14
+- /fiche-boeuf-cow-caen-14
+- /fiche-restaurant-la-moulerie-ouistreham-14
+- /fiche-le-ptit-resto-bayeux-14
+- /fiche-restaurant-du-port-granville-50
+- /fiche-restaurant-le-cap-barneville-carteret-50
+- /fiche-restaurant-le-panoramique-la-pernelle-50
+- /fiche-le-boom-boom-rouen-76
+- /fiche-la-parenthese-giverny-27
+- /fiche-restaurant-chez-fano-alencon-61
+- /restaurant-chien-seine-maritime
+- /restaurant-chien-calvados
+- /restaurant-chien-manche
+- /restaurant-chien-eure
+- /restaurant-chien-orne
+- /fiche-dogwash-la-niche-le-havre-76
+- /fiche-dogwash-washme-yvetot-76
+- /fiche-dogwash-jardiland-saint-aubin-sur-scie-76
+- /fiche-restaurant-aby-club-rouen-76
+- /fiche-dogwash-verson-14
+- /fiche-dogwash-villers-bocage-14
+- /fiche-dogwash-washme-vire-normandie-14
+- /fiche-dogwash-loca-saint-lo-50
+- /dogwash-chien-seine-maritime
+- /fiche-activite-caniparcs-le-havre-76
+- /fiche-activite-parcs-caniparcs-rouen-76
+- /fiche-balade-champ-des-bruyeres-sotteville-saint-etienne-du-rouvray-76
+- /fiche-veterinaire-normandia-tourville-la-riviere-76
+- /fiche-veterinaire-de-bayeux-14
+- /fiche-veterinaire-du-cedre-epron-14
+- /fiche-veterinaire-iles-granville-50
+- /fiche-veterinaire-saint-roch-saint-lo-50
+- /fiche-veterinaire-coubertin-alencon-61
+- /guide-urgence-veterinaire-chien
+- /veterinaire-chien-seine-maritime
+- /veterinaire-chien-calvados
+- /veterinaire-chien-manche
+- /veterinaire-chien-eure
+- /veterinaire-chien-orne
+- /garde-pension-chien-seine-maritime
+- /garde-pension-chien-calvados
+- /garde-pension-chien-manche
+- /garde-pension-chien-eure
+- /garde-pension-chien-orne
+- /guide-train-chien
+- /guide-weekends-sans-voiture-chien
+- /rouen-avec-son-chien
+- /le-havre-avec-son-chien
+- /caen-avec-son-chien
+- /cherbourg-en-cotentin-avec-son-chien
+- /evreux-avec-son-chien
+- /alencon-avec-son-chien
+- /granville-avec-son-chien
+- /fiche-activite-croisiere-hague-a-part-cherbourg-50
+- /fiche-activite-bateau-aventura-honfleur-14
+- /fiche-activite-kayak-beau-rivage-clecy-14
+- /fiche-balade-prairie-de-caen-14
+- /guide-chenilles-processionnaires-chien- /departement-seine-maritime
+- /departement-calvados
+- /departement-manche
+- /departement-eure
+- /departement-orne
