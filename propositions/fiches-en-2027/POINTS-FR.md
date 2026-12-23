@@ -61,3 +61,7 @@
 - balade-plage-aux-oies-wimereux-62 : plage principale interdite toute l'année contre tolérance du 1er oct. au 14 avril (autre fiche).
 - balade-plage-leffrinckoucke-59 : Bray-Dunes jusqu'au 30 sept. (carte 2022) contre 31 oct. (fiche Bray-Dunes).
 - dogwash-jardiland-amiens-80 : avis du 05/11/2026 évoquant une fermeture prochaine, à vérifier.
+- lac-de-gers-chien : refuge ouvert l'été contre « ouvert en hiver le week-end ».
+- dogwash-tom-co-leers-59 : communiqué 28/09/2017 contre 02/10/2017.
+- dogwash-tomandco-faches-thumesnil-59 : 7 rue des Fourmestraux contre route de Vendeville.
+- lac-annecy-plages-municipales : description sans le coin d'herbe de Bredannaz.
