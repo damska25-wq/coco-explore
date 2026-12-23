@@ -18,3 +18,7 @@
 - vieux-boucau-plages : surveillance dès le 1er mai (infos) contre 4 avril (texte) ; Comité du Tourisme « tolère » contre « animaux non autorisés ».
 - messanges-plages (plage Sud) : « quelques centaines de mètres » contre « une vingtaine de minutes à pied ».
 - lac-fabreges-laruns : « en plein cœur du Parc » contre « Parc national voisin ».
+- plage-verdon-sur-mer : Saint-Nicolas « non surveillée » (description) contre surveillée 1er juillet-31 août (mairie).
+- dogwash-youpi-dog-talence : titre « Toiletteur Talence » en catégorie Dogwash ; horaires infos/texte différents ; « non relues » puis « lues le 13/11 ».
+- lac-base-loisirs-cantefrene : « Cantefrêne » et « Cantefrène ».
+- conche-des-baleines-saint-clement : surveillance « juillet-août » contre « 4 juillet-30 août ».
