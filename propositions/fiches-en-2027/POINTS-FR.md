@@ -99,3 +99,7 @@
 - lac-saint-quentin-en-yvelines-78 : « aucune règle publiée » contre règlement intérieur cité.
 - lac-saint-etienne-cantales : Saint-Santin-Cantalès contre Saint-Étienne-Cantalès.
 - lac-sylans-neyrolles : description « balade et baignade » contre baignade déconseillée/interdite.
+- (corrigé le 23/12) 10 fiches : « &amp; » dans breadcrumbCatLabel (visible dans les données structurées) ; Animalis Maurepas : coquille.
+- dogwash-animalis-cesson-77 : titre « libre-service » sur la foi d'annuaires seuls.
+- passerelles-himalayennes-monteynard-avignonet : fausse divergence 8 € + 2 € = 10 €.
+- lac-zone-loisirs-arrou-28 : « Val d'Yerre » contre « Vald'Yerre ».
