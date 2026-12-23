@@ -14,3 +14,8 @@ POUR CHAQUE FICHE src/fiches/<nom>.njk de la liste, écris (outil Write) proposi
 - pas de guillemet droit " dans les valeurs YAML (utiliser ' ou « » traduits en “ ”) ; aucune recherche web ; aucune modification de src/ ; pas de build ni de git.
 
 CONTRÔLE : node propositions/pilote-sur-place/yamlcheck.mjs <chaque fichier écrit> (silencieux = OK). RAPPORT : nombre de fiches écrites, problèmes rencontrés (5 au plus).
+
+PRÉCISIONS (après les lots 000-002) :
+- liens internes et images : toujours en ABSOLU depuis une page anglaise (/fiche-xxx, /en/fiche-xxx si la page EN existe déjà, /assets/xxx.jpg ; jamais « fiche-xxx » ni « assets/xxx » en relatif, qui pointeraient sous /en/) ;
+- titre : n'ajoute JAMAIS une règle chiens que le titre FR ne dit pas ; si le titre FR est neutre, le titre EN reste neutre (« <Beach> (<Town>) with dogs » ou « <Beach> (<Town>): rules for dogs ») ;
+- si tu remarques une contradiction dans la FR, ne la corrige pas : signale-la dans ton rapport.
