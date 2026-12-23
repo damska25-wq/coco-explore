@@ -65,3 +65,6 @@
 - dogwash-tom-co-leers-59 : communiqué 28/09/2017 contre 02/10/2017.
 - dogwash-tomandco-faches-thumesnil-59 : 7 rue des Fourmestraux contre route de Vendeville.
 - lac-annecy-plages-municipales : description sans le coin d'herbe de Bredannaz.
+- lac-de-la-plagne-rosuel : « Ponturin » contre « Ponthurin ».
+- site-pointe-messery : Beauregard présentée accessible 20h-9h (réponse de la mairie de Chens attendue).
+- dogwash-animalis-publier : classée Dogwash sans libre-service confirmé.
