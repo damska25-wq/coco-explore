@@ -16,3 +16,4 @@ SORTIE : écris (outil Write) le fichier {SORTIE}, un JSON : liste d'objets, un 
 RÈGLES ABSOLUES : ne mets une valeur que si le texte la dit clairement. « à confirmer », « non publié », « selon disponibilité » → null. Ne déduis rien d'un autre champ. En cas de doute, null. Respecte l'unité écrite (par jour ≠ par nuit). Les montants sont des nombres (pas de « € »).
 
 CONTRÔLE : à la fin, relis ton fichier avec python3 -c "import json;d=json.load(open('{SORTIE}'));print(len(d))" et vérifie que le nombre égale celui de l'entrée. RAPPORT final en 3 lignes : nombre traité, nombre avec au moins un champ non nul, cas difficiles (5 au plus).
+PRÉCISION (ajoutée après le lot 00) : si le texte dit que les chiens sont acceptés seulement sur les emplacements (pas dans les locations), mets "emplacements-seulement" dans zones.
