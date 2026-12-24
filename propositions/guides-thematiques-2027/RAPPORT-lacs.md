@@ -10,7 +10,7 @@
 - Dates et arrêtés 2027 de toutes les plages de lac (les périodes citées sont celles publiées en 2026).
 - Saint-Ferréol : interdiction liée aux cyanobactéries « jusqu'à nouvel arrêté » (dernier état lu : août 2026).
 - Lac de Guerlédan : règle de Beau Rivage 2027 non publiée (rappel de la commune et presse, pas d'arrêté lu).
-- Lac de Lacanau : le guide cite la période de l'arrêté (1er avril-30 novembre) ; le guide d'été 2026 de la commune annonce 1er mai-1er novembre.
+- Lac de Lacanau : le guide cite la période de l'arrêté (1er avril-30 novembre) ; le guide d'été 2026 de la commune annonce 1er mai-1er novembre. RÉGLÉ le 24/12/2026 : la mairie confirme par écrit que l'arrêté AR2020-1071 fait autorité (le guide est un condensé).
 - Lavalette : la FAQ de la base dit aussi que « le site en général est interdit aux chiens » ; règle hors saison à confirmer.
 - Lac d'Aydat écarté de la sélection (fiche Puy-de-Dôme Tourisme « chiens interdits » contre tour du lac autorisé) ; Ilay écarté (baignade : pages officielles divergentes).
 - Lac du Bourget : plage pour chiens de Mémard non citée par Grand Lac, donc non mentionnée ; la suspicion de 2025 n'a pas de date de levée précise dans le texte.
