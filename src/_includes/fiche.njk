@@ -76,7 +76,7 @@ extraScripts: |
   <span class="fiche-photo-credit">{{ "Photo: " if lang == "en" else "Photo : " }}{{ (photoCoco or photoCredit) | safe }}</span>
   {%- endif %}
   {%- if photoUsername %}
-  <span class="fiche-photo-credit">{{ "Illustrative photo" if lang == "en" else "Photo d'illustration" }} · <a href="https://unsplash.com/@{{ photoUsername | safe }}?utm_source=coco_explore&amp;utm_medium=referral" target="_blank" rel="noopener">{{ photoName | safe }}</a> / <a href="https://unsplash.com/?utm_source=coco_explore&amp;utm_medium=referral" target="_blank" rel="noopener">Unsplash</a></span>
+  <span class="fiche-photo-credit">{{ "Illustrative photo" if lang == "en" else "Photo d'illustration" }} · {% if " " in photoUsername %}{{ photoName | safe }}{% else %}<a href="https://unsplash.com/@{{ photoUsername | safe }}?utm_source=coco_explore&amp;utm_medium=referral" target="_blank" rel="noopener">{{ photoName | safe }}</a>{% endif %} / <a href="https://unsplash.com/?utm_source=coco_explore&amp;utm_medium=referral" target="_blank" rel="noopener">Unsplash</a></span>
   {%- endif %}
 </section>
 
