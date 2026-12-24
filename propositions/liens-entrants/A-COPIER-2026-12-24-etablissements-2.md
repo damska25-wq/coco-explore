@@ -181,7 +181,7 @@ Bonjour,
 
 Je m'occupe de Coco Explore, un site gratuit qui aide les propriétaires de chiens à trouver où partir en vacances et en balade avec leur compagnon, partout en France.
 
-Un hôtel au centre d'Annot qui accueille les chiens, avec une terrasse ombragée, au pied des grès et des sentiers : c'est exactement ce que cherchent nos lecteurs qui viennent randonner avec leur chien dans les grès d'Annot. J'ai donc créé une page consacrée à votre établissement : https://cocoexplore.com/fiche-hebergement-callunes-annot
+Un hôtel au centre d'Annot qui accueille les chiens, avec une terrasse ombragée et des sentiers tout près : c'est exactement ce que cherchent nos lecteurs qui viennent randonner avec leur chien dans les grès d'Annot. J'ai donc créé une page consacrée à votre établissement : https://cocoexplore.com/fiche-hebergement-callunes-annot
 
 Le site recense aussi les balades, les plages et les lacs, les restaurants, les hébergements, les vétérinaires et les services pour chiens du département (Alpes-de-Haute-Provence), avec la règle exacte de chaque lieu et ses sources : https://cocoexplore.com/departement-alpes-de-haute-provence
 
