@@ -86,6 +86,16 @@ async function adminList(store) {
   return all;
 }
 
+// Sauvegarde complète : tous les avis (publiés et en attente) et toutes les demandes de l'Espace pro.
+async function adminExport(store) {
+  const pros = getStore("demandes-pros");
+  const { blobs } = await pros.list();
+  const demandesPros = [];
+  for (const { key } of blobs) demandesPros.push({ cle: key, ...((await pros.get(key, { type: "json" })) || {}) });
+  demandesPros.sort((a, b) => (b.cle || "").localeCompare(a.cle || ""));
+  return { site: "cocoexplore.com", date: new Date().toISOString(), avis: await adminList(store), demandesPros };
+}
+
 async function adminUpdate(store, fiche, id, action) {
   const entries = (await store.get(fiche, { type: "json" })) || [];
   const index = entries.findIndex((entry) => entry.id === id);
@@ -138,6 +148,7 @@ export default async (req, context) => {
       return json({ error: "Mot de passe incorrect." }, 401);
     }
 
+    if (req.method === "GET" && url.searchParams.has("export")) return json(await adminExport(store));
     if (req.method === "GET") return json(await adminList(store));
 
     if (req.method === "POST") {
