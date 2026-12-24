@@ -1,0 +1,10 @@
+src/fiches/crique-vauban-port-en-bessin-14.njk
+src/fiches/desert-agriates-saleccia-2b.njk
+src/fiches/etang-aureilhan.njk
+src/fiches/etang-baron-buzancais-36.njk
+src/fiches/etang-berre-bouquet.njk
+src/fiches/etang-chevre-la-boueixiere-35.njk
+src/fiches/etang-mer-rouge-rosnay-36.njk
+src/fiches/etang-moulin-neuf-argentre-du-plessis-35.njk
+src/fiches/halte-nautique-carsac.njk
+src/fiches/houat-hoedic-traversee-plages-56.njk

@@ -1,0 +1,10 @@
+src/fiches/lac-etang-buzancais-esnard-36.njk
+src/fiches/lac-etang-chatelets-dreux-28.njk
+src/fiches/lac-etang-des-aisses-la-ferte-saint-aubin-45.njk
+src/fiches/lac-etang-noir-seignosse.njk
+src/fiches/lac-etang-ramade-flayat.njk
+src/fiches/lac-fabreges-laruns.njk
+src/fiches/lac-genos-loudenvielle.njk
+src/fiches/lac-graves-lascelle-15.njk
+src/fiches/lac-isle-jourdain-base-loisirs.njk
+src/fiches/lac-issarles.njk

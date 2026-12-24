@@ -1,0 +1,10 @@
+src/fiches/plages-tregastel-22.njk
+src/fiches/plan-eau-ecueille-36.njk
+src/fiches/pont-mons-siagnole.njk
+src/fiches/riviere-argens.njk
+src/fiches/riviere-aveyron-najac.njk
+src/fiches/riviere-drome-saillans.njk
+src/fiches/riviere-nartuby.njk
+src/fiches/riviere-ognon-melisey-praille-70.njk
+src/fiches/roquebrune-cap-martin.njk
+src/fiches/saint-antonin-noble-val-gorges-aveyron.njk

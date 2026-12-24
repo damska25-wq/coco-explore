@@ -1,0 +1,10 @@
+src/fiches/balade-plages-marin-972.njk
+src/fiches/balade-plages-sainte-luce-972.njk
+src/fiches/balade-plages-terre-de-haut-saintes-971.njk
+src/fiches/balade-plages-tranche-sur-mer-85.njk
+src/fiches/barrage-bimont.njk
+src/fiches/base-de-loisirs-de-brioudes-muret.njk
+src/fiches/base-de-loisirs-saint-nicolas-de-la-grave.njk
+src/fiches/chassezac-berrias-mazet-chaulet.njk
+src/fiches/cirque-de-gens-chauzon.njk
+src/fiches/crique-pietra-ile-rousse-2b.njk

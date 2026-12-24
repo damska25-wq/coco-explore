@@ -1,0 +1,10 @@
+src/fiches/lac-lavaud-gelade-royere-de-vassiviere.njk
+src/fiches/lac-luitel-sechilienne.njk
+src/fiches/lac-melo-restonica-corte-2b.njk
+src/fiches/lac-nino-albertacce-2b.njk
+src/fiches/lac-saint-andre-grand-lac.njk
+src/fiches/lac-tolla-2a.njk
+src/fiches/lac-val-joyeux-chateau-la-valliere-37.njk
+src/fiches/lac-vasques-gravona-carbuccia-2a.njk
+src/fiches/lac-zone-loisirs-arrou-28.njk
+src/fiches/le-pradet-caniplouf.njk

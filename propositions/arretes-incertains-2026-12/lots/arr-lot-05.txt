@@ -1,0 +1,10 @@
+src/fiches/lac-de-la-bancalie-terre-de-bancalie.njk
+src/fiches/lac-de-la-piboulette-montauban.njk
+src/fiches/lac-de-la-raviege-la-salvetat.njk
+src/fiches/lac-de-lastarac.njk
+src/fiches/lac-de-matemale.njk
+src/fiches/lac-de-razisse-teillet.njk
+src/fiches/lac-de-touille-comminges.njk
+src/fiches/lac-de-vinca.njk
+src/fiches/lac-drennec-sizun-commana-29.njk
+src/fiches/lac-etang-baye-bazolles-58.njk

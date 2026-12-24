@@ -1,0 +1,10 @@
+src/fiches/plage-naturiste-montalivet.njk
+src/fiches/plage-nonza-2b.njk
+src/fiches/plage-petit-caux-76.njk
+src/fiches/plage-pirou-50.njk
+src/fiches/plage-pont-anduze-gardon.njk
+src/fiches/plage-pont-vitrac-cenac.njk
+src/fiches/plage-port-en-bessin-14.njk
+src/fiches/plage-porticcio-capitello-2a.njk
+src/fiches/plage-saint-valery-en-caux-76.njk
+src/fiches/plage-serignan-secteur-seoune-maire.njk

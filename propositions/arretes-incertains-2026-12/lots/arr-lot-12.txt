@@ -1,0 +1,10 @@
+src/fiches/plage-tamarone-rogliano-2b.njk
+src/fiches/plage-verdon-sur-mer.njk
+src/fiches/plage-veulettes-sur-mer-76.njk
+src/fiches/plage-yport-76.njk
+src/fiches/plages-damgan-56.njk
+src/fiches/plages-gold-beach-arromanches-14.njk
+src/fiches/plages-golfe-morbihan-rive-nord-56.njk
+src/fiches/plages-labeaume.njk
+src/fiches/plages-omaha-beach-saint-laurent-sur-mer-14.njk
+src/fiches/plages-sword-beach-colleville-montgomery-14.njk

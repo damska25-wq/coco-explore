@@ -1,0 +1,10 @@
+src/fiches/napoleon-port-saint-louis.njk
+src/fiches/niolon.njk
+src/fiches/ouveze-vaison-entrechaux.njk
+src/fiches/pas-des-ondes-remuzat.njk
+src/fiches/plage-aquarama-talloires.njk
+src/fiches/plage-baignade-le-blanc-36.njk
+src/fiches/plage-balaruc-les-bains.njk
+src/fiches/plage-barcaggio-ersa-2b.njk
+src/fiches/plage-base-ile-charlemagne-orleans-45.njk
+src/fiches/plage-brehal-50.njk

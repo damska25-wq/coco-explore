@@ -1,0 +1,10 @@
+src/fiches/plage-ile-plage-saint-aignan-41.njk
+src/fiches/plage-lac-montbel-leran.njk
+src/fiches/plage-lerret-kerlouan-29.njk
+src/fiches/plage-leucate.njk
+src/fiches/plage-lido-canet-roussillon.njk
+src/fiches/plage-lignon-chambon-sur-lignon-chien.njk
+src/fiches/plage-macinaggio-rogliano-2b.njk
+src/fiches/plage-marana-lucciana-2b.njk
+src/fiches/plage-montalivet.njk
+src/fiches/plage-moune-gassin.njk

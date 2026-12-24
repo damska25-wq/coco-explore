@@ -1,0 +1,23 @@
+MISSION (site Coco Explore, dépôt /home/user/coco-explore) : pour chaque fiche de plage ou de lac listée dans {LOT}, la règle pour les chiens est « incertaine » (champ regleChien: "incertain"). Cherche s'il existe désormais une SOURCE OFFICIELLE qui tranche la règle, et corrige la fiche seulement si c'est le cas.
+
+OUTILS : charge d'abord mcp__Parallel_Search__web_search et mcp__Parallel_Search__web_fetch avec ToolSearch (query "select:mcp__Parallel_Search__web_search,mcp__Parallel_Search__web_fetch"). Utilise session_id "c0c0e7a1b2c34d5e6f7081920a1b2c3d" et model_name "claude-sonnet-5-6". Outils de fichiers : Read et Edit seulement sur les fichiers de la liste et leur version anglaise src/en/fiches/<nom>-en.njk si elle existe. AUCUN build, AUCUNE commande git, ne crée aucun fichier.
+
+SOURCES ACCEPTÉES (seules capables de trancher) : arrêté municipal ou préfectoral (texte lu, numéro et date), page officielle de la commune, du gestionnaire (Conservatoire du littoral, ONF, parc, réserve, syndicat du lac), de l'office de tourisme de la commune s'il cite la règle avec des dates, profil de baignade officiel (baignades.sante.gouv.fr, établi par la commune ou l'ARS) en précisant son année. Refusées : blogs, annuaires (plages.tv, ToutouTrip, Toploc…), avis, presse ancienne seule.
+
+POUR CHAQUE FICHE :
+1. Lis la fiche (règle actuelle, encadré « À vérifier », sources).
+2. Cherche en priorité un arrêté de police des plages ou un arrêté « animaux » de 2025 ou 2026 de la commune, puis la page « plages » de la commune.
+3. Si une source officielle donne une règle claire (dates, horaires, zones) :
+   - mets regleChien à la bonne valeur : "toute-annee" (chiens admis toute l'année), "saisonnier" (interdits une partie de l'année ou à certaines heures), "zones" (admis seulement sur certaines zones), "interdit" (interdits toute l'année) ;
+   - corrige la ligne infoItems de la règle, la description et le cardTeaser si elles contredisent la source, et le titre seulement s'il annonce une règle fausse (format lac : « <Lac> (<commune>) avec chien : <règle> ») ;
+   - réécris le paragraphe concerné du texte en citant la source ;
+   - mets à jour l'encadré « À vérifier » (2 points au plus ; retire le doute résolu) ;
+   - ajoute la source dans la carte « Sources » avec « (lu le 24/12/2026) » seulement si tu as vraiment ouvert la page ou le PDF aujourd'hui ; sinon « (extraits de recherche du 24/12/2026) » — et dans ce dernier cas NE change PAS regleChien (une règle ne se tranche que sur un texte lu) ;
+   - fais la même correction dans la version anglaise si elle existe (mêmes faits), y compris dans le stock hors site : cherche <nom>-en.njk sous propositions/fiches-en-2027/ (find) et corrige-la aussi.
+4. Sinon, ne touche à rien.
+
+RÈGLES DE TEXTE : tutoiement (« ton chien »), aucune première personne (je, nous), aucun jargon (« confiance », « lors de cette recherche »), rien d'inventé, chaque doute dit une seule fois. Respecte la syntaxe YAML (guillemets droits, pas de clé en double).
+
+RAPPORT FINAL (court, une ligne par fiche) :
+- CORRIGÉE <fichier> : avant → après ; source (titre, date, lu le / extraits)
+- INCHANGÉE <fichier> : ce qui manque ; mairie ou gestionnaire à qui écrire (adresse mail officielle si trouvée dans l'annuaire service-public)

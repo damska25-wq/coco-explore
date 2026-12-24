@@ -1,0 +1,10 @@
+src/fiches/baignade-millau-gourg-de-bades.njk
+src/fiches/baignade-riviere-bez-cobonne.njk
+src/fiches/baignade-vezere-montignac.njk
+src/fiches/balade-anse-couleuvre-precheur-972.njk
+src/fiches/balade-anses-arlet-972.njk
+src/fiches/balade-autres-plages-mayotte-976.njk
+src/fiches/balade-grande-anse-deshaies-971.njk
+src/fiches/balade-petit-pont-criques-sauzaie-bretignolles-85.njk
+src/fiches/balade-plage-champigny-berre-letang.njk
+src/fiches/balade-plage-diamant-972.njk

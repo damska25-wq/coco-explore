@@ -1,0 +1,10 @@
+src/fiches/balade-plage-escardines-oye-plage-62.njk
+src/fiches/balade-plage-malendure-971.njk
+src/fiches/balade-plage-quend-plage-les-pins-80.njk
+src/fiches/balade-plage-roches-kourou-973.njk
+src/fiches/balade-plage-roches-noires-974.njk
+src/fiches/balade-plage-saint-pierre-972.njk
+src/fiches/balade-plage-sud-dune-aval-wissant-62.njk
+src/fiches/balade-plage-vieille-nouvelle-port-la-nouvelle.njk
+src/fiches/balade-plage-zephyr-973.njk
+src/fiches/balade-plages-gosier-971.njk

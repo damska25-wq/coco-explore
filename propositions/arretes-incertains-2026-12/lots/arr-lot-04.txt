@@ -1,0 +1,10 @@
+src/fiches/la-londe-bormettes.njk
+src/fiches/lac-alfeld-sewen-68.njk
+src/fiches/lac-base-loisirs-brou-28.njk
+src/fiches/lac-boucles-seine-moisson-78.njk
+src/fiches/lac-bouvante.njk
+src/fiches/lac-branlasses-settons-58.njk
+src/fiches/lac-christus.njk
+src/fiches/lac-coiroux-aubazine.njk
+src/fiches/lac-coulon-monflanquin.njk
+src/fiches/lac-de-chamboux-saint-martin-de-la-mer.njk

@@ -1,0 +1,10 @@
+src/fiches/plage-cap-taillat.njk
+src/fiches/plage-conleau-vannes-56.njk
+src/fiches/plage-deux-rups-villefranche.njk
+src/fiches/plage-dronne-lisle.njk
+src/fiches/plage-du-ris-douarnenez-29.njk
+src/fiches/plage-ecussiere-dolus-oleron.njk
+src/fiches/plage-filhole-marmande.njk
+src/fiches/plage-gardon-collias.njk
+src/fiches/plage-gien-plage-45.njk
+src/fiches/plage-gouillauds-bois-plage-en-re.njk
