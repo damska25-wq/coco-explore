@@ -166,7 +166,7 @@ Coco Explore — cocoexplore.com
 
 Adresse :
 ```
-mairie.yport@gmail.com
+mairie@ville-yport.fr
 ```
 Objet :
 ```
