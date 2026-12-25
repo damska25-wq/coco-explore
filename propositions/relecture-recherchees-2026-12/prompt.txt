@@ -1,0 +1,13 @@
+MISSION (site Coco Explore, /home/user/coco-explore) : relire à fond des fiches EN LIGNE très recherchées par leur nom sur Bing et Google. But : qu'elles soient exactes AUJOURD'HUI. Outils de recherche : mcp__Parallel_Search__web_search / web_fetch (charge-les avec ToolSearch « select:mcp__Parallel_Search__web_search,mcp__Parallel_Search__web_fetch » ; session_id c0c0e7a1b2c34d5e6f7081920a1b2c3d, model_name claude-sonnet-5-6). Si « Too Many Requests », attends une minute et réessaie.
+
+Pour chaque fiche src/fiches/<slug>.njk de ta liste :
+1. Lis la fiche entière.
+2. Ouvre les sources officielles de l'établissement lui-même (son site, sa page officielle ; pour un lieu public : mairie, arrêté, office de tourisme, gestionnaire). Vérifie : établissement toujours ouvert (sinon signale-le, ne supprime rien), nom, adresse, téléphone, horaires, règle et conditions pour les chiens, tarifs et suppléments, services.
+3. Corrige avec l'outil Edit seulement ce qu'une source officielle contredit ou complète. Rien d'inventé. Si deux sources officielles divergent, dis-le une fois dans l'encadré « À vérifier » (2 points au plus dans cet encadré).
+4. Sources : « lue le 25/12/2026 » SEULEMENT si tu as réellement ouvert la page aujourd'hui (web_fetch en direct) ; si l'outil renvoie une copie ancienne ou seulement des extraits : « copie du JJ/MM/AAAA » ou « extraits de recherche du 25/12/2026 ».
+5. Règles du site : tutoiement du lecteur ; jamais je/nous hors « Le conseil de Coco » ; jamais le mot « confiance » dans le texte ; ne renomme jamais une ligne infoItems « Confiance » ; jamais « Urgences 24h/24 » ni un libellé « Urgences » avec 24h/24 sauf si la clinique annonce elle-même un service assuré par elle (sur place ou astreinte) ; titres au format du site (vétérinaire « Nom, Commune : horaires, téléphone » ; dogwash « Dogwash <commune> : <enseigne>, lavage chien libre-service » ; toiletteur « Toiletteur <commune> : <nom> » ; restaurant « Nom, Commune : restaurant chien accepté » seulement sur source officielle) ; pas de nom de famille ni de portable d'un particulier ; numéros publiés par l'établissement gardés ; pas de numéro surtaxé. Ne touche pas à heroImage, order, permalinkPath, slug, avisSlug.
+6. Si la fiche anglaise src/en/fiches/<slug>-en.njk existe, applique les mêmes faits.
+7. YAML valide (pas de clé en double ; guillemets droits doublés échappés).
+
+Ni build ni git. N'écris rien d'autre que les fiches de ta liste.
+RAPPORT final court, une ligne par fiche : slug | ce qui a changé (ou « exact, rien à changer ») | source lue | doute éventuel. Puis à part : établissement fermé ou douteux.
