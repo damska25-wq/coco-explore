@@ -1,0 +1,15 @@
+16|Deshaies (971)|balade-grande-anse-deshaies-971
+17|Bouillante (971)|balade-plage-malendure-971
+18|Le Gosier (971)|balade-plages-gosier-971
+19|Terre-de-Haut (971)|balade-plages-terre-de-haut-saintes-971
+20|Le Diamant (972)|balade-plage-diamant-972
+21|Le Marin (972)|balade-plages-marin-972
+22|Sainte-Luce (972)|balade-plages-sainte-luce-972
+23|Le Prêcheur (972)|balade-anse-couleuvre-precheur-972
+24|Kourou (973)|balade-plage-roches-kourou-973
+25|Saint-Paul-lès-Dax (40)|lac-christus
+26|Seignosse (40)|lac-etang-noir-seignosse
+27|Collias (30)|plage-gardon-collias
+28|Anduze (30)|plage-pont-anduze-gardon
+29|Labeaume (07)|plages-labeaume
+30|Montsauche-les-Settons (58)|lac-branlasses-settons-58

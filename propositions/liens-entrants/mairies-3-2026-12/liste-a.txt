@@ -1,0 +1,15 @@
+1|Le Verdon-sur-Mer (33)|plage-verdon-sur-mer
+2|Saint-Valery-en-Caux (76)|plage-saint-valery-en-caux-76
+3|Veulettes-sur-Mer (76)|plage-veulettes-sur-mer-76
+4|Kerlouan (29)|plage-lerret-kerlouan-29
+5|Dolus-d'Oléron (17)|plage-ecussiere-dolus-oleron
+6|Brétignolles-sur-Mer (85)|balade-petit-pont-criques-sauzaie-bretignolles-85
+7|L'Île-Rousse (2B)|crique-pietra-ile-rousse-2b
+8|Rogliano (2B)|plage-macinaggio-rogliano-2b,plage-tamarone-rogliano-2b
+9|Lucciana (2B)|plage-marana-lucciana-2b
+10|Nonza (2B)|plage-nonza-2b
+11|Grosseto-Prugna (2A)|plage-porticcio-capitello-2a
+12|Le Rove (13)|niolon
+13|Berre-l'Étang (13)|etang-berre-bouquet
+14|Houat (56)|houat-hoedic-traversee-plages-56
+15|Port-en-Bessin-Huppain (14)|crique-vauban-port-en-bessin-14
