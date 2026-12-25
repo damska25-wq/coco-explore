@@ -1,0 +1,13 @@
+MISSION (site Coco Explore, dépôt /home/user/coco-explore) : écrire 20 mails à des établissements qui ont une fiche sur Coco Explore, pour les prévenir de leur référencement. Aucune modification de fiche, ni build ni git.
+
+Liste : propositions/liens-entrants/etablissements-4-2026-12/liste.txt (numéro|slug de fiche|adresse e-mail publiée sur la fiche).
+MODÈLE À SUIVRE EXACTEMENT (structure, ton, paragraphes, formules) : propositions/liens-entrants/A-COPIER-2026-12-24-etablissements.md (série du 24/12). Lis-le en entier d'abord.
+
+Pour chaque établissement :
+1. Lis src/fiches/<slug>.njk : nom (cardTitle/h1), commune, département, ce qui est concret pour les chiens (cours, agility, parc clôturé, accueil en salle, gamelles, supplément, conditions…), points « À vérifier ».
+2. Lien de la fiche : https://cocoexplore.com/<permalinkPath sans .html>. Lien de la page département : https://cocoexplore.com/departement-<slug> — vérifie qu'elle existe dans /home/user/coco-explore/_site (fichier departement-<slug>.html) ; sinon prends une page catégorie × département qui existe.
+3. Mail : 1er paragraphe identique au modèle ; 2e paragraphe = un détail précis et vrai tiré de la fiche + lien de la fiche ; 3e = les autres catégories du département + lien ; 4e = demande de vérification, avec 1 ou 2 points précis tirés de « À vérifier » s'il y en a ; 5e = proposition de photos dont ils détiennent les droits (crédit à leur nom) ; puis EXACTEMENT : « Si vous le souhaitez, un lien vers votre page depuis votre site aiderait aussi d'autres propriétaires de chiens à vous trouver. » ; puis le paragraphe « Ce référencement est offert, sans aucun engagement… » du modèle ; fin « Au plaisir de vous lire, et belles fêtes de fin d'année, » ; signature « Damien » puis « Coco Explore — cocoexplore.com ». Vouvoiement. Jamais « Et si l'envie vous en dit ». Jamais de nom de famille (si l'adresse contient un prénom, saluer simplement « Bonjour, »). Pour un club associatif, adapter « votre établissement » en « votre club ». Pour le Pont Transbordeur (site public), adapter la demande de lien en « une mention de la page dans votre rubrique infos pratiques ».
+4. Objet court et précis (ex. « Votre club sur Coco Explore, le guide des sorties avec son chien »).
+5. Écris tout dans propositions/liens-entrants/A-COPIER-2026-12-25-etablissements-4.md : titre « # Série « établissements » n° 4 (25/12/2026) », puis pour chacun « ## N. <Nom> (<commune>) » et Adresse / Objet / Texte en trois blocs de code, comme le modèle.
+
+RAPPORT final court : 20 mails écrits ? Pages département remplacées ? Toute fiche qui te paraît poser problème (établissement fermé, adresse personnelle, label Qualidog).
