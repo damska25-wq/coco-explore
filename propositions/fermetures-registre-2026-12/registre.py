@@ -20,13 +20,13 @@ def name_of(title,tag):
     return n.strip()
 def api(q,dep):
     url='https://recherche-entreprises.api.gouv.fr/search?'+urllib.parse.urlencode({'q':q,'departement':dep,'per_page':5})
-    for i in range(6):
+    for i in range(8):
         try:
             with urllib.request.urlopen(url,timeout=25) as r: return json.load(r)
         except Exception as e:
-            time.sleep(2+i*2)
+            time.sleep(15+i*15)
     return None
-CATS=r'Restaurant|Hébergement|Hôtel|Camping|Gîte|Chambre|Toilet|Pension|Garde|Pet-sitter|Dogwash|Activit|Éducation|Club'
+CATS=os.environ.get('CATS') or r'Restaurant|Hébergement|Hôtel|Camping|Gîte|Chambre|Toilet|Pension|Garde|Pet-sitter|Dogwash|Activit|Éducation|Club'
 files=sorted(glob.glob('src/fiches/*.njk'))
 lim=int(sys.argv[1]) if len(sys.argv)>1 else 10**9
 n=0
@@ -44,7 +44,7 @@ with open(OUT,'a') as out:
         nm=name_of(title,tag)
         toks=[w for w in norm(nm).split() if w not in STOP and len(w)>2]
         if not toks: continue
-        d=api(nm,dep); time.sleep(0.2)
+        d=api(nm,dep); time.sleep(float(os.environ.get('PAUSE','6')))
         rec={'fiche':f,'nom':nm,'dep':dep,'lieu':lieu,'tag':tag}
         if d is None: rec['err']=1
         else:
