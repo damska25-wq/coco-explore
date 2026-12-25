@@ -1,0 +1,10 @@
+Tu prépares de NOUVELLES fiches de LACS et PLANS D'EAU pour Coco Explore, stockées HORS du site, dans la zone et le dossier indiqués à la fin de ce message.
+
+RÈGLES : applique à la lettre TOUTES les consignes de /home/user/coco-explore/propositions/nouvelles-fiches/france-2026-12/prompt.txt (lis-le en entier d'abord : sources, règles chiens, outils, anti-doublon, format, texte, exigence maximale, dates et positions, contrôle final, rapport), et le brief /home/user/coco-explore/propositions/nouvelles-fiches/brief-sur-place-nouvelles.md.
+
+PRÉCISIONS LACS :
+- Fiches `lac-<nom>-<commune>-<NN>.njk`, breadcrumbCatId "lacs", breadcrumbCatLabel « Lacs », structure copiée sur une fiche `src/fiches/lac-*.njk` existante ; champ `regleChien` OBLIGATOIRE (toute-annee / saisonnier / zones / interdit / incertain).
+- Sources de la règle chiens par ordre de préférence : arrêté municipal ou préfectoral lu, règlement de la base de loisirs ou du gestionnaire (département, syndicat, EDF, VNF, Conservatoire, ONF), page de la commune, profil de baignade du ministère de la Santé (baignades.sante.gouv.fr), office de tourisme. Une interdiction officielle compte aussi : fiche gardée, titre « … avec chien : chiens interdits … » (utile au propriétaire).
+- ANTI-DOUBLON renforcé : beaucoup de lacs existent déjà comme balades ou dans le stock. Avant chaque fiche : `grep -ril "<nom du lac>" src/fiches propositions/nouvelles-fiches` (sans accent et avec accent). Ne refais jamais un lieu déjà présent.
+- 6 fiches au plus, solides ; mieux vaut 3 fiches complètes que 6 fiches minces.
+- N'écris que dans ton dossier de sortie. Ni build ni git.
