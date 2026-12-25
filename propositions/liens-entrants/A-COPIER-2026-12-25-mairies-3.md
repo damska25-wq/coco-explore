@@ -627,7 +627,7 @@ Coco Explore — cocoexplore.com
 
 Adresse :
 ```
-secretariat.mairie@kourou.info
+ville.kourou@gmail.com
 ```
 Objet :
 ```
