@@ -1,0 +1,45 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Karla:wght@500;700&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#223A2E}
+.s{position:absolute;inset:0;opacity:0;overflow:hidden}
+.bg{position:absolute;inset:0;background-size:cover;background-position:center}
+.shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(34,58,46,.55) 0%,rgba(34,58,46,0) 28%,rgba(34,58,46,0) 52%,rgba(34,58,46,.88) 100%)}
+.brand{position:absolute;top:90px;left:80px;font:700 46px Fraunces;color:#FFFDF8;display:flex;align-items:center;gap:18px;text-shadow:0 2px 12px rgba(0,0,0,.35)}
+.brand b{font-size:54px}
+.txt{position:absolute;left:80px;right:80px;bottom:230px;color:#FFFDF8}
+.k{font:700 38px Karla;letter-spacing:.06em;text-transform:uppercase;color:#E2B66A;margin-bottom:26px}
+.t{font:700 104px/1.05 Fraunces;text-shadow:0 4px 24px rgba(0,0,0,.35)}
+.sand{background:#F8F3E7}
+.sand .t{color:#223A2E;text-shadow:none;font-size:84px}
+.sand .k{color:#BE5B3B}
+.phone{position:absolute;left:50%;top:170px;width:620px;height:1235px;margin-left:-310px;border-radius:70px;background:#16221B;padding:22px;box-shadow:0 40px 90px rgba(34,58,46,.35)}
+.phone img{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:50px;display:block}
+.sand .txt{bottom:150px;text-align:center}
+.end{background:#223A2E;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#FFFDF8}
+.circ{width:560px;height:560px;border-radius:50%;background:url(coco-balle.jpg) center 30%/cover;border:14px solid #BE5B3B;margin-bottom:70px}
+.end .name{font:700 120px Fraunces}
+.end .url{font:700 62px Karla;color:#E2B66A;margin-top:24px}
+.end .sub{font:500 46px Karla;margin-top:40px;opacity:.9}
+.end .btn{margin-top:70px;font:700 48px Karla;background:#BE5B3B;padding:28px 60px;border-radius:80px}
+</style></head><body>
+<div class="s" id="s0"><div class="bg" style="background-image:url(coco-hero.jpg)"></div><div class="shade"></div><div class="brand"><img src="favicon.svg" style="width:62px;height:62px">Coco Explore</div><div class="txt"><div class="k">Partout en France</div><div class="t">Où partir avec ton chien ?</div></div></div>
+<div class="s" id="s1"><div class="bg" style="background-image:url(coco-escalet-rochers.jpg)"></div><div class="shade"></div><div class="brand"><img src="favicon.svg" style="width:62px;height:62px">Coco Explore</div><div class="txt"><div class="k">Plages</div><div class="t">Là où ton chien est le bienvenu</div></div></div>
+<div class="s" id="s2"><div class="bg" style="background-image:url(coco-sentier.jpg)"></div><div class="shade"></div><div class="brand"><img src="favicon.svg" style="width:62px;height:62px">Coco Explore</div><div class="txt"><div class="k">Balades</div><div class="t">Avec la règle pour les chiens</div></div></div>
+<div class="s sand" id="s3"><div class="phone"><img src="fiche-c.png"></div><div class="txt"><div class="k">Laisse, horaires, saison</div><div class="t">Vérifié sur les sources officielles</div></div></div>
+<div class="s" id="s4"><div class="bg" style="background-image:url(coco-lavandou-chemin.jpg)"></div><div class="shade"></div><div class="brand"><img src="favicon.svg" style="width:62px;height:62px">Coco Explore</div><div class="txt"><div class="k">Et aussi</div><div class="t">Hébergements, restos, vétos, dogwash…</div></div></div>
+<div class="s sand" id="s5"><div class="phone"><img src="site-c.png"></div><div class="txt"><div class="k">Gratuit</div><div class="t">10 000+ adresses, 101 départements</div></div></div>
+<div class="s end" id="s6"><div class="circ"></div><div class="name">Coco Explore</div><div class="url">cocoexplore.com</div><div class="sub">Le guide vu dans les yeux de Coco</div><div class="btn">Lien en bio</div></div>
+<script>
+const D=3.2,F=.45,N=7;
+function ease(x){return x<0?0:x>1?1:1-Math.pow(1-x,3)}
+window.render=t=>{for(let i=0;i<N;i++){const e=document.getElementById('s'+i),a=i*D,lt=t-a;
+ let o=0;if(lt>-F&&lt<D){o=lt<0?1+lt/F:1} if(i==N-1&&lt>=0)o=1;
+ e.style.opacity=o;e.style.zIndex=i;
+ const p=Math.max(0,Math.min(1,(lt+F)/(D+F)));
+ const bg=e.querySelector('.bg');if(bg)bg.style.transform=`scale(${1.04+0.10*p}) translateY(${-20*p}px)`;
+ const ph=e.querySelector('.phone');if(ph)ph.style.transform=`translateY(${(1-ease((lt+0.2)/0.9))*120}px)`;
+ const tx=e.querySelector('.txt');if(tx){const q=ease((lt-0.15)/0.7);tx.style.opacity=q;tx.style.transform=`translateY(${(1-q)*60}px)`}
+ if(e.classList.contains('end')){const q=ease(lt/0.8);[...e.children].forEach((c,j)=>{const r=ease((lt-j*0.12)/0.7);c.style.opacity=r;c.style.transform=`translateY(${(1-r)*50}px)`})}
+}};
+</script></body></html>
