@@ -1,0 +1,26 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Karla:wght@500;700&display=swap" rel="stylesheet">
+<style>html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#F8F3E7;font-family:Karla}
+.cap{position:absolute;left:80px;right:80px;top:96px;height:300px;display:flex;flex-direction:column;justify-content:center}
+.k{font:700 36px Karla;letter-spacing:.06em;text-transform:uppercase;color:#BE5B3B;margin-bottom:16px}
+.t{font:700 64px/1.08 Fraunces;color:#223A2E}
+.body{position:absolute;left:196px;top:406px;width:688px;height:1433px;border-radius:74px;background:#16221B;box-shadow:0 30px 70px rgba(34,58,46,.3)}
+.foot{position:absolute;bottom:26px;left:0;right:0;text-align:center;font:700 30px Karla;color:#3C5943}
+.mask{background:#000}.mask .r{position:absolute;left:0;top:0;width:640px;height:1385px;border-radius:52px;background:#fff}
+.full{background:#223A2E;color:#FFFDF8;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;height:1920px}
+.photo{position:absolute;inset:0;background:url(coco-hero.jpg) center/cover}
+.sh{position:absolute;inset:0;background:linear-gradient(180deg,rgba(34,58,46,.5),rgba(34,58,46,0) 30%,rgba(34,58,46,0) 50%,rgba(34,58,46,.92))}
+.it{position:absolute;left:80px;right:80px;bottom:200px;color:#FFFDF8}
+.it .k{color:#E2B66A}.it .t{color:#FFFDF8;font-size:108px;text-shadow:0 4px 24px rgba(0,0,0,.35)}
+.brand{position:absolute;top:90px;left:80px;font:700 48px Fraunces;color:#FFFDF8;display:flex;gap:18px;align-items:center}
+.circ{width:520px;height:520px;border-radius:50%;background:url(coco-balle.jpg) center 30%/cover;border:14px solid #BE5B3B;margin-bottom:64px}
+.name{font:700 116px Fraunces}.url{font:700 60px Karla;color:#E2B66A;margin-top:22px}.sub{font:500 44px Karla;margin-top:36px}.btn{margin-top:64px;font:700 46px Karla;background:#BE5B3B;padding:26px 58px;border-radius:80px}
+</style></head><body><div id="root"></div>
+<script>
+const C=[["1 · Cherche","Tape une ville, une plage ou un type de lieu"],["2 · La fiche","La règle pour les chiens, vérifiée sur les sources officielles"],["3 · Pratique","Le vétérinaire et le dogwash les plus proches, l'itinéraire, et l'étoile pour garder la fiche"],["4 · Autour de moi","Les adresses les plus proches de toi, en un bouton"],["5 · Les pages ville","Plages, balades, hébergements… ville par ville"],["6 · Les guides","Train, avion, ferry, plages, randonnée : tous les conseils pratiques"],["7 · Sur ton téléphone","Retrouve tes favoris et installe le site comme une appli"]];
+const q=new URLSearchParams(location.search).get('i');const r=document.getElementById('root');
+if(q=='mask'){document.body.className='mask';document.body.style.width='640px';document.body.style.height='1385px';r.innerHTML='<div class="r"></div>'}
+else if(q=='intro'){r.innerHTML='<div class="photo"></div><div class="sh"></div><div class="brand"><img src="favicon.svg" style="width:62px;height:62px">Coco Explore</div><div class="it"><div class="k">Le tuto</div><div class="t">Comment ça marche ?</div></div>'}
+else if(q=='end'){r.innerHTML='<div class="full"><div class="circ"></div><div class="name">Coco Explore</div><div class="url">cocoexplore.com</div><div class="sub">Gratuit, partout en France</div><div class="btn">Lien en bio</div></div>'}
+else{const [k,t]=C[+q];r.innerHTML=`<div class="cap"><div class="k">${k}</div><div class="t">${t}</div></div><div class="body"></div><div class="foot">cocoexplore.com</div>`}
+</script></body></html>
