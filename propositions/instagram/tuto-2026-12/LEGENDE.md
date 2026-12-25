@@ -17,3 +17,9 @@ C'est gratuit, partout en France 🐶
 👉 cocoexplore.com (lien en bio)
 
 #chien #voyageravecsonchien #vacancesavecsonchien #dogfriendly #chienbienvenu #astuce #tuto #labrador #cocoexplore
+
+## Version 2 (25/12/2026, demande de l'utilisateur : « plus moderne, plus stylé, avec une musique »)
+
+Vidéo : `coco-explore-tuto-v2.mp4` (1080 × 1920, 48 s). Fond animé aux couleurs du site, téléphone en 3D qui glisse d'une étape à l'autre, grands numéros 01 à 07, textes qui apparaissent mot par mot, pastilles (« Sources officielles », « Véto le plus proche », « Ajouté aux favoris »…), barre de progression façon story, coupes calées sur le rythme.
+Musique : composée par programme pour cette vidéo (`music.py`, 120 BPM, aucune musique existante reprise), donc sans problème de droits. Mise en page : `v2.html`, rendu image par image : `rec2.js`.
+Même légende que la version 1.
