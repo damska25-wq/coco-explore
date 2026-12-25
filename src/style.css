@@ -670,6 +670,15 @@ a.brand:hover .paw { transform: rotate(-8deg) scale(1.08); }
 .avis-invite a { font-weight: 600; }
 .fiche-guides { margin: 28px auto; }
 .fiche-guides p { margin: 0; }
+.fiche-prox { margin: 32px auto; }
+.fiche-prox h2 { font-size: 1.35rem; margin: 0 0 12px; }
+.fiche-prox .prox-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px 22px; }
+.fiche-prox .prox-col { background: var(--surface-soft); border-radius: 10px; padding: 12px 16px; min-width: 0; }
+.fiche-prox h3 { font-size: .98rem; margin: 0 0 6px; color: var(--terracotta, #BE5B3B); }
+.fiche-prox ul { list-style: none; margin: 0; padding: 0; }
+.fiche-prox li { margin: 6px 0; line-height: 1.35; overflow-wrap: anywhere; }
+.fiche-prox .prox-km { display: block; font-size: .85em; opacity: .75; }
+.fiche-prox .prox-note { font-size: .85em; opacity: .75; margin: 10px 0 0; }
 .fiche-vet { margin: 28px auto; }
 .fiche-vet p { margin: 0; }
 .fiche-vet ul { margin: 8px 0; padding-left: 20px; }

@@ -184,6 +184,28 @@ extraScripts: |
 
 {{ bodyHtml | safe }}
 
+{%- if lang != "en" and breadcrumbCatId in ["plages", "lacs", "balades"] %}
+{%- set proxG = collections.proxFiches | nearbyGroups(lat, lng, page.url) %}
+{%- if proxG.length %}
+<section class="wrap fiche-prox" aria-labelledby="prox-titre">
+  <h2 id="prox-titre">À proximité avec ton chien</h2>
+  <div class="prox-grid">
+  {%- for g in proxG %}
+    <div class="prox-col">
+      <h3>{{ g.label }}</h3>
+      <ul>
+      {%- for x in g.items %}{% set n = x.fiche.data.cardTitle or x.fiche.data.h1 %}
+        <li><a href="/{{ x.fiche.data.permalinkPath | cleanUrl }}">{{ n }}</a> <span class="prox-km">{% if x.fiche.data.cardTag and x.fiche.data.cardTag not in n %}{{ x.fiche.data.cardTag }} · {% endif %}{{ "moins de 1" if x.km < 1 else (x.km | round) }} km</span></li>
+      {%- endfor %}
+      </ul>
+    </div>
+  {%- endfor %}
+  </div>
+  <p class="prox-note">Distances à vol d'oiseau. Chaque fiche donne la règle exacte pour les chiens.</p>
+</section>
+{%- endif %}
+{%- endif %}
+
 {%- if lang != "en" %}
 <section class="wrap fiche-report callout">
   {%- set closedSubject = "Établissement fermé ? — " + h1 %}
