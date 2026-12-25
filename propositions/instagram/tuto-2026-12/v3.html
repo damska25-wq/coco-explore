@@ -1,0 +1,86 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=Karla:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#1B2F25;font-family:Karla}
+#bg{position:absolute;inset:-200px}
+.blob{position:absolute;border-radius:50%;filter:blur(90px);opacity:.55}
+#grain{position:absolute;inset:0;opacity:.06;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence baseFrequency='.9' numOctaves='2'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+#bar{position:absolute;top:52px;left:60px;right:60px;display:flex;gap:10px}
+#bar i{flex:1;height:8px;border-radius:8px;background:rgba(255,253,248,.18);overflow:hidden}#bar i b{display:block;height:100%;width:0;background:#E2B66A}
+#num{position:absolute;left:62px;top:96px;font:800 210px/1 Fraunces;color:transparent;-webkit-text-stroke:3px #E2B66A;letter-spacing:-6px}
+#kick{position:absolute;left:375px;top:150px;font:800 34px Karla;letter-spacing:.08em;text-transform:uppercase;color:#FFFDF8;background:#BE5B3B;padding:12px 26px;border-radius:40px}
+#title{position:absolute;left:375px;right:60px;top:220px;font:700 60px/1.08 Fraunces;color:#FFFDF8}
+#title span{display:inline-block;margin-right:14px}
+#stage{position:absolute;left:0;right:0;top:540px;height:1330px;perspective:1800px}
+#phone{position:absolute;left:50%;top:0;width:592px;height:1244px;margin-left:-296px;border-radius:72px;background:#0E1813;padding:16px;box-shadow:0 60px 120px rgba(0,0,0,.55),0 0 0 3px rgba(255,255,255,.06) inset;transform-style:preserve-3d}
+#phone img{width:560px;height:1212px;border-radius:58px;display:block;object-fit:cover;object-position:top}
+#notch{position:absolute;top:30px;left:50%;width:150px;height:34px;margin-left:-75px;border-radius:20px;background:#0E1813}
+.chip{position:absolute;font:800 38px Karla;color:#223A2E;background:#FFFDF8;padding:18px 30px;border-radius:50px;box-shadow:0 20px 50px rgba(0,0,0,.35);white-space:nowrap;opacity:0}
+#foot{position:absolute;bottom:34px;left:0;right:0;text-align:center;font:800 30px Karla;color:#E2B66A;letter-spacing:.04em}
+.full{position:absolute;inset:0;opacity:0}
+#intro .ph{position:absolute;inset:0;background:url(coco-hero.jpg) center/cover}
+#intro .sh{position:absolute;inset:0;background:linear-gradient(180deg,rgba(27,47,37,.55),rgba(27,47,37,0) 30%,rgba(27,47,37,0) 45%,rgba(27,47,37,.95))}
+#intro .k{position:absolute;left:80px;bottom:470px;font:800 36px Karla;letter-spacing:.08em;text-transform:uppercase;color:#FFFDF8;background:#BE5B3B;padding:12px 26px;border-radius:40px}
+#intro .t{position:absolute;left:80px;right:60px;bottom:200px;font:800 118px/1.02 Fraunces;color:#FFFDF8}
+#intro .t span{display:inline-block;margin-right:24px}
+#intro .brand{position:absolute;top:110px;left:80px;font:700 50px Fraunces;color:#FFFDF8;display:flex;gap:18px;align-items:center}
+#end{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#FFFDF8}
+#end .c{width:520px;height:520px;border-radius:50%;background:url(coco-balle.jpg) center 30%/cover;border:14px solid #BE5B3B;box-shadow:0 0 0 0 rgba(226,182,106,.5)}
+#end .n{font:800 120px Fraunces;margin-top:60px}#end .u{font:800 62px Karla;color:#E2B66A;margin-top:18px}#end .s{font:500 44px Karla;margin-top:30px;opacity:.9}#end .b{margin-top:60px;font:800 48px Karla;background:#BE5B3B;padding:26px 60px;border-radius:80px}
+#end>*{opacity:0}
+</style></head><body>
+<div id="bg"><div class="blob" id="b1" style="width:900px;height:900px;background:#BE5B3B"></div><div class="blob" id="b2" style="width:800px;height:800px;background:#3C5943"></div><div class="blob" id="b3" style="width:700px;height:700px;background:#C99A4A"></div></div>
+<div id="main" class="full">
+<div id="bar"></div><div id="num">01</div><div id="kick"></div><div id="title"></div>
+<div id="stage"><div id="phone"><img id="scr"><div id="notch"></div></div></div>
+<div id="chips"></div><div id="foot">cocoexplore.com</div></div>
+<div id="intro" class="full"><div class="ph"></div><div class="sh"></div><div class="brand"><img src="favicon.svg" style="width:64px;height:64px">Coco Explore</div><div class="k">Le tuto</div><div class="t"></div></div>
+<div id="end" class="full"><div class="c"></div><div class="n">Coco Explore</div><div class="u">cocoexplore.com</div><div class="s">Gratuit, partout en France</div><div class="b">Lien en bio</div></div>
+<div id="grain"></div>
+<script>
+const COUNTS={"s1": 68, "s2": 138, "s3": 56, "s4": 108, "s5": 122, "s6": 128, "s7": 52};
+const SC=[
+ {s:'s1',a:2,d:4,k:'Cherche',t:'Tape une ville, une plage ou un type de lieu',chips:[['🔎 Résultats immédiats',1.2,-1]]},
+ {s:'s2',a:6,d:4,k:'La fiche',t:'La règle pour les chiens, vérifiée sur les sources officielles',chips:[['✅ Sources officielles',1.2,1]]},
+ {s:'s3',a:10,d:4,k:'Pratique',t:'Véto et dogwash les plus proches, itinéraire, favoris',chips:[['🩺 Véto le plus proche',0.8,-1],['⭐ Favori',2.3,1]]},
+ {s:'s4',a:14,d:4,k:'Autour de moi',t:'Les adresses les plus proches de toi, en un bouton',chips:[['📍 À 1,5 km',1.6,1]]},
+ {s:'s5',a:18,d:4,k:'Pages ville',t:'Plages, balades, hébergements… ville par ville',chips:[['🏖️ En bref',1.3,-1]]},
+ {s:'s6',a:22,d:4,k:'Guides',t:'Train, avion, ferry, plages, randonnée : tous les conseils',chips:[['🚆 ✈️ ⛴️',1.3,1]]}];
+const bar=document.getElementById('bar');SC.forEach(()=>bar.insertAdjacentHTML('beforeend','<i><b></b></i>'));
+const E=x=>x<0?0:x>1?1:1-Math.pow(1-x,3), EB=x=>{x=Math.max(0,Math.min(1,x));const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+const it=document.querySelector('#intro .t');it.innerHTML='Comment ça marche ?'.split(' ').map(w=>`<span>${w}</span>`).join('');
+let cur=-1;
+window.render=async t=>{
+ const beat=t/0.5, pulse=Math.exp(-((beat%1))*6);
+ const B=[['b1',300+200*Math.sin(t*.4),200+150*Math.cos(t*.3)],['b2',-100+180*Math.cos(t*.35),900+200*Math.sin(t*.25)],['b3',500+150*Math.sin(t*.5+1),1400+180*Math.cos(t*.4)]];
+ B.forEach(([id,x,y])=>{const e=document.getElementById(id);e.style.left=x+'px';e.style.top=y+'px'});
+ // intro
+ const I=document.getElementById('intro');const io=t<1.7?1:Math.max(0,1-(t-1.7)/0.3);I.style.opacity=io;
+ I.querySelector('.ph').style.transform=`scale(${1.05+0.06*t/2})`;
+ [...it.children].forEach((s,j)=>{const q=EB((t-0.15-j*0.12)/0.45);s.style.opacity=Math.min(1,q);s.style.transform=`translateY(${(1-q)*80}px)`;s.style.filter=`blur(${(1-Math.min(1,q))*10}px)`});
+ const ik=I.querySelector('.k');const qk=EB((t-0.1)/0.5);ik.style.opacity=Math.min(1,qk);ik.style.transform=`scale(${0.6+0.4*qk})`;
+ // end
+ const En=document.getElementById('end');const et=t-26;En.style.opacity=et<0?0:Math.min(1,et/0.4);
+ [...En.children].forEach((c,j)=>{const q=EB((et-0.15-j*0.14)/0.6);c.style.opacity=Math.max(0,Math.min(1,q));c.style.transform=`translateY(${(1-q)*60}px) scale(${j==0?0.7+0.3*q+0.02*pulse:1})`});
+ En.querySelector('.b').style.transform+=` scale(${1+0.04*pulse*(et>1?1:0)})`;
+ // main
+ const M=document.getElementById('main');M.style.opacity=(t>1.7&&t<26.4)?Math.min(1,(t-1.7)/0.3,(26.4-t)/0.4):0;
+ let i=SC.findIndex(s=>t>=s.a&&t<s.a+s.d);if(i<0)i=t<2?0:SC.length-1;const S=SC[i],lt=t-S.a;
+ [...bar.children].forEach((e,j)=>e.firstChild.style.width=(j<i?100:j>i?0:Math.min(100,lt/S.d*100))+'%');
+ if(i!==cur){cur=i;document.getElementById('num').textContent=String(i+1).padStart(2,'0');document.getElementById('kick').textContent=S.k;
+  document.getElementById('title').innerHTML=S.t.split(' ').map(w=>`<span>${w}</span>`).join('');
+  document.getElementById('chips').innerHTML=S.chips.map(c=>`<div class="chip">${c[0]}</div>`).join('');}
+ const nq=EB(lt/0.5);const num=document.getElementById('num');num.style.opacity=Math.min(1,nq);num.style.transform=`translateX(${(1-nq)*-80}px) scale(${1+0.02*pulse})`;
+ const kq=EB((lt-0.1)/0.5);const kk=document.getElementById('kick');kk.style.opacity=Math.min(1,kq);kk.style.transform=`scale(${0.6+0.4*kq})`;
+ [...document.getElementById('title').children].forEach((s,j)=>{const q=EB((lt-0.2-j*0.06)/0.5);s.style.opacity=Math.max(0,Math.min(1,q));s.style.transform=`translateY(${(1-q)*50}px)`;s.style.filter=`blur(${(1-Math.min(1,Math.max(0,q)))*8}px)`});
+ // phone
+ const inq=E(lt/0.7), outq=E((lt-(S.d-0.45))/0.45);
+ const x=(1-inq)*900-outq*900, ry=-12*Math.sin(t*.8)-(1-inq)*35+outq*35, rx=6+2*Math.sin(t*.6), fl=12*Math.sin(t*1.2);
+ document.getElementById('phone').style.transform=`translateX(${x}px) translateY(${fl}px) rotateY(${ry}deg) rotateX(${rx}deg) scale(${0.96+0.04*inq})`;
+ const n=COUNTS[S.s];const fi=Math.max(0,Math.min(n-1,Math.floor((lt-0.15)/(S.d-0.6)*n)));
+ const src=`sc/${S.s}/f${String(fi).padStart(4,'0')}.jpg`;const img=document.getElementById('scr');
+ if(!img.src.endsWith(src)){img.src=src;await img.decode().catch(()=>{})}
+ [...document.getElementById('chips').children].forEach((c,j)=>{const [txt,at,side]=S.chips[j];const q=EB((lt-at)/0.45),o=Math.max(0,Math.min(1,q))*(1-E((lt-(S.d-0.4))/0.3));
+  c.style.opacity=o;c.style.left=side<0?'60px':'auto';c.style.right=side>0?'60px':'auto';c.style.top=(side<0?1080:1380)+j*0+'px';c.style.transform=`scale(${0.5+0.5*q+0.03*pulse}) rotate(${side*-3}deg)`});
+};
+</script></body></html>

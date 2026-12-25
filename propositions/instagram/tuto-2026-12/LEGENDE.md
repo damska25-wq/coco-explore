@@ -23,3 +23,7 @@ C'est gratuit, partout en France 🐶
 Vidéo : `coco-explore-tuto-v2.mp4` (1080 × 1920, 48 s). Fond animé aux couleurs du site, téléphone en 3D qui glisse d'une étape à l'autre, grands numéros 01 à 07, textes qui apparaissent mot par mot, pastilles (« Sources officielles », « Véto le plus proche », « Ajouté aux favoris »…), barre de progression façon story, coupes calées sur le rythme.
 Musique : composée par programme pour cette vidéo (`music.py`, 120 BPM, aucune musique existante reprise), donc sans problème de droits. Mise en page : `v2.html`, rendu image par image : `rec2.js`.
 Même légende que la version 1.
+
+## Version courte (25/12/2026, demande de l'utilisateur)
+
+Vidéo : `coco-explore-tuto-30s.mp4` (1080 × 1920, 30 s), même style que la version 2, 6 étapes de 4 s (recherche, fiche, véto/dogwash/favori, autour de moi, pages ville, guides ; l'étape « installer sur le téléphone » est retirée), musique originale raccourcie (`music30.py`). Mise en page `v3.html`, rendu `rec3.js`. Légende : celle de la version 1 sans la ligne 7️⃣.
