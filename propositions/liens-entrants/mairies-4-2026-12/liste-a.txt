@@ -1,0 +1,15 @@
+1|Montignac-Lascaux (24)|baignade-vezere-montignac
+2|Saint-Marc-Jaumegarde (13)|barrage-bimont
+3|Muret (31)|base-de-loisirs-de-brioudes-muret
+4|Berrias-et-Casteljau (07)|chassezac-berrias-mazet-chaulet
+5|Chauzon (07)|cirque-de-gens-chauzon
+6|Saint-Florent (2B)|desert-agriates-saleccia-2b
+7|Sewen (68)|lac-alfeld-sewen-68
+8|Bouvante (26)|lac-bouvante
+9|Aubazine (19)|lac-coiroux-aubazine
+10|Monflanquin (47)|lac-coulon-monflanquin
+11|Soccia (2A)|lac-creno-soccia-2a
+12|Saint-Martin-de-la-Mer (21)|lac-de-chamboux-saint-martin-de-la-mer
+13|Montauban (82)|lac-de-la-piboulette-montauban
+14|Matemale (66)|lac-de-matemale
+15|Teillet (81)|lac-de-razisse-teillet

@@ -1,0 +1,15 @@
+16|Vinça (66)|lac-de-vinca
+17|Laruns (64)|lac-fabreges-laruns
+18|Génos (65)|lac-genos-loudenvielle
+19|Royère-de-Vassivière (23)|lac-lavaud-gelade-royere-de-vassiviere
+20|Corte (2B)|lac-melo-restonica-corte-2b
+21|Porte-de-Savoie (73)|lac-saint-andre-grand-lac
+22|Tolla (2A)|lac-tolla-2a
+23|Entrechaux (84)|ouveze-vaison-entrechaux
+24|Talloires-Montmin (74)|plage-aquarama-talloires
+25|Ersa (2B)|plage-barcaggio-ersa-2b
+26|Marmande (47)|plage-filhole-marmande
+27|Gien (45)|plage-gien-plage-45
+28|Le Chambon-sur-Lignon (43)|plage-lignon-chambon-sur-lignon-chien
+29|Saint-Aignan (41)|plage-ile-plage-saint-aignan-41
+30|Saillans (26)|riviere-drome-saillans
