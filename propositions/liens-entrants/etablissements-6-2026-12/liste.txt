@@ -1,0 +1,10 @@
+1|camping-val-de-garonne-valence-d-agen|camping@valencedagen.fr
+2|activite-sport-canin-saint-nazaire-44|asssportcaninstnazaire@orange.fr
+3|activite-portes-ouvertes-domaine-texota-houlle-62|domainedetexota@gmail.com
+4|activite-space-saint-pardoux-79|space79310@gmail.com
+5|brasserie-des-marquises-arcachon|contact@brasserie-des-marquises.com
+6|restaurant-moelleuses-persillees|reservation@mpstraphael.fr
+7|restaurant-le-sherpa-les-deux-alpes|info@le-sherpa.com
+8|restaurant-les-4-vents-divonne-les-bains|les4ventsdivonne@gmail.com
+9|toiletteur-patapwouf-saint-ouen-93|contact@patapwouf.com
+10|toiletteur-aux-doux-calins-frasne|auxdouxcalins@hotmail.com
