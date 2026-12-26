@@ -130,7 +130,7 @@
 - **Doggy Spa Besançon : présenté ouvert, Google Maps « fermé définitivement » — à vérifier en priorité.**
 - Zoomalia Lannemezan, Terrasson-Lavilledieu, Villeneuve-sur-Lot : dog wash annoncé sans preuve sur la page du magasin.
 
-## Relevés pendant le réalignement du lot « Intérieur » (26/12/2026), non corrigés
+## Relevés pendant le réalignement du lot « Intérieur » (26/12/2026) — corrigés le 26/12 (FR et EN) : Roches Noires (titre), Brou (picto alerte), Saint-Nicolas (conseil), Anses-d'Arlet (nom de la Ville), Luitel (sources regroupées) ; Gourg de Bades et Diamant : rien à changer (l'encadré de Millau dit déjà que l'arrêté ne vise que Gourg de Bades ; la fiche des Anses ne cite plus Toploc)
 - Gourg de Bades (Millau) : titre et texte couvrent aussi Massebiau, `regleChien: interdit` ne repose que sur l'arrêté de Gourg de Bades.
 - Roches Noires (974) : titre « interdits en journée » alors que le chien est admis en laisse avant 8 h et après 17 h 30 / 18 h 30.
 - Base de loisirs de Brou : picto laisse alors que les chiens sont interdits dans l'enceinte du parc.
