@@ -1,0 +1,108 @@
+# Carte Dogwash France (Google My Maps mid=19US-ejjnglFBewQgSbdpzVbBNpmL-5I), lue le 26/12/2026 : 129 points, 106 en France.
+# Colonnes : distance au dogwash le plus proche déjà sur le site ou en stock (km) | nom | adresse | CP ville | fiche la plus proche
+50.7 | Aqua'nimal | 7 Boulevard de l'Europe | 55100 Haudainville | dogwash-jardiland-jouy-aux-arches-57.njk | 49.140927,5.409106
+45.8 | Pat a plume | ZAE les maselettes | 34490 Thézan-lès-Béziers | P:dogwash-washme-carte-2026-12/dogwash-washme-sigean-11.njk | 43.421098,3.162528
+34.6 | Centre de lavage Wooosh - Chambry | 2 4 rue Colbert | 2000 CHAMBRY | P:dogwash/dogwash-jardiland-soissons-02.njk | 49.584881,3.648742
+30.8 | Jardiland Dadonville | Porte du Gatinais | 45300 DADONVILLE | dogwash-jardiland-etampes-91.njk | 48.16141,2.25823
+30.7 | Jardiland Lexy | 81 rue de la carrière | 54720 LEXY | dogwash-washme-hayange-57.njk | 49.516357,5.743455
+30.3 | Montereau Lavage | 51 rue Léo Lagrange | 77130 Montereau Faut Yonne | dogwash-jardiland-saint-clement-89.njk | 48.379244,2.948359
+30.2 | K-Nifélie - Orthez | 68 chemin de l' école | 64300 ORTHEZ | P:dogwash-washme-carte-2026-12/dogwash-washme-mauleon-licharre-64.njk | 43.489965,-0.801254
+28.9 | Entreprise Roguet - Vrigny | 21 route de Bouilly | 45300 Vrigny | dogwash-washme-lorris-45.njk | 48.082877,2.247939
+25.6 | Ani-Market - Draguignan | 29 avenue de l'Europe | 83300 DRAGUIGNAN | dogwash-jardiland-frejus-83.njk | 43.525829,6.450274
+20.7 | Arkanin | 3 Rue pierre Moyon | 86600 LUSIGNAN | dogwash-lucky-wash-poitiers.njk | 46.428117,0.113976
+19.6 | GAMM VERT - Dagneux | Allee des Princes - Parc d'ActivitéTerre Des Princes | 1120 Dagneux | dogwash-my-doggy-wash-lyon.njk | 45.84671,5.067577
+18.0 | Rosy Clean - St Cannat | 507 AV DE L EUROPE | 13760 SAINT-CANNAT | dogwash-washme-berre-l-etang-13.njk | 43.613,5.319
+18.0 | Gauthier Lavage | 1005 Avenue Charles De Gaulle | 26300 CHATUZANGE LE GOUBET | dogwash-ocaneo-valence.njk | 45.037389,5.069589
+14.0 | E.Leclerc Blain | 6 Route de l'Isac | 44130 Blain | P:dogwash-washme-carte-2026-12/dogwash-washme-nozay-44.njk | 47.476176,-1.753242
+13.2 | E.Leclerc Langon | Centre Commercial | 33210 Langon | P:dogwash-washme-carte-2026-12/dogwash-washme-villandraut-33.njk | 44.543681,-0.253474
+10.8 | Le Fief fleuri - Cognac | rue Louis Breguet | 16100 ChÃ¢teaubernard | dogwash-washme-jarnac-16.njk | 45.680661,-0.307564
+10.6 | Animaland Ã´ ToulouseÂ | 23 rue Pierre de Fermat | 31600 Muret | dogwash-animalis-toulouse-portet-31.njk | 43.476986,1.332398
+10.1 | Clinique Vétérinaire des Remparts | 11 bld du general de gaulle | 44350 GUERANDE | P:dogwash-washme-carte-2026-12/dogwash-washme-piriac-sur-mer-44.njk | 47.331148,-2.432058
+10.0 | Croq 85 | Za la Josephine | 85670 ST CHRISTOPHE DU LIGNERON | dogwash-tomandco-challans-85.njk | 46.82022,-1.76743
+7.4 | Desjardins Montivilliers | 1 Rue des Quatre Saisons | 76290 Montivilliers | dogwash-chloe-toilettage-le-havre-76.njk | 49.536012,0.186733
+5.6 | Jardiland Cormeilles | ZAC des Bois Rochefort | 95240 Cormeilles-en-Parisis | dogwash-truffaut-herblay-95.njk | 48.953158,2.198172
+5.6 | Desjardins Trouville | 84 Route de Fauville | 76210 Trouville Alliquerville | dogwash-tomandco-gruchet-le-valasse-76.njk | 49.595979,0.595854
+5.1 | Station de lavage Savoie - Arbin | Route département 1006 | 73800 Arbin | dogwash-savoie-libre-service-arbin.njk | 45.504339,6.073019
+5.0 | Jardiland Bassussarry | 3 Route de Cambo | 64200 Bassussarry | dogwash-zoomalia-anglet-64.njk | 43.457335,-1.552371
+4.7 | Tom and Co Nantes | 250 Route de Vannes 250 | 44700 Orvault | dogwash-la-petite-toilette-nantes-44.njk | 47.245881,-1.601441
+3.9 | Jardiland La Roche | Rue Claude Chappe | 85000 La Roche sur Yon | dogwash-gamm-vert-la-roche-sur-yon-85.njk | 46.705296,-1.431309
+3.6 | Tom and Co - La Roche sur Yon | Centre commercial les FlÃ¢neries | 85000 LA ROCHE SUR YON | dogwash-gamm-vert-la-roche-sur-yon-85.njk | 46.703146,-1.428268
+3.6 | Noa la Maison des Animaux | 6 rue henri barbusse | 92300 LEVALLOIS PERRET | dogwash-barkers-brothers-paris-18.njk | 48.89142,2.29019
+3.5 | E.Leclerc St Louis | 1 Rue de Séville | 68300 Saint-Louis | P:dogwash-washme-carte-2026-12/dogwash-washme-huningue-68.njk | 47.605745,7.54094
+3.2 | My Doggy Wash | 89 avenue des poilus | 13013 MARSEILLE. | dogwash-la-valentine-marseille.njk | 43.324958,5.455366
+2.7 | Tom and Co - Perpignan | 1221 Avenue d'Espagne | 66000 PERPIGNAN | dogwash-jardiland-perpignan-66.njk | 42.67839,2.89201
+2.6 | Tom and Co - Saumur | ZAC du Champs Blanchard | 49400 DISTRE | dogwash-tom-co-chinon-37.njk | 47.18215,0.26636
+2.6 | Tom and Co - Chinon | 65 rue goerges guynemer | 37500 CHINON | dogwash-tom-co-chinon-37.njk | 47.18197,0.26637
+2.6 | Jardiland Poitiers | Avenue du 11 Novembre | 86000 Poitiers | dogwash-jardiland-poitiers.njk | 46.567107,0.365246
+2.5 | Tom and Co - Petite-Foret | Rue Boussingault | 59494 Petite-Foret | dogwash-jardiland-la-sentinelle-59.njk | 50.367423,3.480099
+2.4 | Autoclean | 3 rue du Mesnil, Livraison AS Auto | 91410 ROINVILLE | dogwash-tomandco-dourdan-91.njk | 48.53318,2.05456
+2.4 | Gamm Vert - Villaine sous bois | Route de Viarmes | 95570 Villaines-sous-Bois | dogwash-truffaut-baillet-95.njk | 49.07471,2.345356
+2.4 | Mag Vert Brest St Pierre | Route de saint anne du portzic | 29200 BREST | dogwash-tomandco-plouzane-29.njk | 48.37391,-4.55711
+1.8 | Centre Auto Lavage | 1 avenue André Bourvil | 51430 TINQUEUX | dogwash-tomandco-champigny-51.njk | 49.250046,3.976618
+1.8 | Jardiland Niort | 12 ROUTE DE LA ROCHELLE | 79000 BESSINES | dogwash-jardiland-niort.njk | 46.30611,-0.48863
+1.4 | Jardiland Lanester | 300 Route de Kerviec | 56600 Lanester | P:dogwash-reseaux-2/a-publier-plus-tard/dogwash-jardiland-lanester-56.njk | 47.779512,-3.352217
+1.4 | Tom and Co - Lanester | 22 rue de Trudaine | 56600 Lanester | P:dogwash-reseaux-2/a-publier-plus-tard/dogwash-jardiland-lanester-56.njk | 47.7760174,-3.3383539
+1.3 | Occi'Vet - Clinique vétérinaire de Bessières | 657 Route de Montauban, | 31660 BessiÃ¨res | dogwash-occivet-bessieres.njk | 43.800836,1.594976
+1.3 | Jardiland Villenave | GEANT 2 | 33140 VILLENAVE D'ORNON | dogwash-jardiland-villenave-dornon.njk | 44.77655,-0.56006
+1.1 | Jardiland Dieppe | 55 Route de Paris | 76550 SAINT AUBIN SUR SCIE | dogwash-jardiland-saint-aubin-sur-scie-76.njk | 49.89394,1.07808
+1.1 | Jardiland Artigues | 26 - 34 av de l'ile de France | 33370 ARTIGUES PRES BORDEAUX | dogwash-jardiland-artigues.njk | 44.84425,-0.49719
+1.0 | Tom and Co - Buchelay | Rue des lots | 78200 Buchelay | dogwash-tomandco-mantes-buchelay-78.njk | 48.987236,1.670544
+0.9 | Jardinerie Marius Ferrat - Marseille | Route des Trois Lucs | 13012 Marseille | dogwash-la-valentine-marseille.njk | 43.306832,5.469883
+0.9 | Tom and Co - Hazebrouck | Rue de l'Epeule | 59190 Hazebrouck | dogwash-tomandco-hazebrouck-59.njk | 50.716727,2.54383
+0.9 | Animalerie E.Leclerc - Sarlat | Route de Madrazes | 24200 SARLAT LA CANEDA | P:dogwash-washme-carte-2026-12/dogwash-washme-sarlat-la-caneda-24.njk | 44.876127,1.224446
+0.5 | Jardiland Laval | Bd Louis armand | 53940 SAINT BERTHEVIN | dogwash-jardiland-saint-berthevin-53.njk | 48.0668792,-0.8044625
+0.5 | Noa la Maison des Animaux | 2 avenue du bout du plessis | 91700  | dogwash-animalis-sainte-genevieve-des-bois-91.njk | 48.6214,2.34231
+0.4 | Dog and Coiff | 1 Rond point des alouettes | 40200 MIMIZAN | dogwash-zoomalia-mimizan.njk | 44.2066,-1.23189
+0.4 | E.Leclerc Le Pian | Route de Pauillac | 33290 Le Pian-Médoc | dogwash-leclerc-pian-medoc.njk | 44.956538,-0.626725
+0.4 | Raton Laveur - Sens | Avenue de énigallia | 89100 Sens | dogwash-raton-laveur-sens.njk | 48.182781,3.288641
+0.3 | Jardiland Trignac St Nazaire | ZA de la Savine | 44570 TRIGNAC | dogwash-jardiland-trignac-44.njk | 47.29722,-2.20866
+0.3 | Tom and Co - Bergues Quaedypre | 27 Fbg de Cassel | 59380 QuaÃ«dypre | dogwash-tomandco-bergues-quaedypre-59.njk | 50.954295,2.435144
+0.2 | Tom and Co - Bourges | Route de la Charité | 18000 Bourges | dogwash-animalis-bourges-18.njk | 47.094753,2.437195
+0.2 | DREAM WASH | 15 Rue Gustave Eiffel | 66470 Sainte-Marie-la-Mer | dogwash-dream-wash-sainte-marie-la-mer-66.njk | 42.732693173862174,3.026309563268715
+0.2 | Jardiland Chartres Barjouville | RD 910 | 28630 BARJOUVILLE | dogwash-jardiland-barjouville-28.njk | 48.41161,1.46094
+0.2 | Jardiland Soissons | Allee des platanes | 2200 SOISSONS | P:dogwash/dogwash-jardiland-soissons-02.njk | 49.35978,3.31705
+0.2 | Tom and Co Trignac - St Nazaire | Rue des Aigrettes | 44570 Trignac | dogwash-jardiland-trignac-44.njk | 47.292784,-2.210538
+0.2 | Jardiland Bressuires | Rue de Niort | 79300 Bressuire | dogwash-jardiland-bressuire-79.njk | 46.830454,-0.495311
+0.2 | JARDILAND Saint-Priest-en-Jarez | La Terrasse | 42270 Saint-Priest-en-Jarez | dogwash-jardiland-saint-priest-en-jarez-42.njk | 45.46721662704524,4.371723001346656
+0.2 | Tom and Co - Givet | Route de Beauraing | 8600 Givet | dogwash-tomandco-givet-08.njk | 50.134383,4.85199
+0.1 | Jardiland Vichy | ROUTE DE POURCAIN | 3110 CHARMEIL | P:dogwash/dogwash-jardiland-charmeil-03.njk | 46.15955,3.39228
+0.1 | Jardiland Lieusaint | 1 Allée de l'air du Temps | 77127 Lieusaint | dogwash-jardiland-lieusaint-77.njk | 48.618221,2.55162
+0.1 | Jardiland Brest | Rue Pierre Jackez Helias | 29490 Guipavas | dogwash-jardiland-guipavas-29.njk | 48.418264,-4.435018
+0.1 | Doggybain-Le Cendre | Station Service Intermarché Le Cendre | 63670 Le Cendre | dogwash-doggybain-le-cendre.njk | 45.726376,3.18862
+0.1 | Jardiland Gometz | 1 rue du fromenteau, ZAC du haut des vignes | 91940 GOMETZ LE CHATEL | dogwash-jardiland-gometz-le-chatel-91.njk | 48.67886,2.1332
+0.1 | Jardiland St Clement | Rue Saint-Colombe | 89100 SAINT-CLEMENT | dogwash-jardiland-saint-clement-89.njk | 48.22409,3.28367
+0.1 | Jardiland St Pierre | 1671 avenue du président John Kennedy | 40280 Saint Pierre Du Mont | dogwash-jardiland-saint-pierre-du-mont.njk | 43.873553,-0.490713
+0.1 | Tom and Co - Dijon | Rue de Ruchottes | 21121 Ahuy | dogwash-tom-co-ahuy.njk | 47.357515,5.038024
+0.1 | Cani Bain - La Ciotat | chemin des Peupliers | 13600 CEYRESTE | dogwash-ceyreste-la-ciotat.njk | 43.210646,5.625639
+0.1 | Tom and Co - Dunkerque | Rue du Kruysbellaert | 59640 DUNKERQUE | dogwash-tomandco-dunkerque-59.njk | 51.021,2.31942
+0.1 | Jardiland Compiegne | C,C, de Jaux-Venette, 664 Av, Jean Moulin | 60880 JAUX | dogwash-jardiland-jaux-60.njk | 49.40881,2.77354
+0.1 | My Dogwash Marseille | 5 Boulevard du Maréchal Koenig | 13009 Marseille | dogwash-mydogwash-marseille.njk | 43.244218,5.410763
+0.1 | Jardiland Essey Nancy | 24 Rue des Tarbes | 54270 Essey-lÃ¨s-Nancy | dogwash-jardiland-essey-les-nancy-54.njk | 48.710478,6.248884
+0.1 | Jardiland Saint Malo | Za, La Croix Desilles | 35400 Saint Malo | dogwash-jardiland-saint-malo-35.njk | 48.659675,-1.966952
+0.1 | Ingka Bayonne | 2-4 Avenue du Portou | 64990 Saint-Pierre-d'Irube | P:dogwash-washme-carte-2026-12/dogwash-washme-saint-pierre-d-irube-64.njk | 43.481531,-1.445683
+0.1 | Jardiland Vernouillet | Rue Jean Jaurès | 78540 Vernouillet | dogwash-jardiland-vernouillet-78.njk | 48.975353,1.989827
+0.1 | Jardiland Montaudran | Rue Lucien Servanty | 31400 Toulouse | dogwash-jardiland-toulouse-montaudran-31.njk | 43.56997,1.500082
+0.1 | Jardiland Chauray | 70 Bd Ampère | 79180 CHAURAY | dogwash-jardiland-chauray.njk | 46.33967,-0.38634
+0.1 | Jardiland La Londe | LA PASCALETTE, RD 559 | 83250 LA LONDE LES MAURES | dogwash-jardiland-la-londe-les-maures-83.njk | 43.1284,6.21342
+0.1 | Tom and Co - Chasse | 1620 Avenue Frédéric Mistral | 38670 Chasse-sur-Rhône | dogwash-tomandco-chasse-sur-rhone-38.njk | 45.574567,4.809341
+0.1 | Tom and Co - Auxerre | 10 avenue de worms | 89000 Auxerre | dogwash-tomandco-auxerre-89.njk | 47.813445,3.568325
+0.1 | Jardiland Gueret | 8 Rue Eric Tabarly | 23000  | dogwash-jardiland-gueret-23.njk | 46.18364,1.88625
+0.1 | Jardiland Cesson | 21 Avenue des Peupliers | 35510 Cesson-Sévigné | dogwash-jardiland-cesson-sevigne-35.njk | 48.112224,-1.608653
+0.1 | Tom and Co - Bruay | Rue Christophe Colomb | 62700 Bruay-la-BuissiÃ¨re | dogwash-tomandco-bruay-la-buissiere-62.njk | 50.495991,2.574671
+0.1 | Toutou Douche - Le Coteau | 169 avenue de la libération | 42120 LE COTEAU | dogwash-toutou-douche-le-coteau.njk | 46.020162,4.090544
+0.0 | Tom and Co - Thionville | 1 Rue de l'Equerre | 57100 Thionville | dogwash-tomandco-thionville-57.njk | 49.35641,6.139322
+0.0 | Jardiland Saumur | Giratoire Champs Blanchard | 49400 Distré | dogwash-jardiland-distre-49.njk | 47.230098,-0.123695
+0.0 | Jardiland Cap Malo | Avenue du Phare du Grand Jardin | 35520 La Mézière | dogwash-jardiland-la-meziere-35.njk | 48.200348,-1.728464
+0.0 | Jardiland Saintes | Rue des Capucins | 17100 Saintes | dogwash-jardiland-saintes-17.njk | 45.741906,-0.65867
+0.0 | Jardiland Teste | 650 AV, DE L'EUROPE | 33260 LA TESTE DE BUCH | dogwash-jardiland-la-teste-de-buch.njk | 44.61738,-1.11833
+0.0 | Jardiland Valenciennes | Rue des Vignes | 59174 LA SENTINELLE | dogwash-jardiland-la-sentinelle-59.njk | 50.34542,3.48895
+0.0 | Terranimo La Richa | 11 rue de la Ville Biais | 35780 LA RICHARDAIS | dogwash-terranimo-la-richardais-35.njk | 48.61391,-2.04908
+0.0 | Jardiland Drumettaz | Alleé du Beniet | 73420 DRUMETTAZ CLARAFOND | dogwash-jardiland-drumettaz-clarafond-73.njk | 45.65602,5.91058
+0.0 | Jardiland Chatellerault | 2 Rue Pierre Augustin | 86100 CHATELLERAULT | dogwash-jardiland-chatellerault.njk | 46.83611,0.54433
+0.0 | Jardiland Jouy Metz | Zone Actisud | 57130 Jouy-aux-Arches | dogwash-jardiland-jouy-aux-arches-57.njk | 49.078678,6.099715
+0.0 | Luxy Wash - Six Fours | 696 Avenue Maréchal de Lattre de Tassigny | 83140 Six-Fours-les-Plages | dogwash-six-fours-les-plages.njk | 43.094684,5.836175
+0.0 | Tom and Co - Nimes | 134 Cours Jean Monnet | 30000 NIMES | dogwash-tomandco-nimes-30.njk | 43.816457,4.347831
+0.0 | Jardiland Chateauroux | ZAC CAP SUD, 5 RUE DES TERRES NOIRES | 36250 SAINT MAUR | P:dogwash/dogwash-jardiland-saint-maur-36.njk | 46.78258,1.65206
+0.0 | Tom and Co Boulogne | 13 Rue du Mont Joie | 62280 Saint-Martin-Boulogne | dogwash-tomandco-saint-martin-boulogne-62.njk | 50.731012,1.646033
+0.0 | Wash center - 4 pattes - Chalons en Champagne | 40 Avenue du Président Roosevelt | 51000 Chalons en Champagne | P:dogwash-reseaux-sociaux-2026-12/dogwash-wash-vegas-center-chalons-en-champagne-51.njk | 48.945552,4.378002
+0.0 | Teddy Wash | 58 rue du Rouet | 13006 Marseille | dogwash-teddy-wash-marseille.njk | 43.283124,5.386798

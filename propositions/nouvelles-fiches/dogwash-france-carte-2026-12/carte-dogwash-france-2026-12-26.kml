@@ -1,0 +1,3454 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Emplacement des machines Dogwash</name>
+    <description/>
+    <Style id="icon-1899-0288D1-normal">
+      <IconStyle>
+        <color>ffd18802</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1899-0288D1-highlight">
+      <IconStyle>
+        <color>ffd18802</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1899-0288D1">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1899-0288D1-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1899-0288D1-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Folder>
+      <name>wpsl-export-20260110.xlsx</name>
+      <Placemark>
+        <name>My Doggy Wash</name>
+        <address>89 avenue des poilus</address>
+        <description><![CDATA[address: 89 avenue des poilus<br>city: MARSEILLE.<br>zip: 13013<br>country: France<br>lat: 43.324958<br>lng: 5.455366]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>89 avenue des poilus</value>
+          </Data>
+          <Data name="city">
+            <value>MARSEILLE.</value>
+          </Data>
+          <Data name="zip">
+            <value>13013.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>43.324958</value>
+          </Data>
+          <Data name="lng">
+            <value>5.455366</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Doggybain-Le Cendre</name>
+        <address>Station Service Intermarché Le Cendre</address>
+        <description><![CDATA[address: Station Service Intermarché Le Cendre<br>city: Le Cendre<br>zip: 63670<br>country: France<br>lat: 45.726376<br>lng: 3.18862]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>Station Service Intermarché Le Cendre</value>
+          </Data>
+          <Data name="city">
+            <value>Le Cendre</value>
+          </Data>
+          <Data name="zip">
+            <value>63670.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>45.726376</value>
+          </Data>
+          <Data name="lng">
+            <value>3.18862</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Animaland Ã´ ToulouseÂ </name>
+        <address>23 rue Pierre de Fermat</address>
+        <description><![CDATA[address: 23 rue Pierre de Fermat<br>city: Muret<br>zip: 31600<br>country: France<br>lat: 43.476986<br>lng: 1.332398]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>23 rue Pierre de Fermat</value>
+          </Data>
+          <Data name="city">
+            <value>Muret</value>
+          </Data>
+          <Data name="zip">
+            <value>31600.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>43.476986</value>
+          </Data>
+          <Data name="lng">
+            <value>1.332398</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Jardiland Teste</name>
+        <address><![CDATA[650 AV, DE L'EUROPE]]></address>
+        <description><![CDATA[address: 650 AV, DE L'EUROPE<br>city: LA TESTE DE BUCH<br>zip: 33260<br>country: France<br>lat: 44.61738<br>lng: -1.11833]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value><![CDATA[650 AV, DE L'EUROPE]]></value>
+          </Data>
+          <Data name="city">
+            <value>LA TESTE DE BUCH</value>
+          </Data>
+          <Data name="zip">
+            <value>33260.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>44.61738</value>
+          </Data>
+          <Data name="lng">
+            <value>-1.11833</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Jardiland Trignac St Nazaire</name>
+        <address>ZA de la Savine</address>
+        <description><![CDATA[address: ZA de la Savine<br>city: TRIGNAC<br>zip: 44570<br>country: France<br>lat: 47.29722<br>lng: -2.20866]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>ZA de la Savine</value>
+          </Data>
+          <Data name="city">
+            <value>TRIGNAC</value>
+          </Data>
+          <Data name="zip">
+            <value>44570.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>47.29722</value>
+          </Data>
+          <Data name="lng">
+            <value>-2.20866</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Jardiland Valenciennes</name>
+        <address>Rue des Vignes</address>
+        <description><![CDATA[address: Rue des Vignes<br>city: LA SENTINELLE<br>zip: 59174<br>country: France<br>lat: 50.34542<br>lng: 3.48895]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>Rue des Vignes</value>
+          </Data>
+          <Data name="city">
+            <value>LA SENTINELLE</value>
+          </Data>
+          <Data name="zip">
+            <value>59174.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>50.34542</value>
+          </Data>
+          <Data name="lng">
+            <value>3.48895</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Jardiland Vichy</name>
+        <address>ROUTE DE POURCAIN</address>
+        <description><![CDATA[address: ROUTE DE POURCAIN<br>city: CHARMEIL<br>zip: 3110<br>country: France<br>lat: 46.15955<br>lng: 3.39228]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>ROUTE DE POURCAIN</value>
+          </Data>
+          <Data name="city">
+            <value>CHARMEIL</value>
+          </Data>
+          <Data name="zip">
+            <value>3110.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>46.15955</value>
+          </Data>
+          <Data name="lng">
+            <value>3.39228</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Jardiland Villenave</name>
+        <address>GEANT 2</address>
+        <description><![CDATA[address: GEANT 2<br>city: VILLENAVE D'ORNON<br>zip: 33140<br>country: France<br>lat: 44.77655<br>lng: -0.56006]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>GEANT 2</value>
+          </Data>
+          <Data name="city">
+            <value><![CDATA[VILLENAVE D'ORNON]]></value>
+          </Data>
+          <Data name="zip">
+            <value>33140.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>44.77655</value>
+          </Data>
+          <Data name="lng">
+            <value>-0.56006</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Mag Vert Brest St Pierre</name>
+        <address>Route de saint anne du portzic</address>
+        <description><![CDATA[address: Route de saint anne du portzic<br>city: BREST<br>zip: 29200<br>country: France<br>lat: 48.37391<br>lng: -4.55711]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>Route de saint anne du portzic</value>
+          </Data>
+          <Data name="city">
+            <value>BREST</value>
+          </Data>
+          <Data name="zip">
+            <value>29200.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>48.37391</value>
+          </Data>
+          <Data name="lng">
+            <value>-4.55711</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Noa la Maison des Animaux</name>
+        <address>2 avenue du bout du plessis</address>
+        <description><![CDATA[address: 2 avenue du bout du plessis<br>city: <br>zip: 91700<br>country: France<br>lat: 48.6214<br>lng: 2.34231]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>2 avenue du bout du plessis</value>
+          </Data>
+          <Data name="city">
+            <value/>
+          </Data>
+          <Data name="zip">
+            <value>91700.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>48.6214</value>
+          </Data>
+          <Data name="lng">
+            <value>2.34231</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Noa la Maison des Animaux</name>
+        <address>6 rue henri barbusse</address>
+        <description><![CDATA[address: 6 rue henri barbusse<br>city: LEVALLOIS PERRET<br>zip: 92300<br>country: France<br>lat: 48.89142<br>lng: 2.29019]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>6 rue henri barbusse</value>
+          </Data>
+          <Data name="city">
+            <value>LEVALLOIS PERRET</value>
+          </Data>
+          <Data name="zip">
+            <value>92300.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>48.89142</value>
+          </Data>
+          <Data name="lng">
+            <value>2.29019</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Terranimo La Richa</name>
+        <address>11 rue de la Ville Biais</address>
+        <description><![CDATA[address: 11 rue de la Ville Biais<br>city: LA RICHARDAIS<br>zip: 35780<br>country: France<br>lat: 48.61391<br>lng: -2.04908]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>11 rue de la Ville Biais</value>
+          </Data>
+          <Data name="city">
+            <value>LA RICHARDAIS</value>
+          </Data>
+          <Data name="zip">
+            <value>35780.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>48.61391</value>
+          </Data>
+          <Data name="lng">
+            <value>-2.04908</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Tom and Co - Chinon</name>
+        <address>65 rue goerges guynemer</address>
+        <description><![CDATA[address: 65 rue goerges guynemer<br>city: CHINON<br>zip: 37500<br>country: France<br>lat: 47.18197<br>lng: 0.26637]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>65 rue goerges guynemer</value>
+          </Data>
+          <Data name="city">
+            <value>CHINON</value>
+          </Data>
+          <Data name="zip">
+            <value>37500.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>47.18197</value>
+          </Data>
+          <Data name="lng">
+            <value>0.26637</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Tom and Co - Dunkerque</name>
+        <address>Rue du Kruysbellaert</address>
+        <description><![CDATA[address: Rue du Kruysbellaert<br>city: DUNKERQUE<br>zip: 59640<br>country: France<br>lat: 51.021<br>lng: 2.31942]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>Rue du Kruysbellaert</value>
+          </Data>
+          <Data name="city">
+            <value>DUNKERQUE</value>
+          </Data>
+          <Data name="zip">
+            <value>59640.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>51.021</value>
+          </Data>
+          <Data name="lng">
+            <value>2.31942</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Tom and Co - Perpignan</name>
+        <address><![CDATA[1221 Avenue d'Espagne]]></address>
+        <description><![CDATA[address: 1221 Avenue d'Espagne<br>city: PERPIGNAN<br>zip: 66000<br>country: France<br>lat: 42.67839<br>lng: 2.89201]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value><![CDATA[1221 Avenue d'Espagne]]></value>
+          </Data>
+          <Data name="city">
+            <value>PERPIGNAN</value>
+          </Data>
+          <Data name="zip">
+            <value>66000.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>42.67839</value>
+          </Data>
+          <Data name="lng">
+            <value>2.89201</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Tom and Co - Saumur</name>
+        <address>ZAC du Champs Blanchard</address>
+        <description><![CDATA[address: ZAC du Champs Blanchard<br>city: DISTRE<br>zip: 49400<br>country: France<br>lat: 47.18215<br>lng: 0.26636]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>ZAC du Champs Blanchard</value>
+          </Data>
+          <Data name="city">
+            <value>DISTRE</value>
+          </Data>
+          <Data name="zip">
+            <value>49400.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>47.18215</value>
+          </Data>
+          <Data name="lng">
+            <value>0.26636</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Croq 85</name>
+        <address>Za la Josephine</address>
+        <description><![CDATA[address: Za la Josephine<br>city: ST CHRISTOPHE DU LIGNERON<br>zip: 85670<br>country: France<br>lat: 46.82022<br>lng: -1.76743]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>Za la Josephine</value>
+          </Data>
+          <Data name="city">
+            <value>ST CHRISTOPHE DU LIGNERON</value>
+          </Data>
+          <Data name="zip">
+            <value>85670.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>46.82022</value>
+          </Data>
+          <Data name="lng">
+            <value>-1.76743</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Dog and Coiff</name>
+        <address>1 Rond point des alouettes</address>
+        <description><![CDATA[address: 1 Rond point des alouettes<br>city: MIMIZAN<br>zip: 40200<br>country: France<br>lat: 44.2066<br>lng: -1.23189]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>1 Rond point des alouettes</value>
+          </Data>
+          <Data name="city">
+            <value>MIMIZAN</value>
+          </Data>
+          <Data name="zip">
+            <value>40200.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>44.2066</value>
+          </Data>
+          <Data name="lng">
+            <value>-1.23189</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Jardiland Drumettaz</name>
+        <address>Alleé du Beniet</address>
+        <description><![CDATA[address: Alleé du Beniet<br>city: DRUMETTAZ CLARAFOND<br>zip: 73420<br>country: France<br>lat: 45.65602<br>lng: 5.91058]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>Alleé du Beniet</value>
+          </Data>
+          <Data name="city">
+            <value>DRUMETTAZ CLARAFOND</value>
+          </Data>
+          <Data name="zip">
+            <value>73420.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>45.65602</value>
+          </Data>
+          <Data name="lng">
+            <value>5.91058</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Jardiland Artigues</name>
+        <address><![CDATA[26 - 34 av de l'ile de France]]></address>
+        <description><![CDATA[address: 26 - 34 av de l'ile de France<br>city: ARTIGUES PRES BORDEAUX<br>zip: 33370<br>country: France<br>lat: 44.84425<br>lng: -0.49719]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value><![CDATA[26 - 34 av de l'ile de France]]></value>
+          </Data>
+          <Data name="city">
+            <value>ARTIGUES PRES BORDEAUX</value>
+          </Data>
+          <Data name="zip">
+            <value>33370.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>44.84425</value>
+          </Data>
+          <Data name="lng">
+            <value>-0.49719</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Jardiland Chartres Barjouville</name>
+        <address>RD 910</address>
+        <description><![CDATA[address: RD 910<br>city: BARJOUVILLE<br>zip: 28630<br>country: France<br>lat: 48.41161<br>lng: 1.46094]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>RD 910</value>
+          </Data>
+          <Data name="city">
+            <value>BARJOUVILLE</value>
+          </Data>
+          <Data name="zip">
+            <value>28630.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>48.41161</value>
+          </Data>
+          <Data name="lng">
+            <value>1.46094</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Jardiland Chateauroux</name>
+        <address>ZAC CAP SUD, 5 RUE DES TERRES NOIRES</address>
+        <description><![CDATA[address: ZAC CAP SUD, 5 RUE DES TERRES NOIRES<br>city: SAINT MAUR<br>zip: 36250<br>country: France<br>lat: 46.78258<br>lng: 1.65206]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>ZAC CAP SUD, 5 RUE DES TERRES NOIRES</value>
+          </Data>
+          <Data name="city">
+            <value>SAINT MAUR</value>
+          </Data>
+          <Data name="zip">
+            <value>36250.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>46.78258</value>
+          </Data>
+          <Data name="lng">
+            <value>1.65206</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Jardiland Chatellerault</name>
+        <description><![CDATA[address: 2 Rue Pierre Augustin<br>city: CHATELLERAULT<br>zip: 86100<br>country: France<br>lat: 46.83611<br>lng: 0.54433]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>2 Rue Pierre Augustin</value>
+          </Data>
+          <Data name="city">
+            <value>CHATELLERAULT</value>
+          </Data>
+          <Data name="zip">
+            <value>86100.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>46.83611</value>
+          </Data>
+          <Data name="lng">
+            <value>0.54433</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            0.544343,46.836079,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Jardiland Chauray</name>
+        <address>70 Bd Ampère</address>
+        <description><![CDATA[address: 70 Bd Ampère<br>city: CHAURAY<br>zip: 79180<br>country: France<br>lat: 46.33967<br>lng: -0.38634]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>70 Bd Ampère</value>
+          </Data>
+          <Data name="city">
+            <value>CHAURAY</value>
+          </Data>
+          <Data name="zip">
+            <value>79180.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>46.33967</value>
+          </Data>
+          <Data name="lng">
+            <value>-0.38634</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Jardiland Compiegne</name>
+        <address>C,C, de Jaux-Venette, 664 Av, Jean Moulin</address>
+        <description><![CDATA[address: C,C, de Jaux-Venette, 664 Av, Jean Moulin<br>city: JAUX<br>zip: 60880<br>country: France<br>lat: 49.40881<br>lng: 2.77354]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>C,C, de Jaux-Venette, 664 Av, Jean Moulin</value>
+          </Data>
+          <Data name="city">
+            <value>JAUX</value>
+          </Data>
+          <Data name="zip">
+            <value>60880.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>49.40881</value>
+          </Data>
+          <Data name="lng">
+            <value>2.77354</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Jardiland Dadonville</name>
+        <address>Porte du Gatinais</address>
+        <description><![CDATA[address: Porte du Gatinais<br>city: DADONVILLE<br>zip: 45300<br>country: France<br>lat: 48.16141<br>lng: 2.25823]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>Porte du Gatinais</value>
+          </Data>
+          <Data name="city">
+            <value>DADONVILLE</value>
+          </Data>
+          <Data name="zip">
+            <value>45300.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>48.16141</value>
+          </Data>
+          <Data name="lng">
+            <value>2.25823</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Jardiland Dieppe</name>
+        <address>55 Route de Paris</address>
+        <description><![CDATA[address: 55 Route de Paris<br>city: SAINT AUBIN SUR SCIE<br>zip: 76550<br>country: France<br>lat: 49.89394<br>lng: 1.07808]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>55 Route de Paris</value>
+          </Data>
+          <Data name="city">
+            <value>SAINT AUBIN SUR SCIE</value>
+          </Data>
+          <Data name="zip">
+            <value>76550.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>49.89394</value>
+          </Data>
+          <Data name="lng">
+            <value>1.07808</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Jardiland Gometz</name>
+        <address>1 rue du fromenteau, ZAC du haut des vignes</address>
+        <description><![CDATA[address: 1 rue du fromenteau, ZAC du haut des vignes<br>city: GOMETZ LE CHATEL<br>zip: 91940<br>country: France<br>lat: 48.67886<br>lng: 2.1332]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>1 rue du fromenteau, ZAC du haut des vignes</value>
+          </Data>
+          <Data name="city">
+            <value>GOMETZ LE CHATEL</value>
+          </Data>
+          <Data name="zip">
+            <value>91940.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>48.67886</value>
+          </Data>
+          <Data name="lng">
+            <value>2.1332</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Jardiland Gueret</name>
+        <address>8 Rue Eric Tabarly</address>
+        <description><![CDATA[address: 8 Rue Eric Tabarly<br>city: <br>zip: 23000<br>country: France<br>lat: 46.18364<br>lng: 1.88625]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>8 Rue Eric Tabarly</value>
+          </Data>
+          <Data name="city">
+            <value/>
+          </Data>
+          <Data name="zip">
+            <value>23000.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>46.18364</value>
+          </Data>
+          <Data name="lng">
+            <value>1.88625</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Jardiland La Londe</name>
+        <address>LA PASCALETTE, RD 559</address>
+        <description><![CDATA[address: LA PASCALETTE, RD 559<br>city: LA LONDE LES MAURES<br>zip: 83250<br>country: France<br>lat: 43.1284<br>lng: 6.21342]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>LA PASCALETTE, RD 559</value>
+          </Data>
+          <Data name="city">
+            <value>LA LONDE LES MAURES</value>
+          </Data>
+          <Data name="zip">
+            <value>83250.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>43.1284</value>
+          </Data>
+          <Data name="lng">
+            <value>6.21342</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Jardiland Laval</name>
+        <description><![CDATA[address: Bd Louis armand<br>city: SAINT BERTHEVIN<br>zip: 53940<br>country: France<br>lat: <br>lng: ]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>Bd Louis armand</value>
+          </Data>
+          <Data name="city">
+            <value>SAINT BERTHEVIN</value>
+          </Data>
+          <Data name="zip">
+            <value>53940.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value/>
+          </Data>
+          <Data name="lng">
+            <value/>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -0.8044625,48.0668792,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Jardiland Niort</name>
+        <address>12 ROUTE DE LA ROCHELLE</address>
+        <description><![CDATA[address: 12 ROUTE DE LA ROCHELLE<br>city: BESSINES<br>zip: 79000<br>country: France<br>lat: 46.30611<br>lng: -0.48863]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>12 ROUTE DE LA ROCHELLE</value>
+          </Data>
+          <Data name="city">
+            <value>BESSINES</value>
+          </Data>
+          <Data name="zip">
+            <value>79000.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>46.30611</value>
+          </Data>
+          <Data name="lng">
+            <value>-0.48863</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Jardiland Soissons</name>
+        <address>Allee des platanes</address>
+        <description><![CDATA[address: Allee des platanes<br>city: SOISSONS<br>zip: 2200<br>country: France<br>lat: 49.35978<br>lng: 3.31705]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>Allee des platanes</value>
+          </Data>
+          <Data name="city">
+            <value>SOISSONS</value>
+          </Data>
+          <Data name="zip">
+            <value>2200.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>49.35978</value>
+          </Data>
+          <Data name="lng">
+            <value>3.31705</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Jardiland St Clement</name>
+        <address>Rue Saint-Colombe</address>
+        <description><![CDATA[address: Rue Saint-Colombe<br>city: SAINT-CLEMENT<br>zip: 89100<br>country: France<br>lat: 48.22409<br>lng: 3.28367]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>Rue Saint-Colombe</value>
+          </Data>
+          <Data name="city">
+            <value>SAINT-CLEMENT</value>
+          </Data>
+          <Data name="zip">
+            <value>89100.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>48.22409</value>
+          </Data>
+          <Data name="lng">
+            <value>3.28367</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Autoclean</name>
+        <address>3 rue du Mesnil, Livraison AS Auto</address>
+        <description><![CDATA[address: 3 rue du Mesnil, Livraison AS Auto<br>city: ROINVILLE<br>zip: 91410<br>country: France<br>lat: 48.53318<br>lng: 2.05456]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>3 rue du Mesnil, Livraison AS Auto</value>
+          </Data>
+          <Data name="city">
+            <value>ROINVILLE</value>
+          </Data>
+          <Data name="zip">
+            <value>91410.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>48.53318</value>
+          </Data>
+          <Data name="lng">
+            <value>2.05456</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>My Dogwash Marseille</name>
+        <address>5 Boulevard du Maréchal Koenig</address>
+        <description><![CDATA[address: 5 Boulevard du Maréchal Koenig<br>city: Marseille<br>zip: 13009<br>country: France<br>lat: 43.244218<br>lng: 5.410763]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>5 Boulevard du Maréchal Koenig</value>
+          </Data>
+          <Data name="city">
+            <value>Marseille</value>
+          </Data>
+          <Data name="zip">
+            <value>13009.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>43.244218</value>
+          </Data>
+          <Data name="lng">
+            <value>5.410763</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>GAMM VERT - Dagneux</name>
+        <description><![CDATA[address: Allee des Princes - Parc d'ActivitéTerre Des Princes<br>city: Dagneux<br>zip: 1120<br>country: France<br>lat: 45.84671<br>lng: 5.067577]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value><![CDATA[Allee des Princes - Parc d'ActivitéTerre Des Princes]]></value>
+          </Data>
+          <Data name="city">
+            <value>Dagneux</value>
+          </Data>
+          <Data name="zip">
+            <value>1120.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>45.84671</value>
+          </Data>
+          <Data name="lng">
+            <value>5.067577</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            5.0670101,45.8464361,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Rosy Clean - St Cannat</name>
+        <address>507 AV DE L EUROPE</address>
+        <description><![CDATA[address: 507 AV DE L EUROPE<br>city: SAINT-CANNAT<br>zip: 13760<br>country: France<br>lat: 43.613<br>lng: 5.319]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>507 AV DE L EUROPE</value>
+          </Data>
+          <Data name="city">
+            <value>SAINT-CANNAT</value>
+          </Data>
+          <Data name="zip">
+            <value>13760.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>43.613</value>
+          </Data>
+          <Data name="lng">
+            <value>5.319</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Jardiland Essey Nancy</name>
+        <address>24 Rue des Tarbes</address>
+        <description><![CDATA[address: 24 Rue des Tarbes<br>city: Essey-lÃ¨s-Nancy<br>zip: 54270<br>country: France<br>lat: 48.710478<br>lng: 6.248884]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>24 Rue des Tarbes</value>
+          </Data>
+          <Data name="city">
+            <value>Essey-lÃ¨s-Nancy</value>
+          </Data>
+          <Data name="zip">
+            <value>54270.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>48.710478</value>
+          </Data>
+          <Data name="lng">
+            <value>6.248884</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Jardiland Jouy Metz</name>
+        <address>Zone Actisud</address>
+        <description><![CDATA[address: Zone Actisud<br>city: Jouy-aux-Arches<br>zip: 57130<br>country: France<br>lat: 49.078678<br>lng: 6.099715]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>Zone Actisud</value>
+          </Data>
+          <Data name="city">
+            <value>Jouy-aux-Arches</value>
+          </Data>
+          <Data name="zip">
+            <value>57130.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>49.078678</value>
+          </Data>
+          <Data name="lng">
+            <value>6.099715</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Ingka Bayonne</name>
+        <address>2-4 Avenue du Portou</address>
+        <description><![CDATA[address: 2-4 Avenue du Portou<br>city: Saint-Pierre-d'Irube<br>zip: 64990<br>country: France<br>lat: 43.481531<br>lng: -1.445683]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>2-4 Avenue du Portou</value>
+          </Data>
+          <Data name="city">
+            <value><![CDATA[Saint-Pierre-d'Irube]]></value>
+          </Data>
+          <Data name="zip">
+            <value>64990.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>43.481531</value>
+          </Data>
+          <Data name="lng">
+            <value>-1.445683</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Tom and Co Boulogne</name>
+        <address>13 Rue du Mont Joie</address>
+        <description><![CDATA[address: 13 Rue du Mont Joie<br>city: Saint-Martin-Boulogne<br>zip: 62280<br>country: France<br>lat: 50.731012<br>lng: 1.646033]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>13 Rue du Mont Joie</value>
+          </Data>
+          <Data name="city">
+            <value>Saint-Martin-Boulogne</value>
+          </Data>
+          <Data name="zip">
+            <value>62280.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>50.731012</value>
+          </Data>
+          <Data name="lng">
+            <value>1.646033</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>E.Leclerc St Louis</name>
+        <address>1 Rue de Séville</address>
+        <description><![CDATA[address: 1 Rue de Séville<br>city: Saint-Louis<br>zip: 68300<br>country: France<br>lat: 47.605745<br>lng: 7.54094]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>1 Rue de Séville</value>
+          </Data>
+          <Data name="city">
+            <value>Saint-Louis</value>
+          </Data>
+          <Data name="zip">
+            <value>68300.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>47.605745</value>
+          </Data>
+          <Data name="lng">
+            <value>7.54094</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>E.Leclerc Blain</name>
+        <address><![CDATA[6 Route de l'Isac]]></address>
+        <description><![CDATA[address: 6 Route de l'Isac<br>city: Blain<br>zip: 44130<br>country: France<br>lat: 47.476176<br>lng: -1.753242]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value><![CDATA[6 Route de l'Isac]]></value>
+          </Data>
+          <Data name="city">
+            <value>Blain</value>
+          </Data>
+          <Data name="zip">
+            <value>44130.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>47.476176</value>
+          </Data>
+          <Data name="lng">
+            <value>-1.753242</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>E.Leclerc Langon</name>
+        <address>Centre Commercial</address>
+        <description><![CDATA[address: Centre Commercial<br>city: Langon<br>zip: 33210<br>country: France<br>lat: 44.543681<br>lng: -0.253474]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>Centre Commercial</value>
+          </Data>
+          <Data name="city">
+            <value>Langon</value>
+          </Data>
+          <Data name="zip">
+            <value>33210.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>44.543681</value>
+          </Data>
+          <Data name="lng">
+            <value>-0.253474</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Tom and Co Vilvoorde</name>
+        <address>Mechelsesteenweg 40/b2</address>
+        <description><![CDATA[address: Mechelsesteenweg 40/b2<br>city: Vilvoorde<br>zip: 1800<br>country: Belgique<br>lat: 50.932286<br>lng: 4.424453]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>Mechelsesteenweg 40/b2</value>
+          </Data>
+          <Data name="city">
+            <value>Vilvoorde</value>
+          </Data>
+          <Data name="zip">
+            <value>1800.0</value>
+          </Data>
+          <Data name="country">
+            <value>Belgique</value>
+          </Data>
+          <Data name="lat">
+            <value>50.932286</value>
+          </Data>
+          <Data name="lng">
+            <value>4.424453</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Desjardins Trouville</name>
+        <address>84 Route de Fauville</address>
+        <description><![CDATA[address: 84 Route de Fauville<br>city: Trouville Alliquerville<br>zip: 76210<br>country: France<br>lat: 49.595979<br>lng: 0.595854]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>84 Route de Fauville</value>
+          </Data>
+          <Data name="city">
+            <value>Trouville Alliquerville</value>
+          </Data>
+          <Data name="zip">
+            <value>76210.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>49.595979</value>
+          </Data>
+          <Data name="lng">
+            <value>0.595854</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Tom and Co - Tubize</name>
+        <address>Rue de la Déportation 34</address>
+        <description><![CDATA[address: Rue de la Déportation 34<br>city: Tubize<br>zip: 1480<br>country: Belgique<br>lat: 50.692961<br>lng: 4.208354]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>Rue de la Déportation 34</value>
+          </Data>
+          <Data name="city">
+            <value>Tubize</value>
+          </Data>
+          <Data name="zip">
+            <value>1480.0</value>
+          </Data>
+          <Data name="country">
+            <value>Belgique</value>
+          </Data>
+          <Data name="lat">
+            <value>50.692961</value>
+          </Data>
+          <Data name="lng">
+            <value>4.208354</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Tom and Co - Bruay</name>
+        <address>Rue Christophe Colomb</address>
+        <description><![CDATA[address: Rue Christophe Colomb<br>city: Bruay-la-BuissiÃ¨re<br>zip: 62700<br>country: France<br>lat: 50.495991<br>lng: 2.574671]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>Rue Christophe Colomb</value>
+          </Data>
+          <Data name="city">
+            <value>Bruay-la-BuissiÃ¨re</value>
+          </Data>
+          <Data name="zip">
+            <value>62700.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>50.495991</value>
+          </Data>
+          <Data name="lng">
+            <value>2.574671</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Jardiland Lieusaint</name>
+        <address><![CDATA[1 Allée de l'air du Temps]]></address>
+        <description><![CDATA[address: 1 Allée de l'air du Temps<br>city: Lieusaint<br>zip: 77127<br>country: France<br>lat: 48.618221<br>lng: 2.55162]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value><![CDATA[1 Allée de l'air du Temps]]></value>
+          </Data>
+          <Data name="city">
+            <value>Lieusaint</value>
+          </Data>
+          <Data name="zip">
+            <value>77127.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>48.618221</value>
+          </Data>
+          <Data name="lng">
+            <value>2.55162</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Tom and Co Nivelles</name>
+        <address>Avenue du Centenaire 36</address>
+        <description><![CDATA[address: Avenue du Centenaire 36<br>city: Nivelles<br>zip: 1400<br>country: Belgique<br>lat: 50.593995<br>lng: 4.335636]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>Avenue du Centenaire 36</value>
+          </Data>
+          <Data name="city">
+            <value>Nivelles</value>
+          </Data>
+          <Data name="zip">
+            <value>1400.0</value>
+          </Data>
+          <Data name="country">
+            <value>Belgique</value>
+          </Data>
+          <Data name="lat">
+            <value>50.593995</value>
+          </Data>
+          <Data name="lng">
+            <value>4.335636</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Occi'Vet - Clinique vétérinaire de Bessières]]></name>
+        <address>657 Route de Montauban,</address>
+        <description><![CDATA[address: 657 Route de Montauban,<br>city: BessiÃ¨res<br>zip: 31660<br>country: France<br>lat: 43.800836<br>lng: 1.594976]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>657 Route de Montauban,</value>
+          </Data>
+          <Data name="city">
+            <value>BessiÃ¨res</value>
+          </Data>
+          <Data name="zip">
+            <value>31660.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>43.800836</value>
+          </Data>
+          <Data name="lng">
+            <value>1.594976</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Bubble'Mousse - Sion]]></name>
+        <address>Route des iles  22</address>
+        <description><![CDATA[address: Route des iles  22<br>city: Sion<br>zip: 1950<br>country: Suisse<br>lat: 46.218221<br>lng: 7.342829]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>Route des iles  22</value>
+          </Data>
+          <Data name="city">
+            <value>Sion</value>
+          </Data>
+          <Data name="zip">
+            <value>1950.0</value>
+          </Data>
+          <Data name="country">
+            <value>Suisse</value>
+          </Data>
+          <Data name="lat">
+            <value>46.218221</value>
+          </Data>
+          <Data name="lng">
+            <value>7.342829</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Gamm Vert - Villaine sous bois</name>
+        <address>Route de Viarmes</address>
+        <description><![CDATA[address: Route de Viarmes<br>city: Villaines-sous-Bois<br>zip: 95570<br>country: France<br>lat: 49.07471<br>lng: 2.345356]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>Route de Viarmes</value>
+          </Data>
+          <Data name="city">
+            <value>Villaines-sous-Bois</value>
+          </Data>
+          <Data name="zip">
+            <value>95570.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>49.07471</value>
+          </Data>
+          <Data name="lng">
+            <value>2.345356</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Tom and Co Marcinelle</name>
+        <address>Avenue de Philippeville 223</address>
+        <description><![CDATA[address: Avenue de Philippeville 223<br>city: Charleroi<br>zip: 6001<br>country: Belgique<br>lat: 50.395838<br>lng: 4.457105]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>Avenue de Philippeville 223</value>
+          </Data>
+          <Data name="city">
+            <value>Charleroi</value>
+          </Data>
+          <Data name="zip">
+            <value>6001.0</value>
+          </Data>
+          <Data name="country">
+            <value>Belgique</value>
+          </Data>
+          <Data name="lat">
+            <value>50.395838</value>
+          </Data>
+          <Data name="lng">
+            <value>4.457105</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Jardiland St Pierre</name>
+        <address>1671 avenue du président John Kennedy</address>
+        <description><![CDATA[address: 1671 avenue du président John Kennedy<br>city: Saint Pierre Du Mont<br>zip: 40280<br>country: France<br>lat: 43.873553<br>lng: -0.490713]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>1671 avenue du président John Kennedy</value>
+          </Data>
+          <Data name="city">
+            <value>Saint Pierre Du Mont</value>
+          </Data>
+          <Data name="zip">
+            <value>40280.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>43.873553</value>
+          </Data>
+          <Data name="lng">
+            <value>-0.490713</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Tom and Co Dour</name>
+        <address><![CDATA[Rue d'Elouges 106]]></address>
+        <description><![CDATA[address: Rue d'Elouges 106<br>city: Dour<br>zip: 7370<br>country: Belgique<br>lat: 50.39687<br>lng: 3.768026]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value><![CDATA[Rue d'Elouges 106]]></value>
+          </Data>
+          <Data name="city">
+            <value>Dour</value>
+          </Data>
+          <Data name="zip">
+            <value>7370.0</value>
+          </Data>
+          <Data name="country">
+            <value>Belgique</value>
+          </Data>
+          <Data name="lat">
+            <value>50.39687</value>
+          </Data>
+          <Data name="lng">
+            <value>3.768026</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Tom and Co Chatelineau</name>
+        <address>Rue du Corbeau 8</address>
+        <description><![CDATA[address: Rue du Corbeau 8<br>city: Charleroi<br>zip: 6200<br>country: Belgique<br>lat: 50.412596<br>lng: 4.494718]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>Rue du Corbeau 8</value>
+          </Data>
+          <Data name="city">
+            <value>Charleroi</value>
+          </Data>
+          <Data name="zip">
+            <value>6200.0</value>
+          </Data>
+          <Data name="country">
+            <value>Belgique</value>
+          </Data>
+          <Data name="lat">
+            <value>50.412596</value>
+          </Data>
+          <Data name="lng">
+            <value>4.494718</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Tom and Co - Thionville</name>
+        <address><![CDATA[1 Rue de l'Equerre]]></address>
+        <description><![CDATA[address: 1 Rue de l'Equerre<br>city: Thionville<br>zip: 57100<br>country: France<br>lat: 49.356410<br>lng: 6.139322]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value><![CDATA[1 Rue de l'Equerre]]></value>
+          </Data>
+          <Data name="city">
+            <value>Thionville</value>
+          </Data>
+          <Data name="zip">
+            <value>57100.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>49.356410</value>
+          </Data>
+          <Data name="lng">
+            <value>6.139322</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Luxy Wash - Six Fours</name>
+        <address>696 Avenue Maréchal de Lattre de Tassigny</address>
+        <description><![CDATA[address: 696 Avenue Maréchal de Lattre de Tassigny<br>city: Six-Fours-les-Plages<br>zip: 83140<br>country: France<br>lat: 43.094684<br>lng: 5.836175]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>696 Avenue Maréchal de Lattre de Tassigny</value>
+          </Data>
+          <Data name="city">
+            <value>Six-Fours-les-Plages</value>
+          </Data>
+          <Data name="zip">
+            <value>83140.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>43.094684</value>
+          </Data>
+          <Data name="lng">
+            <value>5.836175</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Wash center - 4 pattes - Chalons en Champagne</name>
+        <address>40 Avenue du Président Roosevelt</address>
+        <description><![CDATA[address: 40 Avenue du Président Roosevelt<br>city: Chalons en Champagne<br>zip: 51000<br>country: France<br>lat: 48.945552<br>lng: 4.378002]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>40 Avenue du Président Roosevelt</value>
+          </Data>
+          <Data name="city">
+            <value>Chalons en Champagne</value>
+          </Data>
+          <Data name="zip">
+            <value>51000.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>48.945552</value>
+          </Data>
+          <Data name="lng">
+            <value>4.378002</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Centre Auto Lavage</name>
+        <address>1 avenue André Bourvil</address>
+        <description><![CDATA[address: 1 avenue André Bourvil<br>city: TINQUEUX<br>zip: 51430<br>country: France<br>lat: 49.250046<br>lng: 3.976618]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>1 avenue André Bourvil</value>
+          </Data>
+          <Data name="city">
+            <value>TINQUEUX</value>
+          </Data>
+          <Data name="zip">
+            <value>51430.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>49.250046</value>
+          </Data>
+          <Data name="lng">
+            <value>3.976618</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Jardiland La Roche</name>
+        <address>Rue Claude Chappe</address>
+        <description><![CDATA[address: Rue Claude Chappe<br>city: La Roche sur Yon<br>zip: 85000<br>country: France<br>lat: 46.705296<br>lng: -1.431309]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>Rue Claude Chappe</value>
+          </Data>
+          <Data name="city">
+            <value>La Roche sur Yon</value>
+          </Data>
+          <Data name="zip">
+            <value>85000.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>46.705296</value>
+          </Data>
+          <Data name="lng">
+            <value>-1.431309</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Pat a plume</name>
+        <address>ZAE les maselettes</address>
+        <description><![CDATA[address: ZAE les maselettes<br>city: Thézan-lès-Béziers<br>zip: 34490<br>country: France<br>lat: 43.421098<br>lng: 3.162528]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>ZAE les maselettes</value>
+          </Data>
+          <Data name="city">
+            <value>Thézan-lès-Béziers</value>
+          </Data>
+          <Data name="zip">
+            <value>34490.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>43.421098</value>
+          </Data>
+          <Data name="lng">
+            <value>3.162528</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Arkanin</name>
+        <address>3 Rue pierre Moyon</address>
+        <description><![CDATA[address: 3 Rue pierre Moyon<br>city: LUSIGNAN<br>zip: 86600<br>country: France<br>lat: 46.428117<br>lng: 0.113976]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>3 Rue pierre Moyon</value>
+          </Data>
+          <Data name="city">
+            <value>LUSIGNAN</value>
+          </Data>
+          <Data name="zip">
+            <value>86600.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>46.428117</value>
+          </Data>
+          <Data name="lng">
+            <value>0.113976</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Tom and Co - Genk</name>
+        <address>Hasseltweg 193</address>
+        <description><![CDATA[address: Hasseltweg 193<br>city: Genk<br>zip: 3600<br>country: Belgique<br>lat: 50.960714<br>lng: 5.454714]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>Hasseltweg 193</value>
+          </Data>
+          <Data name="city">
+            <value>Genk</value>
+          </Data>
+          <Data name="zip">
+            <value>3600.0</value>
+          </Data>
+          <Data name="country">
+            <value>Belgique</value>
+          </Data>
+          <Data name="lat">
+            <value>50.960714</value>
+          </Data>
+          <Data name="lng">
+            <value>5.454714</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Tom and Co Trignac - St Nazaire</name>
+        <address>Rue des Aigrettes</address>
+        <description><![CDATA[address: Rue des Aigrettes<br>city: Trignac<br>zip: 44570<br>country: France<br>lat: 47.292784<br>lng: -2.210538]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>Rue des Aigrettes</value>
+          </Data>
+          <Data name="city">
+            <value>Trignac</value>
+          </Data>
+          <Data name="zip">
+            <value>44570.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>47.292784</value>
+          </Data>
+          <Data name="lng">
+            <value>-2.210538</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Tom and Co - Buchelay</name>
+        <address>Rue des lots</address>
+        <description><![CDATA[address: Rue des lots<br>city: Buchelay<br>zip: 78200<br>country: France<br>lat: 48.987236<br>lng: 1.670544]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>Rue des lots</value>
+          </Data>
+          <Data name="city">
+            <value>Buchelay</value>
+          </Data>
+          <Data name="zip">
+            <value>78200.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>48.987236</value>
+          </Data>
+          <Data name="lng">
+            <value>1.670544</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Jardiland Saumur</name>
+        <address>Giratoire Champs Blanchard</address>
+        <description><![CDATA[address: Giratoire Champs Blanchard<br>city: Distré<br>zip: 49400<br>country: France<br>lat: 47.230098<br>lng: -0.123695]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>Giratoire Champs Blanchard</value>
+          </Data>
+          <Data name="city">
+            <value>Distré</value>
+          </Data>
+          <Data name="zip">
+            <value>49400.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>47.230098</value>
+          </Data>
+          <Data name="lng">
+            <value>-0.123695</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Tom and Co - Mouscron</name>
+        <address>Avenue Wolfgang Amadeus Mozart 14b</address>
+        <description><![CDATA[address: Avenue Wolfgang Amadeus Mozart 14b<br>city: Mouscron<br>zip: 7700<br>country: Belgique<br>lat: 50.730675<br>lng: 3.206924]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>Avenue Wolfgang Amadeus Mozart 14b</value>
+          </Data>
+          <Data name="city">
+            <value>Mouscron</value>
+          </Data>
+          <Data name="zip">
+            <value>7700.0</value>
+          </Data>
+          <Data name="country">
+            <value>Belgique</value>
+          </Data>
+          <Data name="lat">
+            <value>50.730675</value>
+          </Data>
+          <Data name="lng">
+            <value>3.206924</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Tom and Co - Givet</name>
+        <address>Route de Beauraing</address>
+        <description><![CDATA[address: Route de Beauraing<br>city: Givet<br>zip: 8600<br>country: France<br>lat: 50.134383<br>lng: 4.851990]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>Route de Beauraing</value>
+          </Data>
+          <Data name="city">
+            <value>Givet</value>
+          </Data>
+          <Data name="zip">
+            <value>8600.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>50.134383</value>
+          </Data>
+          <Data name="lng">
+            <value>4.851990</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Aqua'nimal]]></name>
+        <address><![CDATA[7 Boulevard de l'Europe]]></address>
+        <description><![CDATA[address: 7 Boulevard de l'Europe<br>city: Haudainville<br>zip: 55100<br>country: France<br>lat: 49.140927<br>lng: 5.409106]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value><![CDATA[7 Boulevard de l'Europe]]></value>
+          </Data>
+          <Data name="city">
+            <value>Haudainville</value>
+          </Data>
+          <Data name="zip">
+            <value>55100.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>49.140927</value>
+          </Data>
+          <Data name="lng">
+            <value>5.409106</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>E.Leclerc Le Pian</name>
+        <address>Route de Pauillac</address>
+        <description><![CDATA[address: Route de Pauillac<br>city: Le Pian-Médoc<br>zip: 33290<br>country: France<br>lat: 44.956538<br>lng: -0.626725]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>Route de Pauillac</value>
+          </Data>
+          <Data name="city">
+            <value>Le Pian-Médoc</value>
+          </Data>
+          <Data name="zip">
+            <value>33290.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>44.956538</value>
+          </Data>
+          <Data name="lng">
+            <value>-0.626725</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Clinique Vétérinaire des Remparts</name>
+        <address>11 bld du general de gaulle</address>
+        <description><![CDATA[address: 11 bld du general de gaulle<br>city: GUERANDE<br>zip: 44350<br>country: France<br>lat: 47.331148<br>lng: -2.432058]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>11 bld du general de gaulle</value>
+          </Data>
+          <Data name="city">
+            <value>GUERANDE</value>
+          </Data>
+          <Data name="zip">
+            <value>44350.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>47.331148</value>
+          </Data>
+          <Data name="lng">
+            <value>-2.432058</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Tom and Co - Bergues Quaedypre</name>
+        <address>27 Fbg de Cassel</address>
+        <description><![CDATA[address: 27 Fbg de Cassel<br>city: QuaÃ«dypre<br>zip: 59380<br>country: France<br>lat: 50.954295<br>lng: 2.435144]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>27 Fbg de Cassel</value>
+          </Data>
+          <Data name="city">
+            <value>QuaÃ«dypre</value>
+          </Data>
+          <Data name="zip">
+            <value>59380.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>50.954295</value>
+          </Data>
+          <Data name="lng">
+            <value>2.435144</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Tom and Co Bultia</name>
+        <address>Rue Neuve 182</address>
+        <description><![CDATA[address: Rue Neuve 182<br>city: Gerpinnes<br>zip: 6280<br>country: Belgique<br>lat: 50.346296<br>lng: 4.472077]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>Rue Neuve 182</value>
+          </Data>
+          <Data name="city">
+            <value>Gerpinnes</value>
+          </Data>
+          <Data name="zip">
+            <value>6280.0</value>
+          </Data>
+          <Data name="country">
+            <value>Belgique</value>
+          </Data>
+          <Data name="lat">
+            <value>50.346296</value>
+          </Data>
+          <Data name="lng">
+            <value>4.472077</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Tom and Co - Ghislain</name>
+        <address>Rue Du Sas 87</address>
+        <description><![CDATA[address: Rue Du Sas 87<br>city: Saint-Ghislain<br>zip: 7330<br>country: Belgique<br>lat: 50.455667<br>lng: 3.812696]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>Rue Du Sas 87</value>
+          </Data>
+          <Data name="city">
+            <value>Saint-Ghislain</value>
+          </Data>
+          <Data name="zip">
+            <value>7330.0</value>
+          </Data>
+          <Data name="country">
+            <value>Belgique</value>
+          </Data>
+          <Data name="lat">
+            <value>50.455667</value>
+          </Data>
+          <Data name="lng">
+            <value>3.812696</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Tom and Co - Lanester</name>
+        <description><![CDATA[address: 22 rue de Trudaine<br>city: Lanester<br>zip: 56600<br>country: France<br>lat: <br>lng: ]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>22 rue de Trudaine</value>
+          </Data>
+          <Data name="city">
+            <value>Lanester</value>
+          </Data>
+          <Data name="zip">
+            <value>56600.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value/>
+          </Data>
+          <Data name="lng">
+            <value/>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -3.3383539,47.7760174,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Jardiland Lanester</name>
+        <address>300 Route de Kerviec</address>
+        <description><![CDATA[address: 300 Route de Kerviec<br>city: Lanester<br>zip: 56600<br>country: France<br>lat: 47.779512<br>lng: -3.352217]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>300 Route de Kerviec</value>
+          </Data>
+          <Data name="city">
+            <value>Lanester</value>
+          </Data>
+          <Data name="zip">
+            <value>56600.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>47.779512</value>
+          </Data>
+          <Data name="lng">
+            <value>-3.352217</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Jardiland Bressuires</name>
+        <address>Rue de Niort</address>
+        <description><![CDATA[address: Rue de Niort<br>city: Bressuire<br>zip: 79300<br>country: France<br>lat: 46.830454<br>lng: -0.495311]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>Rue de Niort</value>
+          </Data>
+          <Data name="city">
+            <value>Bressuire</value>
+          </Data>
+          <Data name="zip">
+            <value>79300.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>46.830454</value>
+          </Data>
+          <Data name="lng">
+            <value>-0.495311</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Tom and Co - Hazebrouck</name>
+        <address><![CDATA[Rue de l'Epeule]]></address>
+        <description><![CDATA[address: Rue de l'Epeule<br>city: Hazebrouck<br>zip: 59190<br>country: France<br>lat: 50.716727<br>lng: 2.543830]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value><![CDATA[Rue de l'Epeule]]></value>
+          </Data>
+          <Data name="city">
+            <value>Hazebrouck</value>
+          </Data>
+          <Data name="zip">
+            <value>59190.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>50.716727</value>
+          </Data>
+          <Data name="lng">
+            <value>2.543830</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Gauthier Lavage</name>
+        <address>1005 Avenue Charles De Gaulle</address>
+        <description><![CDATA[address: 1005 Avenue Charles De Gaulle<br>city: CHATUZANGE LE GOUBET<br>zip: 26300<br>country: France<br>lat: 45.037389<br>lng: 5.069589]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>1005 Avenue Charles De Gaulle</value>
+          </Data>
+          <Data name="city">
+            <value>CHATUZANGE LE GOUBET</value>
+          </Data>
+          <Data name="zip">
+            <value>26300.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>45.037389</value>
+          </Data>
+          <Data name="lng">
+            <value>5.069589</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Tom and Co - Chasse</name>
+        <address>1620 Avenue Frédéric Mistral</address>
+        <description><![CDATA[address: 1620 Avenue Frédéric Mistral<br>city: Chasse-sur-Rhône<br>zip: 38670<br>country: France<br>lat: 45.574567<br>lng: 4.809341]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>1620 Avenue Frédéric Mistral</value>
+          </Data>
+          <Data name="city">
+            <value>Chasse-sur-Rhône</value>
+          </Data>
+          <Data name="zip">
+            <value>38670.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>45.574567</value>
+          </Data>
+          <Data name="lng">
+            <value>4.809341</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Tom and Co - Nimes</name>
+        <address>134 Cours Jean Monnet</address>
+        <description><![CDATA[address: 134 Cours Jean Monnet<br>city: NIMES<br>zip: 30000<br>country: France<br>lat: 43.816457<br>lng: 4.347831]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>134 Cours Jean Monnet</value>
+          </Data>
+          <Data name="city">
+            <value>NIMES</value>
+          </Data>
+          <Data name="zip">
+            <value>30000.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>43.816457</value>
+          </Data>
+          <Data name="lng">
+            <value>4.347831</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Toutou Douche - Le Coteau</name>
+        <address>169 avenue de la libération</address>
+        <description><![CDATA[address: 169 avenue de la libération<br>city: LE COTEAU<br>zip: 42120<br>country: France<br>lat: 46.020162<br>lng: 4.090544]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>169 avenue de la libération</value>
+          </Data>
+          <Data name="city">
+            <value>LE COTEAU</value>
+          </Data>
+          <Data name="zip">
+            <value>42120.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>46.020162</value>
+          </Data>
+          <Data name="lng">
+            <value>4.090544</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Tom and Co - La Roche sur Yon</name>
+        <address>Centre commercial les FlÃ¢neries</address>
+        <description><![CDATA[address: Centre commercial les FlÃ¢neries<br>city: LA ROCHE SUR YON<br>zip: 85000<br>country: France<br>lat: 46.703146<br>lng: -1.428268]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>Centre commercial les FlÃ¢neries</value>
+          </Data>
+          <Data name="city">
+            <value>LA ROCHE SUR YON</value>
+          </Data>
+          <Data name="zip">
+            <value>85000.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>46.703146</value>
+          </Data>
+          <Data name="lng">
+            <value>-1.428268</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>K-Nifélie - Orthez</name>
+        <address><![CDATA[68 chemin de l' école]]></address>
+        <description><![CDATA[address: 68 chemin de l' école<br>city: ORTHEZ<br>zip: 64300<br>country: France<br>lat: 43.489965<br>lng: -0.801254]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value><![CDATA[68 chemin de l' école]]></value>
+          </Data>
+          <Data name="city">
+            <value>ORTHEZ</value>
+          </Data>
+          <Data name="zip">
+            <value>64300.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>43.489965</value>
+          </Data>
+          <Data name="lng">
+            <value>-0.801254</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Tom and Co - Dijon</name>
+        <address>Rue de Ruchottes</address>
+        <description><![CDATA[address: Rue de Ruchottes<br>city: Ahuy<br>zip: 21121<br>country: France<br>lat: 47.357515<br>lng: 5.038024]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>Rue de Ruchottes</value>
+          </Data>
+          <Data name="city">
+            <value>Ahuy</value>
+          </Data>
+          <Data name="zip">
+            <value>21121.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>47.357515</value>
+          </Data>
+          <Data name="lng">
+            <value>5.038024</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Entreprise Roguet - Vrigny</name>
+        <address>21 route de Bouilly</address>
+        <description><![CDATA[address: 21 route de Bouilly<br>city: Vrigny<br>zip: 45300<br>country: France<br>lat: 48.082877<br>lng: 2.247939]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>21 route de Bouilly</value>
+          </Data>
+          <Data name="city">
+            <value>Vrigny</value>
+          </Data>
+          <Data name="zip">
+            <value>45300.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>48.082877</value>
+          </Data>
+          <Data name="lng">
+            <value>2.247939</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Tom and Co - Tournai</name>
+        <address>Boulevard Walter de Marvis 18</address>
+        <description><![CDATA[address: Boulevard Walter de Marvis 18<br>city: Tournai<br>zip: 7500<br>country: Belgique<br>lat: 50.603941<br>lng: 3.404904]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>Boulevard Walter de Marvis 18</value>
+          </Data>
+          <Data name="city">
+            <value>Tournai</value>
+          </Data>
+          <Data name="zip">
+            <value>7500.0</value>
+          </Data>
+          <Data name="country">
+            <value>Belgique</value>
+          </Data>
+          <Data name="lat">
+            <value>50.603941</value>
+          </Data>
+          <Data name="lng">
+            <value>3.404904</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Tom and Co - Bourges</name>
+        <description><![CDATA[address: Route de la Charité<br>city: Bourges<br>zip: 18000<br>country: France<br>lat: 47.094753<br>lng: 2.437195]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>Route de la Charité</value>
+          </Data>
+          <Data name="city">
+            <value>Bourges</value>
+          </Data>
+          <Data name="zip">
+            <value>18000.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>47.094753</value>
+          </Data>
+          <Data name="lng">
+            <value>2.437195</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            2.4370777,47.0945923,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Jardiland Cesson</name>
+        <address>21 Avenue des Peupliers</address>
+        <description><![CDATA[address: 21 Avenue des Peupliers<br>city: Cesson-Sévigné<br>zip: 35510<br>country: France<br>lat: 48.112224<br>lng: -1.608653]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>21 Avenue des Peupliers</value>
+          </Data>
+          <Data name="city">
+            <value>Cesson-Sévigné</value>
+          </Data>
+          <Data name="zip">
+            <value>35510.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>48.112224</value>
+          </Data>
+          <Data name="lng">
+            <value>-1.608653</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Jardiland Montaudran</name>
+        <address>Rue Lucien Servanty</address>
+        <description><![CDATA[address: Rue Lucien Servanty<br>city: Toulouse<br>zip: 31400<br>country: France<br>lat: 43.569970<br>lng: 1.500082]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>Rue Lucien Servanty</value>
+          </Data>
+          <Data name="city">
+            <value>Toulouse</value>
+          </Data>
+          <Data name="zip">
+            <value>31400.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>43.569970</value>
+          </Data>
+          <Data name="lng">
+            <value>1.500082</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Jardiland Cormeilles</name>
+        <address>ZAC des Bois Rochefort</address>
+        <description><![CDATA[address: ZAC des Bois Rochefort<br>city: Cormeilles-en-Parisis<br>zip: 95240<br>country: France<br>lat: 48.953158<br>lng: 2.198172]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>ZAC des Bois Rochefort</value>
+          </Data>
+          <Data name="city">
+            <value>Cormeilles-en-Parisis</value>
+          </Data>
+          <Data name="zip">
+            <value>95240.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>48.953158</value>
+          </Data>
+          <Data name="lng">
+            <value>2.198172</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Jardiland Cap Malo</name>
+        <address>Avenue du Phare du Grand Jardin</address>
+        <description><![CDATA[address: Avenue du Phare du Grand Jardin<br>city: La Mézière<br>zip: 35520<br>country: France<br>lat: 48.200348<br>lng: -1.728464]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>Avenue du Phare du Grand Jardin</value>
+          </Data>
+          <Data name="city">
+            <value>La Mézière</value>
+          </Data>
+          <Data name="zip">
+            <value>35520.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>48.200348</value>
+          </Data>
+          <Data name="lng">
+            <value>-1.728464</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Jardiland Saintes</name>
+        <address>Rue des Capucins</address>
+        <description><![CDATA[address: Rue des Capucins<br>city: Saintes<br>zip: 17100<br>country: France<br>lat: 45.741906<br>lng: -0.658670]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>Rue des Capucins</value>
+          </Data>
+          <Data name="city">
+            <value>Saintes</value>
+          </Data>
+          <Data name="zip">
+            <value>17100.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>45.741906</value>
+          </Data>
+          <Data name="lng">
+            <value>-0.658670</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Jardiland Saint Malo</name>
+        <address>Za, La Croix Desilles</address>
+        <description><![CDATA[address: Za, La Croix Desilles<br>city: Saint Malo<br>zip: 35400<br>country: France<br>lat: 48.659675<br>lng: -1.966952]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>Za, La Croix Desilles</value>
+          </Data>
+          <Data name="city">
+            <value>Saint Malo</value>
+          </Data>
+          <Data name="zip">
+            <value>35400.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>48.659675</value>
+          </Data>
+          <Data name="lng">
+            <value>-1.966952</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Raton Laveur - Sens</name>
+        <address>Avenue de énigallia</address>
+        <description><![CDATA[address: Avenue de énigallia<br>city: Sens<br>zip: 89100<br>country: France<br>lat: 48.182781<br>lng: 3.288641]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>Avenue de énigallia</value>
+          </Data>
+          <Data name="city">
+            <value>Sens</value>
+          </Data>
+          <Data name="zip">
+            <value>89100.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>48.182781</value>
+          </Data>
+          <Data name="lng">
+            <value>3.288641</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Tom and Co Nantes</name>
+        <address>250 Route de Vannes 250</address>
+        <description><![CDATA[address: 250 Route de Vannes 250<br>city: Orvault<br>zip: 44700<br>country: France<br>lat: 47.245881<br>lng: -1.601441]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>250 Route de Vannes 250</value>
+          </Data>
+          <Data name="city">
+            <value>Orvault</value>
+          </Data>
+          <Data name="zip">
+            <value>44700.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>47.245881</value>
+          </Data>
+          <Data name="lng">
+            <value>-1.601441</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Tom and Co Drogenbos - Belgique</name>
+        <address>Paul Gilsonlaan 486</address>
+        <description><![CDATA[address: Paul Gilsonlaan 486<br>city: Drogenbos<br>zip: 1620<br>country: Belgique<br>lat: 50.795448<br>lng: 4.306571]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>Paul Gilsonlaan 486</value>
+          </Data>
+          <Data name="city">
+            <value>Drogenbos</value>
+          </Data>
+          <Data name="zip">
+            <value>1620.0</value>
+          </Data>
+          <Data name="country">
+            <value>Belgique</value>
+          </Data>
+          <Data name="lat">
+            <value>50.795448</value>
+          </Data>
+          <Data name="lng">
+            <value>4.306571</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Jardiland Brest</name>
+        <address>Rue Pierre Jackez Helias</address>
+        <description><![CDATA[address: Rue Pierre Jackez Helias<br>city: Guipavas<br>zip: 29490<br>country: France<br>lat: 48.418264<br>lng: -4.435018]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>Rue Pierre Jackez Helias</value>
+          </Data>
+          <Data name="city">
+            <value>Guipavas</value>
+          </Data>
+          <Data name="zip">
+            <value>29490.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>48.418264</value>
+          </Data>
+          <Data name="lng">
+            <value>-4.435018</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Tom and Co - Kortrijk (Belgique)</name>
+        <address>Oudenaardsesteenweg 39</address>
+        <description><![CDATA[address: Oudenaardsesteenweg 39<br>city: Courtrai<br>zip: 8500<br>country: Belgique<br>lat: 50.822424<br>lng: 3.280400]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>Oudenaardsesteenweg 39</value>
+          </Data>
+          <Data name="city">
+            <value>Courtrai</value>
+          </Data>
+          <Data name="zip">
+            <value>8500.0</value>
+          </Data>
+          <Data name="country">
+            <value>Belgique</value>
+          </Data>
+          <Data name="lat">
+            <value>50.822424</value>
+          </Data>
+          <Data name="lng">
+            <value>3.280400</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Tom and Co - Braine (Belgique)</name>
+        <address>Avenue de la belle province 27</address>
+        <description><![CDATA[address: Avenue de la belle province 27<br>city: Braine L'alleud<br>zip: 1420<br>country: Belgique<br>lat: 50.689573<br>lng: 4.375027]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>Avenue de la belle province 27</value>
+          </Data>
+          <Data name="city">
+            <value><![CDATA[Braine L'alleud]]></value>
+          </Data>
+          <Data name="zip">
+            <value>1420.0</value>
+          </Data>
+          <Data name="country">
+            <value>Belgique</value>
+          </Data>
+          <Data name="lat">
+            <value>50.689573</value>
+          </Data>
+          <Data name="lng">
+            <value>4.375027</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Tom and Co - Auxerre</name>
+        <address>10 avenue de worms</address>
+        <description><![CDATA[address: 10 avenue de worms<br>city: Auxerre<br>zip: 89000<br>country: France<br>lat: 47.813445<br>lng: 3.568325]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>10 avenue de worms</value>
+          </Data>
+          <Data name="city">
+            <value>Auxerre</value>
+          </Data>
+          <Data name="zip">
+            <value>89000.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>47.813445</value>
+          </Data>
+          <Data name="lng">
+            <value>3.568325</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Tom and Co - Berchem (Belgique)</name>
+        <address>Diksmuidelaan 79-83</address>
+        <description><![CDATA[address: Diksmuidelaan 79-83<br>city: Berchem<br>zip: 2600<br>country: Belgique<br>lat: 51.199026<br>lng: 4.440916]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>Diksmuidelaan 79-83</value>
+          </Data>
+          <Data name="city">
+            <value>Berchem</value>
+          </Data>
+          <Data name="zip">
+            <value>2600.0</value>
+          </Data>
+          <Data name="country">
+            <value>Belgique</value>
+          </Data>
+          <Data name="lat">
+            <value>51.199026</value>
+          </Data>
+          <Data name="lng">
+            <value>4.440916</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Tom and Co - Erpent (Belgique)</name>
+        <address>Chaussée de Marche 565</address>
+        <description><![CDATA[address: Chaussée de Marche 565<br>city: Erpent<br>zip: 5101<br>country: Belgique<br>lat: 50.441875<br>lng: 4.906189]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>Chaussée de Marche 565</value>
+          </Data>
+          <Data name="city">
+            <value>Erpent</value>
+          </Data>
+          <Data name="zip">
+            <value>5101.0</value>
+          </Data>
+          <Data name="country">
+            <value>Belgique</value>
+          </Data>
+          <Data name="lat">
+            <value>50.441875</value>
+          </Data>
+          <Data name="lng">
+            <value>4.906189</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Poils et Plumes - Neupré (Belgique)</name>
+        <address>Route de Condroz, 92</address>
+        <description><![CDATA[address: Route de Condroz, 92<br>city: Neupré<br>zip: 4121<br>country: Belgique<br>lat: 50.543889<br>lng: 5.485240]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>Route de Condroz, 92</value>
+          </Data>
+          <Data name="city">
+            <value>Neupré</value>
+          </Data>
+          <Data name="zip">
+            <value>4121.0</value>
+          </Data>
+          <Data name="country">
+            <value>Belgique</value>
+          </Data>
+          <Data name="lat">
+            <value>50.543889</value>
+          </Data>
+          <Data name="lng">
+            <value>5.485240</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Teddy Wash</name>
+        <address>58 rue du Rouet</address>
+        <description><![CDATA[address: 58 rue du Rouet<br>city: Marseille<br>zip: 13006<br>country: France<br>lat: 43.283124<br>lng: 5.386798]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>58 rue du Rouet</value>
+          </Data>
+          <Data name="city">
+            <value>Marseille</value>
+          </Data>
+          <Data name="zip">
+            <value>13006.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>43.283124</value>
+          </Data>
+          <Data name="lng">
+            <value>5.386798</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Jardiland Vernouillet</name>
+        <address>Rue Jean Jaurès</address>
+        <description><![CDATA[address: Rue Jean Jaurès<br>city: Vernouillet<br>zip: 78540<br>country: France<br>lat: 48.975353<br>lng: 1.989827]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>Rue Jean Jaurès</value>
+          </Data>
+          <Data name="city">
+            <value>Vernouillet</value>
+          </Data>
+          <Data name="zip">
+            <value>78540.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>48.975353</value>
+          </Data>
+          <Data name="lng">
+            <value>1.989827</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Jardiland Gozee</name>
+        <address>104, Rue de Marchienne</address>
+        <description><![CDATA[address: 104, Rue de Marchienne<br>city: Gozee<br>zip: 6534<br>country: Belgique<br>lat: 50.342336<br>lng: 4.35857]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>104, Rue de Marchienne</value>
+          </Data>
+          <Data name="city">
+            <value>Gozee</value>
+          </Data>
+          <Data name="zip">
+            <value>6534.0</value>
+          </Data>
+          <Data name="country">
+            <value>Belgique</value>
+          </Data>
+          <Data name="lat">
+            <value>50.342336</value>
+          </Data>
+          <Data name="lng">
+            <value>4.35857</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Jardiland Bassussarry</name>
+        <address>3 Route de Cambo</address>
+        <description><![CDATA[address: 3 Route de Cambo<br>city: Bassussarry<br>zip: 64200<br>country: France<br>lat: 43.457335<br>lng: -1.552371]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>3 Route de Cambo</value>
+          </Data>
+          <Data name="city">
+            <value>Bassussarry</value>
+          </Data>
+          <Data name="zip">
+            <value>64200.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>43.457335</value>
+          </Data>
+          <Data name="lng">
+            <value>-1.552371</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Jardiland Poitiers</name>
+        <address>Avenue du 11 Novembre</address>
+        <description><![CDATA[address: Avenue du 11 Novembre<br>city: Poitiers<br>zip: 86000<br>country: France<br>lat: 46.567107<br>lng: 0.365246]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>Avenue du 11 Novembre</value>
+          </Data>
+          <Data name="city">
+            <value>Poitiers</value>
+          </Data>
+          <Data name="zip">
+            <value>86000.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>46.567107</value>
+          </Data>
+          <Data name="lng">
+            <value>0.365246</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Le Fief fleuri - Cognac</name>
+        <address>rue Louis Breguet</address>
+        <description><![CDATA[address: rue Louis Breguet<br>city: ChÃ¢teaubernard<br>zip: 16100<br>country: France<br>lat: 45.680661<br>lng: -0.307564]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>rue Louis Breguet</value>
+          </Data>
+          <Data name="city">
+            <value>ChÃ¢teaubernard</value>
+          </Data>
+          <Data name="zip">
+            <value>16100.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>45.680661</value>
+          </Data>
+          <Data name="lng">
+            <value>-0.307564</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Jardinerie Marius Ferrat - Marseille</name>
+        <address>Route des Trois Lucs</address>
+        <description><![CDATA[address: Route des Trois Lucs<br>city: Marseille<br>zip: 13012<br>country: France<br>lat: 43.306832<br>lng: 5.469883]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>Route des Trois Lucs</value>
+          </Data>
+          <Data name="city">
+            <value>Marseille</value>
+          </Data>
+          <Data name="zip">
+            <value>13012.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>43.306832</value>
+          </Data>
+          <Data name="lng">
+            <value>5.469883</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Tom and Co - Sprimont Belgique</name>
+        <address><![CDATA[Rue d'Aywaille 50/1]]></address>
+        <description><![CDATA[address: Rue d'Aywaille 50/1<br>city: Sprimont<br>zip: 4140<br>country: Belgique<br>lat: 50.550048<br>lng: 5.648780]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value><![CDATA[Rue d'Aywaille 50/1]]></value>
+          </Data>
+          <Data name="city">
+            <value>Sprimont</value>
+          </Data>
+          <Data name="zip">
+            <value>4140.0</value>
+          </Data>
+          <Data name="country">
+            <value>Belgique</value>
+          </Data>
+          <Data name="lat">
+            <value>50.550048</value>
+          </Data>
+          <Data name="lng">
+            <value>5.648780</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Animalerie E.Leclerc - Sarlat</name>
+        <address>Route de Madrazes</address>
+        <description><![CDATA[address: Route de Madrazes<br>city: SARLAT LA CANEDA<br>zip: 24200<br>country: France<br>lat: 44.876127<br>lng: 1.224446]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>Route de Madrazes</value>
+          </Data>
+          <Data name="city">
+            <value>SARLAT LA CANEDA</value>
+          </Data>
+          <Data name="zip">
+            <value>24200.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>44.876127</value>
+          </Data>
+          <Data name="lng">
+            <value>1.224446</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Station de lavage Savoie - Arbin</name>
+        <address>Route département 1006</address>
+        <description><![CDATA[address: Route département 1006<br>city: Arbin<br>zip: 73800<br>country: France<br>lat: 45.504339<br>lng: 6.073019]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>Route département 1006</value>
+          </Data>
+          <Data name="city">
+            <value>Arbin</value>
+          </Data>
+          <Data name="zip">
+            <value>73800.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>45.504339</value>
+          </Data>
+          <Data name="lng">
+            <value>6.073019</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Montereau Lavage</name>
+        <address>51 rue Léo Lagrange</address>
+        <description><![CDATA[address: 51 rue Léo Lagrange<br>city: Montereau Faut Yonne<br>zip: 77130<br>country: France<br>lat: 48.379244<br>lng: 2.948359]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>51 rue Léo Lagrange</value>
+          </Data>
+          <Data name="city">
+            <value>Montereau Faut Yonne</value>
+          </Data>
+          <Data name="zip">
+            <value>77130.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>48.379244</value>
+          </Data>
+          <Data name="lng">
+            <value>2.948359</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Jardiland Lexy</name>
+        <address>81 rue de la carrière</address>
+        <description><![CDATA[address: 81 rue de la carrière<br>city: LEXY<br>zip: 54720<br>country: France<br>lat: 49.516357<br>lng: 5.743455]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>81 rue de la carrière</value>
+          </Data>
+          <Data name="city">
+            <value>LEXY</value>
+          </Data>
+          <Data name="zip">
+            <value>54720.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>49.516357</value>
+          </Data>
+          <Data name="lng">
+            <value>5.743455</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Ceccato S.p.a.</name>
+        <address>Via Selva Maiolo 5/7</address>
+        <description><![CDATA[address: Via Selva Maiolo 5/7<br>city: Vicenza<br>zip: 36075<br>country: Italie<br>lat: 45.495348<br>lng: 11.445402]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>Via Selva Maiolo 5/7</value>
+          </Data>
+          <Data name="city">
+            <value>Vicenza</value>
+          </Data>
+          <Data name="zip">
+            <value>36075.0</value>
+          </Data>
+          <Data name="country">
+            <value>Italie</value>
+          </Data>
+          <Data name="lat">
+            <value>45.495348</value>
+          </Data>
+          <Data name="lng">
+            <value>11.445402</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Rabbing</name>
+        <address>Villacher Str. 37</address>
+        <description><![CDATA[address: Villacher Str. 37<br>city: St. Veit an der Glan<br>zip: 9300<br>country: Autriche<br>lat: 46.760053<br>lng: 14.345031]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>Villacher Str. 37</value>
+          </Data>
+          <Data name="city">
+            <value>St. Veit an der Glan</value>
+          </Data>
+          <Data name="zip">
+            <value>9300.0</value>
+          </Data>
+          <Data name="country">
+            <value>Autriche</value>
+          </Data>
+          <Data name="lat">
+            <value>46.760053</value>
+          </Data>
+          <Data name="lng">
+            <value>14.345031</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Steinemann Kleinbus AG</name>
+        <address>Ebnatring 23</address>
+        <description><![CDATA[address: Ebnatring 23<br>city: Schaffhausen<br>zip: 8200<br>country: Switzerland<br>lat: 47.711277<br>lng: 8.647598]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>Ebnatring 23</value>
+          </Data>
+          <Data name="city">
+            <value>Schaffhausen</value>
+          </Data>
+          <Data name="zip">
+            <value>8200.0</value>
+          </Data>
+          <Data name="country">
+            <value>Switzerland</value>
+          </Data>
+          <Data name="lat">
+            <value>47.711277</value>
+          </Data>
+          <Data name="lng">
+            <value>8.647598</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Cani Bain - La Ciotat</name>
+        <address>chemin des Peupliers</address>
+        <description><![CDATA[address: chemin des Peupliers<br>city: CEYRESTE<br>zip: 13600<br>country: France<br>lat: 43.210646<br>lng: 5.625639]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>chemin des Peupliers</value>
+          </Data>
+          <Data name="city">
+            <value>CEYRESTE</value>
+          </Data>
+          <Data name="zip">
+            <value>13600.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>43.210646</value>
+          </Data>
+          <Data name="lng">
+            <value>5.625639</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Centre de lavage Wooosh - Chambry</name>
+        <address>2 4 rue Colbert</address>
+        <description><![CDATA[address: 2 4 rue Colbert<br>city: CHAMBRY<br>zip: 2000<br>country: France<br>lat: 49.584881<br>lng: 3.648742]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>2 4 rue Colbert</value>
+          </Data>
+          <Data name="city">
+            <value>CHAMBRY</value>
+          </Data>
+          <Data name="zip">
+            <value>2000.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>49.584881</value>
+          </Data>
+          <Data name="lng">
+            <value>3.648742</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Tom and Co - Petite-Foret</name>
+        <address>Rue Boussingault</address>
+        <description><![CDATA[address: Rue Boussingault<br>city: Petite-Foret<br>zip: 59494<br>country: France<br>lat: 50.367423<br>lng: 3.480099]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>Rue Boussingault</value>
+          </Data>
+          <Data name="city">
+            <value>Petite-Foret</value>
+          </Data>
+          <Data name="zip">
+            <value>59494.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>50.367423</value>
+          </Data>
+          <Data name="lng">
+            <value>3.480099</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Ani-Market - Draguignan</name>
+        <description><![CDATA[address: 29 avenue de l'Europe<br>city: DRAGUIGNAN<br>zip: 83300<br>country: France<br>lat: 43.525829<br>lng: 6.450274]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value><![CDATA[29 avenue de l'Europe]]></value>
+          </Data>
+          <Data name="city">
+            <value>DRAGUIGNAN</value>
+          </Data>
+          <Data name="zip">
+            <value>83300.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>43.525829</value>
+          </Data>
+          <Data name="lng">
+            <value>6.450274</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            6.450162,43.5258748,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>JARDILAND Saint-Priest-en-Jarez</name>
+        <address>La Terrasse</address>
+        <description><![CDATA[address: La Terrasse<br>city: Saint-Priest-en-Jarez<br>zip: 42270<br>country: France<br>lat: 45.46721662704524<br>lng: 4.371723001346656]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>La Terrasse</value>
+          </Data>
+          <Data name="city">
+            <value>Saint-Priest-en-Jarez</value>
+          </Data>
+          <Data name="zip">
+            <value>42270.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>45.46721662704524</value>
+          </Data>
+          <Data name="lng">
+            <value>4.371723001346656</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Desjardins Montivilliers</name>
+        <address>1 Rue des Quatre Saisons</address>
+        <description><![CDATA[address: 1 Rue des Quatre Saisons<br>city: Montivilliers<br>zip: 76290<br>country: France<br>lat: 49.536012<br>lng: 0.186733]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>1 Rue des Quatre Saisons</value>
+          </Data>
+          <Data name="city">
+            <value>Montivilliers</value>
+          </Data>
+          <Data name="zip">
+            <value>76290.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>49.536012</value>
+          </Data>
+          <Data name="lng">
+            <value>0.186733</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Jardiland Frejus</name>
+        <address>59 Av. de Provence</address>
+        <description><![CDATA[address: 59 Av. de Provence<br>city: Fréjus<br>zip: 83600<br>country: France<br>lat: <br>lng: ]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>59 Av. de Provence</value>
+          </Data>
+          <Data name="city">
+            <value>Fréjus</value>
+          </Data>
+          <Data name="zip">
+            <value>83600.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value/>
+          </Data>
+          <Data name="lng">
+            <value/>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>DREAM WASH</name>
+        <description><![CDATA[address: 15 Rue Gustave Eiffel<br>city: Sainte-Marie-la-Mer<br>zip: 66470<br>country: France<br>lat: 42.732693173862174<br>lng: 3.026309563268715]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="address">
+            <value>15 Rue Gustave Eiffel</value>
+          </Data>
+          <Data name="city">
+            <value>Sainte-Marie-la-Mer</value>
+          </Data>
+          <Data name="zip">
+            <value>66470.0</value>
+          </Data>
+          <Data name="country">
+            <value>France</value>
+          </Data>
+          <Data name="lat">
+            <value>42.732693173862174</value>
+          </Data>
+          <Data name="lng">
+            <value>3.026309563268715</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            3.0253135,42.7323301,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>
