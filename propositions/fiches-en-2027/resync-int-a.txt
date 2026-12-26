@@ -1,0 +1,9 @@
+propositions/fiches-en-2027/lot-018/dogwash-animalis-publier-en.njk|src/fiches/dogwash-animalis-publier.njk
+propositions/fiches-en-2027/lot-019/baignade-millau-gourg-de-bades-en.njk|src/fiches/baignade-millau-gourg-de-bades.njk
+propositions/fiches-en-2027/lot-019/balade-anses-arlet-972-en.njk|src/fiches/balade-anses-arlet-972.njk
+propositions/fiches-en-2027/lot-019/balade-plage-diamant-972-en.njk|src/fiches/balade-plage-diamant-972.njk
+propositions/fiches-en-2027/lot-019/balade-plage-roches-noires-974-en.njk|src/fiches/balade-plage-roches-noires-974.njk
+propositions/fiches-en-2027/lot-020/plage-filhole-marmande-en.njk|src/fiches/plage-filhole-marmande.njk
+propositions/fiches-en-2027/lot-020/plage-ile-plage-saint-aignan-41-en.njk|src/fiches/plage-ile-plage-saint-aignan-41.njk
+propositions/fiches-en-2027/lot-021/base-de-loisirs-saint-nicolas-de-la-grave-en.njk|src/fiches/base-de-loisirs-saint-nicolas-de-la-grave.njk
+propositions/fiches-en-2027/lot-022/lac-base-loisirs-brou-28-en.njk|src/fiches/lac-base-loisirs-brou-28.njk

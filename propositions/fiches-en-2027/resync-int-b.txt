@@ -1,0 +1,9 @@
+propositions/fiches-en-2027/lot-022/lac-boucles-seine-moisson-78-en.njk|src/fiches/lac-boucles-seine-moisson-78.njk
+propositions/fiches-en-2027/lot-023/lac-de-lastarac-en.njk|src/fiches/lac-de-lastarac.njk
+propositions/fiches-en-2027/lot-023/lac-de-luby-cazaubon-en.njk|src/fiches/lac-de-luby-cazaubon.njk
+propositions/fiches-en-2027/lot-024/lac-de-saint-apollinaire-en.njk|src/fiches/lac-de-saint-apollinaire.njk
+propositions/fiches-en-2027/lot-024/lac-de-touille-comminges-en.njk|src/fiches/lac-de-touille-comminges.njk
+propositions/fiches-en-2027/lot-026/lac-luitel-sechilienne-en.njk|src/fiches/lac-luitel-sechilienne.njk
+propositions/fiches-en-2027/lot-027/lac-val-joyeux-chateau-la-valliere-37-en.njk|src/fiches/lac-val-joyeux-chateau-la-valliere-37.njk
+propositions/fiches-en-2027/lot-031/dogwash-jardiland-toulouse-montaudran-31-en.njk|src/fiches/dogwash-jardiland-toulouse-montaudran-31.njk
+propositions/fiches-en-2027/lot-031/dogwash-lav-toutou-chalezeule-en.njk|src/fiches/dogwash-lav-toutou-chalezeule.njk

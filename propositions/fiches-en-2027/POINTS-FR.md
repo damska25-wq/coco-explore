@@ -129,3 +129,11 @@
 - **dogwash-washme-moyenmoutier-88 : supermarché hôte peut-être fermé en juin 2026, à vérifier.**
 - **Doggy Spa Besançon : présenté ouvert, Google Maps « fermé définitivement » — à vérifier en priorité.**
 - Zoomalia Lannemezan, Terrasson-Lavilledieu, Villeneuve-sur-Lot : dog wash annoncé sans preuve sur la page du magasin.
+
+## Relevés pendant le réalignement du lot « Intérieur » (26/12/2026), non corrigés
+- Gourg de Bades (Millau) : titre et texte couvrent aussi Massebiau, `regleChien: interdit` ne repose que sur l'arrêté de Gourg de Bades.
+- Roches Noires (974) : titre « interdits en journée » alors que le chien est admis en laisse avant 8 h et après 17 h 30 / 18 h 30.
+- Base de loisirs de Brou : picto laisse alors que les chiens sont interdits dans l'enceinte du parc.
+- Saint-Nicolas-de-la-Grave : conseil de Coco à resserrer ; mention « animaux non acceptés » du camping (office) disparue.
+- Anses-d'Arlet : « Ville de Les Anses d'Arlet » dans les sources ; Diamant : « cinq autres plages » contre « quatre » pour le même tableau Toploc.
+- Lac du Luitel : la page ONF figure trois fois dans les sources (15/11, 01/12, 24/12).
