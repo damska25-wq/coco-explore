@@ -1,0 +1,82 @@
+[
+ {
+  "nom": "Aqua'nimal",
+  "adresse": "7 Boulevard de l'Europe",
+  "cp": "55100",
+  "ville": "Haudainville",
+  "lat": 49.140927,
+  "lng": 5.409106,
+  "dogwash_le_plus_proche_km": 50.72,
+  "order": 106572
+ },
+ {
+  "nom": "Pat a plume",
+  "adresse": "ZAE les maselettes",
+  "cp": "34490",
+  "ville": "Thézan-lès-Béziers",
+  "lat": 43.421098,
+  "lng": 3.162528,
+  "dogwash_le_plus_proche_km": 45.79,
+  "order": 106573
+ },
+ {
+  "nom": "Centre de lavage Wooosh - Chambry",
+  "adresse": "2 4 rue Colbert",
+  "cp": "02000",
+  "ville": "CHAMBRY",
+  "lat": 49.584881,
+  "lng": 3.648742,
+  "dogwash_le_plus_proche_km": 34.61,
+  "order": 106574
+ },
+ {
+  "nom": "Jardiland Dadonville",
+  "adresse": "Porte du Gatinais",
+  "cp": "45300",
+  "ville": "DADONVILLE",
+  "lat": 48.16141,
+  "lng": 2.25823,
+  "dogwash_le_plus_proche_km": 30.78,
+  "order": 106575
+ },
+ {
+  "nom": "Jardiland Lexy",
+  "adresse": "81 rue de la carrière",
+  "cp": "54720",
+  "ville": "LEXY",
+  "lat": 49.516357,
+  "lng": 5.743455,
+  "dogwash_le_plus_proche_km": 30.68,
+  "order": 106576
+ },
+ {
+  "nom": "Montereau Lavage",
+  "adresse": "51 rue Léo Lagrange",
+  "cp": "77130",
+  "ville": "Montereau Faut Yonne",
+  "lat": 48.379244,
+  "lng": 2.948359,
+  "dogwash_le_plus_proche_km": 30.34,
+  "order": 106577
+ },
+ {
+  "nom": "K-Nifélie - Orthez",
+  "adresse": "68 chemin de l' école",
+  "cp": "64300",
+  "ville": "ORTHEZ",
+  "lat": 43.489965,
+  "lng": -0.801254,
+  "dogwash_le_plus_proche_km": 30.16,
+  "order": 106578
+ },
+ {
+  "nom": "Entreprise Roguet - Vrigny",
+  "adresse": "21 route de Bouilly",
+  "cp": "45300",
+  "ville": "Vrigny",
+  "lat": 48.082877,
+  "lng": 2.247939,
+  "dogwash_le_plus_proche_km": 28.88,
+  "order": 106579
+ }
+]

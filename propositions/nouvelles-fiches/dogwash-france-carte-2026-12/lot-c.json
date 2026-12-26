@@ -1,0 +1,72 @@
+[
+ {
+  "nom": "Animaland ô Toulouse",
+  "adresse": "23 rue Pierre de Fermat",
+  "cp": "31600",
+  "ville": "Muret",
+  "lat": 43.476986,
+  "lng": 1.332398,
+  "dogwash_le_plus_proche_km": 10.57,
+  "order": 106588
+ },
+ {
+  "nom": "Clinique Vétérinaire des Remparts",
+  "adresse": "11 bld du general de gaulle",
+  "cp": "44350",
+  "ville": "GUERANDE",
+  "lat": 47.331148,
+  "lng": -2.432058,
+  "dogwash_le_plus_proche_km": 10.11,
+  "order": 106589
+ },
+ {
+  "nom": "Croq 85",
+  "adresse": "Za la Josephine",
+  "cp": "85670",
+  "ville": "ST CHRISTOPHE DU LIGNERON",
+  "lat": 46.82022,
+  "lng": -1.76743,
+  "dogwash_le_plus_proche_km": 10.04,
+  "order": 106590
+ },
+ {
+  "nom": "Desjardins Montivilliers",
+  "adresse": "1 Rue des Quatre Saisons",
+  "cp": "76290",
+  "ville": "Montivilliers",
+  "lat": 49.536012,
+  "lng": 0.186733,
+  "dogwash_le_plus_proche_km": 7.39,
+  "order": 106591
+ },
+ {
+  "nom": "Jardiland Cormeilles",
+  "adresse": "ZAC des Bois Rochefort",
+  "cp": "95240",
+  "ville": "Cormeilles-en-Parisis",
+  "lat": 48.953158,
+  "lng": 2.198172,
+  "dogwash_le_plus_proche_km": 5.59,
+  "order": 106592
+ },
+ {
+  "nom": "Desjardins Trouville",
+  "adresse": "84 Route de Fauville",
+  "cp": "76210",
+  "ville": "Trouville Alliquerville",
+  "lat": 49.595979,
+  "lng": 0.595854,
+  "dogwash_le_plus_proche_km": 5.56,
+  "order": 106593
+ },
+ {
+  "nom": "Station de lavage Savoie - Arbin",
+  "adresse": "Route département 1006",
+  "cp": "73800",
+  "ville": "Arbin",
+  "lat": 45.504339,
+  "lng": 6.073019,
+  "dogwash_le_plus_proche_km": 5.14,
+  "order": 106594
+ }
+]

@@ -1,0 +1,82 @@
+[
+ {
+  "nom": "Ani-Market - Draguignan",
+  "adresse": "29 avenue de l'Europe",
+  "cp": "83300",
+  "ville": "DRAGUIGNAN",
+  "lat": 43.525829,
+  "lng": 6.450274,
+  "dogwash_le_plus_proche_km": 25.59,
+  "order": 106580
+ },
+ {
+  "nom": "Arkanin",
+  "adresse": "3 Rue pierre Moyon",
+  "cp": "86600",
+  "ville": "LUSIGNAN",
+  "lat": 46.428117,
+  "lng": 0.113976,
+  "dogwash_le_plus_proche_km": 20.69,
+  "order": 106581
+ },
+ {
+  "nom": "GAMM VERT - Dagneux",
+  "adresse": "Allee des Princes - Parc d'ActivitéTerre Des Princes",
+  "cp": "01120",
+  "ville": "Dagneux",
+  "lat": 45.84671,
+  "lng": 5.067577,
+  "dogwash_le_plus_proche_km": 19.57,
+  "order": 106582
+ },
+ {
+  "nom": "Rosy Clean - St Cannat",
+  "adresse": "507 AV DE L EUROPE",
+  "cp": "13760",
+  "ville": "SAINT-CANNAT",
+  "lat": 43.613,
+  "lng": 5.319,
+  "dogwash_le_plus_proche_km": 18.03,
+  "order": 106583
+ },
+ {
+  "nom": "Gauthier Lavage",
+  "adresse": "1005 Avenue Charles De Gaulle",
+  "cp": "26300",
+  "ville": "CHATUZANGE LE GOUBET",
+  "lat": 45.037389,
+  "lng": 5.069589,
+  "dogwash_le_plus_proche_km": 18.02,
+  "order": 106584
+ },
+ {
+  "nom": "E.Leclerc Blain",
+  "adresse": "6 Route de l'Isac",
+  "cp": "44130",
+  "ville": "Blain",
+  "lat": 47.476176,
+  "lng": -1.753242,
+  "dogwash_le_plus_proche_km": 13.96,
+  "order": 106585
+ },
+ {
+  "nom": "E.Leclerc Langon",
+  "adresse": "Centre Commercial",
+  "cp": "33210",
+  "ville": "Langon",
+  "lat": 44.543681,
+  "lng": -0.253474,
+  "dogwash_le_plus_proche_km": 13.16,
+  "order": 106586
+ },
+ {
+  "nom": "Le Fief fleuri - Cognac",
+  "adresse": "rue Louis Breguet",
+  "cp": "16100",
+  "ville": "Châteaubernard",
+  "lat": 45.680661,
+  "lng": -0.307564,
+  "dogwash_le_plus_proche_km": 10.8,
+  "order": 106587
+ }
+]

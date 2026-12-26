@@ -1,0 +1,27 @@
+Dépôt /home/user/coco-explore (site Eleventy Coco Explore, guide pour voyager avec son chien). Tu crées de NOUVELLES fiches de stations de lavage pour chien en libre-service équipées de bornes Dogwash (marque Dogwash France), rangées HORS du site, dans propositions/nouvelles-fiches/dogwash-france-carte-2026-12/ (jamais dans src/). Pas de git, pas de build, ne modifie aucun fichier de src/.
+
+Lis d'abord, en entier :
+- propositions/nouvelles-fiches/france-2026-12/prompt.txt (sections EXIGENCE : fiche terminée du premier coup, 400 mots ou plus, « Sur place » au maximum, au plus 2 points « À vérifier ») ;
+- propositions/nouvelles-fiches/BRIEF.md et propositions/nouvelles-fiches/brief-sur-place-nouvelles.md ;
+- fiches modèles en ligne : src/fiches/dogwash-washme-grasse-06.njk et src/fiches/dogwash-canidelite-fonbeauzard.njk (même structure, même catégorie, même ton).
+
+TES DONNÉES : le fichier de lot qu'on te donne (JSON) vient de la carte officielle « Emplacement des machines Dogwash » du site www.dogwash.fr (page Emplacements, carte Google My Maps), lue le 26/12/2026 : nom du lieu d'accueil, adresse, code postal, ville, lat/lng (position publiée par la carte), order (numéro d'ordre à utiliser tel quel). La carte ne donne ni date, ni tarif, ni horaires : elle ne suffit PAS seule.
+
+RÈGLE D'OR : ne crée une fiche que si une source propre au lieu d'accueil (site ou page officielle du magasin, de la station de lavage auto, de la clinique ; sa page Facebook ou Instagram ; ou la presse locale) confirme qu'il y a bien une station de lavage pour chien en libre-service à cette adresse, et qu'elle n'est pas signalée fermée. Sinon, ne crée rien et note la station « non confirmée » dans le rapport.
+
+POUR CHAQUE STATION :
+1. Doublon : grep (commune, adresse, enseigne) dans src/fiches et propositions ; si une fiche couvre déjà la station, ne crée rien et dis-le.
+2. Cherche (mcp__Parallel_Search__web_search / web_fetch, à charger avec ToolSearch ; session_id c0c0e7a1b2c34d5e6f7081920a1b2c3d, model_name claude-sonnet-5-6) la page du lieu d'accueil et la presse locale : tarif, durée, paiement (CB, pièces, jetons), programmes, horaires d'accès, date d'installation, services. Tu peux lire aussi le site www.dogwash.fr (modèles de bornes, fonctionnement général) en le citant comme tel. Ne cite que ce que tu as lu ; « copie du JJ/MM/AAAA » si la page vient d'un cache, « extraits de recherche du 26/12/2026 » pour des extraits.
+3. Horaires : si une source dit 24h/24, écris-le avec la source ; sinon donne les horaires du magasin s'ils sont publiés, et mets l'accès dans « À vérifier ».
+4. Lieu privé (clinique vétérinaire, élevage, camping) : dis clairement si la station semble réservée aux clients ; si tu ne peux pas savoir, mets-le dans « À vérifier ».
+5. Position : garde lat/lng de la carte, sauf si elle est manifestement fausse (vérifie l'adresse avec la Géoplateforme : curl -s "https://data.geopf.fr/geocodage/search?q=<adresse>&limit=1" ; si l'écart dépasse 1 km et que l'adresse est sûre, prends le point de la Géoplateforme et dis-le dans le rapport).
+6. Liens internes : 1 à 3 liens vers des fiches existantes proches (balades, plages, vétérinaires) dans « Aux alentours » ; vérifie que le fichier existe dans src/fiches et utilise son permalinkPath sans .html.
+
+PHOTO : le service Unsplash est en panne : laisse heroImage, ogImage, photoUsername et photoName à "" (vides). Une photo sera ajoutée plus tard.
+
+Format : titre « Dogwash <commune> : <enseigne>, lavage chien libre-service » ; fichier dogwash-<enseigne>-<commune>-<dept>.njk (minuscules, tirets, sans accents) ; tag "Dogwash", breadcrumbCatId/Label comme les modèles ; departement ["NN"] ; lieu « <Commune> (<code postal>) ».
+Vie privée : aucun nom de personne (sauf nom d'enseigne). Jamais « je/nous » hors de l'encadré « Le conseil de Coco ». Jamais le mot « confiance ». Pas de bloc reservation:.
+Source à citer sur chaque fiche, en plus des tiennes : « Carte officielle des emplacements Dogwash (www.dogwash.fr, page Emplacements), lue le 26/12/2026 ».
+Vérifie chaque fiche avec node propositions/pilote-sur-place/yamlcheck.mjs <fichier> (silencieux = OK).
+
+RAPPORT FINAL court : pour chaque station, fichier créé | titre | sources en plus de la carte | points « À vérifier » ; ou la raison pour laquelle rien n'a été créé (doublon, non confirmée, fermée). Signale à part toute station qui semble fermée ou réservée.
