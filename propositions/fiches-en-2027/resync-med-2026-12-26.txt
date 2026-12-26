@@ -1,0 +1,10 @@
+propositions/fiches-en-2027/lot-000/plage-port-grimaud-nord-grimaud-en.njk|src/fiches/plage-port-grimaud-nord-grimaud.njk
+propositions/fiches-en-2027/lot-001/barrage-bimont-en.njk|src/fiches/barrage-bimont.njk
+propositions/fiches-en-2027/lot-002/lac-melo-restonica-corte-2b-en.njk|src/fiches/lac-melo-restonica-corte-2b.njk
+propositions/fiches-en-2027/lot-002/lac-nino-albertacce-2b-en.njk|src/fiches/lac-nino-albertacce-2b.njk
+propositions/fiches-en-2027/lot-003/lac-des-olivettes-vailhan-en.njk|src/fiches/lac-des-olivettes-vailhan.njk
+propositions/fiches-en-2027/lot-003/lac-salagou-en.njk|src/fiches/lac-salagou.njk
+propositions/fiches-en-2027/lot-003/plage-boucanet-grau-du-roi-en.njk|src/fiches/plage-boucanet-grau-du-roi.njk
+propositions/fiches-en-2027/lot-004/balade-plage-vieille-nouvelle-port-la-nouvelle-en.njk|src/fiches/balade-plage-vieille-nouvelle-port-la-nouvelle.njk
+propositions/fiches-en-2027/lot-004/dogwash-tomandco-nimes-30-en.njk|src/fiches/dogwash-tomandco-nimes-30.njk
+propositions/fiches-en-2027/lot-004/dogwash-washme-pont-saint-esprit-30-en.njk|src/fiches/dogwash-washme-pont-saint-esprit-30.njk
