@@ -38,7 +38,6 @@ propositions/fiches-en-2027/lot-019/baignade-caix-luzech-en.njk|src/fiches/baign
 propositions/fiches-en-2027/lot-019/baignade-douelle-en.njk|src/fiches/baignade-douelle.njk
 propositions/fiches-en-2027/lot-019/baignade-millau-gourg-de-bades-en.njk|src/fiches/baignade-millau-gourg-de-bades.njk
 propositions/fiches-en-2027/lot-019/baignade-puy-leveque-en.njk|src/fiches/baignade-puy-leveque.njk
-propositions/fiches-en-2027/lot-019/baignade-riviere-bez-cobonne-en.njk|src/fiches/baignade-riviere-bez-cobonne.njk
 propositions/fiches-en-2027/lot-019/baignade-vezere-montignac-en.njk|src/fiches/baignade-vezere-montignac.njk
 propositions/fiches-en-2027/lot-019/balade-anse-couleuvre-precheur-972-en.njk|src/fiches/balade-anse-couleuvre-precheur-972.njk
 propositions/fiches-en-2027/lot-019/balade-anses-arlet-972-en.njk|src/fiches/balade-anses-arlet-972.njk
