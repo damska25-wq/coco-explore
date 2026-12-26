@@ -1,0 +1,15 @@
+1|Les Ollières-sur-Eyrieux (07)|plage-theoule-eyrieux
+2|Najac (12)|riviere-aveyron-najac
+3|Lascelle (15)|lac-graves-lascelle-15
+4|Masseret (19)|lac-plan-eau-forges-masseret
+5|Flayat (23)|lac-etang-ramade-flayat
+6|Carsac-Aillac (24)|halte-nautique-carsac
+7|Cénac-et-Saint-Julien (24)|plage-pont-vitrac-cenac
+8|Lisle (24)|plage-dronne-lisle
+9|Cobonne (26)|baignade-riviere-bez-cobonne
+10|Cornillon-sur-l'Oule (26)|pas-des-ondes-remuzat
+11|Dreux (28)|lac-etang-chatelets-dreux-28
+12|Val d'Yerre (28)|lac-zone-loisirs-arrou-28
+13|Carbuccia (2A)|lac-vasques-gravona-carbuccia-2a
+14|Argentré-du-Plessis (35)|etang-moulin-neuf-argentre-du-plessis-35
+15|La Bouëxière (35)|etang-chevre-la-boueixiere-35

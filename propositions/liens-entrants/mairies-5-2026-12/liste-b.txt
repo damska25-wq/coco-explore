@@ -1,0 +1,15 @@
+16|Écueillé (36)|plan-eau-ecueille-36
+17|Le Blanc (36)|plage-baignade-le-blanc-36
+18|Rosnay (36)|etang-mer-rouge-rosnay-36
+19|Buzançais (36)|etang-baron-buzancais-36 lac-etang-buzancais-esnard-36
+20|Rillé (37)|lac-rille-37
+21|La Ferté-Saint-Aubin (45)|lac-etang-des-aisses-la-ferte-saint-aubin-45
+22|Gorges du Tarn Causses / Sainte-Enimie (48)|saint-chely-du-tarn
+23|Bazolles (58)|lac-etang-baye-bazolles-58
+24|Mélisey (70)|riviere-ognon-melisey-praille-70
+25|Terre-de-Bancalié (81)|lac-de-la-bancalie-terre-de-bancalie
+26|Saint-Antonin-Noble-Val (82)|saint-antonin-noble-val-gorges-aveyron
+27|Le Muy (83)|riviere-argens
+28|Trans-en-Provence (83)|riviere-nartuby
+29|Rémire-Montjoly (973)|balade-plage-zephyr-973
+30|Kani-Kéli (976)|balade-autres-plages-mayotte-976
