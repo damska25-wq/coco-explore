@@ -1,0 +1,10 @@
+1|camping-le-bois-de-cornage-vizille|campingvizille@orange.fr
+2|camping-les-chenes-valencay-36|camping.valencay1@orange.fr
+3|camping-le-panier-fleuri-saint-maixent|camping@saint-maixent-lecole.fr
+4|activite-acig-illkirch-67|acig67400@orange.fr
+5|activite-entente-canine-vertou-44|ecvertou@yahoo.fr
+6|restaurant-la-voile-blanche-ouistreham-14|restaurantlavoileblanche@orange.fr
+7|restaurant-l-equilibriste-lyon|lequilibriste.lyon@gmail.com
+8|dogwash-cap-animal-tournon-sur-rhone|tournon@capanimal.fr
+9|toiletteur-la-carde-a-chiens-caen-14|lacardeachiens@gmail.com
+10|activite-quarterons-club-gieville-torigny-les-villes-50|gievilleqc@gmail.com
