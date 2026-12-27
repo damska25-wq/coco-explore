@@ -4,3 +4,4 @@
 4|hebergement-centre-univers-cannes|https://expedia.com/affiliate/kDQfODA
 5|hebergement-chateau-rose-grimaud|https://expedia.com/affiliate/1DIu8YE
 6|hebergement-coq-hotel-cogolin|https://expedia.com/affiliate/oY7Qw4o
+7|hebergement-delcloy-saint-jean-cap-ferrat|https://expedia.com/affiliate/J9r0bDB
