@@ -77,3 +77,12 @@ Fiches préparées hors site (sans photo) :
 - Piste : Beñat&co (Anglet), pension familiale chez un particulier (point au centre si on la crée).
 - À corriger en ligne, d'après polecanin.fr/pole-canin-cestas (copie du 24/12/2026) : activite-pole-canin-cestas (tarifs désormais publiés, surfaces, sortie 24 de l'A63, position ~4 km trop loin : 44.716819, -0.733949, samedi 8h-19h ou 9h-18h).
 - À vérifier en ligne : activite-dolce-canine-bidart (60 € les 4 h sur la fiche, 60 € les 6 h selon dolce-canine.fr).
+
+## Pistes « crèche canine rennes » (27/12/2026)
+- dogsitter-dog-eli-les-sorinieres-44 (106669) : près de Nantes et non à Rennes ; dogwash annoncé « prochainement » (CGV qui le mentionnent) : piste dogwash. GPS: 47.137739, -1.524887
+- dogsitter-domaine-de-tangusko-nalliers-85 (106670) : tarifs et vaccins non publiés. GPS-POINT: 46.472438, -1.070203 (lien de plan du site)
+- dogsitter-en-garde-rennes-35 (106671) : particulière, point au centre de Rennes ; tarifs non lisibles. GPS-CENTRE: Rennes
+- dogsitter-ma-petite-colo-brie-35 (106672) : Brie est hors Rennes Métropole ; tarifs sur une copie d'avril, à relire. GPS: 47.963993, -1.548625
+- Village des Pattes : non créé. Une SARL de ce nom est née le 22/10/2026 à Soligny-la-Trappe (61, SIREN 131 929 218), sans site ni réseau trouvé : lien avec la capture non prouvé, demander une capture du profil (order 106673 libre).
+- Station de lavage (TVR, 18/12/2026) : Bréal Lavage, déjà en ligne ; le salon rennais à 5 baignoires du même article est vraisemblablement Wouash. Piste dogwash : Mouss' Auto, zone de la Massonnais, Laignelet (actu.fr du 04/06/2026).
+- Village Vacances Félin et Canin (Québriac) : pension près de Rennes avec chalets et parcs individuels, piste possible, non liée à « Village des Pattes » à ce stade.
