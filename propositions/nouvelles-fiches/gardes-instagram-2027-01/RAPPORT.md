@@ -40,3 +40,10 @@ Fiches préparées hors site (sans photo) :
 - dogsitter-a-casa-di-chjuchi-ajaccio-2a (106645) : activité de garde prouvée par l'annonce seule : à confirmer avant publication ; prénom seul, centre d'Ajaccio.
 - dogsitter-les-coussinets-marseillais-marseille-13 (106646) : surface et tarifs divergents entre pages du site ; 54 ou 56 rue Alphonse Daudet.
 - Écartés : Dog à Trainer, Socrate & Dog, Les Poilus Marseillais, Maison Canis (introuvables) ; Cassandra (nom de famille) ; élevages.
+
+## Recherche Instagram « garde de chien toulouse » (27/12/2026)
+- dogsitter-woof-society-toulouse-31 (106638) : samedi ouvert ou non (site contradictoire) ; fermeture 24/12-03/01 à retirer après le 03/01.
+- dogsitter-les-pattes-occitanes-auterive-31 (106639) : adresse gardée (publiée par l'entreprise elle-même, comme les autres pensions déclarées) ; horaires divergents.
+- toiletteur-two-tails-paris-7 (106640) : enseigne parisienne (7e, 15e, 17e), aucune boutique à Toulouse : confirmer que c'est le compte de la capture.
+- Écartés : Chez Toutou (SARL créée le 21/10/2026, accueil des chiens non publié, capture du profil nécessaire), Les Compagnons de Juliette (annonce au même prénom indiquant 16 ans : ne pas créer sans preuve de majorité), centre canin qui ouvre et Paws (non identifiés).
+- Canailles Toulouse : la fiche en ligne pourrait préciser que le dogwash est annoncé pour début 2027 (Toulouscope du 18/11/2026).
