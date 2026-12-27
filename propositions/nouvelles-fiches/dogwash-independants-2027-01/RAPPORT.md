@@ -10,3 +10,8 @@
 - Une seule station Sia repérée ; les « sept adresses » d'Actu.fr désignent les dogwash du département en général (déjà en ligne : La Valentine, My Dog Wash, TeddyWash…).
 - Position : fiche Google (parking du Leclerc). Téléphone mobile de la fiche Google non repris.
 - À publier la semaine du 18/01/2027 (règle des 10 dogwash par semaine).
+
+## Piste : Les Toutous Chlingueurs, Vire Normandie (captures du 27/12/2026)
+- Instagram @les.toutous.chlingueurs : « Bientôt à Vire Normandie », lavage canin en intérieur, libre-service 7 j/7, 8h-20h, machine Dogwash XL (Dogwash France) ; balades canines (ACACED, TAV en cours).
+- Boutique en travaux (ancien local « Love CBD 24/24 »), adresse non publiée, pas encore ouvert.
+- Ne pas créer la fiche avant l'ouverture annoncée et une adresse publiée ; garde/balades : particulier, prénom seul si publié.
