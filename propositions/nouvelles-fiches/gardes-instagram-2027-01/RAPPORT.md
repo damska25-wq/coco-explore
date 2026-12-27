@@ -123,3 +123,16 @@ Fiches préparées hors site (sans photo) :
 - dogsitter-la-villa-des-truffes-plombieres-les-dijon-21 (106697) ; dogsitter-pension-des-noyers-noiron-sous-gevrey-21 (106698, reprise possible en 2025).
 - dogsitter-le-chenil-du-lac-navailles-angos-64 (106699, journée 22 € contre nuit 20 €) ; dogsitter-la-colo-des-labasseres-arros-de-nay-64 (106700).
 - À ne pas créer : Puppy Corner (Jouy-aux-Arches, fermé le 15/08/2026). Piste : Espace Canin (Chevigny-Saint-Sauveur).
+
+## Recherche Nancy, Brest, Caen (27/12/2026)
+- dogsitter-les-amis-de-poppy-bouxieres-aux-dames-54 (106701, tarifs divergents, pas au registre sous ce nom) ; dogsitter-planete-woof-chaligny-54 (106702).
+- dogsitter-ker-louarn-brest-29 (106703, centre de Brest) ; dogsitter-valpaga-univers-des-4-pattes-guipavas-29 (106704, la plus faible ; ne pas citer luniversdesquatrepattes.fr).
+- dogsitter-copains-canins-bretteville-sur-odon-14 (106705, reprise de Pile Poils Plumes, dissoute en juin 2026) ; dogsitter-les-truffes-a-l-air-douvres-la-delivrande-14 (106706, position approximative).
+- Réserves : L'Évasion Canine (Cheux), Adog (Brest).
+
+## Recherche Poitiers, Perpignan, Clermont-Ferrand (27/12/2026)
+- dogsitter-chenil-du-cossy-fontaine-le-comte-86 (106707) ; dogsitter-domaine-des-touches-saint-martin-la-pallu-86 (106708).
+- dogsitter-can-sirius-torreilles-66 (106709) ; dogsitter-educaninepro66-bages-66 (106710, site « en construction »).
+- dogsitter-pension-canine-des-etoiles-cournon-63 (106711) ; dogsitter-centre-animalier-sacpa-gerzat-63 (106712, page de 2025).
+- Les Dogos (Puy-Guillaume) : donnée comme fermée le 14/09/2026 lors d'une recherche précédente, mais une copie du site du 25/12 affiche encore des tarifs : vérifier avant toute création.
+- À compléter en ligne : « Un centre aéré qui a du chien » (La Roche-Blanche), garderie 26 € la journée selon L'Essentiel du 30/06/2026 (25 € selon un autre site) : vérifier sur sa page.
