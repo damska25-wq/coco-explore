@@ -47,3 +47,11 @@ Fiches préparées hors site (sans photo) :
 - toiletteur-two-tails-paris-7 (106640) : enseigne parisienne (7e, 15e, 17e), aucune boutique à Toulouse : confirmer que c'est le compte de la capture.
 - Écartés : Chez Toutou (SARL créée le 21/10/2026, accueil des chiens non publié, capture du profil nécessaire), Les Compagnons de Juliette (annonce au même prénom indiquant 16 ans : ne pas créer sans preuve de majorité), centre canin qui ouvre et Paws (non identifiés).
 - Canailles Toulouse : la fiche en ligne pourrait préciser que le dogwash est annoncé pour début 2027 (Toulouscope du 18/11/2026).
+
+## Recherche Instagram « garderie canine bordeaux » (27/12/2026)
+- dogsitter-truffe-social-club-bordeaux-33 (106652) : identification de la vidéo non certaine (candidate la plus probable).
+- dogsitter-maison-museau-bordeaux-33 (106655) : autre garderie du centre ; tarifs à relire.
+- dogsitter-archie-bordeaux-33 (106653) : particulière déclarée, centre de Bordeaux ; « Doggy Bus » = son van.
+- dogsitter-chien-bleu-marseille-13 (106654) : Instagram ne mentionne plus la garderie : appeler avant publication.
+- Doublon : la garderie de Rennes (TVR) et la grille 6 €/28 €/40 € = The Dog House (en ligne) ; la fiche pourrait ajouter l'ouverture du 08/07/2026 et vérifier les jours (Ouest-France du 26/12 : lundi-vendredi + un samedi par mois ; fiche : mardi-samedi).
+- Écartée : garderie « ouverture le 21/09/2026 » (non identifiée).
