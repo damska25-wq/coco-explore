@@ -121,3 +121,7 @@ Vus au-delà du 20e retenu :
 - Byblos, Saint-Tropez | animaux non admis chez Expedia (expedia.com), à vérifier sur la fiche
 
 Réserve avec page expedia.fr : Carlton (Cannes), Tiara Miramar (Théoule), Château de la Messardière et Le Negresco, Le Suffren (Port-Grimaud), Le Richiardi (Carqueiranne), Les Voiles (Toulon).
+
+## Vérification du 27/12/2026 : La Flore et Byblos
+- La Flore (Villefranche) : offices Nice Côte d'Azur et Côte d'Azur France « animaux acceptés avec supplément », Petit Futé 12 € ; site de l'hôtel muet. Expedia « non admis » isolé : fiche gardée, pas de bouton.
+- Byblos (Saint-Tropez) : offices (golfe, Visit Var 09/12/2026, région) « animaux acceptés, en laisse dans les espaces communs », Booking « pets welcome », Guide Michelin 90 €/jour. Expedia « non admis » isolé : fiche gardée, pas de bouton.
