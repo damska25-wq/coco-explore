@@ -23,3 +23,7 @@ Hors site, sans photo. Relire les copies en cache avant publication. Pas de dema
 - gite-domaine-du-bouchard-camps-sur-l-agly-11 (la plus mince ; parc clos de 2 ha, 10 €/séjour par animal).
 Écartés : La Vie est Belle en Provence (83), Chez Tival (63), Moulin du Barthas (81), La Petite Maison (Tarnac), Domaine de Cortenzo (07), Gîte aux 4 saisons (84), Villa Hautvallon, Mas des Oliviers, Métairie du Clos Saint Louis, La Croisée des 3 Terres (40), Mas de la Fenouillère (34), Vetta et Villa Gioia (Corse), Maison Ardure (32). Réserve : Le Bel Ombrage (Saint-Sauveur, 24 ; 1 700 m² clos, sans limite ni supplément ; lebelombrage@hotmail.com).
 Orders libres : 106842-106846, 106855-106858.
+
+## Relecture du 27/12/2026
+Les 15 sites relus (beaucoup de copies datées, dites dans les fiches). Calistane : titre ramené à « chien accepté » (unité du supplément non écrite). Ursula : 20 €/séjour au titre, divergence avec l'office dans « À vérifier ». Perle d'Alsace : garde-corps de la terrasse. Bastide des Titans : « chiens obligatoires ». Ville Marqué : caution 300/600 €.
+Mails prêts : propositions/liens-entrants/A-COPIER-gites-dog-friendly-2027.md (à envoyer après la mise en ligne ; 8 Qualidog sans demande de lien : Terres d'Opale, Perle d'Alsace, Ville Marqué, Clos des Hirondelles, Clairière de Beltane, New Forest House, Mas Cinq Sols, Calistane).
