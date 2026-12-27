@@ -2,3 +2,4 @@
 2|hebergement-astragale-gassin|https://expedia.com/affiliate/U9qTUad
 3|hebergement-atoll-hotel-frejus|https://expedia.com/affiliate/iAc4Lok
 4|hebergement-centre-univers-cannes|https://expedia.com/affiliate/kDQfODA
+5|hebergement-chateau-rose-grimaud|https://expedia.com/affiliate/1DIu8YE
