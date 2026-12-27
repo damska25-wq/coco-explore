@@ -9,3 +9,4 @@
 9|hebergement-grand-hotel-cap-ferrat|https://expedia.com/affiliate/UFtTQGD
 10|hebergement-hermitage-eze|https://expedia.com/affiliate/TfXnMod
 11|hebergement-hotel-de-la-fontaine-nice|https://expedia.com/affiliate/mJegHx4
+12|hebergement-hotel-garoupe-gardiole-antibes|https://expedia.com/affiliate/MYJlVGU
