@@ -1,6 +1,6 @@
 # Mails aux 15 gîtes pensés pour les chiens (préparés le 27/12/2026)
 
-**À envoyer seulement après la mise en ligne des fiches** (attendue dès qu'Unsplash refonctionne). Gîtes Qualidog (n° 1, 2, 5, 7, 8, 9, 10, 11) : aucune demande de lien (décision du 27/12/2026). Pour les formulaires, coller l'objet dans le champ « Objet » s'il existe, sinon en tête du message.
+**Version à envoyer avant la mise en ligne** (27/12/2026) : la page n'est pas encore en ligne ; on demande d'abord les photos et les réponses aux questions, puis on publie et on envoie le lien dans la réponse. Gîtes Qualidog (n° 1, 2, 5, 7, 8, 9, 10, 11) : aucune demande de lien (décision du 27/12/2026). Pour les formulaires, coller l'objet dans le champ « Objet » s'il existe, sinon en tête du message.
 
 ## 1. Terres d'Opale (Nesles)
 
@@ -18,13 +18,15 @@ Bonjour,
 
 Je m'occupe de Coco Explore, un site qui aide les propriétaires de chiens à trouver où partir en vacances et en balade avec leur compagnon, partout en France.
 
-Votre gîte pensé pour les voyageurs avec leur animal, avec son jardin clos d'au moins 1,75 m et ses piscines pour chiens, est exactement le genre d'adresse que nos lecteurs cherchent. J'ai donc créé une page consacrée à votre gîte : https://cocoexplore.com/fiche-gite-terres-d-opale-nesles-62
+Votre gîte pensé pour les voyageurs avec leur animal, avec son jardin clos d'au moins 1,75 m et ses piscines pour chiens, est exactement le genre d'adresse que nos lecteurs cherchent. Je prépare donc une page consacrée à votre gîte, qui sera en ligne dans les prochains jours.
 
-Elle reprend les informations publiées sur votre site. Pourriez-vous y jeter un œil ? Si quelque chose est inexact ou a changé, il suffit de me répondre et je corrige. Un point en particulier : au-delà de trois chiens, y a-t-il des conditions à connaître ?
+Elle reprend les informations publiées sur votre site, et je voudrais qu'elle soit juste dès sa mise en ligne. Un point en particulier : au-delà de trois chiens, y a-t-il des conditions à connaître ?
 
-La page utilise pour l'instant une photo d'illustration. Si vous le souhaitez, vous pouvez m'envoyer deux ou trois photos de votre gîte (avec des chiens, c'est encore mieux), dont vous détenez les droits : je les mettrai à la place, avec votre nom en crédit.
+Pour qu'elle montre vraiment votre gîte, pourriez-vous m'envoyer deux ou trois photos (avec des chiens, c'est encore mieux), dont vous détenez les droits ? Je les mettrai sur la page, avec votre nom en crédit. Sans photo, j'utiliserai une image d'illustration.
 
-Cette page vous est offerte, et vous pouvez me demander à tout moment de la modifier ou de la retirer.
+Dès que la page sera en ligne, je vous enverrai son lien : vous pourrez la relire et me signaler tout ce qui serait inexact.
+
+Cette page vous sera offerte, et vous pourrez me demander à tout moment de la modifier ou de la retirer.
 
 Au plaisir de vous lire,
 Damien
@@ -47,13 +49,15 @@ Bonjour Coralie et Vivien,
 
 Je m'occupe de Coco Explore, un site qui aide les propriétaires de chiens à trouver où partir en vacances et en balade avec leur compagnon, partout en France.
 
-Votre gîte et vos chambres d'hôtes près d'Obernai, avec un parc sécurisé pour les chiens, de l'agility et les vignes au départ de la porte, sont exactement le genre d'adresse que nos lecteurs cherchent. J'ai donc créé une page consacrée à votre gîte : https://cocoexplore.com/fiche-gite-la-perle-d-alsace-bernardswiller-67
+Votre gîte et vos chambres d'hôtes près d'Obernai, avec un parc sécurisé pour les chiens, de l'agility et les vignes au départ de la porte, sont exactement le genre d'adresse que nos lecteurs cherchent. Je prépare donc une page consacrée à votre gîte, qui sera en ligne dans les prochains jours.
 
-Elle reprend les informations publiées sur votre site. Pourriez-vous y jeter un œil ? Si quelque chose est inexact ou a changé, il suffit de me répondre et je corrige. Deux points en particulier : demandez-vous un supplément pour le chien ? Et la terrasse privée du gîte est-elle accessible (vos conditions de vente indiquent que le garde-corps n'était pas encore posé) ?
+Elle reprend les informations publiées sur votre site, et je voudrais qu'elle soit juste dès sa mise en ligne. Deux points en particulier : demandez-vous un supplément pour le chien ? Et la terrasse privée du gîte est-elle accessible (vos conditions de vente indiquent que le garde-corps n'était pas encore posé) ?
 
-La page utilise pour l'instant une photo d'illustration. Si vous le souhaitez, vous pouvez m'envoyer deux ou trois photos de votre gîte (avec des chiens, c'est encore mieux), dont vous détenez les droits : je les mettrai à la place, avec votre nom en crédit.
+Pour qu'elle montre vraiment votre gîte, pourriez-vous m'envoyer deux ou trois photos (avec des chiens, c'est encore mieux), dont vous détenez les droits ? Je les mettrai sur la page, avec votre nom en crédit. Sans photo, j'utiliserai une image d'illustration.
 
-Cette page vous est offerte, et vous pouvez me demander à tout moment de la modifier ou de la retirer.
+Dès que la page sera en ligne, je vous enverrai son lien : vous pourrez la relire et me signaler tout ce qui serait inexact.
+
+Cette page vous sera offerte, et vous pourrez me demander à tout moment de la modifier ou de la retirer.
 
 Au plaisir de vous lire,
 Damien
@@ -76,15 +80,17 @@ Bonjour Sam et Lee,
 
 Je m'occupe de Coco Explore, un site qui aide les propriétaires de chiens à trouver où partir en vacances et en balade avec leur compagnon, partout en France.
 
-Votre grange rénovée près de Coutances, avec son jardin clos, son grand terrain et les gamelles et le panier fournis, est exactement le genre d'adresse que nos lecteurs cherchent. J'ai donc créé une page consacrée à votre gîte : https://cocoexplore.com/fiche-gite-ursula-nicorps-50
+Votre grange rénovée près de Coutances, avec son jardin clos, son grand terrain et les gamelles et le panier fournis, est exactement le genre d'adresse que nos lecteurs cherchent. Je prépare donc une page consacrée à votre gîte, qui sera en ligne dans les prochains jours.
 
-Elle reprend les informations publiées sur votre site. Pourriez-vous y jeter un œil ? Si quelque chose est inexact ou a changé, il suffit de me répondre et je corrige. Un point en particulier : votre site indique un supplément de 20 € par chien et par séjour, et la fiche de l'office de tourisme 5 € par animal et par nuit. Quel est le bon montant ?
+Elle reprend les informations publiées sur votre site, et je voudrais qu'elle soit juste dès sa mise en ligne. Un point en particulier : votre site indique un supplément de 20 € par chien et par séjour, et la fiche de l'office de tourisme 5 € par animal et par nuit. Quel est le bon montant ?
 
-La page utilise pour l'instant une photo d'illustration. Si vous le souhaitez, vous pouvez m'envoyer deux ou trois photos de votre gîte (avec des chiens, c'est encore mieux), dont vous détenez les droits : je les mettrai à la place, avec votre nom en crédit.
+Pour qu'elle montre vraiment votre gîte, pourriez-vous m'envoyer deux ou trois photos (avec des chiens, c'est encore mieux), dont vous détenez les droits ? Je les mettrai sur la page, avec votre nom en crédit. Sans photo, j'utiliserai une image d'illustration.
 
-Si vous le souhaitez, un lien vers votre page depuis votre site aiderait aussi d'autres propriétaires de chiens à vous trouver.
+Dès que la page sera en ligne, je vous enverrai son lien : vous pourrez la relire et me signaler tout ce qui serait inexact.
 
-Cette page vous est offerte, et vous pouvez me demander à tout moment de la modifier ou de la retirer.
+Si vous le souhaitez, une fois la page en ligne, un lien vers elle depuis votre site aiderait aussi d'autres propriétaires de chiens à vous trouver.
+
+Cette page vous sera offerte, et vous pourrez me demander à tout moment de la modifier ou de la retirer.
 
 Au plaisir de vous lire,
 Damien
@@ -107,15 +113,17 @@ Bonjour Vera et Pierre,
 
 Je m'occupe de Coco Explore, un site qui aide les propriétaires de chiens à trouver où partir en vacances et en balade avec leur compagnon, partout en France.
 
-Vos trois gîtes avec jardin clos, douche canine, coin à creuser, terrain d'entraînement et ateliers canins, jusqu'à cinq chiens, sont exactement le genre d'adresse que nos lecteurs cherchent. J'ai donc créé une page consacrée à votre gîte : https://cocoexplore.com/fiche-gite-ki-mor-plouasne-22
+Vos trois gîtes avec jardin clos, douche canine, coin à creuser, terrain d'entraînement et ateliers canins, jusqu'à cinq chiens, sont exactement le genre d'adresse que nos lecteurs cherchent. Je prépare donc une page consacrée à votre gîte, qui sera en ligne dans les prochains jours.
 
-Elle reprend les informations publiées sur votre site. Pourriez-vous y jeter un œil ? Si quelque chose est inexact ou a changé, il suffit de me répondre et je corrige. Deux points en particulier : demandez-vous un supplément par chien ? Et quelle est la hauteur des clôtures, pour les chiens qui sautent ?
+Elle reprend les informations publiées sur votre site, et je voudrais qu'elle soit juste dès sa mise en ligne. Deux points en particulier : demandez-vous un supplément par chien ? Et quelle est la hauteur des clôtures, pour les chiens qui sautent ?
 
-La page utilise pour l'instant une photo d'illustration. Si vous le souhaitez, vous pouvez m'envoyer deux ou trois photos de votre gîte (avec des chiens, c'est encore mieux), dont vous détenez les droits : je les mettrai à la place, avec votre nom en crédit.
+Pour qu'elle montre vraiment votre gîte, pourriez-vous m'envoyer deux ou trois photos (avec des chiens, c'est encore mieux), dont vous détenez les droits ? Je les mettrai sur la page, avec votre nom en crédit. Sans photo, j'utiliserai une image d'illustration.
 
-Si vous le souhaitez, un lien vers votre page depuis votre site aiderait aussi d'autres propriétaires de chiens à vous trouver.
+Dès que la page sera en ligne, je vous enverrai son lien : vous pourrez la relire et me signaler tout ce qui serait inexact.
 
-Cette page vous est offerte, et vous pouvez me demander à tout moment de la modifier ou de la retirer.
+Si vous le souhaitez, une fois la page en ligne, un lien vers elle depuis votre site aiderait aussi d'autres propriétaires de chiens à vous trouver.
+
+Cette page vous sera offerte, et vous pourrez me demander à tout moment de la modifier ou de la retirer.
 
 Au plaisir de vous lire,
 Damien
@@ -138,13 +146,15 @@ Bonjour Joëlle et Pierre,
 
 Je m'occupe de Coco Explore, un site qui aide les propriétaires de chiens à trouver où partir en vacances et en balade avec leur compagnon, partout en France.
 
-Vos deux gîtes, Le Cerisier et Le Noyer, avec leur jardin entièrement clos, les gamelles et le tapis, au bord d'une vallée à balades, sont exactement le genre d'adresse que nos lecteurs cherchent. J'ai donc créé une page consacrée à votre gîte : https://cocoexplore.com/fiche-gite-la-ville-marque-henanbihen-22
+Vos deux gîtes, Le Cerisier et Le Noyer, avec leur jardin entièrement clos, les gamelles et le tapis, au bord d'une vallée à balades, sont exactement le genre d'adresse que nos lecteurs cherchent. Je prépare donc une page consacrée à votre gîte, qui sera en ligne dans les prochains jours.
 
-Elle reprend les informations publiées sur votre site. Pourriez-vous y jeter un œil ? Si quelque chose est inexact ou a changé, il suffit de me répondre et je corrige.
+Elle reprend les informations publiées sur votre site, et je voudrais qu'elle soit juste dès sa mise en ligne. Si quelque chose a changé (tarifs, conditions pour les chiens), n'hésitez pas à me le dire.
 
-La page utilise pour l'instant une photo d'illustration. Si vous le souhaitez, vous pouvez m'envoyer deux ou trois photos de votre gîte (avec des chiens, c'est encore mieux), dont vous détenez les droits : je les mettrai à la place, avec votre nom en crédit.
+Pour qu'elle montre vraiment votre gîte, pourriez-vous m'envoyer deux ou trois photos (avec des chiens, c'est encore mieux), dont vous détenez les droits ? Je les mettrai sur la page, avec votre nom en crédit. Sans photo, j'utiliserai une image d'illustration.
 
-Cette page vous est offerte, et vous pouvez me demander à tout moment de la modifier ou de la retirer.
+Dès que la page sera en ligne, je vous enverrai son lien : vous pourrez la relire et me signaler tout ce qui serait inexact.
+
+Cette page vous sera offerte, et vous pourrez me demander à tout moment de la modifier ou de la retirer.
 
 Au plaisir de vous lire,
 Damien
@@ -167,15 +177,17 @@ Bonjour Perrine et Jérôme,
 
 Je m'occupe de Coco Explore, un site qui aide les propriétaires de chiens à trouver où partir en vacances et en balade avec leur compagnon, partout en France.
 
-Votre maison de Cancale, avec son jardin clôturé, son vestibule carrelé pour sécher le chien et les sentiers à 200 m, sans supplément, est exactement le genre d'adresse que nos lecteurs cherchent. J'ai donc créé une page consacrée à votre gîte : https://cocoexplore.com/fiche-gite-cancalune-cancale-35
+Votre maison de Cancale, avec son jardin clôturé, son vestibule carrelé pour sécher le chien et les sentiers à 200 m, sans supplément, est exactement le genre d'adresse que nos lecteurs cherchent. Je prépare donc une page consacrée à votre gîte, qui sera en ligne dans les prochains jours.
 
-Elle reprend les informations publiées sur votre site. Pourriez-vous y jeter un œil ? Si quelque chose est inexact ou a changé, il suffit de me répondre et je corrige.
+Elle reprend les informations publiées sur votre site, et je voudrais qu'elle soit juste dès sa mise en ligne. Si quelque chose a changé (tarifs, conditions pour les chiens), n'hésitez pas à me le dire.
 
-La page utilise pour l'instant une photo d'illustration. Si vous le souhaitez, vous pouvez m'envoyer deux ou trois photos de votre gîte (avec des chiens, c'est encore mieux), dont vous détenez les droits : je les mettrai à la place, avec votre nom en crédit.
+Pour qu'elle montre vraiment votre gîte, pourriez-vous m'envoyer deux ou trois photos (avec des chiens, c'est encore mieux), dont vous détenez les droits ? Je les mettrai sur la page, avec votre nom en crédit. Sans photo, j'utiliserai une image d'illustration.
 
-Si vous le souhaitez, un lien vers votre page depuis votre site aiderait aussi d'autres propriétaires de chiens à vous trouver.
+Dès que la page sera en ligne, je vous enverrai son lien : vous pourrez la relire et me signaler tout ce qui serait inexact.
 
-Cette page vous est offerte, et vous pouvez me demander à tout moment de la modifier ou de la retirer.
+Si vous le souhaitez, une fois la page en ligne, un lien vers elle depuis votre site aiderait aussi d'autres propriétaires de chiens à vous trouver.
+
+Cette page vous sera offerte, et vous pourrez me demander à tout moment de la modifier ou de la retirer.
 
 Au plaisir de vous lire,
 Damien
@@ -198,13 +210,15 @@ Bonjour Delphine,
 
 Je m'occupe de Coco Explore, un site qui aide les propriétaires de chiens à trouver où partir en vacances et en balade avec leur compagnon, partout en France.
 
-Votre maison au jardin clôturé entre Touraine et Sologne, où les animaux sont accueillis sans frais, est exactement le genre d'adresse que nos lecteurs cherchent. J'ai donc créé une page consacrée à votre gîte : https://cocoexplore.com/fiche-gite-le-clos-des-hirondelles-thenay-41
+Votre maison au jardin clôturé entre Touraine et Sologne, où les animaux sont accueillis sans frais, est exactement le genre d'adresse que nos lecteurs cherchent. Je prépare donc une page consacrée à votre gîte, qui sera en ligne dans les prochains jours.
 
-Elle reprend les informations publiées sur votre site. Pourriez-vous y jeter un œil ? Si quelque chose est inexact ou a changé, il suffit de me répondre et je corrige. Un point en particulier : combien de chiens acceptez-vous, de quelle taille, et peuvent-ils rester seuls dans la maison ?
+Elle reprend les informations publiées sur votre site, et je voudrais qu'elle soit juste dès sa mise en ligne. Un point en particulier : combien de chiens acceptez-vous, de quelle taille, et peuvent-ils rester seuls dans la maison ?
 
-La page utilise pour l'instant une photo d'illustration. Si vous le souhaitez, vous pouvez m'envoyer deux ou trois photos de votre gîte (avec des chiens, c'est encore mieux), dont vous détenez les droits : je les mettrai à la place, avec votre nom en crédit.
+Pour qu'elle montre vraiment votre gîte, pourriez-vous m'envoyer deux ou trois photos (avec des chiens, c'est encore mieux), dont vous détenez les droits ? Je les mettrai sur la page, avec votre nom en crédit. Sans photo, j'utiliserai une image d'illustration.
 
-Cette page vous est offerte, et vous pouvez me demander à tout moment de la modifier ou de la retirer.
+Dès que la page sera en ligne, je vous enverrai son lien : vous pourrez la relire et me signaler tout ce qui serait inexact.
+
+Cette page vous sera offerte, et vous pourrez me demander à tout moment de la modifier ou de la retirer.
 
 Au plaisir de vous lire,
 Damien
@@ -227,13 +241,15 @@ Bonjour,
 
 Je m'occupe de Coco Explore, un site qui aide les propriétaires de chiens à trouver où partir en vacances et en balade avec leur compagnon, partout en France.
 
-Votre gîte avec son jardin clos d'environ 1 000 m², pour quatre chiens au plus et sans supplément, est exactement le genre d'adresse que nos lecteurs cherchent. J'ai donc créé une page consacrée à votre gîte : https://cocoexplore.com/fiche-gite-la-clairiere-de-beltane-issac-24
+Votre gîte avec son jardin clos d'environ 1 000 m², pour quatre chiens au plus et sans supplément, est exactement le genre d'adresse que nos lecteurs cherchent. Je prépare donc une page consacrée à votre gîte, qui sera en ligne dans les prochains jours.
 
-Elle reprend les informations publiées sur votre site. Pourriez-vous y jeter un œil ? Si quelque chose est inexact ou a changé, il suffit de me répondre et je corrige. Un point en particulier : les chiens peuvent-ils accompagner leurs maîtres autour de la piscine ?
+Elle reprend les informations publiées sur votre site, et je voudrais qu'elle soit juste dès sa mise en ligne. Un point en particulier : les chiens peuvent-ils accompagner leurs maîtres autour de la piscine ?
 
-La page utilise pour l'instant une photo d'illustration. Si vous le souhaitez, vous pouvez m'envoyer deux ou trois photos de votre gîte (avec des chiens, c'est encore mieux), dont vous détenez les droits : je les mettrai à la place, avec votre nom en crédit.
+Pour qu'elle montre vraiment votre gîte, pourriez-vous m'envoyer deux ou trois photos (avec des chiens, c'est encore mieux), dont vous détenez les droits ? Je les mettrai sur la page, avec votre nom en crédit. Sans photo, j'utiliserai une image d'illustration.
 
-Cette page vous est offerte, et vous pouvez me demander à tout moment de la modifier ou de la retirer.
+Dès que la page sera en ligne, je vous enverrai son lien : vous pourrez la relire et me signaler tout ce qui serait inexact.
+
+Cette page vous sera offerte, et vous pourrez me demander à tout moment de la modifier ou de la retirer.
 
 Au plaisir de vous lire,
 Damien
@@ -256,13 +272,15 @@ Bonjour Martine et Philippe,
 
 Je m'occupe de Coco Explore, un site qui aide les propriétaires de chiens à trouver où partir en vacances et en balade avec leur compagnon, partout en France.
 
-Votre propriété close de plusieurs hectares, avec son terrain de jeu et sa douche pour chien, est exactement le genre d'adresse que nos lecteurs cherchent. J'ai donc créé une page consacrée à votre gîte : https://cocoexplore.com/fiche-gite-new-forest-house-les-eyzies-24
+Votre propriété close de plusieurs hectares, avec son terrain de jeu et sa douche pour chien, est exactement le genre d'adresse que nos lecteurs cherchent. Je prépare donc une page consacrée à votre gîte, qui sera en ligne dans les prochains jours.
 
-Elle reprend les informations publiées sur votre site. Pourriez-vous y jeter un œil ? Si quelque chose est inexact ou a changé, il suffit de me répondre et je corrige. Un point en particulier : quelle est la surface exacte du terrain clos ? Votre site indique 5 ou 6 hectares selon les pages.
+Elle reprend les informations publiées sur votre site, et je voudrais qu'elle soit juste dès sa mise en ligne. Un point en particulier : quelle est la surface exacte du terrain clos ? Votre site indique 5 ou 6 hectares selon les pages.
 
-La page utilise pour l'instant une photo d'illustration. Si vous le souhaitez, vous pouvez m'envoyer deux ou trois photos de votre gîte (avec des chiens, c'est encore mieux), dont vous détenez les droits : je les mettrai à la place, avec votre nom en crédit.
+Pour qu'elle montre vraiment votre gîte, pourriez-vous m'envoyer deux ou trois photos (avec des chiens, c'est encore mieux), dont vous détenez les droits ? Je les mettrai sur la page, avec votre nom en crédit. Sans photo, j'utiliserai une image d'illustration.
 
-Cette page vous est offerte, et vous pouvez me demander à tout moment de la modifier ou de la retirer.
+Dès que la page sera en ligne, je vous enverrai son lien : vous pourrez la relire et me signaler tout ce qui serait inexact.
+
+Cette page vous sera offerte, et vous pourrez me demander à tout moment de la modifier ou de la retirer.
 
 Au plaisir de vous lire,
 Damien
@@ -285,13 +303,15 @@ Bonjour Isabelle et Jérôme,
 
 Je m'occupe de Coco Explore, un site qui aide les propriétaires de chiens à trouver où partir en vacances et en balade avec leur compagnon, partout en France.
 
-Vos trois gîtes avec leur parc canin clos de 400 m², et jusqu'à cinq chiens dans le plus grand, sont exactement le genre d'adresse que nos lecteurs cherchent. J'ai donc créé une page consacrée à votre gîte : https://cocoexplore.com/fiche-gite-mas-cinq-sols-courbiac-47
+Vos trois gîtes avec leur parc canin clos de 400 m², et jusqu'à cinq chiens dans le plus grand, sont exactement le genre d'adresse que nos lecteurs cherchent. Je prépare donc une page consacrée à votre gîte, qui sera en ligne dans les prochains jours.
 
-Elle reprend les informations publiées sur votre site. Pourriez-vous y jeter un œil ? Si quelque chose est inexact ou a changé, il suffit de me répondre et je corrige.
+Elle reprend les informations publiées sur votre site, et je voudrais qu'elle soit juste dès sa mise en ligne. Si quelque chose a changé (tarifs, conditions pour les chiens), n'hésitez pas à me le dire.
 
-La page utilise pour l'instant une photo d'illustration. Si vous le souhaitez, vous pouvez m'envoyer deux ou trois photos de votre gîte (avec des chiens, c'est encore mieux), dont vous détenez les droits : je les mettrai à la place, avec votre nom en crédit.
+Pour qu'elle montre vraiment votre gîte, pourriez-vous m'envoyer deux ou trois photos (avec des chiens, c'est encore mieux), dont vous détenez les droits ? Je les mettrai sur la page, avec votre nom en crédit. Sans photo, j'utiliserai une image d'illustration.
 
-Cette page vous est offerte, et vous pouvez me demander à tout moment de la modifier ou de la retirer.
+Dès que la page sera en ligne, je vous enverrai son lien : vous pourrez la relire et me signaler tout ce qui serait inexact.
+
+Cette page vous sera offerte, et vous pourrez me demander à tout moment de la modifier ou de la retirer.
 
 Au plaisir de vous lire,
 Damien
@@ -314,13 +334,15 @@ Bonjour Christine,
 
 Je m'occupe de Coco Explore, un site qui aide les propriétaires de chiens à trouver où partir en vacances et en balade avec leur compagnon, partout en France.
 
-Vos deux gîtes entre Chartreuse et Belledonne, avec leur terrain clos et les chiens accueillis sans limite de taille ni de nombre, sont exactement le genre d'adresse que nos lecteurs cherchent. J'ai donc créé une page consacrée à votre gîte : https://cocoexplore.com/fiche-gite-de-calistane-saint-vincent-de-mercuze-38
+Vos deux gîtes entre Chartreuse et Belledonne, avec leur terrain clos et les chiens accueillis sans limite de taille ni de nombre, sont exactement le genre d'adresse que nos lecteurs cherchent. Je prépare donc une page consacrée à votre gîte, qui sera en ligne dans les prochains jours.
 
-Elle reprend les informations publiées sur votre site. Pourriez-vous y jeter un œil ? Si quelque chose est inexact ou a changé, il suffit de me répondre et je corrige. Deux points en particulier : le supplément de 30 € pour un chien est-il compté une fois par séjour ? Et les chiens peuvent-ils rester seuls au gîte ?
+Elle reprend les informations publiées sur votre site, et je voudrais qu'elle soit juste dès sa mise en ligne. Deux points en particulier : le supplément de 30 € pour un chien est-il compté une fois par séjour ? Et les chiens peuvent-ils rester seuls au gîte ?
 
-La page utilise pour l'instant une photo d'illustration. Si vous le souhaitez, vous pouvez m'envoyer deux ou trois photos de votre gîte (avec des chiens, c'est encore mieux), dont vous détenez les droits : je les mettrai à la place, avec votre nom en crédit.
+Pour qu'elle montre vraiment votre gîte, pourriez-vous m'envoyer deux ou trois photos (avec des chiens, c'est encore mieux), dont vous détenez les droits ? Je les mettrai sur la page, avec votre nom en crédit. Sans photo, j'utiliserai une image d'illustration.
 
-Cette page vous est offerte, et vous pouvez me demander à tout moment de la modifier ou de la retirer.
+Dès que la page sera en ligne, je vous enverrai son lien : vous pourrez la relire et me signaler tout ce qui serait inexact.
+
+Cette page vous sera offerte, et vous pourrez me demander à tout moment de la modifier ou de la retirer.
 
 Au plaisir de vous lire,
 Damien
@@ -343,15 +365,17 @@ Bonjour Laura et Tijs,
 
 Je m'occupe de Coco Explore, un site qui aide les propriétaires de chiens à trouver où partir en vacances et en balade avec leur compagnon, partout en France.
 
-Votre gîte d'Aia et vos tentes dans les Baronnies, avec un jardin clos et la rivière à quelques minutes, sont exactement le genre d'adresse que nos lecteurs cherchent. J'ai donc créé une page consacrée à votre gîte : https://cocoexplore.com/fiche-gite-domaine-oros-villeperdrix-26
+Votre gîte d'Aia et vos tentes dans les Baronnies, avec un jardin clos et la rivière à quelques minutes, sont exactement le genre d'adresse que nos lecteurs cherchent. Je prépare donc une page consacrée à votre gîte, qui sera en ligne dans les prochains jours.
 
-Elle reprend les informations publiées sur votre site. Pourriez-vous y jeter un œil ? Si quelque chose est inexact ou a changé, il suffit de me répondre et je corrige. Deux points en particulier : combien de chiens acceptez-vous, et de quelle taille ? Et le supplément de 20 € vaut-il aussi pour les tentes ?
+Elle reprend les informations publiées sur votre site, et je voudrais qu'elle soit juste dès sa mise en ligne. Deux points en particulier : combien de chiens acceptez-vous, et de quelle taille ? Et le supplément de 20 € vaut-il aussi pour les tentes ?
 
-La page utilise pour l'instant une photo d'illustration. Si vous le souhaitez, vous pouvez m'envoyer deux ou trois photos de votre gîte (avec des chiens, c'est encore mieux), dont vous détenez les droits : je les mettrai à la place, avec votre nom en crédit.
+Pour qu'elle montre vraiment votre gîte, pourriez-vous m'envoyer deux ou trois photos (avec des chiens, c'est encore mieux), dont vous détenez les droits ? Je les mettrai sur la page, avec votre nom en crédit. Sans photo, j'utiliserai une image d'illustration.
 
-Si vous le souhaitez, un lien vers votre page depuis votre site aiderait aussi d'autres propriétaires de chiens à vous trouver.
+Dès que la page sera en ligne, je vous enverrai son lien : vous pourrez la relire et me signaler tout ce qui serait inexact.
 
-Cette page vous est offerte, et vous pouvez me demander à tout moment de la modifier ou de la retirer.
+Si vous le souhaitez, une fois la page en ligne, un lien vers elle depuis votre site aiderait aussi d'autres propriétaires de chiens à vous trouver.
+
+Cette page vous sera offerte, et vous pourrez me demander à tout moment de la modifier ou de la retirer.
 
 Au plaisir de vous lire,
 Damien
@@ -374,15 +398,17 @@ Bonjour,
 
 Je m'occupe de Coco Explore, un site qui aide les propriétaires de chiens à trouver où partir en vacances et en balade avec leur compagnon, partout en France.
 
-Votre maisonnette et son jardin clos de 1 200 m², à un quart d'heure d'Albi, sont exactement le genre d'adresse que nos lecteurs cherchent. J'ai donc créé une page consacrée à votre gîte : https://cocoexplore.com/fiche-gite-entre-riviere-et-bambous-saint-juery-81
+Votre maisonnette et son jardin clos de 1 200 m², à un quart d'heure d'Albi, sont exactement le genre d'adresse que nos lecteurs cherchent. Je prépare donc une page consacrée à votre gîte, qui sera en ligne dans les prochains jours.
 
-Elle reprend les informations publiées sur votre site. Pourriez-vous y jeter un œil ? Si quelque chose est inexact ou a changé, il suffit de me répondre et je corrige. Un point en particulier : combien de chiens acceptez-vous, et le séjour avec un chien est-il bien sans supplément ?
+Elle reprend les informations publiées sur votre site, et je voudrais qu'elle soit juste dès sa mise en ligne. Un point en particulier : combien de chiens acceptez-vous, et le séjour avec un chien est-il bien sans supplément ?
 
-La page utilise pour l'instant une photo d'illustration. Si vous le souhaitez, vous pouvez m'envoyer deux ou trois photos de votre gîte (avec des chiens, c'est encore mieux), dont vous détenez les droits : je les mettrai à la place, avec votre nom en crédit.
+Pour qu'elle montre vraiment votre gîte, pourriez-vous m'envoyer deux ou trois photos (avec des chiens, c'est encore mieux), dont vous détenez les droits ? Je les mettrai sur la page, avec votre nom en crédit. Sans photo, j'utiliserai une image d'illustration.
 
-Si vous le souhaitez, un lien vers votre page depuis votre site aiderait aussi d'autres propriétaires de chiens à vous trouver.
+Dès que la page sera en ligne, je vous enverrai son lien : vous pourrez la relire et me signaler tout ce qui serait inexact.
 
-Cette page vous est offerte, et vous pouvez me demander à tout moment de la modifier ou de la retirer.
+Si vous le souhaitez, une fois la page en ligne, un lien vers elle depuis votre site aiderait aussi d'autres propriétaires de chiens à vous trouver.
+
+Cette page vous sera offerte, et vous pourrez me demander à tout moment de la modifier ou de la retirer.
 
 Au plaisir de vous lire,
 Damien
@@ -405,15 +431,17 @@ Bonjour,
 
 Je m'occupe de Coco Explore, un site qui aide les propriétaires de chiens à trouver où partir en vacances et en balade avec leur compagnon, partout en France.
 
-Vos deux gîtes aux jardins privés clôturés, pensés pour venir avec ses chiens, sont exactement le genre d'adresse que nos lecteurs cherchent. J'ai donc créé une page consacrée à votre gîte : https://cocoexplore.com/fiche-gite-la-bastide-des-titans-balesta-31
+Vos deux gîtes aux jardins privés clôturés, pensés pour venir avec ses chiens, sont exactement le genre d'adresse que nos lecteurs cherchent. Je prépare donc une page consacrée à votre gîte, qui sera en ligne dans les prochains jours.
 
-Elle reprend les informations publiées sur votre site. Pourriez-vous y jeter un œil ? Si quelque chose est inexact ou a changé, il suffit de me répondre et je corrige. Deux points en particulier : demandez-vous un supplément par chien ? Et combien de chiens acceptez-vous dans chaque gîte ?
+Elle reprend les informations publiées sur votre site, et je voudrais qu'elle soit juste dès sa mise en ligne. Deux points en particulier : demandez-vous un supplément par chien ? Et combien de chiens acceptez-vous dans chaque gîte ?
 
-La page utilise pour l'instant une photo d'illustration. Si vous le souhaitez, vous pouvez m'envoyer deux ou trois photos de votre gîte (avec des chiens, c'est encore mieux), dont vous détenez les droits : je les mettrai à la place, avec votre nom en crédit.
+Pour qu'elle montre vraiment votre gîte, pourriez-vous m'envoyer deux ou trois photos (avec des chiens, c'est encore mieux), dont vous détenez les droits ? Je les mettrai sur la page, avec votre nom en crédit. Sans photo, j'utiliserai une image d'illustration.
 
-Si vous le souhaitez, un lien vers votre page depuis votre site aiderait aussi d'autres propriétaires de chiens à vous trouver.
+Dès que la page sera en ligne, je vous enverrai son lien : vous pourrez la relire et me signaler tout ce qui serait inexact.
 
-Cette page vous est offerte, et vous pouvez me demander à tout moment de la modifier ou de la retirer.
+Si vous le souhaitez, une fois la page en ligne, un lien vers elle depuis votre site aiderait aussi d'autres propriétaires de chiens à vous trouver.
+
+Cette page vous sera offerte, et vous pourrez me demander à tout moment de la modifier ou de la retirer.
 
 Au plaisir de vous lire,
 Damien
@@ -436,15 +464,17 @@ Bonjour Nicole, Émilie et Nicolas,
 
 Je m'occupe de Coco Explore, un site qui aide les propriétaires de chiens à trouver où partir en vacances et en balade avec leur compagnon, partout en France.
 
-Vos gîtes des Corbières, avec un parc à chiens clôturé de 2 hectares, sont exactement le genre d'adresse que nos lecteurs cherchent. J'ai donc créé une page consacrée à votre gîte : https://cocoexplore.com/fiche-gite-domaine-du-bouchard-camps-sur-l-agly-11
+Vos gîtes des Corbières, avec un parc à chiens clôturé de 2 hectares, sont exactement le genre d'adresse que nos lecteurs cherchent. Je prépare donc une page consacrée à votre gîte, qui sera en ligne dans les prochains jours.
 
-Elle reprend les informations publiées sur votre site. Pourriez-vous y jeter un œil ? Si quelque chose est inexact ou a changé, il suffit de me répondre et je corrige. Deux points en particulier : le parc à chiens est-il partagé avec les autres hôtes, et à quelles heures ? Et les chiens peuvent-ils rester seuls au gîte ?
+Elle reprend les informations publiées sur votre site, et je voudrais qu'elle soit juste dès sa mise en ligne. Deux points en particulier : le parc à chiens est-il partagé avec les autres hôtes, et à quelles heures ? Et les chiens peuvent-ils rester seuls au gîte ?
 
-La page utilise pour l'instant une photo d'illustration. Si vous le souhaitez, vous pouvez m'envoyer deux ou trois photos de votre gîte (avec des chiens, c'est encore mieux), dont vous détenez les droits : je les mettrai à la place, avec votre nom en crédit.
+Pour qu'elle montre vraiment votre gîte, pourriez-vous m'envoyer deux ou trois photos (avec des chiens, c'est encore mieux), dont vous détenez les droits ? Je les mettrai sur la page, avec votre nom en crédit. Sans photo, j'utiliserai une image d'illustration.
 
-Si vous le souhaitez, un lien vers votre page depuis votre site aiderait aussi d'autres propriétaires de chiens à vous trouver.
+Dès que la page sera en ligne, je vous enverrai son lien : vous pourrez la relire et me signaler tout ce qui serait inexact.
 
-Cette page vous est offerte, et vous pouvez me demander à tout moment de la modifier ou de la retirer.
+Si vous le souhaitez, une fois la page en ligne, un lien vers elle depuis votre site aiderait aussi d'autres propriétaires de chiens à vous trouver.
+
+Cette page vous sera offerte, et vous pourrez me demander à tout moment de la modifier ou de la retirer.
 
 Au plaisir de vous lire,
 Damien
