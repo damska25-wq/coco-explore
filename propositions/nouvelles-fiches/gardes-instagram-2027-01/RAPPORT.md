@@ -92,3 +92,21 @@ Fiches préparées hors site (sans photo) :
 - dogsitter-inuitement-dog-toufflers-59 (106675) : vaccins et chiens acceptés à vérifier.
 - Pistes : Les Joyeux Museaux (Tourcoing, accueil à domicile, point au centre si on la crée), La Doguerie (Roncq, activité 2026 non confirmée).
 - Écartés : DogsTown (Belgique) ; parc d'attractions = Woof'Land (en ligne).
+
+## Les Joyeux Museaux (27/12/2026)
+- dogsitter-les-joyeux-museaux-tourcoing-59 (106676) : accueil à domicile (décision de l'utilisateur, 27/12/2026) ; point au centre de Tourcoing ; adresse et nom de famille non repris ; horaires (sites tiers divergents), chiens acceptés et capacité à vérifier. GPS-CENTRE: Tourcoing
+
+## Recherche Saint-Étienne, Tours, Orléans (27/12/2026)
+- dogsitter-canislupa-saint-etienne-42 (106677) : centre aéré annoncé dès décembre 2026, à confirmer.
+- dogsitter-dog-and-cie-roche-la-moliere-42 (106678) : la plus fragile (aucune publication 2026 datée).
+- dogsitter-cynoharmonia-tours-37 (106679) ; dogsitter-viens-balader-mon-chien-tours-37 (106680, promenades seulement).
+- dogsitter-ani-home-orleans-45 (106681, dernier post juin 2026) ; dogsitter-happypets-orleans-45 (106682).
+- À reprendre : MILOW (crèche, Saint-Jean-de-Braye, ouverture janvier 2027, 34 € la journée, milow.pet).
+- Réserves : @manon_dogss, niin & cie, De tout poil (Tours), Ambition Canine (Orléans).
+
+## Recherche Limoges, Besançon, Avignon (27/12/2026)
+- dogsitter-pension-crochou-vicq-sur-breuilh-87 (106683) : tarifs de 2024.
+- dogsitter-allo-zouzou-limoges-87 (106684) : non retrouvé au registre, à confirmer.
+- dogsitter-pension-des-crayes-pointvillers-25 (106685) ; dogsitter-prom-dog-pin-70 (106686, nuit à 7 € à vérifier).
+- dogsitter-elo-bien-etre-animalier-roquemaure-30 (106687, crèche et pension) ; dogsitter-educalin84-avignon-84 (106688, prix divergents avec Zouaf).
+- Réserve : Le Gardien de nos Compagnons (Limoges).
