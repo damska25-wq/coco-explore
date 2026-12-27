@@ -11,3 +11,4 @@
 11|hebergement-hotel-de-la-fontaine-nice|https://expedia.com/affiliate/mJegHx4
 12|hebergement-hotel-garoupe-gardiole-antibes|https://expedia.com/affiliate/MYJlVGU
 13|hebergement-hotel-la-fiancee-du-pirate-villefranche-sur-mer|https://expedia.com/affiliate/JrDVNc4
+14|hebergement-hotel-la-voile-bormes-les-mimosas|https://expedia.com/affiliate/V5OReFO
