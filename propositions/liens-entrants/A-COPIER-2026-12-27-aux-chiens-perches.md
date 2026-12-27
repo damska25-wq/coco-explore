@@ -27,3 +27,18 @@ Belle fin d'année à vous et à vos pensionnaires,
 Damien
 Coco Explore — cocoexplore.com
 ```
+
+## Version courte (Instagram)
+
+```
+instagram.com/aux_chiens_perches_51
+```
+
+```
+Votre garderie sur Coco Explore
+```
+
+```
+Bonjour, je m'occupe de Coco Explore, un guide gratuit pour sortir et voyager avec son chien. J'ai préparé une page pour Aux Chiens Perchés : la garderie est-elle toujours ouverte, du mardi au samedi ? Si vous le souhaitez, envoyez-moi vos tarifs et une photo des parcs, je les ajouterai. Belle fin d'année !
+Damien, Coco Explore
+```
