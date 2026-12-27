@@ -42,3 +42,11 @@ Pistes : Dog Happy (Labeuvrière, piscine pour chiens ouverte le 19/07/2026, pag
 Écartés : Ferme Jean des Houx (88, contradiction), Terre d'Entente (49), Rêves de Saône, Au fil de l'eau, Aqua Fluvial, Seconde Patte.
 Fiche en ligne à compléter : lac-port-aux-cerises-draveil-91 (chiens admis à bord avec leur propre gilet, canoë, kayak, pédalo, juin à août, page officielle copie du 16/11/2026).
 Orders libres : 106819-106822, 106831-106834.
+
+## Pistes vérifiées (27/12/2026)
+- activite-dog-happy-labeuvriere-62 (106819) : piscine du club ; tarif et créneaux ; portable de la présidente non repris.
+- activite-canoe-evasion-bannay-18 (106820) : **chiens interdits dans la réserve naturelle du Val de Loire (décret 95-1240, art. 20)**, traversée par plusieurs parcours ; fiche orientée vers la descente depuis Sancerre ; question écrite au loueur utile. canoeevasion@gmail.com
+- activite-canoe-loire-aventure-briennon-42 (106821) : Google « définitivement fermé » contre site, office (20/11/2026) et Département (05/10/2026) actifs : confirmer par mail avant publication. canoeloireaventure@gmail.com
+- activite-les-extrapattes-poet-celard-26 (106822) : chien du visiteur seulement en séance éducative ; adresse (domicile probable) retirée, point au centre du Poët-Célard. extrapattes@gmail.com
+- activite-la-truffe-tranquille-hasparren-64 (106831) : surface 6 000 ou 7 000 m² ; e-mail nominatif retiré de la fiche (pour le mail seulement).
+Toiletteurs (dossier gardes-instagram-2027-01) : toiletteur-mimosa-toilettage-bormes-les-mimosas-83 (106784), toiletteur-loulou-beaute-anould-88 (106785 ; garderie réservée aux chats).
