@@ -11,7 +11,7 @@ Accord demandé à New Forest House dans la réponse du 27/12 (mention « piste 
 - Château de Castelnaud (activite-chateau-castelnaud-24)
 - Château de Bridoire (activite-chateau-bridoire-24)
 
-## Pistes sans fiche (15)
+## Pistes sans fiche (16)
 - Les cabanes du Breuil, Saint-André-d'Allas
 - Château de Campagne (parc), Campagne
 - Les jardins d'eau, Carsac-Aillac
