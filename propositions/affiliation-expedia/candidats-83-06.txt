@@ -1,0 +1,55 @@
+06 | hebergement-alfred-hotels-monaco-beausoleil | Alfred Hotels Monaco (ex-Forum), Beausoleil : chien accepté
+83 | hebergement-astragale-gassin | Hôtel Le Domaine de l'Astragale, Gassin : chien accepté
+83 | hebergement-atoll-hotel-frejus | Atoll Hôtel, Fréjus : chien accepté
+83 | hebergement-beau-soleil-lavandou | Hôtel Beau Soleil, Le Lavandou : chien accepté
+06 | hebergement-centre-univers-cannes | Hôtel Cannes Centre Univers, Cannes : chien accepté
+83 | hebergement-chateau-rose-grimaud | Hôtel Le Château Rose, Grimaud : chien accepté
+83 | hebergement-coq-hotel-cogolin | Coq Hôtel, Cogolin : chien accepté, supplément 10 €/nuit
+06 | hebergement-delcloy-saint-jean-cap-ferrat | Hôtel Delcloy, Saint-Jean-Cap-Ferrat : chien accepté
+83 | hebergement-deux-rocs-seillans | Hôtel des Deux Rocs, Seillans : chien accepté
+06 | hebergement-fleur-des-alpes-la-brigue | Hôtel-restaurant Fleur des Alpes, La Brigue : chien accepté
+83 | hebergement-galets-bandol | Hôtel Les Galets, Bandol : chien accepté
+83 | hebergement-grand-hotel-bain-comps-sur-artuby | Grand Hôtel Bain, Comps-sur-Artuby : chien accepté
+06 | hebergement-grand-hotel-cap-ferrat | Grand-Hôtel du Cap-Ferrat, Saint-Jean-Cap-Ferrat : chien accepté
+06 | hebergement-havre-bleu-beaulieu | Hôtel Le Havre Bleu, Beaulieu-sur-Mer : chien accepté
+06 | hebergement-hermitage-eze | Hôtel Eze Hermitage, Èze : chien accepté
+06 | hebergement-hotel-de-la-fontaine-nice | Hôtel de la Fontaine, Nice : chien accepté
+06 | hebergement-hotel-garoupe-gardiole-antibes | Hôtel La Garoupe Gardiole, Antibes : chien accepté, supplément 15 €/nuit
+83 | hebergement-hotel-la-bienvenue-croix-valmer | Hôtel La Bienvenue, La Croix-Valmer : chien accepté, supplément 10 €/nuit
+06 | hebergement-hotel-la-fiancee-du-pirate-villefranche-sur-mer | Hôtel La Fiancée du Pirate, Villefranche-sur-Mer : chien accepté
+83 | hebergement-hotel-la-voile-bormes-les-mimosas | Hôtel La Voile, Bormes-les-Mimosas : chien accepté
+83 | hebergement-hotel-le-provence-brignoles | Hôtel Le Provence, Brignoles : chien accepté
+83 | hebergement-hotel-les-palmiers-frejus | Hôtel Les Palmiers, Fréjus : chien accepté
+06 | hebergement-hotel-menton-riviera-menton | Hôtel Menton Riviera : chien accepté, supplément 10 €/jour
+06 | hebergement-hotel-mer-vallauris | Hôtel de la Mer, Vallauris Golfe-Juan : chien accepté
+83 | hebergement-hotel-oustaou-lavandou | Hôtel L'Oustaou, Le Lavandou : chien accepté
+06 | hebergement-hotel-provencal-villefranche-sur-mer | Hôtel Provençal, Villefranche-sur-Mer : chien accepté
+83 | hebergement-hotel-provence-draguignan | Hôtel Provence, Draguignan : chien accepté, supplément 10 €/nuit
+06 | hebergement-hotel-royal-westminster-menton | Hôtel Royal Westminster, Menton : chien accepté, supplément 15 €/nuit
+06 | hebergement-hotel-strelitzias-juan-les-pins | Hôtel Les Strélitzias, Juan-les-Pins : chien accepté
+06 | hebergement-hotel-welcome-villefranche-sur-mer | Hôtel Welcome, Villefranche-sur-Mer : chien accepté, supplément 35 €/nuit
+06 | hebergement-la-flore-villefranche | Hôtel La Flore, Villefranche-sur-Mer : chien accepté
+06 | hebergement-le-mirval-la-brigue | Hôtel Le Mirval, La Brigue : chien accepté
+83 | hebergement-le-provencal-aups | Hôtel Le Provençal, Aups : chien accepté
+83 | hebergement-le-suffren-port-grimaud | Hôtel Le Suffren, Port-Grimaud : petit chien accepté
+83 | hebergement-notre-dame-collobrieres | Hôtel Restaurant Notre-Dame, Collobrières : chien accepté
+06 | hebergement-patio-theoule | Hôtel-restaurant Le Patio, Théoule-sur-Mer : chien accepté
+06 | hebergement-reserve-beaulieu | Hôtel La Réserve de Beaulieu, Beaulieu-sur-Mer : chien accepté
+06 | hebergement-resothel-cannet | Hôtel Resothel, Le Cannet : chien accepté
+83 | hebergement-richiardi-carqueiranne | Hôtel Le Richiardi, Carqueiranne : chien accepté
+06 | hebergement-tiara-miramar-theoule | Hôtel Tiara Miramar Beach Resort, Théoule-sur-Mer : chien accepté
+06 | hebergement-versailles-villefranche | Hôtel Versailles, Villefranche-sur-Mer : chien accepté
+83 | hebergement-voiles-toulon | Hôtel Les Voiles, Toulon : chien accepté
+06 | hotel-bonne-auberge-breil-sur-roya | Hôtel-Restaurant La Bonne Auberge, Breil-sur-Roya : chien accepté
+06 | hotel-brice-garden | Hôtel Brice Garden, Nice : chien accepté
+83 | hotel-byblos-saint-tropez | Hôtel Byblos, Saint-Tropez : chien accepté, en laisse dans les parties communes
+06 | hotel-carlton-cannes | Carlton Cannes, a Regent Hotel, Cannes : chien accepté
+06 | hotel-du-centre-tende | Hôtel du Centre, Tende : chien accepté
+83 | hotel-le-mouillage-saint-tropez | Hôtel Le Mouillage, Saint-Tropez : chien accepté
+83 | hotel-le-y-saint-tropez | Hôtel Le Y, Saint-Tropez : chien accepté
+06 | hotel-les-arcades-biot | Hôtel-Restaurant Les Arcades, Biot : chien accepté
+83 | hotel-messardiere | Château de la Messardière, Saint-Tropez : chien accepté
+06 | hotel-negresco | Hôtel Negresco, Nice : chien accepté
+06 | hotel-relais-saint-louis-saint-martin-vesubie | Hôtel Relais Saint-Louis, Saint-Martin-Vésubie : chien accepté, 8 kg maximum
+83 | hotel-verger-maelvi-grimaud | Le Verger Maelvi, Grimaud : chien accepté
+06 | hotel-victoire-vence | Hôtel La Victoire, Vence : chien accepté
