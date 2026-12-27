@@ -148,3 +148,11 @@ Fiches préparées hors site (sans photo) :
 - dogsitter-la-creche-des-pattounes-mauguio-34 (106721) : source = Midi Libre du 03/12/2026 seulement ; adresse et portable tirés de l'article retirés (petite crèche, domicile probable), point au centre de Mauguio.
 - dogsitter-aloha-dogs-fabregues-34 (106722) ; dogsitter-domaine-de-la-cascade-claix-38 (106723) ; dogsitter-pattes-men-5-echirolles-38 (106724).
 - À ne pas créer : Les Pattes Libres (Pignan, cessée le 31/03/2026). Réserves : Bal'ad (Grenoble, vélo cargo, garderie le jeudi au Maná), La Villa Vicha (Aubais), La Pattounerie (Pérols), Dog's Home (Mireval).
+
+## Toiletteurs Aix, Antibes, Avignon, Bayonne, Caen, Valence (27/12/2026)
+- toiletteur-prince-du-sud-aix-en-provence-13 (106725, horaires d'annuaires) ; toiletteur-mademoiselle-et-son-chien-aix-en-provence-13 (106726).
+- toiletteur-le-chien-bleu-antibes-06 (106727, activité à confirmer, dernière publication mai 2026) ; toiletteur-la-meute-avignon-84 (106728, « espace libre-service » : piste dogwash).
+- toiletteur-txakur-bustia-bayonne-64 (106731, dogwash libre-service dès 1 € : piste dogwash) ; toiletteur-le-potit-chien-bayonne-64 (106732, à domicile, centre de Bayonne).
+- toiletteur-aux-poils-d-amour-caen-14 (106733) ; toiletteur-sweetty-dog-caen-14 (106734).
+- À appeler : Amour de Chien (Juan-les-Pins), Fanny Toilettage et Au Rond'Pat (Avignon). Piste : Mon Chien Mon Chat & Moi (Bourg-lès-Valence).
+- En ligne, à revoir : toiletteur-dog-by-j-caen-14 (entreprise cessée le 07/06/2024 selon le registre : suppression à proposer) ; Flash Canin (Antibes) : Instagram @flashcanin annonce mardi-samedi dès 9 h (extrait), peut lever le doute « fermé ».
