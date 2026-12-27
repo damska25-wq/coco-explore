@@ -55,3 +55,12 @@ Fiches préparées hors site (sans photo) :
 - dogsitter-chien-bleu-marseille-13 (106654) : Instagram ne mentionne plus la garderie : appeler avant publication.
 - Doublon : la garderie de Rennes (TVR) et la grille 6 €/28 €/40 € = The Dog House (en ligne) ; la fiche pourrait ajouter l'ouverture du 08/07/2026 et vérifier les jours (Ouest-France du 26/12 : lundi-vendredi + un samedi par mois ; fiche : mardi-samedi).
 - Écartée : garderie « ouverture le 21/09/2026 » (non identifiée).
+
+## Recherche Instagram « garderie canine annecy » (27/12/2026)
+- dogsitter-instinct-animal-annecy-74 (106659) : Cran-Gevrier, centre du secteur ; rayon 5 ou 10 km selon le site.
+- dogsitter-pension-canine-viry-74 (106660) : tarifs 2027 d'après la capture (le site affiche encore 2026).
+- dogsitter-halpydog-cranves-sales-74 (106661) : distinct d'APS ; tarifs non publiés.
+- dogsitter-barbett-lyon-69 (106662) : boutique-garderie ; dogwash évoqué par une offre d'emploi, non confirmé.
+- dogsitter-only-s-friends-argelliers-34 (106663) : tarifs d'après la capture ; rien au registre.
+- dogsitter-joucky-et-cie-saint-jean-du-cardonnay-76 (106664) : jours de garderie divergents (lundi ou mardi-vendredi).
+- Pistes à reprendre : Dog Wash Annecy (22 avenue Bouvard, laverie La Pince à Linge, à l'ouverture), The Wouf Annecy (dogwash non vérifié), Laga'Dog Pancé (ouverture annoncée le 01/01/2027, site sans centre), garderie ouvrant le 05/01/2027, projet de crèche à Annecy.
