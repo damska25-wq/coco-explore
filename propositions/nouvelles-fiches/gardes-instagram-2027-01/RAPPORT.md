@@ -136,3 +136,15 @@ Fiches préparées hors site (sans photo) :
 - dogsitter-pension-canine-des-etoiles-cournon-63 (106711) ; dogsitter-centre-animalier-sacpa-gerzat-63 (106712, page de 2025).
 - Les Dogos (Puy-Guillaume) : donnée comme fermée le 14/09/2026 lors d'une recherche précédente, mais une copie du site du 25/12 affiche encore des tarifs : vérifier avant toute création.
 - À compléter en ligne : « Un centre aéré qui a du chien » (La Roche-Blanche), garderie 26 € la journée selon L'Essentiel du 30/06/2026 (25 € selon un autre site) : vérifier sur sa page.
+
+## Recherche Amiens, Le Havre, Troyes (27/12/2026)
+- dogsitter-le-club-des-poilus-le-havre-76 (106713) : garderie ouverte le 04/12/2026 ; son Instagram confirme le dogwash (3 formules) : fiche dogwash possible, dans la limite des 10 par semaine.
+- dogsitter-ferme-de-la-motte-gommerville-76 (106714) ; dogsitter-anibuddy-amiens-80 (106715, centre d'Amiens, deux grilles de promenade).
+- dogsitter-au-paradis-d-oliver-sainte-maure-10 (106716, position approximative) ; dogsitter-entre-de-bonnes-pattes-saint-phal-10 (106717, titre passé à Saint-Phal).
+- À ne pas créer : La Casa di Cane (Blangy-Tronville, liquidation du 12/03/2026). Réserve : Aub'Animaux (Troyes).
+
+## Recherche Nîmes, Montpellier, Grenoble (27/12/2026)
+- dogsitter-centre-canin-la-grignande-aubord-30 (106719) ; dogsitter-animo-nim-nimes-30 (106720, centre de Nîmes).
+- dogsitter-la-creche-des-pattounes-mauguio-34 (106721) : source = Midi Libre du 03/12/2026 seulement ; adresse et portable tirés de l'article retirés (petite crèche, domicile probable), point au centre de Mauguio.
+- dogsitter-aloha-dogs-fabregues-34 (106722) ; dogsitter-domaine-de-la-cascade-claix-38 (106723) ; dogsitter-pattes-men-5-echirolles-38 (106724).
+- À ne pas créer : Les Pattes Libres (Pignan, cessée le 31/03/2026). Réserves : Bal'ad (Grenoble, vélo cargo, garderie le jeudi au Maná), La Villa Vicha (Aubais), La Pattounerie (Pérols), Dog's Home (Mireval).
