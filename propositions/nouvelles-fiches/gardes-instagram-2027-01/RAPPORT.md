@@ -86,3 +86,9 @@ Fiches préparées hors site (sans photo) :
 - Village des Pattes : non créé. Une SARL de ce nom est née le 22/10/2026 à Soligny-la-Trappe (61, SIREN 131 929 218), sans site ni réseau trouvé : lien avec la capture non prouvé, demander une capture du profil (order 106673 libre).
 - Station de lavage (TVR, 18/12/2026) : Bréal Lavage, déjà en ligne ; le salon rennais à 5 baignoires du même article est vraisemblablement Wouash. Piste dogwash : Mouss' Auto, zone de la Massonnais, Laignelet (actu.fr du 04/06/2026).
 - Village Vacances Félin et Canin (Québriac) : pension près de Rennes avec chalets et parcs individuels, piste possible, non liée à « Village des Pattes » à ce stade.
+
+## Recherche Instagram « creche canine lille » (27/12/2026)
+- dogsitter-canopee-boulogne-sur-mer-62 (106674) : promeneur ; Conteville-lès-Boulogne (contact) ou Boulogne-sur-Mer (mentions légales) ; point au centre de Boulogne.
+- dogsitter-inuitement-dog-toufflers-59 (106675) : vaccins et chiens acceptés à vérifier.
+- Pistes : Les Joyeux Museaux (Tourcoing, accueil à domicile, point au centre si on la crée), La Doguerie (Roncq, activité 2026 non confirmée).
+- Écartés : DogsTown (Belgique) ; parc d'attractions = Woof'Land (en ligne).
