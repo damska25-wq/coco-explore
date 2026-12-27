@@ -18,3 +18,20 @@ Fiches préparées hors site (sans photo) :
 - dogsitter-the-dogs-rider-villeneuve-le-comte-77 (106618) : tarifs et vaccins non publiés.
 
 Écartées : Pet Chéri (conciergerie), garderie au néon rose (non identifiée), Les Dogos Puy-Guillaume (fermé le 14/09/2026 selon son Instagram, ne pas créer), Dog à Trainer et Rox&Cie Lépine (introuvables, capture du profil nécessaire), Dog Services 06 (Carros, registre seul), Badis Canine Center (Marrakech).
+
+## Pistes Instagram, 2e série (27/12/2026)
+
+Fiches préparées hors site (sans photo) :
+- dogsitter-woofy-centre-aere-aubagne-13 (106632) : Woofy, centre aéré à Aubagne (rien à voir avec Woofy Éducation Canine de Troyes) ; horaires d'après la fiche Google, tarifs de garde non publiés. GPS: 43.290102, 5.528460
+- dogsitter-la-compagnie-des-truffes-lens-62 (106633) et dogsitter-pawsitive-lens-62 (106634) : la vidéo « pet-sitter à Lens et 15 km » correspond à l'une ou l'autre ; adresses non reprises. GPS-CENTRE: Lens
+- dogsitter-sarahpetsitter59-marquillies-59 (106635) : tarifs d'après l'annonce ; e-mail (contient le nom) non repris. GPS-CENTRE: Marquillies
+
+Écartées : Alec & Co Bretignolles-sur-Mer (introuvable, capture du profil nécessaire ; Boule & Poil est une autre activité de la commune, bouleetpoil.fr, piste possible) ; Kaplar & Co (boutique en ligne d'accessoires à Clichy, aucune activité de garde ou de balade publiée) ; garderie pour chiens de plus de 10 kg (non identifiée).
+
+## Recherche Instagram « garde de chien Lille » (27/12/2026)
+- dogsitter-le-nonos-club-duisans-62 (106625) : garderie de jour à Duisans, près d'Arras ; tarifs non publiés.
+- dogsitter-dogsister-fontenay-sous-bois-94 (106626) : Val-de-Marne ; deux numéros (mentions légales retenu) ; dog wash libre-service 15-40 € (fiche dogwash possible).
+- toiletteur-maze-toilettage-loos-59 (106627) : annuaire de la Ville de Loos, réseaux actifs ; rien au registre, à confirmer avant publication.
+- dogsitter-candys-dogs-artaix-71 (106628) : pension, domicile non repris, centre d'Artaix.
+- toiletteur-klintou-toilettage-viriat-01 (106629) : toilettage itinérant, une seule source (Le Progrès du 22/11/2026) : à confirmer avant publication.
+- Écartés : WAF Lille (fermé le 02/08/2026, ne pas créer), So'Pets (non identifié).
