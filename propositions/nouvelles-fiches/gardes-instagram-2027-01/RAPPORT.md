@@ -35,3 +35,8 @@ Fiches préparées hors site (sans photo) :
 - dogsitter-candys-dogs-artaix-71 (106628) : pension, domicile non repris, centre d'Artaix.
 - toiletteur-klintou-toilettage-viriat-01 (106629) : toilettage itinérant, une seule source (Le Progrès du 22/11/2026) : à confirmer avant publication.
 - Écartés : WAF Lille (fermé le 02/08/2026, ne pas créer), So'Pets (non identifié).
+
+## Recherche Instagram « garde de chien corse » (27/12/2026)
+- dogsitter-a-casa-di-chjuchi-ajaccio-2a (106645) : activité de garde prouvée par l'annonce seule : à confirmer avant publication ; prénom seul, centre d'Ajaccio.
+- dogsitter-les-coussinets-marseillais-marseille-13 (106646) : surface et tarifs divergents entre pages du site ; 54 ou 56 rue Alphonse Daudet.
+- Écartés : Dog à Trainer, Socrate & Dog, Les Poilus Marseillais, Maison Canis (introuvables) ; Cassandra (nom de famille) ; élevages.
