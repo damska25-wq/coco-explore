@@ -180,3 +180,13 @@ Créées (hors site, sans photo) : Saint-Raphaël : toiletteur-happy-dog-saint-r
 Orders libres : 106766, 106767, 106768, 106770, 106772.
 Écartés : Dog Avenue, Art Dog, Raz Poil's (Saint-Raphaël), A Fleur de Poil et Chez Leslie (Sainte-Maxime, plafond atteint, pistes), Atout Canin, Au Toutou Élégant, Doggy's (Six-Fours), Charly and Dogs (Menton, fermé le 02/11/2026, remplacé par BALOO), Proxi Canin (Menton, fermeture annoncée), Pattes d'Amour et Happy Dog (Saint-Tropez, pas de toilettage), Régis Toilettage (à Cogolin), Chic'Os (Étaples, domaine repris), Chic Canin (Margny, radié le 05/12/2024), Saint Germain Toilettage (parti), A'Crocs'Pattes (éducation).
 Pistes : Opale Toilettage (Cucq, solide), Dog's Stropez (Saint-Tropez, à appeler), Pretty Dog et Une vie de chien dans les bulles (Cogolin), baignoire libre-service de Dog&Cat's Beauté (Sainte-Maxime, PagesJaunes seul, à confirmer), garde à domicile de Happy Dog Saint-Tropez (à ajouter à education-happy-dog-saint-tropez), L'Institut du chien (Boulouris, garde ?).
+
+## Toiletteurs des villes de vacances, vague 2 (27/12/2026)
+
+Créées (hors site, sans photo) : toiletteur-opale-toilettage-cucq-62 (106770 ; tarif de 2022, mercredi à confirmer), toiletteur-la-belle-patte-bandol-83 (106781 ; à domicile, centre de Bandol, tarifs d'une copie de juin 2026), toiletteur-au-chien-chic-le-lavandou-83 (106783 ; 12 ou 20 rue de la Rigourette, jours d'ouverture d'après Google seul), toiletteur-les-bulles-dogs-varaville-14 (106779 ; itinérant, centre de Varaville, tournées et prix à vérifier).
+Mise dans `a-revoir/` : toiletteur-les-titous-capbreton-40 (106773 ; aucune publication récente, nom absent du registre).
+Orders libres : 106774-106778, 106780, 106782, 106784-106786.
+Rien de publiable : Saint-Jean-de-Monts (M&COUAF, Caniboth'é : annuaires seuls), Carnac (Ty Toilettage Harmonie ouvre le 02/01/2027, raison sociale = nom de personne ; Escale Canine Crac'h non prouvée), Gérardmer (Aux doux coussinets fermé), Hossegor (annuaires seuls).
+Écartés car fermés au registre : Au Royaume des Wouafs, Styl Dogs, Dog Avenue (Bandol). Bandol Toilettage : aucune publication. Bormicanin : probablement fermé.
+Pistes : Mimosa Toilettage (Bormes), Loulou Beauté (Anould, toilettage et garderie), Les Pattes d'Albus (Remiremont), Pepit'So (Dives, à domicile), Pat'Os'Sec (Merville-Franceville), Ty Toilettage Harmonie (Carnac, en janvier) ; dogwash « Wash Dog » de l'Intermarché de Carnac (à comparer avec la fiche Wash.ME Carnac du stock) ; pensions de la liste de l'office de Saint-Jean-de-Monts (Au bonheur à six pattes, Au beau rivage, Instinct Dog's, Comme chien et chat).
+Fiche en ligne à compléter : toiletteur-amour-canin-85 (horaires et paiement d'après amourcaninsaintjean.fr).
