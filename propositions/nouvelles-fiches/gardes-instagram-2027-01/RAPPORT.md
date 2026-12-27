@@ -164,3 +164,12 @@ Fiches préparées hors site (sans photo) :
 - À compléter dans le stock : dogsitter-ker-louarn-brest-29 (salon de toilettage « Le Salon de Nath », 189 rue de Gouesnou, tarifs sur ker-louarn.fr).
 - Pistes : C'est Wouf (Brest), Toutou et Compagnie (Troyes), L'heure du bain (Cantenay-Épinard), dogwash en libre-service annoncé au centre d'Orléans (21 rue Jeanne-d'Arc ?).
 - Tom&Co Le Mans : salon signalé « définitivement fermé » sur Google ; vérifier toute fiche Tom&Co du Mans.
+
+## Toiletteurs Pau, Perpignan, Poitiers, Reims, Saint-Étienne, Bastia (27/12/2026)
+
+Créées (hors site, sans photo) : toiletteur-sokkavu-bizanos-64 (106745 ; débourrage 30 kg+ à 65 € : forfait ou horaire ?), toiletteur-chic-canin-perpignan-66 (106747 ; tarifs non publiés), toiletteur-studio-4-pattes-reims-51 (106751 ; 9 ou 9 bis place René Clair), toiletteur-lady-vegane-dog-reims-51 (106752 ; activité récente moins nette, prix non affiché), toiletteur-dog-institut-et-cie-saint-genest-lerpt-42 (106753 ; fiche mince, ni tarifs ni horaires), toiletteur-u-toilettage-biguglia-2b (106755 ; accueil à l'animalerie Multari, siège à Furiani).
+Mises dans `a-revoir/` (aucune activité récente prouvée) : toiletteur-chadog-perpignan-66 (106748 ; site gabarit avec faux texte), toiletteur-chic-et-nett-poitiers-86 (106749 ; domaine mort, à appeler).
+Orders libres : 106746, 106750, 106754, 106756.
+Écartés : Happy Toutou (Jurançon), Complicité Canine (Gelos), Élégance Canine par Lou, Histoire d'Os (Perpignan), Styl'Dog (Ligugé, à reprendre si Facebook lisible), Canicoif, Toutou Mouss, Cath'Pattes (fermé), Au Paradis des Chiens (domaine repris), Kitsune, Le Bain d'Ophély, A Mon Plaisir, Toilettage Capucine. À ne pas créer : Eden Canin et Canis'Family (Poitiers, cessés au registre).
+Pistes : Star Dog (Ponteilla-Nyls, ouvert en 2026), O'Poils (Saint-Paul-de-Fenouillet, tarifs 2026), La Kallisté (Furiani), Pat'Vadrouille (toilettage mobile de Lourdes à Pau).
+Fiches en ligne à revoir : Flair'Allure Poitiers (adresse « 24 place des Trois Cités » selon des annuaires, partagée avec l'ancien Canicoif) ; Toilettage Fauriel (site toilettage-saint-etienne.fr avec tarifs, peut-être une maquette d'un tiers, à confirmer ; téléphone 06 51 34 04 30 sur Facebook) ; Dog Form (nouveau numéro annoncé sur Facebook en janvier 2025).
