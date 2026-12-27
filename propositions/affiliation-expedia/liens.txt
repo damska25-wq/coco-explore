@@ -14,3 +14,4 @@
 14|hebergement-hotel-la-voile-bormes-les-mimosas|https://expedia.com/affiliate/V5OReFO
 15|hebergement-hotel-menton-riviera-menton|https://expedia.com/affiliate/NDVhGAX
 16|hebergement-hotel-mer-vallauris|https://expedia.com/affiliate/LmJ5vvP
+17|hebergement-hotel-provencal-villefranche-sur-mer|https://expedia.com/affiliate/nHvIZsq
