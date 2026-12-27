@@ -16,3 +16,4 @@
 16|hebergement-hotel-mer-vallauris|https://expedia.com/affiliate/LmJ5vvP
 17|hebergement-hotel-provencal-villefranche-sur-mer|https://expedia.com/affiliate/nHvIZsq
 18|hebergement-hotel-provence-draguignan|https://expedia.com/affiliate/mzcVul0
+19|hebergement-hotel-royal-westminster-menton|https://expedia.com/affiliate/sq0WbLI
