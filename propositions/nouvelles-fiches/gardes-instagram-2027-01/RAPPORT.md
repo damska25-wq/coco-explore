@@ -156,3 +156,11 @@ Fiches préparées hors site (sans photo) :
 - toiletteur-aux-poils-d-amour-caen-14 (106733) ; toiletteur-sweetty-dog-caen-14 (106734).
 - À appeler : Amour de Chien (Juan-les-Pins), Fanny Toilettage et Au Rond'Pat (Avignon). Piste : Mon Chien Mon Chat & Moi (Bourg-lès-Valence).
 - En ligne, à revoir : toiletteur-dog-by-j-caen-14 (entreprise cessée le 07/06/2024 selon le registre : suppression à proposer) ; Flash Canin (Antibes) : Instagram @flashcanin annonce mardi-samedi dès 9 h (extrait), peut lever le doute « fermé ».
+
+## Toiletteurs Troyes, Le Mans, Angers, Brest, Montpellier, Orléans (27/12/2026)
+- toiletteur-au-chien-coquet-troyes-10 (106729) ; toiletteur-adorables-toutous-troyes-10 (106730, dernière publication décembre 2025).
+- toiletteur-amour-de-chiens-le-mans-72 (106735) ; toiletteur-k-beau-chic-angers-49 (106736, lundi divergent).
+- toiletteur-tata-kwaff-brest-29 (106739) ; toiletteur-chez-eddy-montpellier-34 (106740) ; toiletteur-la-toiletteuse-a-velo-montpellier-34 (106741, centre de Montpellier) ; toiletteur-poil-d-elegance-orleans-45 (106742, pas au registre sous ce nom).
+- À compléter dans le stock : dogsitter-ker-louarn-brest-29 (salon de toilettage « Le Salon de Nath », 189 rue de Gouesnou, tarifs sur ker-louarn.fr).
+- Pistes : C'est Wouf (Brest), Toutou et Compagnie (Troyes), L'heure du bain (Cantenay-Épinard), dogwash en libre-service annoncé au centre d'Orléans (21 rue Jeanne-d'Arc ?).
+- Tom&Co Le Mans : salon signalé « définitivement fermé » sur Google ; vérifier toute fiche Tom&Co du Mans.
