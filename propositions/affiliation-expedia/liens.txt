@@ -1,3 +1,4 @@
 1|hebergement-alfred-hotels-monaco-beausoleil|https://expedia.com/affiliate/1uUcbEQ
 2|hebergement-astragale-gassin|https://expedia.com/affiliate/U9qTUad
 3|hebergement-atoll-hotel-frejus|https://expedia.com/affiliate/iAc4Lok
+4|hebergement-centre-univers-cannes|https://expedia.com/affiliate/kDQfODA
