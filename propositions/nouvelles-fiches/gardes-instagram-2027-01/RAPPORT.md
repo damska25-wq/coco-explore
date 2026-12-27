@@ -70,3 +70,10 @@ Fiches préparées hors site (sans photo) :
 - AmiCan'Idée (fiche en ligne activite-amican-idee-saint-ouen-d-aunis) : garderie publiée sur son site (page de 2024 : mardis et jeudis, terrain de 2 500 m² à Dompierre-sur-Mer chez Quat'Pat) ; aucune preuve datée de 2026 : à confirmer avant de l'ajouter.
 - Écartés : Doggy Days Ligné (fermé, société cessée au 31/12/2024, ne pas créer), PatchGuard La Rochelle (liquidation judiciaire du 28/01/2026, ne pas créer), Dogschool/Cat Cool et Dorali (non identifiés), Les Chiens du Soleil (réservé aux clients de l'éducatrice).
 - À vérifier : camping-le-ventoulou-thegra cite une « garderie Patch-Guard » en juillet-août ; vérifier si c'est la même société que celle en liquidation avant de corriger (camping fermé l'hiver, question à poser au camping).
+
+## Recherche Instagram « garderie canine biarritz » (27/12/2026)
+- dogsitter-animal-mood-arcangues-64 (106667) : garderie à 10 min de Biarritz ; tarifs d'une copie de janvier 2026 à relire.
+- veterinaire-saint-jean-anglet (106668) : urgences renvoyées vers UVCB (pas de badge).
+- Piste : Beñat&co (Anglet), pension familiale chez un particulier (point au centre si on la crée).
+- À corriger en ligne, d'après polecanin.fr/pole-canin-cestas (copie du 24/12/2026) : activite-pole-canin-cestas (tarifs désormais publiés, surfaces, sortie 24 de l'A63, position ~4 km trop loin : 44.716819, -0.733949, samedi 8h-19h ou 9h-18h).
+- À vérifier en ligne : activite-dolce-canine-bidart (60 € les 4 h sur la fiche, 60 € les 6 h selon dolce-canine.fr).
