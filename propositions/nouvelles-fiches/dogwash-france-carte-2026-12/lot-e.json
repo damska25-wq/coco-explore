@@ -1,0 +1,79 @@
+[
+ {
+  "nom": "Tom and Co - Saumur",
+  "adresse": "ZAC du Champs Blanchard",
+  "cp": "49400",
+  "ville": "DISTRE",
+  "lat": 47.18215,
+  "lng": 0.26636,
+  "fiche_existante_proche": "dogwash-tom-co-chinon-37.njk",
+  "distance_km": 2.63,
+  "order": 106601
+ },
+ {
+  "nom": "Tom and Co - Petite-Foret",
+  "adresse": "Rue Boussingault",
+  "cp": "59494",
+  "ville": "Petite-Foret",
+  "lat": 50.367423,
+  "lng": 3.480099,
+  "fiche_existante_proche": "dogwash-jardiland-la-sentinelle-59.njk",
+  "distance_km": 2.54,
+  "order": 106602
+ },
+ {
+  "nom": "Autoclean",
+  "adresse": "3 rue du Mesnil, Livraison AS Auto",
+  "cp": "91410",
+  "ville": "ROINVILLE",
+  "lat": 48.53318,
+  "lng": 2.05456,
+  "fiche_existante_proche": "dogwash-tomandco-dourdan-91.njk",
+  "distance_km": 2.4,
+  "order": 106603
+ },
+ {
+  "nom": "Gamm Vert - Villaine sous bois",
+  "adresse": "Route de Viarmes",
+  "cp": "95570",
+  "ville": "Villaines-sous-Bois",
+  "lat": 49.07471,
+  "lng": 2.345356,
+  "fiche_existante_proche": "dogwash-truffaut-baillet-95.njk",
+  "distance_km": 2.36,
+  "order": 106604
+ },
+ {
+  "nom": "Mag Vert Brest St Pierre",
+  "adresse": "Route de saint anne du portzic",
+  "cp": "29200",
+  "ville": "BREST",
+  "lat": 48.37391,
+  "lng": -4.55711,
+  "fiche_existante_proche": "dogwash-tomandco-plouzane-29.njk",
+  "distance_km": 2.35,
+  "order": 106605
+ },
+ {
+  "nom": "Centre Auto Lavage",
+  "adresse": "1 avenue André Bourvil",
+  "cp": "51430",
+  "ville": "TINQUEUX",
+  "lat": 49.250046,
+  "lng": 3.976618,
+  "fiche_existante_proche": "dogwash-tomandco-champigny-51.njk",
+  "distance_km": 1.76,
+  "order": 106606
+ },
+ {
+  "nom": "Tom and Co - Lanester",
+  "adresse": "22 rue de Trudaine",
+  "cp": "56600",
+  "ville": "Lanester",
+  "lat": 47.7760174,
+  "lng": -3.3383539,
+  "fiche_existante_proche": "P:dogwash-reseaux-2/a-publier-plus-tard/dogwash-jardiland-lanester-56.njk",
+  "distance_km": 1.35,
+  "order": 106607
+ }
+]

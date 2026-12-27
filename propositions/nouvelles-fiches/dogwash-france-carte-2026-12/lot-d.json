@@ -1,0 +1,79 @@
+[
+ {
+  "nom": "Tom and Co Nantes",
+  "adresse": "250 Route de Vannes 250",
+  "cp": "44700",
+  "ville": "Orvault",
+  "lat": 47.245881,
+  "lng": -1.601441,
+  "fiche_existante_proche": "dogwash-la-petite-toilette-nantes-44.njk",
+  "distance_km": 4.66,
+  "order": 106594
+ },
+ {
+  "nom": "Jardiland La Roche",
+  "adresse": "Rue Claude Chappe",
+  "cp": "85000",
+  "ville": "La Roche sur Yon",
+  "lat": 46.705296,
+  "lng": -1.431309,
+  "fiche_existante_proche": "dogwash-gamm-vert-la-roche-sur-yon-85.njk",
+  "distance_km": 3.89,
+  "order": 106595
+ },
+ {
+  "nom": "Tom and Co - La Roche sur Yon",
+  "adresse": "Centre commercial les FlÃ¢neries",
+  "cp": "85000",
+  "ville": "LA ROCHE SUR YON",
+  "lat": 46.703146,
+  "lng": -1.428268,
+  "fiche_existante_proche": "dogwash-gamm-vert-la-roche-sur-yon-85.njk",
+  "distance_km": 3.63,
+  "order": 106596
+ },
+ {
+  "nom": "Noa la Maison des Animaux",
+  "adresse": "2 avenue du bout du plessis",
+  "cp": "91700",
+  "ville": "",
+  "lat": 48.6214,
+  "lng": 2.34231,
+  "fiche_existante_proche": "dogwash-animalis-sainte-genevieve-des-bois-91.njk",
+  "distance_km": 0.47,
+  "order": 106597
+ },
+ {
+  "nom": "E.Leclerc St Louis",
+  "adresse": "1 Rue de Séville",
+  "cp": "68300",
+  "ville": "Saint-Louis",
+  "lat": 47.605745,
+  "lng": 7.54094,
+  "fiche_existante_proche": "P:dogwash-washme-carte-2026-12/dogwash-washme-huningue-68.njk",
+  "distance_km": 3.52,
+  "order": 106598
+ },
+ {
+  "nom": "My Doggy Wash",
+  "adresse": "89 avenue des poilus",
+  "cp": "13013",
+  "ville": "MARSEILLE",
+  "lat": 43.324958,
+  "lng": 5.455366,
+  "fiche_existante_proche": "dogwash-la-valentine-marseille.njk",
+  "distance_km": 3.16,
+  "order": 106599
+ },
+ {
+  "nom": "Tom and Co - Perpignan",
+  "adresse": "<![CDATA[1221 Avenue d'Espagne]]>",
+  "cp": "66000",
+  "ville": "PERPIGNAN",
+  "lat": 42.67839,
+  "lng": 2.89201,
+  "fiche_existante_proche": "dogwash-jardiland-perpignan-66.njk",
+  "distance_km": 2.67,
+  "order": 106600
+ }
+]
