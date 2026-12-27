@@ -64,3 +64,9 @@ Fiches préparées hors site (sans photo) :
 - dogsitter-only-s-friends-argelliers-34 (106663) : tarifs d'après la capture ; rien au registre.
 - dogsitter-joucky-et-cie-saint-jean-du-cardonnay-76 (106664) : jours de garderie divergents (lundi ou mardi-vendredi).
 - Pistes à reprendre : Dog Wash Annecy (22 avenue Bouvard, laverie La Pince à Linge, à l'ouverture), The Wouf Annecy (dogwash non vérifié), Laga'Dog Pancé (ouverture annoncée le 01/01/2027, site sans centre), garderie ouvrant le 05/01/2027, projet de crèche à Annecy.
+
+## Recherche Instagram « garderie canine la rochelle » (27/12/2026)
+- dogsitter-quat-pat-hotel-dompierre-sur-mer-17 (106666) : pension qui garde aussi à la journée ; tarif et horaires de la garde de jour à vérifier ; Carré absent de la liste des vaccins.
+- AmiCan'Idée (fiche en ligne activite-amican-idee-saint-ouen-d-aunis) : garderie publiée sur son site (page de 2024 : mardis et jeudis, terrain de 2 500 m² à Dompierre-sur-Mer chez Quat'Pat) ; aucune preuve datée de 2026 : à confirmer avant de l'ajouter.
+- Écartés : Doggy Days Ligné (fermé, société cessée au 31/12/2024, ne pas créer), PatchGuard La Rochelle (liquidation judiciaire du 28/01/2026, ne pas créer), Dogschool/Cat Cool et Dorali (non identifiés), Les Chiens du Soleil (réservé aux clients de l'éducatrice).
+- À vérifier : camping-le-ventoulou-thegra cite une « garderie Patch-Guard » en juillet-août ; vérifier si c'est la même société que celle en liquidation avant de corriger (camping fermé l'hiver, question à poser au camping).
