@@ -2323,7 +2323,7 @@
     ]
   },
   "lyon-avec-son-chien": {
-    "html": "<p>À Lyon, la Métropole rappelle que le chien doit être tenu en laisse sur la voie publique et dans les lieux publics, sauf dans les aires clôturées d'ébats. Le parc de la Tête d'Or accepte les animaux tenus en laisse d'1 m maximum selon l'office de tourisme (<a href=\"/fiche-activite-jardin-botanique-roseraie-tete-or-lyon\">notre fiche</a>), alors qu'une page de la mairie du 3e (2018) dit les parcs et jardins de la ville interdits aux chiens hors aires dédiées : regarde le panneau à l'entrée de chaque jardin. Le parc Georges-Bazin a une aire à chiens. Déjection non ramassée : 68 € minimum selon la Métropole, 35 € selon la page propreté de lyon.fr.</p><p>Sur le réseau TCL, les petits chiens voyagent dans un sac, panier ou cage fermé. Les chiens de plus de 6 kg sont admis en laisse et muselés, avec ton titre de transport et une attestation « ticket Waf » (1 € pour un jour, 5 € pour 7 jours, 10 € pour un mois selon la grille TCL).</p>",
+    "html": "<p>À Lyon, la Métropole rappelle que le chien doit être tenu en laisse sur la voie publique et dans les lieux publics, sauf dans les aires clôturées d'ébats. Le parc de la Tête d'Or accepte les animaux tenus en laisse d'1 m maximum selon l'office de tourisme (<a href=\"/fiche-activite-jardin-botanique-roseraie-tete-or-lyon\">notre fiche</a>), alors qu'une page de la mairie du 3e (2018) dit les parcs et jardins de la ville interdits aux chiens hors aires dédiées : regarde le panneau à l'entrée de chaque jardin. Le parc Georges-Bazin a une aire à chiens. Déjection non ramassée : 68 € minimum selon la Métropole, 35 € selon la page propreté de lyon.fr.</p><p>Sur le réseau TCL, les petits chiens voyagent dans un sac, panier ou cage fermé. Les chiens de plus de 6 kg sont admis en laisse et muselés, avec ton titre de transport et une attestation « ticket Waf » (1 € pour un jour, 5 € pour 7 jours, 10 € pour un mois selon la grille TCL).</p><p>Musées, Aquarium ou Halles Paul-Bocuse ne prennent pas les chiens : l'office de tourisme de Lyon cite Rocca, une application qui met en relation avec des dog-sitters vérifiés près du lieu de visite, pour une garde d'une à cinq heures, à partir de 15 € de l'heure et par chien (chiens de 1re et 2e catégorie non acceptés).</p>",
     "sources": [
       {
         "label": "Métropole de Lyon — Mon chien en ville",
@@ -2352,6 +2352,14 @@
       {
         "label": "TCL — tarifs Waf",
         "url": "https://www.tcl.fr/titres-et-tarifs/tous-les-titres-et-abonnements"
+      },
+      {
+        "label": "Office de tourisme de Lyon — Rocca (mise à jour du 24/11/2026)",
+        "url": "https://www.visiterlyon.com/lyon-pratique/services-pratiques/rocca"
+      },
+      {
+        "label": "Rocca — garde à l'heure (tarif, conditions)",
+        "url": "https://rocca-app.fr/conseils/garde-a-l-heure-pension-promeneur"
       }
     ]
   },
