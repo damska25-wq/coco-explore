@@ -12,3 +12,4 @@
 12|hebergement-hotel-garoupe-gardiole-antibes|https://expedia.com/affiliate/MYJlVGU
 13|hebergement-hotel-la-fiancee-du-pirate-villefranche-sur-mer|https://expedia.com/affiliate/JrDVNc4
 14|hebergement-hotel-la-voile-bormes-les-mimosas|https://expedia.com/affiliate/V5OReFO
+15|hebergement-hotel-menton-riviera-menton|https://expedia.com/affiliate/NDVhGAX
