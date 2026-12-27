@@ -30,3 +30,15 @@ Orders libres : 106795-106798, 106807-106810.
 - Woof Parc Junas (30) : location privée, 10 € par chien et par heure, le mercredi (woofparc.fr).
 - Centre Cynophile de Ruy (38) : « Récréachiens », 7 € la séance, dimanche 9h30-12h (dressage38.com).
 - lac-esparron : lien vers CanoEco ; parking 150 places selon la mairie (fiche : 120).
+
+## Intérieur des terres (106811-106818)
+- activite-canoe-blanc-la-malene-48 (prix par bateau ou par personne ?), activite-canoe-rando-dordogne-cenac-24 (deux adresses Cénac/Domme), activite-carennac-aventure-canoe-46, activite-canoes-de-beaucaire-32, activite-canoe-drome-saillans-26 (la base juge le chien « pas idéal »), activite-la-barbote-canoe-mostuejouls-12, activite-escapade-nature-argentat-19 ; dates et tarifs 2027 à relire.
+- **Les Dogos (Puy-Guillaume) : fiche retirée, établissement fermé définitivement le 31/08/2026** (Facebook, bio Instagram, Google « définitivement fermé » ; site non mis à jour). Ne pas créer.
+Écartés : Cynoloisirs de la Bastide (déjà en ligne), Acqua Bateaux (cité dans la fiche des gorges de l'Ardèche), Canoë Val d'Allier, Canoë Presqu'île Ambialet (office seul), Auvergne Loisirs (réponse FAQ illisible), Takamaka Clermont (base sans adresse), cani-rando avec les chiens du prestataire. Piste : Extrapattes (26, cani-rando avec son chien).
+
+## Est, Centre, Nord, Île-de-France (106823-106830)
+- activite-tours-et-canoe-vouvray-37, activite-loisirs-eaux-vives-beaugency-45, activite-val-nature-ounans-39, activite-caniland-calais-62, activite-alsace-canoes-selestat-67, activite-cakcis-canoe-selestat-67, activite-canoe-cure-arcy-sur-cure-89 (annulation : FAQ et CGV divergent), activite-doggyland-fontenay-saint-pere-78 (la plus fragile : Instagram d'août 2026 et presse 2024).
+Pistes : Dog Happy (Labeuvrière, piscine pour chiens ouverte le 19/07/2026, page propre à lire), Top Loisirs (77), Canoë Somme (80), Cani'Adventure (67), Canoë Évasion (Bannay, 18), Canoë Loire Aventure (Briennon, 42), La Truffe Tranquille (Hasparren, 64).
+Écartés : Ferme Jean des Houx (88, contradiction), Terre d'Entente (49), Rêves de Saône, Au fil de l'eau, Aqua Fluvial, Seconde Patte.
+Fiche en ligne à compléter : lac-port-aux-cerises-draveil-91 (chiens admis à bord avec leur propre gilet, canoë, kayak, pédalo, juin à août, page officielle copie du 16/11/2026).
+Orders libres : 106819-106822, 106831-106834.
