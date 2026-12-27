@@ -41,3 +41,7 @@ Nièvre (Guérigny, Raveau : pas de règle chiens), Pays Viking/cap Lévi, Radul
 - Photos et `order` 105853-105862.
 - Écartés : outre-mer (Guyane, Martinique, Mayotte, sentiers de la Réunion : aucune règle chiens officielle), caniparcs de Vesoul et de Besançon, fort de Charlemont, château de Lavardens, Laprade-Basse, Ginouze, Ailette, Ganguise, Camboux, Bellegarde, étangs de la Manche et de l'Allier.
 - **Total des fiches stockées : 237.**
+
+## Vague du 27/12/2026 (16 balades, hors site, sans photo)
+- vague-2027-01-a (106907-106914) : fil de la Drôme (Valdrôme), Grenouille rousse (Val Suzon), narces de la Sauvetat (Landos), pâtis de Sézanne, arboretum de Pézanin, chemin des Renards (Ébreuil ; règle chiens via Cirkwi de l'office), Roc la Tour (Monthermé ; règle générale en forêt), tour des barrages (Planfoy ; accès au Gouffre d'Enfer à revérifier). Écartés : cirque du Bout du Monde (arrêté du 20/07/2026 sur les falaises), marais de Reuves (chiens interdits), Pic Noir, gorges du Cher, doublons Archiane et Chouvigny. Page LPO Auvergne de la Sauvetat détournée (casino) : ne pas citer.
+- vague-2027-01-b (106915-106922) : tufière d'Amorey (Auberive, Parc national de forêts), Époissets (Écromagny), sentier des Bornes (Beaucourt), coteaux de l'Aulnoye (Coubron), source du Lison, boucle de Sant'Andria (Feliceto), Vallée-aux-Loups (Châtenay-Malabry ; chiens interdits à l'Arboretum et au parc Chateaubriand), Hottée du Diable (Coincy). Écartés : parc des Guilands (doublon), tufière de Rolampont et source de la Marne (aucune règle chiens).
