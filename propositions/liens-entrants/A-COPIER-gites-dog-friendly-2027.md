@@ -18,7 +18,7 @@ Bonjour,
 
 Je m'occupe de Coco Explore, un site qui aide les propriétaires de chiens à trouver où partir en vacances et en balade avec leur compagnon, partout en France.
 
-Votre gîte pensé pour les voyageurs avec leur animal, avec son jardin clos d'au moins 1,75 m et ses piscines pour chiens, est exactement le genre d'adresse que nos lecteurs cherchent. Je prépare donc une page consacrée à votre gîte, qui sera en ligne dans les prochains jours.
+Votre gîte pensé pour les voyageurs avec leur animal, avec son jardin clos d'au moins 1,75 m et ses piscines pour chiens, est exactement le genre d'adresse que nos lecteurs cherchent. Je prépare donc une page consacrée à votre gîte, qui sera en ligne dans les prochains jours. En attendant, vous pouvez déjà découvrir le site sur https://cocoexplore.com, et voir à quoi ressemble la page d'un autre gîte pensé pour les chiens : https://cocoexplore.com/fiche-gite-clos-des-laves-les-deux-rives-63
 
 Elle reprend les informations publiées sur votre site, et je voudrais qu'elle soit juste dès sa mise en ligne. Un point en particulier : au-delà de trois chiens, y a-t-il des conditions à connaître ?
 
@@ -49,7 +49,7 @@ Bonjour Coralie et Vivien,
 
 Je m'occupe de Coco Explore, un site qui aide les propriétaires de chiens à trouver où partir en vacances et en balade avec leur compagnon, partout en France.
 
-Votre gîte et vos chambres d'hôtes près d'Obernai, avec un parc sécurisé pour les chiens, de l'agility et les vignes au départ de la porte, sont exactement le genre d'adresse que nos lecteurs cherchent. Je prépare donc une page consacrée à votre gîte, qui sera en ligne dans les prochains jours.
+Votre gîte et vos chambres d'hôtes près d'Obernai, avec un parc sécurisé pour les chiens, de l'agility et les vignes au départ de la porte, sont exactement le genre d'adresse que nos lecteurs cherchent. Je prépare donc une page consacrée à votre gîte, qui sera en ligne dans les prochains jours. En attendant, vous pouvez déjà découvrir le site sur https://cocoexplore.com, et voir à quoi ressemble la page d'un autre gîte pensé pour les chiens : https://cocoexplore.com/fiche-gite-clos-des-laves-les-deux-rives-63
 
 Elle reprend les informations publiées sur votre site, et je voudrais qu'elle soit juste dès sa mise en ligne. Deux points en particulier : demandez-vous un supplément pour le chien ? Et la terrasse privée du gîte est-elle accessible (vos conditions de vente indiquent que le garde-corps n'était pas encore posé) ?
 
@@ -80,7 +80,7 @@ Bonjour Sam et Lee,
 
 Je m'occupe de Coco Explore, un site qui aide les propriétaires de chiens à trouver où partir en vacances et en balade avec leur compagnon, partout en France.
 
-Votre grange rénovée près de Coutances, avec son jardin clos, son grand terrain et les gamelles et le panier fournis, est exactement le genre d'adresse que nos lecteurs cherchent. Je prépare donc une page consacrée à votre gîte, qui sera en ligne dans les prochains jours.
+Votre grange rénovée près de Coutances, avec son jardin clos, son grand terrain et les gamelles et le panier fournis, est exactement le genre d'adresse que nos lecteurs cherchent. Je prépare donc une page consacrée à votre gîte, qui sera en ligne dans les prochains jours. En attendant, vous pouvez déjà découvrir le site sur https://cocoexplore.com, et voir à quoi ressemble la page d'un autre gîte pensé pour les chiens : https://cocoexplore.com/fiche-gite-clos-des-laves-les-deux-rives-63
 
 Elle reprend les informations publiées sur votre site, et je voudrais qu'elle soit juste dès sa mise en ligne. Un point en particulier : votre site indique un supplément de 20 € par chien et par séjour, et la fiche de l'office de tourisme 5 € par animal et par nuit. Quel est le bon montant ?
 
@@ -113,7 +113,7 @@ Bonjour Vera et Pierre,
 
 Je m'occupe de Coco Explore, un site qui aide les propriétaires de chiens à trouver où partir en vacances et en balade avec leur compagnon, partout en France.
 
-Vos trois gîtes avec jardin clos, douche canine, coin à creuser, terrain d'entraînement et ateliers canins, jusqu'à cinq chiens, sont exactement le genre d'adresse que nos lecteurs cherchent. Je prépare donc une page consacrée à votre gîte, qui sera en ligne dans les prochains jours.
+Vos trois gîtes avec jardin clos, douche canine, coin à creuser, terrain d'entraînement et ateliers canins, jusqu'à cinq chiens, sont exactement le genre d'adresse que nos lecteurs cherchent. Je prépare donc une page consacrée à votre gîte, qui sera en ligne dans les prochains jours. En attendant, vous pouvez déjà découvrir le site sur https://cocoexplore.com, et voir à quoi ressemble la page d'un autre gîte pensé pour les chiens : https://cocoexplore.com/fiche-gite-clos-des-laves-les-deux-rives-63
 
 Elle reprend les informations publiées sur votre site, et je voudrais qu'elle soit juste dès sa mise en ligne. Deux points en particulier : demandez-vous un supplément par chien ? Et quelle est la hauteur des clôtures, pour les chiens qui sautent ?
 
@@ -146,7 +146,7 @@ Bonjour Joëlle et Pierre,
 
 Je m'occupe de Coco Explore, un site qui aide les propriétaires de chiens à trouver où partir en vacances et en balade avec leur compagnon, partout en France.
 
-Vos deux gîtes, Le Cerisier et Le Noyer, avec leur jardin entièrement clos, les gamelles et le tapis, au bord d'une vallée à balades, sont exactement le genre d'adresse que nos lecteurs cherchent. Je prépare donc une page consacrée à votre gîte, qui sera en ligne dans les prochains jours.
+Vos deux gîtes, Le Cerisier et Le Noyer, avec leur jardin entièrement clos, les gamelles et le tapis, au bord d'une vallée à balades, sont exactement le genre d'adresse que nos lecteurs cherchent. Je prépare donc une page consacrée à votre gîte, qui sera en ligne dans les prochains jours. En attendant, vous pouvez déjà découvrir le site sur https://cocoexplore.com, et voir à quoi ressemble la page d'un autre gîte pensé pour les chiens : https://cocoexplore.com/fiche-gite-clos-des-laves-les-deux-rives-63
 
 Elle reprend les informations publiées sur votre site, et je voudrais qu'elle soit juste dès sa mise en ligne. Si quelque chose a changé (tarifs, conditions pour les chiens), n'hésitez pas à me le dire.
 
@@ -177,7 +177,7 @@ Bonjour Perrine et Jérôme,
 
 Je m'occupe de Coco Explore, un site qui aide les propriétaires de chiens à trouver où partir en vacances et en balade avec leur compagnon, partout en France.
 
-Votre maison de Cancale, avec son jardin clôturé, son vestibule carrelé pour sécher le chien et les sentiers à 200 m, sans supplément, est exactement le genre d'adresse que nos lecteurs cherchent. Je prépare donc une page consacrée à votre gîte, qui sera en ligne dans les prochains jours.
+Votre maison de Cancale, avec son jardin clôturé, son vestibule carrelé pour sécher le chien et les sentiers à 200 m, sans supplément, est exactement le genre d'adresse que nos lecteurs cherchent. Je prépare donc une page consacrée à votre gîte, qui sera en ligne dans les prochains jours. En attendant, vous pouvez déjà découvrir le site sur https://cocoexplore.com, et voir à quoi ressemble la page d'un autre gîte pensé pour les chiens : https://cocoexplore.com/fiche-gite-clos-des-laves-les-deux-rives-63
 
 Elle reprend les informations publiées sur votre site, et je voudrais qu'elle soit juste dès sa mise en ligne. Si quelque chose a changé (tarifs, conditions pour les chiens), n'hésitez pas à me le dire.
 
@@ -210,7 +210,7 @@ Bonjour Delphine,
 
 Je m'occupe de Coco Explore, un site qui aide les propriétaires de chiens à trouver où partir en vacances et en balade avec leur compagnon, partout en France.
 
-Votre maison au jardin clôturé entre Touraine et Sologne, où les animaux sont accueillis sans frais, est exactement le genre d'adresse que nos lecteurs cherchent. Je prépare donc une page consacrée à votre gîte, qui sera en ligne dans les prochains jours.
+Votre maison au jardin clôturé entre Touraine et Sologne, où les animaux sont accueillis sans frais, est exactement le genre d'adresse que nos lecteurs cherchent. Je prépare donc une page consacrée à votre gîte, qui sera en ligne dans les prochains jours. En attendant, vous pouvez déjà découvrir le site sur https://cocoexplore.com, et voir à quoi ressemble la page d'un autre gîte pensé pour les chiens : https://cocoexplore.com/fiche-gite-clos-des-laves-les-deux-rives-63
 
 Elle reprend les informations publiées sur votre site, et je voudrais qu'elle soit juste dès sa mise en ligne. Un point en particulier : combien de chiens acceptez-vous, de quelle taille, et peuvent-ils rester seuls dans la maison ?
 
@@ -241,7 +241,7 @@ Bonjour,
 
 Je m'occupe de Coco Explore, un site qui aide les propriétaires de chiens à trouver où partir en vacances et en balade avec leur compagnon, partout en France.
 
-Votre gîte avec son jardin clos d'environ 1 000 m², pour quatre chiens au plus et sans supplément, est exactement le genre d'adresse que nos lecteurs cherchent. Je prépare donc une page consacrée à votre gîte, qui sera en ligne dans les prochains jours.
+Votre gîte avec son jardin clos d'environ 1 000 m², pour quatre chiens au plus et sans supplément, est exactement le genre d'adresse que nos lecteurs cherchent. Je prépare donc une page consacrée à votre gîte, qui sera en ligne dans les prochains jours. En attendant, vous pouvez déjà découvrir le site sur https://cocoexplore.com, et voir à quoi ressemble la page d'un autre gîte pensé pour les chiens : https://cocoexplore.com/fiche-gite-clos-des-laves-les-deux-rives-63
 
 Elle reprend les informations publiées sur votre site, et je voudrais qu'elle soit juste dès sa mise en ligne. Un point en particulier : les chiens peuvent-ils accompagner leurs maîtres autour de la piscine ?
 
@@ -272,7 +272,7 @@ Bonjour Martine et Philippe,
 
 Je m'occupe de Coco Explore, un site qui aide les propriétaires de chiens à trouver où partir en vacances et en balade avec leur compagnon, partout en France.
 
-Votre propriété close de plusieurs hectares, avec son terrain de jeu et sa douche pour chien, est exactement le genre d'adresse que nos lecteurs cherchent. Je prépare donc une page consacrée à votre gîte, qui sera en ligne dans les prochains jours.
+Votre propriété close de plusieurs hectares, avec son terrain de jeu et sa douche pour chien, est exactement le genre d'adresse que nos lecteurs cherchent. Je prépare donc une page consacrée à votre gîte, qui sera en ligne dans les prochains jours. En attendant, vous pouvez déjà découvrir le site sur https://cocoexplore.com, et voir à quoi ressemble la page d'un autre gîte pensé pour les chiens : https://cocoexplore.com/fiche-gite-clos-des-laves-les-deux-rives-63
 
 Elle reprend les informations publiées sur votre site, et je voudrais qu'elle soit juste dès sa mise en ligne. Un point en particulier : quelle est la surface exacte du terrain clos ? Votre site indique 5 ou 6 hectares selon les pages.
 
@@ -303,7 +303,7 @@ Bonjour Isabelle et Jérôme,
 
 Je m'occupe de Coco Explore, un site qui aide les propriétaires de chiens à trouver où partir en vacances et en balade avec leur compagnon, partout en France.
 
-Vos trois gîtes avec leur parc canin clos de 400 m², et jusqu'à cinq chiens dans le plus grand, sont exactement le genre d'adresse que nos lecteurs cherchent. Je prépare donc une page consacrée à votre gîte, qui sera en ligne dans les prochains jours.
+Vos trois gîtes avec leur parc canin clos de 400 m², et jusqu'à cinq chiens dans le plus grand, sont exactement le genre d'adresse que nos lecteurs cherchent. Je prépare donc une page consacrée à votre gîte, qui sera en ligne dans les prochains jours. En attendant, vous pouvez déjà découvrir le site sur https://cocoexplore.com, et voir à quoi ressemble la page d'un autre gîte pensé pour les chiens : https://cocoexplore.com/fiche-gite-clos-des-laves-les-deux-rives-63
 
 Elle reprend les informations publiées sur votre site, et je voudrais qu'elle soit juste dès sa mise en ligne. Si quelque chose a changé (tarifs, conditions pour les chiens), n'hésitez pas à me le dire.
 
@@ -334,7 +334,7 @@ Bonjour Christine,
 
 Je m'occupe de Coco Explore, un site qui aide les propriétaires de chiens à trouver où partir en vacances et en balade avec leur compagnon, partout en France.
 
-Vos deux gîtes entre Chartreuse et Belledonne, avec leur terrain clos et les chiens accueillis sans limite de taille ni de nombre, sont exactement le genre d'adresse que nos lecteurs cherchent. Je prépare donc une page consacrée à votre gîte, qui sera en ligne dans les prochains jours.
+Vos deux gîtes entre Chartreuse et Belledonne, avec leur terrain clos et les chiens accueillis sans limite de taille ni de nombre, sont exactement le genre d'adresse que nos lecteurs cherchent. Je prépare donc une page consacrée à votre gîte, qui sera en ligne dans les prochains jours. En attendant, vous pouvez déjà découvrir le site sur https://cocoexplore.com, et voir à quoi ressemble la page d'un autre gîte pensé pour les chiens : https://cocoexplore.com/fiche-gite-clos-des-laves-les-deux-rives-63
 
 Elle reprend les informations publiées sur votre site, et je voudrais qu'elle soit juste dès sa mise en ligne. Deux points en particulier : le supplément de 30 € pour un chien est-il compté une fois par séjour ? Et les chiens peuvent-ils rester seuls au gîte ?
 
@@ -365,7 +365,7 @@ Bonjour Laura et Tijs,
 
 Je m'occupe de Coco Explore, un site qui aide les propriétaires de chiens à trouver où partir en vacances et en balade avec leur compagnon, partout en France.
 
-Votre gîte d'Aia et vos tentes dans les Baronnies, avec un jardin clos et la rivière à quelques minutes, sont exactement le genre d'adresse que nos lecteurs cherchent. Je prépare donc une page consacrée à votre gîte, qui sera en ligne dans les prochains jours.
+Votre gîte d'Aia et vos tentes dans les Baronnies, avec un jardin clos et la rivière à quelques minutes, sont exactement le genre d'adresse que nos lecteurs cherchent. Je prépare donc une page consacrée à votre gîte, qui sera en ligne dans les prochains jours. En attendant, vous pouvez déjà découvrir le site sur https://cocoexplore.com, et voir à quoi ressemble la page d'un autre gîte pensé pour les chiens : https://cocoexplore.com/fiche-gite-clos-des-laves-les-deux-rives-63
 
 Elle reprend les informations publiées sur votre site, et je voudrais qu'elle soit juste dès sa mise en ligne. Deux points en particulier : combien de chiens acceptez-vous, et de quelle taille ? Et le supplément de 20 € vaut-il aussi pour les tentes ?
 
@@ -398,7 +398,7 @@ Bonjour,
 
 Je m'occupe de Coco Explore, un site qui aide les propriétaires de chiens à trouver où partir en vacances et en balade avec leur compagnon, partout en France.
 
-Votre maisonnette et son jardin clos de 1 200 m², à un quart d'heure d'Albi, sont exactement le genre d'adresse que nos lecteurs cherchent. Je prépare donc une page consacrée à votre gîte, qui sera en ligne dans les prochains jours.
+Votre maisonnette et son jardin clos de 1 200 m², à un quart d'heure d'Albi, sont exactement le genre d'adresse que nos lecteurs cherchent. Je prépare donc une page consacrée à votre gîte, qui sera en ligne dans les prochains jours. En attendant, vous pouvez déjà découvrir le site sur https://cocoexplore.com, et voir à quoi ressemble la page d'un autre gîte pensé pour les chiens : https://cocoexplore.com/fiche-gite-clos-des-laves-les-deux-rives-63
 
 Elle reprend les informations publiées sur votre site, et je voudrais qu'elle soit juste dès sa mise en ligne. Un point en particulier : combien de chiens acceptez-vous, et le séjour avec un chien est-il bien sans supplément ?
 
@@ -431,7 +431,7 @@ Bonjour,
 
 Je m'occupe de Coco Explore, un site qui aide les propriétaires de chiens à trouver où partir en vacances et en balade avec leur compagnon, partout en France.
 
-Vos deux gîtes aux jardins privés clôturés, pensés pour venir avec ses chiens, sont exactement le genre d'adresse que nos lecteurs cherchent. Je prépare donc une page consacrée à votre gîte, qui sera en ligne dans les prochains jours.
+Vos deux gîtes aux jardins privés clôturés, pensés pour venir avec ses chiens, sont exactement le genre d'adresse que nos lecteurs cherchent. Je prépare donc une page consacrée à votre gîte, qui sera en ligne dans les prochains jours. En attendant, vous pouvez déjà découvrir le site sur https://cocoexplore.com, et voir à quoi ressemble la page d'un autre gîte pensé pour les chiens : https://cocoexplore.com/fiche-gite-clos-des-laves-les-deux-rives-63
 
 Elle reprend les informations publiées sur votre site, et je voudrais qu'elle soit juste dès sa mise en ligne. Deux points en particulier : demandez-vous un supplément par chien ? Et combien de chiens acceptez-vous dans chaque gîte ?
 
@@ -464,7 +464,7 @@ Bonjour Nicole, Émilie et Nicolas,
 
 Je m'occupe de Coco Explore, un site qui aide les propriétaires de chiens à trouver où partir en vacances et en balade avec leur compagnon, partout en France.
 
-Vos gîtes des Corbières, avec un parc à chiens clôturé de 2 hectares, sont exactement le genre d'adresse que nos lecteurs cherchent. Je prépare donc une page consacrée à votre gîte, qui sera en ligne dans les prochains jours.
+Vos gîtes des Corbières, avec un parc à chiens clôturé de 2 hectares, sont exactement le genre d'adresse que nos lecteurs cherchent. Je prépare donc une page consacrée à votre gîte, qui sera en ligne dans les prochains jours. En attendant, vous pouvez déjà découvrir le site sur https://cocoexplore.com, et voir à quoi ressemble la page d'un autre gîte pensé pour les chiens : https://cocoexplore.com/fiche-gite-clos-des-laves-les-deux-rives-63
 
 Elle reprend les informations publiées sur votre site, et je voudrais qu'elle soit juste dès sa mise en ligne. Deux points en particulier : le parc à chiens est-il partagé avec les autres hôtes, et à quelles heures ? Et les chiens peuvent-ils rester seuls au gîte ?
 
