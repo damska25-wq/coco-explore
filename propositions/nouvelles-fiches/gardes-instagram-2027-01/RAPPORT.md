@@ -110,3 +110,16 @@ Fiches préparées hors site (sans photo) :
 - dogsitter-pension-des-crayes-pointvillers-25 (106685) ; dogsitter-prom-dog-pin-70 (106686, nuit à 7 € à vérifier).
 - dogsitter-elo-bien-etre-animalier-roquemaure-30 (106687, crèche et pension) ; dogsitter-educalin84-avignon-84 (106688, prix divergents avec Zouaf).
 - Réserve : Le Gardien de nos Compagnons (Limoges).
+
+## Recherche Le Mans, Angers, Reims (27/12/2026)
+- dogsitter-la-louvetiere-saint-mars-d-outille-72 (106689), dogsitter-auberdog-souligne-sous-ballon-72 (106690).
+- dogsitter-mus-os-et-pat-saint-barthelemy-d-anjou-49 (106691) : ex-PatchGuard Angers (tête de réseau en liquidation) ; entreprise propre non trouvée au registre : appeler avant publication.
+- dogsitter-grange-aux-loups-cantenay-epinard-49 (106692) : la plus mince (ni tarifs ni vaccins).
+- dogsitter-la-tite-colo-tinqueux-51 (106693, grille 2026) ; dogsitter-service-canin-champenois-sept-saulx-51 (106694).
+- À revoir : PatchGuard Reims (« ouverture prochaine »). Réserve : La Compagnie des Compagnons (Reims).
+
+## Recherche Metz, Dijon, Pau (27/12/2026)
+- dogsitter-les-amis-d-oslo-courcelles-sur-nied-57 (106695) ; dogsitter-domaine-de-la-truffe-d-amour-sainte-marie-aux-chenes-57 (106696).
+- dogsitter-la-villa-des-truffes-plombieres-les-dijon-21 (106697) ; dogsitter-pension-des-noyers-noiron-sous-gevrey-21 (106698, reprise possible en 2025).
+- dogsitter-le-chenil-du-lac-navailles-angos-64 (106699, journée 22 € contre nuit 20 €) ; dogsitter-la-colo-des-labasseres-arros-de-nay-64 (106700).
+- À ne pas créer : Puppy Corner (Jouy-aux-Arches, fermé le 15/08/2026). Piste : Espace Canin (Chevigny-Saint-Sauveur).
