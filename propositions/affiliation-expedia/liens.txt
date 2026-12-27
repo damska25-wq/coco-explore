@@ -6,3 +6,4 @@
 6|hebergement-coq-hotel-cogolin|https://expedia.com/affiliate/oY7Qw4o
 7|hebergement-delcloy-saint-jean-cap-ferrat|https://expedia.com/affiliate/J9r0bDB
 8|hebergement-grand-hotel-bain-comps-sur-artuby|https://expedia.com/affiliate/BugvD1i
+9|hebergement-grand-hotel-cap-ferrat|https://expedia.com/affiliate/UFtTQGD
