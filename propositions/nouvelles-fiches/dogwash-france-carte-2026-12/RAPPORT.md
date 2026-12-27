@@ -22,3 +22,11 @@ Avant publication (10 dogwash par semaine au plus, à partir de la semaine du 11
 - Doublons : Arkanin (Lusignan, déjà couvert par `toiletteur-arkanin-vivonne`), Savoie Libre Service (Arbin). Positions de ces deux fiches corrigées le 26/12 d'après la carte (erreurs d'environ 10 km et 5 km).
 - Non confirmées (aucune source du lieu) ; un appel trancherait : Ani-Market Draguignan (probable), Wooosh Chambry (06 31 12 22 10, numéro de la fiche Google), Aqua'nimal Haudainville (03 29 85 62 93), Entreprise Roguet Vrigny (02 38 34 16 50), Desjardins Montivilliers (02 35 55 55 90), Desjardins Trouville-Alliquerville (02 35 31 13 74), Rosy Clean Saint-Cannat (peut-être hors service), Gauthier Lavage Chatuzange-le-Goubet, E.Leclerc Langon, Montereau Lavage (fonds cédé en 2025).
 - Piste : La Halle aux Croquettes annonce aussi un dog wash à Orthez.
+
+## Lots d et e (27/12/2026) : stations à 1-5 km d'une fiche existante
+- Créées (hors site, sans photo) : La Mascotte La Roche-sur-Yon (ex-Tom&Co, 106596), My Doggy Wash Marseille 13e (106599), Tom&Co Petite-Forêt (106602), Magasin Vert Brest Saint-Pierre (106605 ; cabine annoncée en 2022, appeler le 02 98 05 04 75 avant publication), Éléphant Bleu Tinqueux (106606).
+- Fermées : Tom&Co Orvault (registre, 13/03/2025), Noa la Maison des Animaux (09/11/2025), Tom&Co Perpignan (12/07/2025).
+- Doublons : Jardiland La Roche-sur-Yon, Tom&Co Lanester.
+- Non confirmées (appel) : E.Leclerc Saint-Louis 03 89 70 97 00, Autoclean Roinville 01 60 81 21 28, Gamm Vert Villaines-sous-Bois 01 34 09 11 11, Tom&Co Saumur (point de la carte faux).
+- Positions corrigées en ligne : Jardiland La Roche-sur-Yon (carte), Gamm Vert La Roche-sur-Yon (Géoplateforme, impasse Georges-Cuvier), + Poitiers, Niort, Villenave, Artigues, Saint-Aubin-sur-Scie, Buchelay.
+- Tom&Co Chinon : la carte donne 65 rue Georges-Guynemer, la fiche ZAC Le Blanc Carroi : à éclaircir.
