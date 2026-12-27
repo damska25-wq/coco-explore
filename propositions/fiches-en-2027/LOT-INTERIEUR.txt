@@ -376,7 +376,6 @@ propositions/fiches-en-2027/lot-032/dogwash-tomandco-dourdan-91-en.njk|src/fiche
 propositions/fiches-en-2027/lot-032/dogwash-tomandco-givet-08-en.njk|src/fiches/dogwash-tomandco-givet-08.njk
 propositions/fiches-en-2027/lot-032/dogwash-tomandco-les-clayes-sous-bois-78-en.njk|src/fiches/dogwash-tomandco-les-clayes-sous-bois-78.njk
 propositions/fiches-en-2027/lot-032/dogwash-tomandco-mantes-buchelay-78-en.njk|src/fiches/dogwash-tomandco-mantes-buchelay-78.njk
-propositions/fiches-en-2027/lot-032/dogwash-tomandco-ruaudin-72-en.njk|src/fiches/dogwash-tomandco-ruaudin-72.njk
 propositions/fiches-en-2027/lot-032/dogwash-tomandco-saint-maximin-60-en.njk|src/fiches/dogwash-tomandco-saint-maximin-60.njk
 propositions/fiches-en-2027/lot-032/dogwash-tomandco-saint-nicolas-de-port-54-en.njk|src/fiches/dogwash-tomandco-saint-nicolas-de-port-54.njk
 propositions/fiches-en-2027/lot-033/dogwash-tomandco-saumur-49-en.njk|src/fiches/dogwash-tomandco-saumur-49.njk
