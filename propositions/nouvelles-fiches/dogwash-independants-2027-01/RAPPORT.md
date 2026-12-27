@@ -20,3 +20,4 @@
 - Fiche `dogwash-dog-daycare-serris-77` (order 106624, sans photo), d'après la page « Dog Wash & Bien-être » de dogdaycare.fr (copie du 22/12/2026) : 2 espaces, 28 €/30 min, 38 €/h, sur réservation.
 - À publier la semaine du 25/01/2027 (règle des 10 dogwash par semaine), avec la fiche garde `dogsitter-dog-daycare-serris-77` (gardes-instagram-2027-01) ; relier les deux fiches entre elles à la publication.
 - Dog Daycare a le label Qualidog : pas de demande de lien.
+- Txakur Bustia (Bayonne, 64) : dogwash-independants-2027-01/dogwash-txakur-bustia-bayonne-64 (106926 ; 28 rue Pannecau, dès 1 €, 7j/7 9h30-20h30). À la publication, retirer les 2 redirections /dogwash-chien-pyrenees-atlantiques de src/_redirects.njk (5e dogwash du 64 : la page catégorie se crée).
