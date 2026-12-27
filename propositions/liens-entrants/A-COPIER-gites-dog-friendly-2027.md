@@ -134,7 +134,7 @@ Coco Explore — cocoexplore.com
 
 Adresse :
 ```
-Formulaire de contact : https://lavillemarque.bzh/contact/
+Formulaire de contact : https://lavillemarque.bzh/contact/ (ou WhatsApp au 06 21 62 14 10, publié par le gîte)
 ```
 Objet :
 ```
@@ -260,7 +260,7 @@ Coco Explore — cocoexplore.com
 
 Adresse :
 ```
-Formulaire de contact : https://www.newforesthouse.com/
+Formulaire de contact : https://www.newforesthouse.com/contact.php
 ```
 Objet :
 ```
@@ -353,7 +353,7 @@ Coco Explore — cocoexplore.com
 
 Adresse :
 ```
-Formulaire de contact : https://domainedoros.com/acces-contact.html
+domainedoros@gmail.com
 ```
 Objet :
 ```
@@ -386,7 +386,7 @@ Coco Explore — cocoexplore.com
 
 Adresse :
 ```
-Formulaire de contact : https://escapades-occitanie.fr/entre-riviere-et-bambous/
+Formulaire de contact : https://escapades-occitanie.fr/contact/ (ou message Facebook : https://www.facebook.com/entreriviereetbambous)
 ```
 Objet :
 ```
@@ -452,7 +452,7 @@ Coco Explore — cocoexplore.com
 
 Adresse :
 ```
-Formulaire de contact : https://www.domaine-du-bouchard.com/contact
+lebouchard@orange.fr
 ```
 Objet :
 ```
