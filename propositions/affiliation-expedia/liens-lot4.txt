@@ -17,3 +17,4 @@
 17|hotel-imperial-palace-annecy|https://expedia.com/affiliate/RLzM1vg
 18|hotel-les-tresoms-annecy|https://expedia.com/affiliate/sSzTwiN
 19|hotel-les-sapins-la-clusaz|https://expedia.com/affiliate/0bzbsQe
+20|hotel-le-saint-antoine-les-houches|https://expedia.com/affiliate/FGO9qlx
