@@ -14,3 +14,4 @@
 14|hebergement-hotel-d-avaugour-dinan-22|https://expedia.com/affiliate/bQUXxSN
 15|campanile-caen-centre-gare-14|https://expedia.com/affiliate/cPIXMlp
 16|chateau-bellefontaine-bayeux-14|https://expedia.com/affiliate/fuHBf1w
+17|chateau-cheneviere-commes-14|https://expedia.com/affiliate/ir7lSJ4
