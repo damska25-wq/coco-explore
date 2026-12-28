@@ -12,3 +12,4 @@
 12|golfhotel-saint-samson-pleumeur-bodou-22|https://expedia.com/affiliate/NEbGB5Q
 13|grand-hotel-perros-guirec-22|https://expedia.com/affiliate/0k0cEx7
 14|hebergement-hotel-d-avaugour-dinan-22|https://expedia.com/affiliate/bQUXxSN
+15|campanile-caen-centre-gare-14|https://expedia.com/affiliate/cPIXMlp
