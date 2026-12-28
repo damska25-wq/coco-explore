@@ -17,3 +17,4 @@ Filtre `cardFeats` (`eleventy.config.js`) → attribut `data-feat` des vignettes
 - gardes : « Pension », « Garderie de jour », « Garde à domicile, pet-sitter » (étiquette et titre).
 Plages et lacs (toute l'année, saisonnier, zones, interdits) et vétérinaires (urgences 24h/24) avaient déjà leurs pastilles.
 Exemple Var : 37 restaurants avec terrasse sur 101, 30 balades avec tracé sur 64, 14 hôtels réservables sur 92.
+- dogwash : « Ouvert 24h/24 », « Ouvert 7j/7 », « Carte bancaire » ; toiletteurs : « À domicile ou salon mobile », « Chats aussi », « Balnéo » (lignes d'info, titre, étiquette ; fiche exclue si le texte nie la caractéristique : « pas de CB », « pas de chats ») — ajoutés le 28/12.

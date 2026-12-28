@@ -772,6 +772,29 @@ export default function (eleventyConfig) {
       if (PARC_CANIN && inCategoryPage(fiche, PARC_CANIN)) out.push("Sans laisse (espace dédié)");
       if (d.trace && d.trace.url) out.push("Tracé officiel");
     }
+    if (cat === "dogwash" || cat === "toiletteurs") {
+      // Valeurs des lignes d'info + titre + étiquette ; une fiche dont le texte
+      // nie la caractéristique (« pas de CB », « ne toilette pas les chats ») est exclue.
+      const vals = (Array.isArray(d.infoItems) ? d.infoItems.map((i) => String((i && i.value) || "")) : []).concat([title, tag]).join(" ;; ");
+      const NEG = /(pas|non|aucun|jamais|\bni|sans(?! rendez))\b[^.;]{0,25}$/i;
+      const has = (re) => {
+        let ok = false;
+        for (const m of vals.matchAll(new RegExp(re.source, "gi"))) {
+          if (NEG.test(vals.slice(Math.max(0, m.index - 40), m.index))) return false;
+          ok = true;
+        }
+        return ok;
+      };
+      if (cat === "dogwash") {
+        if (has(/24\s?h\s?\/\s?24/)) out.push("Ouvert 24h/24");
+        if (has(/7\s?j\s?\/\s?7|tous les jours/)) out.push("Ouvert 7j/7");
+        if (has(/carte bancaire|\bcb\b|sans contact|carte bleue/)) out.push("Carte bancaire");
+      } else {
+        if (has(/[àa] domicile|salon mobile|toilettage mobile|camion|itin[ée]rant|se d[ée]place/)) out.push("À domicile ou salon mobile");
+        if (has(/\bchats?\b/)) out.push("Chats aussi");
+        if (has(/baln[ée]o/)) out.push("Balnéo");
+      }
+    }
     if (cat === "dogsitters") {
       if (/pension|h[ôo]tel (canin|pour chiens)|chenil/.test(txt)) out.push("Pension");
       if (/garderie|cr[èe]che|daycare|centre a[ée]r[ée]/.test(txt)) out.push("Garderie de jour");
