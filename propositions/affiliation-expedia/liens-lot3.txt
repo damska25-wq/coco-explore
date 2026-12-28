@@ -14,3 +14,4 @@
 14|hebergement-bb-hotel-la-rochelle-centre|https://expedia.com/affiliate/fktbOyP
 15|hebergement-cerise-grand-hotel-plage-royan|https://expedia.com/affiliate/TluqlrU
 16|hebergement-hotel-de-toiras-saint-martin-de-re|https://expedia.com/affiliate/G7afmHf
+17|hebergement-hotel-la-belle-poule-rochefort|https://expedia.com/affiliate/O3z8qY9
