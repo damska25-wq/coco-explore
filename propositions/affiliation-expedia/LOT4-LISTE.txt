@@ -11,3 +11,10 @@
 11|hebergement-flamants-roses-canet|Grand Hôtel Les Flamants Roses, Canet-en-Roussillon|https://www.expedia.fr/Canet-En-Roussillon-Hotel-Grand-Hotel-Les-Flamants-Roses.h1129135.Description-Hotel
 12|hebergement-espassole-thuir|Hôtel restaurant L'Espassole, Thuir|https://www.expedia.fr/Thuir-Hotel-Hotel-Restaurant-LEspassole.h22331735.Description-Hotel
 13|hebergement-hotel-acajou-argeles-sur-mer-66|Hôtel Acajou, Argelès-sur-Mer|https://www.expedia.fr/Argeles-Sur-Mer-Hotel-Hotel-Acajou.h10075756.Description-Hotel
+14|big-sky-hotel-spa-chamonix|Big Sky Hotel & Spa, Chamonix (Les Bossons)|https://www.expedia.fr/Chamonix-Mont-Blanc-Hotel-Wanderlust-Motels-Chamonix.h14898.Description-Hotel
+15|grand-hotel-soleil-dor-megeve|Grand Hôtel Soleil d'Or, Megève|https://www.expedia.fr/Megeve-Hotel-Grand-Hotel-Soleil-DOr.h39878978.Description-Hotel
+16|hotel-des-cygnes-evian-les-bains|Hôtel Les Cygnes, Évian-les-Bains|https://www.expedia.fr/Thonon-Les-Bains-Hotel-Hotel-Les-Cygnes.h1451441.Description-Hotel
+17|hotel-imperial-palace-annecy|L'Impérial Palace, Annecy|https://www.expedia.fr/Annecy-Hotel-LImperial-Palace.h890873.Description-Hotel
+18|hotel-les-tresoms-annecy|Les Trésoms Lake and Spa Resort, Annecy|https://www.expedia.fr/Annecy-Hotel-Les-Tresoms-Lake-And-Spa-Resort.h186285.Description-Hotel
+19|hotel-les-sapins-la-clusaz|Hôtel Les Sapins, La Clusaz|https://www.expedia.fr/La-Clusaz-Hotel-Hotel-Les-Sapins.h4267395.Description-Hotel
+20|hotel-le-saint-antoine-les-houches|Hôtel Restaurant Le Saint Antoine, Les Houches|https://www.expedia.fr/Les-Houches-Hotel-Hotel-Restaurant-Le-Saint-Antoine.h4430766.Description-Hotel
