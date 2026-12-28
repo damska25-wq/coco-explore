@@ -21,7 +21,7 @@
     + "pet canin canine canins canines animal animale animaux chien chiens toutou toutous accepte acceptes acceptee admis ok friendly dog "
     + "acceptant acceptent accepter autorise autorisee autorises autorisees accueil accueillant accueille bienvenu bienvenue "
     + "meilleur meilleure meilleurs meilleures bon bonne bons bonnes endroit endroits lieu lieux idee idees france vacance vacances "
-    + "weekend week end sortie sortir ville the with").split(" ");
+    + "weekend week end sortie sortir ville departement region the with").split(" ");
   // Mots qui désignent une catégorie (forme sans accent, au singulier).
   var CATS = {
     plage: ["plages", "cote-azur"], crique: ["plages", "cote-azur"],
@@ -70,9 +70,12 @@
     return { cats: cats, place: place.map(stem), zone: zone };
   }
 
-  function search(query, noCat, noZone) {
+  function search(query, noCat, noZone, noPlace) {
     var p = parse(query, noZone);
     if (noCat) p.cats = [];
+    // Mots en trop dans une phrase (« gîte avec spa en Dordogne ») : on les oublie
+    // et on garde la zone et la catégorie.
+    if (noPlace) p.place = [];
     if (!p.cats.length && !p.place.length && !p.zone) return [];
     function toksOf(l) {
       return (normalize(l.titre) + " " + normalize(l.lieu) + " " + normalize(l.categorie))
@@ -105,10 +108,14 @@
     var zoneNames = p.zone ? zones.filter(function (z) {
       return z.d.length === 1 && p.zone.d.indexOf(z.d[0]) !== -1;
     }).map(function (z) { return normalize(z.n); }) : [];
+    // Région ou département tapé seul (« Dordogne ») : page du département,
+    // puis ses pages par catégorie (hébergements d'abord), puis les fiches.
+    var zoneOnly = p.zone && !p.cats.length && !p.place.length;
+    var CAT_ORDER = ["hebergements", "restaurants", "balades", "plages", "lacs", "veterinaires", "dogsitters", "dogwash", "toiletteurs", "activites", "education"];
     var pagesHit = pages.filter(function (l) {
       // Pages ville et guides sans catégorie : seulement si on n'a pas demandé de catégorie.
       if (p.cats.length && !l.catId) return false;
-      if (!p.cats.length && l.catId) return false;
+      if (!p.cats.length && l.catId && !(zoneOnly && l.categorie === "Département")) return false;
       if (p.zone) {
         // Région ou département : pages département de la zone (ou pages ville de la zone sans catégorie).
         var inZone = zoneNames.indexOf(normalize(l.lieu)) !== -1;
@@ -122,14 +129,24 @@
     // Page ville d'abord, puis département, puis page nationale.
     var rank = { "Page ville": 0, "Département": 1, "Catégorie": 2, "Guide": 3 };
     pagesHit.sort(function (a, b) { return (score(a) - score(b)) || ((rank[a.categorie] || 0) - (rank[b.categorie] || 0)); });
-    var top = pagesHit.slice(0, 3);
+    if (zoneOnly) {
+      // Page du département d'abord, puis catégories dans l'ordre du site, puis pages ville.
+      var w = function (l) {
+        if (l.categorie === "Département" && !l.catId) return -1;
+        if (l.catId) { var i = CAT_ORDER.indexOf(l.catId); return i === -1 ? 50 : i; }
+        return 100;
+      };
+      pagesHit.sort(function (a, b) { return w(a) - w(b); });
+    }
+    var top = pagesHit.slice(0, zoneOnly ? 6 : 3);
     var fiches = (p.place.length || p.zone) ? lieux.filter(function (l) { return placeOk(l) && zoneOk(l) && catOk(l); }) : [];
     fiches.sort(function (a, b) { return score(a) - score(b); });
     var out = top.concat(fiches.slice(0, 8 - top.length));
     // Rien avec la catégorie demandée à cet endroit : on montre au moins ce qu'il y a sur place.
     // Nom de commune qui contient un nom de département (« Saint-Laurent-du-Var ») : on réessaie sans la zone.
-    if (!out.length && p.zone && !noZone) out = search(query, noCat, true);
-    if (!out.length && p.cats.length && !noCat) return search(query, true, noZone);
+    if (!out.length && p.zone && !noZone) out = search(query, noCat, true, noPlace);
+    if (!out.length && p.zone && p.place.length && !noPlace) out = search(query, noCat, noZone, true);
+    if (!out.length && p.cats.length && !noCat) return search(query, true, noZone, noPlace);
     return out;
   }
 

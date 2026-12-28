@@ -10,6 +10,9 @@ window.COCO_LIEUX=[
 {%- endfor %}
 ];
 window.COCO_PAGES=[
+{%- for dep in departements %}
+{"slug":{{ ("departement-" + dep.slug) | dump | safe }},"titre":{{ (dep.nom + " avec son chien : toutes les adresses") | dump | safe }},"lieu":{{ dep.nom | dump | safe }},"categorie":"Département"},
+{%- endfor %}
 {%- for city in collections.cityPages %}
 {"slug":{{ city.slug | dump | safe }},"titre":{{ (city.ville + " avec son chien") | dump | safe }},"lieu":{{ city.dep.nom | dump | safe }},"categorie":"Page ville"},
 {%- endfor %}
