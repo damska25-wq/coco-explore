@@ -1188,3 +1188,10 @@ a.brand:hover .paw { transform: rotate(-8deg) scale(1.08); }
 .fiche-resa-btn:hover, .fiche-resa-btn:focus-visible { background: var(--terracotta-deep); color: #fff; }
 .fiche-resa-alt { display: inline-block; margin-left: 14px; color: var(--terracotta-deep); font-weight: 600; }
 .fiche-resa-note { margin: 8px 0 0; font-size: 0.85rem; color: rgba(var(--ink), 0.7); max-width: 60ch; }
+
+/* Bouton « Trouver un hébergement » des pages département (28/12/2026) */
+.dept-heb-cta { margin: 14px 0 4px; }
+.dept-heb-cta a { display: inline-flex; flex-direction: column; gap: 2px; padding: 12px 18px; border-radius: 14px; background: var(--ocre); color: var(--pin-deep); text-decoration: none; max-width: 100%; }
+.dept-heb-cta a:hover { filter: brightness(0.96); }
+.dept-heb-cta-title { font-family: var(--sans); font-weight: 700; font-size: 1rem; }
+.dept-heb-cta-sub { font-size: 0.88rem; opacity: 0.85; }

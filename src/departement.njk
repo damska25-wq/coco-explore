@@ -24,6 +24,10 @@ eleventyComputed:
       {%- if depCities.length %}
       <p style="margin-top: 8px; font-size: 0.95rem;">Par ville :{% for c in depCities %} <a href="/{{ c.slug }}">{{ c.ville }}</a>{% if not loop.last %} ·{% endif %}{% endfor %}</p>
       {%- endif %}
+      {%- set hebDep = (collections.categoryDeptPages | whereEq("cat", "hebergements") | whereEq("id", dep.id))[0] %}
+      {%- if hebDep %}
+      <p class="dept-heb-cta"><a href="/{{ hebDep.cp.slug }}-{{ hebDep.slug }}"><span class="dept-heb-cta-title">Trouver un hébergement avec ton chien</span><span class="dept-heb-cta-sub">Hôtel, camping, gîte : filtre par type, étoiles et supplément ({{ hebDep.fiches.length }} adresses) →</span></a></p>
+      {%- endif %}
       {%- set depV24 = collections.vet24Fiches | whereDept(dep.id) %}
       <div class="dept-urgence callout">
         <strong>En cas d'urgence vétérinaire :</strong>
