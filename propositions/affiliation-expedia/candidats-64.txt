@@ -1,0 +1,23 @@
+64 | hebergement-hotel-de-la-plage-saint-jean-de-luz | Hôtel de la Plage, Saint-Jean-de-Luz : chien accepté
+64 | hebergement-hotel-ibaia-hendaye | Hôtel Ibaïa, Hendaye : chien accepté
+64 | hebergement-hotel-olatua-bidart-64 | Hôtel Olatua, Bidart : chien accepté, supplément 15 €/nuit
+64 | hebergement-hotel-saint-julien-biarritz | Hôtel Saint-Julien, Biarritz : chien accepté, supplément 12 €/nuit
+64 | hebergement-hotel-windsor-biarritz | Hôtel Windsor, Biarritz : chien accepté
+64 | hotel-adonis-bayonne-lahonce | Hôtel Adonis Bayonne, Lahonce : chien accepté
+64 | hotel-campanile-hendaye | Hôtel Campanile Hendaye : chien accepté
+64 | hotel-du-palais-biarritz | Hôtel du Palais, Biarritz : chien accepté, supplément 65 €/nuit
+64 | hotel-du-pont-ascain | Hôtel du Pont, Ascain : chien accepté
+64 | hotel-ibis-biarritz-anglet-aeroport-anglet | Hôtel ibis Biarritz-Anglet Aéroport, Anglet : chien accepté
+64 | hotel-ithurria-ainhoa | Hôtel Ithurria, Ainhoa : chien accepté
+64 | hotel-jules-verne-biarritz | Hôtel Jules Verne, Biarritz : chien accepté
+64 | hotel-le-central-oloron-sainte-marie | Le Central Hôtel-Bar, Oloron-Sainte-Marie : chien accepté
+64 | hotel-les-alizes-biarritz | Hôtel Les Alizés, Biarritz : chien accepté, supplément 10 €/nuit
+64 | hotel-maria-christina-saint-jean-de-luz | Hôtel Maria Christina, Saint-Jean-de-Luz : chien accepté, petite taille
+64 | hotel-mercure-pau-palais-des-sports | Hôtel Mercure Pau Palais des Sports : chien accepté
+64 | hotel-ossau-laruns | Hôtel-Restaurant d'Ossau (hébergement), Laruns : chien accepté
+64 | hotel-parc-beaumont-pau | Hôtel Parc Beaumont & Spa, Pau : chien accepté
+64 | hotel-ramuntcho-saint-jean-pied-de-port | Hôtel Ramuntcho, Saint-Jean-Pied-de-Port : chien accepté, 10 €/nuit
+64 | hotel-relais-saint-jacques-saint-jean-de-luz | Hôtel Le Relais Saint-Jacques, Saint-Jean-de-Luz : chien accepté
+64 | hotel-thalazur-saint-jean-de-luz | Hôtel Thalazur, Saint-Jean-de-Luz : chien accepté, supplément 22 €/nuit
+64 | residence-orhoitza-hendaye | Hôtel Vacances Bleues Orhoïtza, Hendaye : chien accepté, supplément 15 €/nuit
+64 | restaurant-ossau-laruns | Hôtel-Restaurant d'Ossau, Laruns : restaurant chien accepté, terrasse

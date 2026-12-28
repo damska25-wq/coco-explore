@@ -1,0 +1,13 @@
+1|hebergement-hotel-ibaia-hendaye|Hôtel Ibaïa, Hendaye|https://www.expedia.fr/Hendaye-Hotel-Hotel-Ibaia.h22575.Description-Hotel
+2|hebergement-hotel-olatua-bidart-64|Hôtel & Appart-hôtel Olatua, Bidart|https://www.expedia.fr/Bidart-Hotel-Hotel-Olatua.h15600071.Description-Hotel
+3|hebergement-hotel-saint-julien-biarritz|Hôtel Saint-Julien, Biarritz|https://www.expedia.fr/Biarritz-Hotel-Hotel-St-Julien.h2686450.Description-Hotel
+4|hebergement-hotel-windsor-biarritz|Hôtel Le Windsor Grande Plage, Biarritz|https://www.expedia.fr/Biarritz-Hotel-Hotel-Le-Windsor-Grande-Plage-Biarritz.h517037.Description-Hotel
+5|hotel-adonis-bayonne-lahonce|Adonis Hôtel Bayonne, Lahonce|https://www.expedia.fr/Lahonce-Hotel-Adonis-Hotel-Bayonne.h6262031.Description-Hotel
+6|hotel-campanile-hendaye|Campanile Hendaye|https://www.expedia.fr/Hendaye-Hotel-Campanile-Hendaye.h1150211.Description-Hotel
+7|bb-hotel-quimper-sud-benodet|B&B HOTEL Quimper Sud Bénodet, Quimper|https://www.expedia.fr/Quimper-Hotel-BB-Hotel-Quimper-Sud-Benodet.h11123572.Description-Hotel
+8|grand-hotel-abbatiale-benodet-29|Grand Hôtel Abbatiale, Bénodet|https://www.expedia.fr/Benodet-Hotel-Grand-Hotel-Benodet-Abbatiale.h1168889.Description-Hotel
+9|hebergement-best-western-kregenn-quimper|Best Western Plus Hôtel Kregenn, Quimper|https://www.expedia.fr/Quimper-Hotel-Best-Western-Plus-Hotel-Kregenn.h1730350.Description-Hotel
+10|hotel-de-l-ocean-concarneau-29|Hôtel de l'Océan, Concarneau|https://www.expedia.fr/Concarneau-Hotel-Brit-Hotel-De-Locean-Concarneau.h1276580.Description-Hotel
+11|mercure-roscoff-bord-de-mer|Hôtel Mercure Roscoff Bord de Mer, Roscoff|https://www.expedia.fr/Roscoff-Hotel-Hotel-Mercure-Roscoff-Bord-De-Mer.h16276553.Description-Hotel
+12|hotel-valdys-escale-marine-douarnenez|Hôtel Valdys L'Escale Marine, Douarnenez|https://www.expedia.fr/Douarnenez-Hotel-Premiere-Classe-Douarnenez.h1621082.Description-Hotel
+13|hebergement-hotel-de-la-plage-saint-jean-de-luz|Hôtel de la Plage, Saint-Jean-de-Luz|https://www.expedia.fr/Saint-Jean-De-Luz-Hotel-Hotel-De-La-Plage.h33403097.Description-Hotel

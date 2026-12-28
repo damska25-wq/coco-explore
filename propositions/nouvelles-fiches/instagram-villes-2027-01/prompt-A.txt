@@ -1,0 +1,25 @@
+Tu prépares, pour le site Coco Explore (guide gratuit pour voyager avec son chien en France, dépôt /home/user/coco-explore), des fiches de CRÈCHES / GARDERIES / GARDES CANINES et de DOGWASH (stations de lavage pour chien en libre-service) dans des villes où le site n'en a aucune. Les fiches restent HORS DU SITE : écris-les dans propositions/nouvelles-fiches/instagram-villes-2027-01/. Pas de build, pas de git, ne modifie aucun autre fichier.
+
+VILLES : Annecy, Antibes, La Rochelle, Lille (la commune et ses communes limitrophes immédiates).
+order à utiliser : de 106940 en montant, un par fiche.
+
+RECHERCHE : beaucoup de ces activités n'ont qu'un compte Instagram ou Facebook. Cherche avec des requêtes comme « crèche canine <ville> », « garderie canine <ville> instagram », « dog daycare <ville> », « dogwash <ville> », « lavage chien libre service <ville> », « douche chien <ville> », « station lavage chien <ville> facebook ». Lis le site, le profil Instagram ou Facebook, la presse locale (Ouest-France, La Voix du Nord, Nice-Matin, Var-Matin, Corse-Matin, Le Dauphiné, L'Est Républicain, Sud Ouest…). Vérifie au registre que l'entreprise n'est pas cessée.
+
+MODÈLES (copie exactement la structure) :
+- garde : propositions/nouvelles-fiches/gardes-instagram-2027-01/dogsitter-aux-chiens-perches-chalons-sur-vesle-51.njk ; titre « Garde de chien <commune> : <nom> » (ou « Pension canine <commune> : <nom> ») ; nom de fichier dogsitter-<nom>-<commune>-<dép>.njk.
+- dogwash : src/fiches/dogwash-wouash-rennes-35.njk ; titre « Dogwash <commune> : <enseigne>, lavage chien libre-service » ; breadcrumbCatId "dogwash", tag "Dogwash" ; nom de fichier dogwash-<nom>-<commune>-<dép>.njk.
+heroImage, ogImage, photoUsername, photoName vides. Sections : « L'ambiance », « Ce qu'il faut savoir avant d'y aller », encadré « Le conseil de Coco » à la 1re personne de Coco, encadré « À vérifier » 2 points au plus, carte « Sources » dans l'aside avec « lue le 28/12/2026 » seulement pour une page réellement ouverte aujourd'hui, sinon « copie du JJ/MM/AAAA » ou « extraits de recherche du 28/12/2026 ». Icônes autorisées seulement : i-pin, i-paw, i-drop, i-euro, i-clock, i-check, i-phone, i-info, i-link, i-alert, i-mail, i-globe.
+
+OUTILS : charge mcp__Parallel_Search__web_search et mcp__Parallel_Search__web_fetch avec ToolSearch (session_id "c0c0e7a1b2c34d5e6f7081920a1b2c3d", model_name "claude-sonnet-5-6"). Registre : curl -s "https://recherche-entreprises.api.gouv.fr/search?q=<nom+commune>&per_page=5" (instable, réessaie 2-3 fois avec 15 s de pause). Géocodage : curl -s "https://data.geopf.fr/geocodage/search?q=<adresse>&limit=1" (vérifie la commune).
+
+RÈGLES (strictes) :
+- Rien d'inventé : chaque fait vient d'une source lue. Annuaire seul (PagesJaunes, Rover, Pawshake sans profil propre…) = pas de fiche.
+- Activité active : publication récente (2026) ou site à jour ; registre non cessé. Fermé, « bientôt », projet non ouvert ou introuvable = pas de fiche, signale-le.
+- Dogwash : seulement une vraie station de lavage pour chien en libre-service (pas un toiletteur, pas une simple station de lavage auto). Dogwash des réseaux Wash.ME, Lav'Toutou (Jardiland), Truffaut, Animalis, Tom&Co : NE PAS créer (déjà traités par ailleurs), juste les citer dans le rapport.
+- Vie privée : jamais de nom de famille d'un particulier, jamais d'adresse de domicile (garde chez un particulier → point au centre de la commune, ligne GPS-CENTRE dans ton rapport), un portable seulement s'il est affiché par l'activité elle-même comme numéro professionnel. Prénom publié par la personne : accepté. Mineur : jamais de fiche. Pet-sitters à domicile qui ne sont qu'un particulier sans activité déclarée : pas de fiche.
+- Doublon : avant de créer, cherche dans src/fiches et propositions/ (grep -ril sur le nom et la commune). Si une fiche existe déjà, ne crée rien et signale-le.
+- Pas de « confiance », pas de je/nous hors du conseil de Coco, tutoiement du lecteur, pas de jargon de travail.
+- Après écriture : node propositions/pilote-sur-place/yamlcheck.mjs <fichier> doit être silencieux.
+- Qualité avant quantité : 0 à 3 fiches par ville, jamais une fiche faible.
+
+RAPPORT FINAL court, par ville : fichier créé | titre | sources | point à vérifier, ou piste écartée : raison. Ajoute les lignes GPS: ou GPS-CENTRE: utilisées, et les dogwash de réseaux repérés.

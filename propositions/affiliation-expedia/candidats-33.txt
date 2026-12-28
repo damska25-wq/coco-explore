@@ -1,0 +1,8 @@
+33 | hebergement-hotel-la-baignoire-lacanau | Hôtel La Baignoire, Lacanau : chien accepté
+33 | hebergement-hotel-point-france-arcachon | Hôtel Point France, Arcachon : chien accepté, supplément 20 €/nuit
+33 | hebergement-thalazur-arcachon | Hôtel Thalazur Arcachon : chien accepté
+33 | hotel-des-pins-lege-cap-ferret | Hôtel des Pins, Lège-Cap-Ferret : chien accepté
+33 | hotel-ibis-styles-arcachon-gujan-mestras | Hôtel ibis Styles Arcachon Gujan-Mestras : chien accepté
+33 | hotel-madame-bordeaux | Hôtel Madame, Bordeaux : chien accepté
+33 | hotel-moxy-bordeaux | Moxy Hotels Bordeaux : chien accepté, supplément 20 €/nuit
+33 | hotel-residence-oceane-andernos-les-bains | Hôtel-Résidence Océane, Andernos-les-Bains : chien accepté

@@ -1,0 +1,17 @@
+17 | hebergement-bb-hotel-la-rochelle-centre | B&B Hôtel La Rochelle Centre : chien accepté
+17 | hebergement-cerise-grand-hotel-plage-royan | CERISE Grand Hôtel de la Plage, Royan : chien accepté, supplément 12 €/nuit
+17 | hebergement-hotel-de-toiras-saint-martin-de-re | Hôtel de Toiras, Saint-Martin-de-Ré : chien accepté
+17 | hebergement-hotel-la-belle-poule-rochefort | Hôtel La Belle Poule, Rochefort : chien accepté
+17 | hebergement-hotel-la-jetee-saint-martin-de-re | Hôtel La Jetée, Saint-Martin-de-Ré : chien accepté
+17 | hebergement-hotel-les-bleuets-royan | Hôtel Les Bleuets, Royan : chien accepté, supplément 10 €/nuit
+17 | hebergement-hotel-messageries-saintes | Hôtel des Messageries, Saintes : chien accepté, supplément 13 €/nuit
+17 | hebergement-hotel-remparts-rochefort | Hôtel des Remparts, Rochefort : chien accepté, supplément 10 €/nuit
+17 | hebergement-thalazur-royan | Hôtel Thalazur Royan : chien accepté
+17 | hotel-galet-bleu-fouras | Hôtel Le Galet Bleu, Fouras : chien accepté
+17 | hotel-galion-saint-martin-de-re | Hôtel du Galion, Saint-Martin-de-Ré : chien accepté, supplément 16 €/nuit
+17 | hotel-hermitage-royan | Brit Hotel Hermitage, Royan : chien accepté, supplément 10 €/nuit
+17 | hotel-le-square-saint-pierre-d-oleron | Hôtel Le Square, Saint-Pierre-d'Oléron : chien accepté jusqu’à 5 kg, supplément 15 €/nuit
+17 | hotel-mercure-rochefort-corderie-royale | Hôtel Mercure Rochefort La Corderie Royale : chien accepté
+17 | hotel-miramar-royan | Hôtel Miramar, Royan : chien accepté
+17 | hotel-restaurant-les-bains-boyardville | Hôtel Restaurant Les Bains, Boyardville : chien accepté
+17 | hotel-saint-nicolas-la-rochelle | Hôtel Saint-Nicolas, La Rochelle : chien accepté

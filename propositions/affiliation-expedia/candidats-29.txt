@@ -1,0 +1,18 @@
+29 | bb-hotel-quimper-sud-benodet | B&B Hotel Quimper Sud Bénodet : chien accepté, supplément 6 €/nuit
+29 | grand-hotel-abbatiale-benodet-29 | Grand Hôtel Abbatiale, Bénodet : chien accepté
+29 | hebergement-appart-hotel-quimper | Appart'Hôtel Quimper (Terres de France) : chien accepté
+29 | hebergement-best-western-kregenn-quimper | Best Western Plus Hôtel Kregenn, Quimper : chien accepté, supplément 10 €/jour
+29 | hebergement-oceania-quimper | Oceania Hôtel Quimper : chien accepté, supplément 20 €/nuit
+29 | hotel-de-l-ocean-concarneau-29 | Hôtel de l’Océan, Concarneau : chien accepté
+29 | hotel-de-la-plage-crozon | Hôtel de la Plage, Crozon : chien accepté
+29 | hotel-le-bretagne-huelgoat | Hôtel Le Bretagne, Huelgoat : chien accepté
+29 | hotel-le-cornouaille-benodet-29 | Le Cornouaille Hôtel & Spa, Bénodet : chien accepté
+29 | hotel-le-poulmic-lanveoc-29 | Hôtel Le Poulmic, Lanvéoc : chien accepté
+29 | hotel-le-temps-de-vivre-roscoff | Hôtel Le Temps de Vivre, Roscoff : chien accepté
+29 | hotel-les-bains-de-mer-benodet-29 | Hôtel Les Bains de Mer, Bénodet : chien accepté, supplément 10 €/nuit
+29 | hotel-les-chardons-bleus-roscoff-29 | Hôtel Les Chardons Bleus, Roscoff : chien accepté
+29 | hotel-sport-ouessant-spa | Hôtel Sport Ouessant & Spa, Ouessant : chien accepté
+29 | hotel-styvel-camaret-sur-mer | Le Styvel, Camaret-sur-Mer : hôtel-restaurant, chien accepté
+29 | hotel-valdys-escale-marine-douarnenez | Hôtel Valdys L'Escale Marine, Douarnenez : chien accepté
+29 | logis-latitude-ouest-locronan | Hôtel Latitude Ouest, Locronan : chien accepté
+29 | mercure-roscoff-bord-de-mer | Hôtel Mercure Roscoff Bord de Mer : chien accepté
