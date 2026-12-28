@@ -2,16 +2,17 @@
 // Ligne 1 (hébergements) : type d'hébergement (data-htype) ; ligne 2 : étoiles
 // (data-stars, hôtels et campings) ; ligne 3 : badges (Toute l'année, Saisonnier,
 // Urgences 24h/24…) et supplément chien (data-supp). Les lignes se combinent ;
-// une pastille n'apparaît que si elle trie vraiment (28/12/2026).
+// une pastille n'apparaît que si elle trie vraiment (28/12/2026). data-feat : pastilles
+// propres à une catégorie (réservable en ligne, terrasse, sans laisse, tracé, type de garde).
 (function () {
   var TYPES = [["hotel", "Hôtels"], ["camping", "Campings"], ["gite", "Gîtes, chambres d'hôtes"], ["autre", "Résidences, villages"]];
   var STARS = [["12", "1-2 ★", function (s) { return s === 1 || s === 2; }], ["3", "3 ★", function (s) { return s === 3; }], ["45", "4-5 ★", function (s) { return s >= 4; }]];
-  var ORDER = ["Sans supplément", "Supplément ≤ 10 €/nuit", "Toute l'année", "Saisonnier", "Zones limitées", "Restrictions", "Interdits", "Urgences 24h/24", "Règle à vérifier"];
+  var ORDER = ["Réservable en ligne", "Sans supplément", "Supplément ≤ 10 €/nuit", "Terrasse", "Sans laisse (espace dédié)", "Tracé officiel", "Pension", "Garderie de jour", "Garde à domicile, pet-sitter", "Toute l'année", "Saisonnier", "Zones limitées", "Restrictions", "Interdits", "Urgences 24h/24", "Règle à vérifier"];
   document.querySelectorAll(".fiche-grid[data-filterable]").forEach(function (grid) {
     var cards = Array.prototype.slice.call(grid.querySelectorAll(".fiche-card"));
     if (cards.length < 4) return;
     var groups = [];
-    function badges(c) { return [c.getAttribute("data-badge"), c.getAttribute("data-supp")].filter(Boolean); }
+    function badges(c) { return [c.getAttribute("data-badge"), c.getAttribute("data-supp")].concat((c.getAttribute("data-feat") || "").split("|")).filter(Boolean); }
     function stars(c) { return parseInt(c.getAttribute("data-stars") || "0", 10); }
     // Ligne « type »
     var tCount = {};
