@@ -16,3 +16,4 @@
 16|hebergement-hotel-de-toiras-saint-martin-de-re|https://expedia.com/affiliate/G7afmHf
 17|hebergement-hotel-la-belle-poule-rochefort|https://expedia.com/affiliate/O3z8qY9
 18|hebergement-hotel-les-bleuets-royan|https://expedia.com/affiliate/wYR9JFG
+19|hebergement-thalazur-royan|https://expedia.com/affiliate/Qb6LjSY
