@@ -1,0 +1,11 @@
+1|Saint-Tropez (83)|plage-canebiers-saint-tropez plage-graniers-saint-tropez plage-bouillabaisse-saint-tropez
+2|Cavalaire-sur-Mer (83)|grande-plage-cavalaire plage-de-pardigon-cavalaire plage-des-dauphins-cavalaire
+3|Coti-Chiavari (2A)|plage-argent-coti-chiavari-2a plage-cupabia-coti-chiavari-2a plage-verghia-coti-chiavari-2a
+4|Théoule-sur-Mer (06)|plage-theoule-sur-mer-chiens-interdits
+5|Villefranche-sur-Mer (06)|plage-deux-rups-villefranche
+6|Mons (83)|pont-mons-siagnole
+7|Berre-l'Étang (13)|balade-plage-champigny-berre-letang
+8|Canet-en-Roussillon (66)|plage-lido-canet-roussillon
+9|Vias (34)|plage-vias
+10|Saint-Pierre (972)|balade-plage-saint-pierre-972
+11|Sainte-Anne (972)|balade-plages-sainte-anne-972

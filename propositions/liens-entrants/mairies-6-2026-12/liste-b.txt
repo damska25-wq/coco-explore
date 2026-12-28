@@ -1,0 +1,13 @@
+12|Saint-François (971)|balade-plages-saint-francois-971
+13|Capbreton (40)|capbreton-plages
+14|Vieux-Boucau-les-Bains (40)|vieux-boucau-plages
+15|Vendays-Montalivet (33)|plage-montalivet plage-naturiste-montalivet
+16|Saint-Georges-d'Oléron (17)|plage-saumonards-boyardville-oleron
+17|Le Bois-Plage-en-Ré (17)|plage-gouillauds-bois-plage-en-re
+18|Larmor-Plage (56)|plages-larmor-plage-56
+19|Douarnenez (29)|plage-du-ris-douarnenez-29
+20|Pirou (50)|plage-pirou-50
+21|Arromanches-les-Bains (14)|plages-gold-beach-arromanches-14
+22|Port-en-Bessin-Huppain (14)|plage-port-en-bessin-14
+23|Yport (76)|plage-yport-76
+24|Wissant (62)|balade-plage-sud-dune-aval-wissant-62
