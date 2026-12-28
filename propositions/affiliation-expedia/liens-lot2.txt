@@ -13,3 +13,4 @@
 13|grand-hotel-perros-guirec-22|https://expedia.com/affiliate/0k0cEx7
 14|hebergement-hotel-d-avaugour-dinan-22|https://expedia.com/affiliate/bQUXxSN
 15|campanile-caen-centre-gare-14|https://expedia.com/affiliate/cPIXMlp
+16|chateau-bellefontaine-bayeux-14|https://expedia.com/affiliate/fuHBf1w
