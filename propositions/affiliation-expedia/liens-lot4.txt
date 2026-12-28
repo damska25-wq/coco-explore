@@ -16,3 +16,4 @@
 16|hotel-des-cygnes-evian-les-bains|https://expedia.com/affiliate/zQWCKLZ
 17|hotel-imperial-palace-annecy|https://expedia.com/affiliate/RLzM1vg
 18|hotel-les-tresoms-annecy|https://expedia.com/affiliate/sSzTwiN
+19|hotel-les-sapins-la-clusaz|https://expedia.com/affiliate/0bzbsQe
