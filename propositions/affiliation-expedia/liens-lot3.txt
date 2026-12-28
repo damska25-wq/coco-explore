@@ -2,3 +2,4 @@
 2|hebergement-hotel-olatua-bidart-64|https://expedia.com/affiliate/nDUnB5B
 3|hebergement-hotel-saint-julien-biarritz|https://expedia.com/affiliate/agcsszM
 4|hebergement-hotel-windsor-biarritz|https://expedia.com/affiliate/A6SfAf3
+5|hotel-adonis-bayonne-lahonce|https://expedia.com/affiliate/UqnNO1K
