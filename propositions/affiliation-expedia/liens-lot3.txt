@@ -8,3 +8,4 @@
 8|grand-hotel-abbatiale-benodet-29|https://expedia.com/affiliate/QAyhor7
 9|hebergement-best-western-kregenn-quimper|https://expedia.com/affiliate/TlrZmyn
 10|hotel-de-l-ocean-concarneau-29|https://expedia.com/affiliate/mM4jqoI
+11|mercure-roscoff-bord-de-mer|https://expedia.com/affiliate/HOSCeQW
