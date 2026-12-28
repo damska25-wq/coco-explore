@@ -1,7 +1,8 @@
 {#- Vignette de fiche (même rendu que sur l'accueil et les pages département). Attend une variable `fiche`. -#}
 {%- set badge = fiche | cardBadge %}
 {%- set supp = fiche | suppTier %}
-<a href="/{{ fiche.data.permalinkPath | cleanUrl }}" class="fiche-card{% if fiche.data.partenaire %} is-partenaire{% endif %}" data-avis="{{ fiche.data.avisSlug }}"{% if badge %} data-badge="{{ badge.label }}"{% endif %}{% if supp %} data-supp="{{ supp }}"{% endif %}>
+{%- set hf = fiche | hebFiltre %}
+<a href="/{{ fiche.data.permalinkPath | cleanUrl }}" class="fiche-card{% if fiche.data.partenaire %} is-partenaire{% endif %}" data-avis="{{ fiche.data.avisSlug }}"{% if badge %} data-badge="{{ badge.label }}"{% endif %}{% if supp %} data-supp="{{ supp }}"{% endif %}{% if hf %} data-htype="{{ hf.t }}"{% if hf.s %} data-stars="{{ hf.s }}"{% endif %}{% endif %}>
   <div class="thumb">
     {%- set cardSrcset = fiche.data.heroImage | imgSrcset %}
     <img src="{{ fiche.data.heroImage | optimizeImg | safe }}"{% if cardSrcset %} srcset="{{ cardSrcset | safe }}" sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 380px"{% endif %} alt="{% if 'unsplash' in (fiche.data.heroImage or '') %}Photo d'illustration{% else %}{{ fiche.data.cardTitle | safe }} — {{ fiche.data.cardTag | safe }}{% endif %}" loading="lazy">

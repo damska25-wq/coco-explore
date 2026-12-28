@@ -1,4 +1,5 @@
 import { execSync } from "node:child_process";
+import { readFileSync } from "node:fs";
 import departements from "./src/_data/departements.js";
 import categoryPages from "./src/_data/categoryPages.js";
 
@@ -749,6 +750,14 @@ export default function (eleventyConfig) {
   // donne un tarif net, sans doute ni contradiction (sinon rien).
   const SUPP_LABEL = /chien|animal|animaux|suppl[ée]ment/i;
   const SUPP_DOUBT = /guide|assistance|bringfido|d'après|sous réserve|cas par cas|majorité|source dist|possiblement|mentionn|précis|indiqu|trouvé|avec suppl|payant|selon l'h|selon les|plateforme|\d\s*à\s*\d|reconfirm|autour de|restaurant|contradi|à confirmer|a confirmer|non confirm|selon un|seule? source|tiers|revendeur|agrégateur|ota\b|expedia|booking|trip\.com|hotels\.com|confiance (faible|moyenne|basse)|doute|diverg|environ|usd|\$|semaine|séjour|sejour|selon la catégorie|selon le type|selon la saison|haute saison|basse saison|à partir de|a partir de|jusqu'à|jusqu'a|non précisé|non detaill|non détaill|ménage|caution|dépôt/i;
+  // Type d'hébergement et étoiles (filtres des pages hébergements), calculés
+  // par propositions/filtres-hebergements/classer.py dans data/hebFiltres.json.
+  // Lu une seule fois ici (en données globales, il serait copié dans chaque page).
+  const HEB_FILTRES = JSON.parse(readFileSync(new URL("./data/hebFiltres.json", import.meta.url), "utf8"));
+  eleventyConfig.addFilter("hebFiltre", function (fiche) {
+    if (!fiche || !fiche.data || fiche.data.breadcrumbCatId !== "hebergements") return null;
+    return HEB_FILTRES[fiche.page && fiche.page.fileSlug] || null;
+  });
   eleventyConfig.addFilter("suppTier", function (fiche) {
     if (!fiche || !fiche.data || fiche.data.breadcrumbCatId !== "hebergements") return null;
     const items = fiche.data.infoItems;
