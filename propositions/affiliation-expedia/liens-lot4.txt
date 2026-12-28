@@ -15,3 +15,4 @@
 15|grand-hotel-soleil-dor-megeve|https://expedia.com/affiliate/QtBnmfm
 16|hotel-des-cygnes-evian-les-bains|https://expedia.com/affiliate/zQWCKLZ
 17|hotel-imperial-palace-annecy|https://expedia.com/affiliate/RLzM1vg
+18|hotel-les-tresoms-annecy|https://expedia.com/affiliate/sSzTwiN
