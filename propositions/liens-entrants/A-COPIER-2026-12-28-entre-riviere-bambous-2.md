@@ -16,12 +16,14 @@ Texte :
 ```
 Bonjour Géraldine,
 
-C'est noté, merci : la page indique maintenant une climatisation réversible, en cours d'installation, à la place du climatiseur mobile. La correction sera visible demain matin.
+Merci pour la précision : nous avons remplacé le climatiseur mobile par une climatisation réversible. Pour être sûrs d'écrire la bonne information, pouvez-vous nous dire ce que vous préférez voir sur la page : « climatisation réversible » tout simplement, ou une autre formulation si l'installation n'est pas encore terminée ?
 
 Pour la phrase sur le lien, je me suis mal exprimé, pardon. Je voulais simplement dire que, si vous en avez envie, vous pouvez ajouter sur votre propre site un lien vers votre page Coco Explore (par exemple dans une rubrique « On parle de nous » ou près de vos informations sur l'accueil des chiens). Cela aide notre site à être mieux trouvé sur Google, et donc d'autres propriétaires de chiens à découvrir votre gîte. Ce n'est en rien une obligation : votre page reste en ligne, gratuitement, dans tous les cas.
 
 L'adresse de votre page, si besoin :
 https://cocoexplore.com/fiche-gite-entre-riviere-et-bambous-saint-juery-81
+
+Et n'hésitez surtout pas à nous écrire si une information vous paraît erronée ou si quelque chose doit changer sur votre page : nous la mettons à jour avec plaisir.
 
 Bonne soirée,
 
