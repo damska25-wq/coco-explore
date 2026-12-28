@@ -1,0 +1,93 @@
+14 | au-site-normand-clecy-14 | Hôtel Au Site Normand, Clécy : chien accepté
+14 | bb-hotel-lisieux-parc-expo-14 | B&B Hôtel Lisieux Parc des Expositions : chien accepté
+22 | best-western-bains-perros-guirec-22 | Best Western Les Bains de Perros-Guirec Hôtel & Spa : chien accepté
+22 | brit-hotel-connetable-dinan-22 | Brit Hôtel Le Connétable, Dinan : chien accepté
+56 | brit-hotel-hippodrome-ploermel-56 | Brit Hôtel L’Hippodrome, Ploërmel : chien accepté
+56 | brit-hotel-kerotel-lorient-56 | Brit Hôtel Le Kerotel, Lorient : chien accepté
+22 | brit-hotel-saint-brieuc-plerin-22 | Brit Hôtel Saint-Brieuc-Plérin : chien accepté
+56 | bw-hotel-du-loch-auray-56 | Best Western Auray Hôtel du Loch : chien accepté
+14 | campanile-caen-centre-gare-14 | Campanile Prime Caen Centre Gare : chien accepté
+22 | castel-beau-site-perros-guirec-22 | Hôtel Castel Beau Site, Perros-Guirec : chien accepté
+14 | chateau-bellefontaine-bayeux-14 | Château Hôtel de Bellefontaine, Bayeux : chien accepté
+14 | chateau-cheneviere-commes-14 | Hôtel Château La Chenevière, Commes : chien accepté, supplément 40 €/nuit
+56 | diana-hotel-spa-carnac-56 | Le Diana Hôtel & Spa, Carnac : chien accepté
+14 | domaine-la-chaumiere-honfleur-14 | Hôtel Domaine la Chaumière, Honfleur : chien accepté
+22 | edgar-hotel-spa-saint-brieuc-22 | Edgar Hôtel & Spa, Saint-Brieuc : chien accepté
+56 | golfe-hotel-logis-vannes-56 | Golfe Hôtel Logis, Vannes : chien accepté
+22 | golfhotel-saint-samson-pleumeur-bodou-22 | Golfhôtel de Saint-Samson, Pleumeur-Bodou : chien accepté
+56 | grand-hotel-bretagne-le-palais-56 | Grand Hôtel de Bretagne, Le Palais : chien accepté sur demande
+14 | grand-hotel-cabourg-mgallery-14 | Le Grand Hôtel Cabourg MGallery, Cabourg : chien accepté, supplément 35 €/nuit
+14 | grand-hotel-esperance-lisieux-14 | Grand Hôtel de l'Espérance, Lisieux : chien accepté
+22 | grand-hotel-perros-guirec-22 | Grand Hôtel de Perros-Guirec : chien accepté
+14 | hebergement-auberge-des-aulnettes-houlgate-14 | Logis Auberge des Aulnettes, Houlgate : chien accepté
+22 | hebergement-hotel-d-avaugour-dinan-22 | Hôtel Le d'Avaugour, Dinan : chien accepté
+56 | hebergement-hotel-le-rohan-pontivy-56 | Hôtel Le Rohan, Pontivy : chien accepté
+22 | hebergement-hotel-marguerite-dinan-22 | Hôtel Marguerite, Dinan : chien accepté, supplément 10 €/nuit
+22 | hebergement-hotel-porte-saint-malo-dinan-22 | Hôtel de la Porte Saint-Malo, Dinan : chien accepté
+14 | hebergement-hotel-spa-le-castel-cabourg-14 | Hôtel Spa Le Castel, Cabourg : chien accepté
+22 | hebergement-hotel-table-de-jeanne-erquy-22 | Hôtel La Table de Jeanne, Erquy : chien accepté
+14 | hebergement-mercure-cabourg-hotel-spa-cabourg-14 | Mercure Cabourg Hôtel & Spa : chien accepté
+14 | hebergement-thalazur-cabourg-14 | Hôtel Thalazur Cabourg : chien accepté, moins de 6 kg
+14 | hotel-absinthe-honfleur-14 | L’Absinthe Hôtel, Honfleur : chien accepté, supplément 12 €/nuit
+22 | hotel-arvor-dinan-22 | Hôtel Arvor, Dinan : chien accepté
+14 | hotel-barriere-golf-deauville-14 | Hôtel du Golf Barrière, Deauville : chien accepté
+14 | hotel-barriere-le-normandy-deauville-14 | Hôtel Barrière Le Normandy, Deauville : chien accepté
+14 | hotel-barriere-le-royal-deauville-14 | Hôtel Barrière Le Royal, Deauville : chien accepté
+14 | hotel-best-western-cheval-blanc-honfleur-14 | Hôtel Le Cheval Blanc, Honfleur : chien accepté, supplément 13 €/nuit
+56 | hotel-breizh-du-golfe-arzon-56 | Hôtel Breizh du Golfe, Arzon : chien accepté, supplément 15 €/nuit
+56 | hotel-brit-hotel-confort-cleria-lorient-56 | Brit Hotel Confort Cléria Lorient Centre : chien accepté
+22 | hotel-brit-hotel-confort-lannion-centre-gare-22 | Brit Hotel Confort Lannion Centre Gare : chien accepté
+14 | hotel-campanile-bayeux | Hôtel Campanile Bayeux : chien accepté
+56 | hotel-cardinal-sauzon-56 | Hôtel Le Cardinal, Sauzon : chien accepté
+56 | hotel-castel-clara-bangor-56 | Hôtel Castel Clara, Bangor : chien accepté
+56 | hotel-citadelle-port-louis-56 | Hôtel & Spa de la Citadelle, Port-Louis : chien accepté, supplément 15 €/nuit
+22 | hotel-de-clisson-saint-brieuc-22 | Hôtel de Clisson, Saint-Brieuc : chien accepté, 1 maximum par chambre
+22 | hotel-de-la-baie-ploubazlanec-22 | Hôtel de la Baie, Ploubazlanec : chien accepté
+14 | hotel-de-la-mer-blonville-sur-mer | Hôtel de la Mer, Blonville-sur-Mer : chien accepté
+14 | hotel-de-normandie-arromanches-les-bains | Hôtel de Normandie, Arromanches-les-Bains : chien accepté
+22 | hotel-du-chateau-dinan-22 | Hôtel du Château, Dinan : chien accepté, supplément 15 €/nuit
+56 | hotel-du-port-sarzeau-56 | Hôtel du Port, Sarzeau : chien accepté
+56 | hotel-escale-groix-56 | Hôtel de l’Escale, Île de Groix : chien accepté
+56 | hotel-europa-quiberon-56 | Hôtel Europa, Quiberon : chien accepté
+14 | hotel-flaubert-trouville-sur-mer | Hôtel Flaubert, Trouville-sur-Mer : chien accepté, supplément 15 €/nuit
+56 | hotel-glann-ar-mor-arzon-56 | Hôtel Glann Ar Mor, Arzon : chien accepté
+22 | hotel-kloys-paimpol-22 | Hôtel K'Loys, Paimpol : chien accepté, supplément 15 €/nuit
+22 | hotel-kyriad-lannion-perros-guirec-22 | Kyriad Lannion Perros-Guirec : chien accepté, supplément 10 €/nuit
+14 | hotel-la-maison-de-la-plage-trouville-sur-mer | Hôtel La Maison de la Plage, Trouville-sur-Mer : chien accepté
+56 | hotel-la-marine-groix-56 | Hôtel La Marine, Île de Groix : chien accepté sur demande
+14 | hotel-le-beach-trouville-14 | Sowell Hôtels Le Beach, Trouville-sur-Mer : chien accepté, supplément 15 €/nuit
+14 | hotel-le-central-trouville-14 | Hôtel Le Central, Trouville-sur-Mer : chien accepté
+56 | hotel-le-patio-de-victor-lorient-56 | Hôtel Le Patio de Victor, Lorient : chien accepté, supplément 6 €/nuit
+14 | hotel-le-phare-ouistreham-14 | Hôtel Le Phare, Ouistreham : chien accepté
+14 | hotel-le-trophee-deauville-14 | Hôtel Le Trophée, Deauville : chien accepté jusqu’à 20 kg, supplément 18 €/nuit
+22 | hotel-les-costans-perros-guirec-22 | Hôtel Les Costans, Perros-Guirec : chien accepté, supplément 15 €/nuit
+56 | hotel-lesage-sarzeau-56 | Hôtel-Restaurant Lesage, Sarzeau : chien accepté
+56 | hotel-mercure-lorient-centre-56 | Hôtel Mercure Lorient Centre : chien accepté
+56 | hotel-miramar-la-cigale-arzon-56 | Hôtel Miramar La Cigale, Arzon : chien accepté, supplément 23 €/jour
+56 | hotel-mur-du-roy-sarzeau-56 | Hôtel Le Mur du Roy, Sarzeau : chien accepté
+14 | hotel-novotel-bayeux | Hôtel Novotel Bayeux : chien accepté
+14 | hotel-premiere-classe-honfleur-la-riviere-saint-sauveur | Hôtel Première Classe Honfleur, La Rivière-Saint-Sauveur : chien accepté
+22 | hotel-restaurant-de-la-marne-paimpol-22 | Hôtel Restaurant de la Marne, Paimpol : chien accepté, supplément 8 €/nuit
+56 | hotel-saint-marc-ploermel-56 | Hôtel-restaurant Saint-Marc, Ploërmel : chien accepté
+56 | hotel-tumulus-carnac-56 | Hôtel Le Tumulus, Carnac : chien accepté
+14 | hotel-you-are-deauville-14 | Hôtel You Are, Deauville : chien accepté
+14 | ibis-budget-caen-centre-gare-14 | ibis budget Caen Centre Gare, Caen : chien accepté
+14 | ibis-budget-lisieux-14 | ibis budget Lisieux : chien accepté
+14 | ibis-falaise-coeur-de-normandie-14 | ibis Falaise Cœur de Normandie, Falaise : chien accepté
+14 | ibis-styles-caen-centre-gare-14 | ibis Styles Caen Centre Gare, Caen : chien accepté
+56 | kyriad-prestige-vannes-56 | Hôtel Kyriad Prestige Vannes Centre, Vannes : chien accepté
+22 | kyriad-tregueux-22 | Hôtel Kyriad, Trégueux : chien accepté
+22 | la-voile-dor-plurien-22 | Hôtel La Voile d'Or, Plurien : chien accepté
+14 | le-m-hotel-spa-honfleur-14 | Le M Hôtel & Spa, Honfleur : chien accepté
+22 | le-nautica-perros-guirec-22 | Hôtel Le Nautica, Perros-Guirec : chien accepté, supplément 15 €/nuit
+14 | les-embruns-trouville-14 | Hôtel Les Embruns, Trouville-sur-Mer : chien accepté
+22 | logis-saint-guirec-plage-perros-guirec-22 | Hôtel Saint-Guirec et de la Plage, Perros-Guirec : chien accepté
+56 | manoir-de-kerbot-sarzeau-56 | Hôtel Le Manoir de Kerbot, Sarzeau : chien accepté
+22 | manoir-du-sphinx-perros-guirec-22 | Hôtel Les Bassans, Perros-Guirec : chien accepté
+14 | mercure-caen-cote-de-nacre-14 | Mercure Caen Côte de Nacre, Hérouville-Saint-Clair : chien accepté
+14 | novotel-deauville-plage-14 | Novotel Deauville Plage : chien accepté
+56 | oceania-vannes-centre-56 | Hôtel Escale Oceania Vannes Centre : chien accepté, supplément 20 €/nuit
+22 | originals-boutique-hotel-perros-22 | The Originals Boutique, Hôtel de Perros, Perros-Guirec : chien accepté
+22 | premiere-classe-tregueux-22 | Hôtel Première Classe, Trégueux : chien accepté
+22 | ti-al-lannec-trebeurden-22 | Hôtel Ti Al Lannec, Trébeurden : chien accepté
+56 | trinite-hotel-la-trinite-sur-mer-56 | Trinité Hôtel, La Trinité-sur-Mer : chien accepté

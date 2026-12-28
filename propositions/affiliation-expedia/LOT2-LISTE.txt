@@ -1,0 +1,20 @@
+1|brit-hotel-hippodrome-ploermel-56|Brit Hotel - Hotel de l'Hippodrome, Ploërmel|https://www.expedia.fr/Ploermel-Hotel-Brit-Hotel-Hotel-De-LHippodrome.h49254621.Description-Hotel
+2|brit-hotel-kerotel-lorient-56|Brit Hotel Lorient Le Kerotel, Lorient|https://www.expedia.fr/Lorient-Hotel-Brit-Hotel-Kerotel.h1382329.Description-Hotel
+3|bw-hotel-du-loch-auray-56|Best Western Auray Le Loch, Auray|https://www.expedia.fr/Auray-Hotel-Best-Western-Auray-Le-Loch.h3808596.Description-Hotel
+4|diana-hotel-spa-carnac-56|Le Diana Hotel and Spa, Carnac|https://www.expedia.fr/Carnac-Hotel-Le-Diana-Hotel-And-Spa-NUXE.h1168988.Description-Hotel
+5|golfe-hotel-logis-vannes-56|Golfe Hotel, Vannes|https://www.expedia.fr/Vannes-Hotel-Golfe-Hotel.h2521839.Description-Hotel
+6|hebergement-hotel-le-rohan-pontivy-56|Hôtel Le Rohan, Pontivy|https://www.expedia.fr/Pontivy-Hotels-Hotel-Le-Rohan.h71556555.Description-Hotel
+7|hotel-brit-hotel-confort-cleria-lorient-56|Brit Hotel Confort Cléria Lorient Centre, Lorient|https://www.expedia.fr/Lorient-Hotel-The-Originals-City.h1168989.Description-Hotel
+8|best-western-bains-perros-guirec-22|Best Western Les Bains Hôtel & Spa, Perros-Guirec|https://www.expedia.fr/Perros-Guirec-Hotel-Best-Western-Les-Bains-Hotel-SPA-Perros-Guirec.h66272.Description-Hotel
+9|brit-hotel-saint-brieuc-plerin-22|Brit Hotel Saint-Brieuc Plérin, Plérin|https://www.expedia.fr/Plerin-Hotel-Brit-Hotel-Saint-Brieuc-Plerin.h13053788.Description-Hotel
+10|castel-beau-site-perros-guirec-22|Le Castel Beau Site, Perros-Guirec (Ploumanac'h)|https://www.expedia.fr/Perros-Guirec-Hotel-Le-Castel-Beau-Site.h3003106.Description-Hotel
+11|edgar-hotel-spa-saint-brieuc-22|Edgar Hôtel & Spa, Saint-Brieuc|https://www.expedia.fr/Saint-Brieuc-Hotel-Hotel-Edgar.h4312211.Description-Hotel
+12|golfhotel-saint-samson-pleumeur-bodou-22|Golfhôtel de Saint-Samson, Pleumeur-Bodou|https://www.expedia.fr/Pleumeur-Bodou-Hotel-Brit-Hotel-Golfhotel-De-Saint-Samson.h1064091.Description-Hotel
+13|grand-hotel-perros-guirec-22|Grand Hôtel de Perros-Guirec|https://www.expedia.fr/Perros-Guirec-Hotel-Grand-Hotel.h76552744.Description-Hotel
+14|hebergement-hotel-d-avaugour-dinan-22|Hôtel Le d'Avaugour, Dinan|https://www.expedia.fr/Dinan-Hotel-Hotel-Le-DAvaugour.h30658302.Description-Hotel
+15|campanile-caen-centre-gare-14|Campanile PRIME Caen Centre Gare, Caen|https://www.expedia.fr/Caen-Hotel-Campanile-PRIME-Caen-Centre-Gare.h2522982.Description-Hotel
+16|chateau-bellefontaine-bayeux-14|Château de Bellefontaine, Bayeux|https://www.expedia.fr/Bayeux-Hotel-Chateau-De-Bellefontaine.h1118969.Description-Hotel
+17|chateau-cheneviere-commes-14|Château La Chenevière, Commes|https://www.expedia.fr/Commes-Hotel-Chateau-La-Cheneviere.h11816.Description-Hotel
+18|grand-hotel-cabourg-mgallery-14|Le Grand Hôtel de Cabourg MGallery, Cabourg|https://www.expedia.fr/Cabourg-Hotel-Le-Grand-Hotel-Cabourg-MGallery-By-Sofitel.h4884.Description-Hotel
+19|grand-hotel-esperance-lisieux-14|Le Grand Hôtel de l'Espérance, Lisieux|https://www.expedia.fr/Lisieux-Hotel-Le-Grand-Hotel-De-LEsperance.h2234352.Description-Hotel
+20|hebergement-auberge-des-aulnettes-houlgate-14|Auberge des Aulnettes, Houlgate|https://www.expedia.fr/Houlgate-Hotel-Auberge-Des-Aulnettes.h4129887.Description-Hotel

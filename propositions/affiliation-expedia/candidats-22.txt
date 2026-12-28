@@ -1,0 +1,28 @@
+22 | best-western-bains-perros-guirec-22 | Best Western Les Bains de Perros-Guirec Hôtel & Spa : chien accepté
+22 | brit-hotel-connetable-dinan-22 | Brit Hôtel Le Connétable, Dinan : chien accepté
+22 | brit-hotel-saint-brieuc-plerin-22 | Brit Hôtel Saint-Brieuc-Plérin : chien accepté
+22 | castel-beau-site-perros-guirec-22 | Hôtel Castel Beau Site, Perros-Guirec : chien accepté
+22 | edgar-hotel-spa-saint-brieuc-22 | Edgar Hôtel & Spa, Saint-Brieuc : chien accepté
+22 | golfhotel-saint-samson-pleumeur-bodou-22 | Golfhôtel de Saint-Samson, Pleumeur-Bodou : chien accepté
+22 | grand-hotel-perros-guirec-22 | Grand Hôtel de Perros-Guirec : chien accepté
+22 | hebergement-hotel-d-avaugour-dinan-22 | Hôtel Le d'Avaugour, Dinan : chien accepté
+22 | hebergement-hotel-marguerite-dinan-22 | Hôtel Marguerite, Dinan : chien accepté, supplément 10 €/nuit
+22 | hebergement-hotel-porte-saint-malo-dinan-22 | Hôtel de la Porte Saint-Malo, Dinan : chien accepté
+22 | hebergement-hotel-table-de-jeanne-erquy-22 | Hôtel La Table de Jeanne, Erquy : chien accepté
+22 | hotel-arvor-dinan-22 | Hôtel Arvor, Dinan : chien accepté
+22 | hotel-brit-hotel-confort-lannion-centre-gare-22 | Brit Hotel Confort Lannion Centre Gare : chien accepté
+22 | hotel-de-clisson-saint-brieuc-22 | Hôtel de Clisson, Saint-Brieuc : chien accepté, 1 maximum par chambre
+22 | hotel-de-la-baie-ploubazlanec-22 | Hôtel de la Baie, Ploubazlanec : chien accepté
+22 | hotel-du-chateau-dinan-22 | Hôtel du Château, Dinan : chien accepté, supplément 15 €/nuit
+22 | hotel-kloys-paimpol-22 | Hôtel K'Loys, Paimpol : chien accepté, supplément 15 €/nuit
+22 | hotel-kyriad-lannion-perros-guirec-22 | Kyriad Lannion Perros-Guirec : chien accepté, supplément 10 €/nuit
+22 | hotel-les-costans-perros-guirec-22 | Hôtel Les Costans, Perros-Guirec : chien accepté, supplément 15 €/nuit
+22 | hotel-restaurant-de-la-marne-paimpol-22 | Hôtel Restaurant de la Marne, Paimpol : chien accepté, supplément 8 €/nuit
+22 | kyriad-tregueux-22 | Hôtel Kyriad, Trégueux : chien accepté
+22 | la-voile-dor-plurien-22 | Hôtel La Voile d'Or, Plurien : chien accepté
+22 | le-nautica-perros-guirec-22 | Hôtel Le Nautica, Perros-Guirec : chien accepté, supplément 15 €/nuit
+22 | logis-saint-guirec-plage-perros-guirec-22 | Hôtel Saint-Guirec et de la Plage, Perros-Guirec : chien accepté
+22 | manoir-du-sphinx-perros-guirec-22 | Hôtel Les Bassans, Perros-Guirec : chien accepté
+22 | originals-boutique-hotel-perros-22 | The Originals Boutique, Hôtel de Perros, Perros-Guirec : chien accepté
+22 | premiere-classe-tregueux-22 | Hôtel Première Classe, Trégueux : chien accepté
+22 | ti-al-lannec-trebeurden-22 | Hôtel Ti Al Lannec, Trébeurden : chien accepté

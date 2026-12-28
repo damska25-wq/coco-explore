@@ -1,0 +1,37 @@
+14 | au-site-normand-clecy-14 | Hôtel Au Site Normand, Clécy : chien accepté
+14 | bb-hotel-lisieux-parc-expo-14 | B&B Hôtel Lisieux Parc des Expositions : chien accepté
+14 | campanile-caen-centre-gare-14 | Campanile Prime Caen Centre Gare : chien accepté
+14 | chateau-bellefontaine-bayeux-14 | Château Hôtel de Bellefontaine, Bayeux : chien accepté
+14 | chateau-cheneviere-commes-14 | Hôtel Château La Chenevière, Commes : chien accepté, supplément 40 €/nuit
+14 | domaine-la-chaumiere-honfleur-14 | Hôtel Domaine la Chaumière, Honfleur : chien accepté
+14 | grand-hotel-cabourg-mgallery-14 | Le Grand Hôtel Cabourg MGallery, Cabourg : chien accepté, supplément 35 €/nuit
+14 | grand-hotel-esperance-lisieux-14 | Grand Hôtel de l'Espérance, Lisieux : chien accepté
+14 | hebergement-auberge-des-aulnettes-houlgate-14 | Logis Auberge des Aulnettes, Houlgate : chien accepté
+14 | hebergement-hotel-spa-le-castel-cabourg-14 | Hôtel Spa Le Castel, Cabourg : chien accepté
+14 | hebergement-mercure-cabourg-hotel-spa-cabourg-14 | Mercure Cabourg Hôtel & Spa : chien accepté
+14 | hebergement-thalazur-cabourg-14 | Hôtel Thalazur Cabourg : chien accepté, moins de 6 kg
+14 | hotel-absinthe-honfleur-14 | L’Absinthe Hôtel, Honfleur : chien accepté, supplément 12 €/nuit
+14 | hotel-barriere-golf-deauville-14 | Hôtel du Golf Barrière, Deauville : chien accepté
+14 | hotel-barriere-le-normandy-deauville-14 | Hôtel Barrière Le Normandy, Deauville : chien accepté
+14 | hotel-barriere-le-royal-deauville-14 | Hôtel Barrière Le Royal, Deauville : chien accepté
+14 | hotel-best-western-cheval-blanc-honfleur-14 | Hôtel Le Cheval Blanc, Honfleur : chien accepté, supplément 13 €/nuit
+14 | hotel-campanile-bayeux | Hôtel Campanile Bayeux : chien accepté
+14 | hotel-de-la-mer-blonville-sur-mer | Hôtel de la Mer, Blonville-sur-Mer : chien accepté
+14 | hotel-de-normandie-arromanches-les-bains | Hôtel de Normandie, Arromanches-les-Bains : chien accepté
+14 | hotel-flaubert-trouville-sur-mer | Hôtel Flaubert, Trouville-sur-Mer : chien accepté, supplément 15 €/nuit
+14 | hotel-la-maison-de-la-plage-trouville-sur-mer | Hôtel La Maison de la Plage, Trouville-sur-Mer : chien accepté
+14 | hotel-le-beach-trouville-14 | Sowell Hôtels Le Beach, Trouville-sur-Mer : chien accepté, supplément 15 €/nuit
+14 | hotel-le-central-trouville-14 | Hôtel Le Central, Trouville-sur-Mer : chien accepté
+14 | hotel-le-phare-ouistreham-14 | Hôtel Le Phare, Ouistreham : chien accepté
+14 | hotel-le-trophee-deauville-14 | Hôtel Le Trophée, Deauville : chien accepté jusqu’à 20 kg, supplément 18 €/nuit
+14 | hotel-novotel-bayeux | Hôtel Novotel Bayeux : chien accepté
+14 | hotel-premiere-classe-honfleur-la-riviere-saint-sauveur | Hôtel Première Classe Honfleur, La Rivière-Saint-Sauveur : chien accepté
+14 | hotel-you-are-deauville-14 | Hôtel You Are, Deauville : chien accepté
+14 | ibis-budget-caen-centre-gare-14 | ibis budget Caen Centre Gare, Caen : chien accepté
+14 | ibis-budget-lisieux-14 | ibis budget Lisieux : chien accepté
+14 | ibis-falaise-coeur-de-normandie-14 | ibis Falaise Cœur de Normandie, Falaise : chien accepté
+14 | ibis-styles-caen-centre-gare-14 | ibis Styles Caen Centre Gare, Caen : chien accepté
+14 | le-m-hotel-spa-honfleur-14 | Le M Hôtel & Spa, Honfleur : chien accepté
+14 | les-embruns-trouville-14 | Hôtel Les Embruns, Trouville-sur-Mer : chien accepté
+14 | mercure-caen-cote-de-nacre-14 | Mercure Caen Côte de Nacre, Hérouville-Saint-Clair : chien accepté
+14 | novotel-deauville-plage-14 | Novotel Deauville Plage : chien accepté

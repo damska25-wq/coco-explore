@@ -1,0 +1,28 @@
+56 | brit-hotel-hippodrome-ploermel-56 | Brit Hôtel L’Hippodrome, Ploërmel : chien accepté
+56 | brit-hotel-kerotel-lorient-56 | Brit Hôtel Le Kerotel, Lorient : chien accepté
+56 | bw-hotel-du-loch-auray-56 | Best Western Auray Hôtel du Loch : chien accepté
+56 | diana-hotel-spa-carnac-56 | Le Diana Hôtel & Spa, Carnac : chien accepté
+56 | golfe-hotel-logis-vannes-56 | Golfe Hôtel Logis, Vannes : chien accepté
+56 | grand-hotel-bretagne-le-palais-56 | Grand Hôtel de Bretagne, Le Palais : chien accepté sur demande
+56 | hebergement-hotel-le-rohan-pontivy-56 | Hôtel Le Rohan, Pontivy : chien accepté
+56 | hotel-breizh-du-golfe-arzon-56 | Hôtel Breizh du Golfe, Arzon : chien accepté, supplément 15 €/nuit
+56 | hotel-brit-hotel-confort-cleria-lorient-56 | Brit Hotel Confort Cléria Lorient Centre : chien accepté
+56 | hotel-cardinal-sauzon-56 | Hôtel Le Cardinal, Sauzon : chien accepté
+56 | hotel-castel-clara-bangor-56 | Hôtel Castel Clara, Bangor : chien accepté
+56 | hotel-citadelle-port-louis-56 | Hôtel & Spa de la Citadelle, Port-Louis : chien accepté, supplément 15 €/nuit
+56 | hotel-du-port-sarzeau-56 | Hôtel du Port, Sarzeau : chien accepté
+56 | hotel-escale-groix-56 | Hôtel de l’Escale, Île de Groix : chien accepté
+56 | hotel-europa-quiberon-56 | Hôtel Europa, Quiberon : chien accepté
+56 | hotel-glann-ar-mor-arzon-56 | Hôtel Glann Ar Mor, Arzon : chien accepté
+56 | hotel-la-marine-groix-56 | Hôtel La Marine, Île de Groix : chien accepté sur demande
+56 | hotel-le-patio-de-victor-lorient-56 | Hôtel Le Patio de Victor, Lorient : chien accepté, supplément 6 €/nuit
+56 | hotel-lesage-sarzeau-56 | Hôtel-Restaurant Lesage, Sarzeau : chien accepté
+56 | hotel-mercure-lorient-centre-56 | Hôtel Mercure Lorient Centre : chien accepté
+56 | hotel-miramar-la-cigale-arzon-56 | Hôtel Miramar La Cigale, Arzon : chien accepté, supplément 23 €/jour
+56 | hotel-mur-du-roy-sarzeau-56 | Hôtel Le Mur du Roy, Sarzeau : chien accepté
+56 | hotel-saint-marc-ploermel-56 | Hôtel-restaurant Saint-Marc, Ploërmel : chien accepté
+56 | hotel-tumulus-carnac-56 | Hôtel Le Tumulus, Carnac : chien accepté
+56 | kyriad-prestige-vannes-56 | Hôtel Kyriad Prestige Vannes Centre, Vannes : chien accepté
+56 | manoir-de-kerbot-sarzeau-56 | Hôtel Le Manoir de Kerbot, Sarzeau : chien accepté
+56 | oceania-vannes-centre-56 | Hôtel Escale Oceania Vannes Centre : chien accepté, supplément 20 €/nuit
+56 | trinite-hotel-la-trinite-sur-mer-56 | Trinité Hôtel, La Trinité-sur-Mer : chien accepté
