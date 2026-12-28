@@ -13,3 +13,4 @@
 13|hebergement-hotel-acajou-argeles-sur-mer-66|https://expedia.com/affiliate/bcbMyzd
 14|big-sky-hotel-spa-chamonix|https://expedia.com/affiliate/00SAZGY
 15|grand-hotel-soleil-dor-megeve|https://expedia.com/affiliate/QtBnmfm
+16|hotel-des-cygnes-evian-les-bains|https://expedia.com/affiliate/zQWCKLZ
