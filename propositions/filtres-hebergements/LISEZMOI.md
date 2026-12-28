@@ -8,3 +8,12 @@ Branche `claude/filtres-hebergements` (pas encore sur la branche de production).
 - `card-filter.js` : jusqu'à 3 lignes de pastilles combinables (type, étoiles, badges et supplément) ; sur téléphone chaque ligne défile horizontalement (`style.css`).
 - Page test : /hebergement-chien-var (92 hébergements). Filtres sur les 211 pages hébergements × département et ville × hébergements ; bouton « Trouver un hébergement avec ton chien » (`.dept-heb-cta`, `departement.njk`) sur les 101 pages département. Mise en ligne seule le 31/12/2026 vers 9 h (accord de l’utilisateur du 28/12).
 - À faire avant la mise en ligne : relancer `python3 propositions/filtres-hebergements/classer.py` (nouvelles fiches), relire `DOUTES.txt`.
+
+## Autres catégories (28/12/2026, accord de l'utilisateur)
+Filtre `cardFeats` (`eleventy.config.js`) → attribut `data-feat` des vignettes, repris dans la ligne de pastilles de `card-filter.js` :
+- hébergements : « Réservable en ligne » (champ `reservation`) ;
+- restaurants : « Terrasse » (titre de la fiche) ;
+- balades : « Sans laisse (espace dédié) » (mêmes règles que la page parc canin) et « Tracé officiel » (champ `trace`) ;
+- gardes : « Pension », « Garderie de jour », « Garde à domicile, pet-sitter » (étiquette et titre).
+Plages et lacs (toute l'année, saisonnier, zones, interdits) et vétérinaires (urgences 24h/24) avaient déjà leurs pastilles.
+Exemple Var : 37 restaurants avec terrasse sur 101, 30 balades avec tracé sur 64, 14 hôtels réservables sur 92.

@@ -876,6 +876,27 @@ export default function (eleventyConfig) {
     if (!fiche || !fiche.data || fiche.data.breadcrumbCatId !== "hebergements") return null;
     return HEB_FILTRES[fiche.page && fiche.page.fileSlug] || null;
   });
+  // Pastilles de filtre supplémentaires par catégorie (28/12/2026) : lues dans
+  // le titre, l'étiquette et le frontmatter, jamais devinées.
+  const PARC_CANIN = categoryPages.find((c) => c.slug === "parc-canin");
+  eleventyConfig.addFilter("cardFeats", function (fiche) {
+    const d = (fiche && fiche.data) || {};
+    const cat = d.breadcrumbCatId, out = [];
+    const title = String(d.title || ""), tag = String(d.tag || d.cardTag || "");
+    const txt = (title + " " + tag + " " + String(d.h1 || "")).toLowerCase();
+    if (cat === "hebergements" && d.reservation) out.push("Réservable en ligne");
+    if (cat === "restaurants" && /terrasse/i.test(title)) out.push("Terrasse");
+    if (cat === "balades") {
+      if (PARC_CANIN && inCategoryPage(fiche, PARC_CANIN)) out.push("Sans laisse (espace dédié)");
+      if (d.trace && d.trace.url) out.push("Tracé officiel");
+    }
+    if (cat === "dogsitters") {
+      if (/pension|h[ôo]tel (canin|pour chiens)|chenil/.test(txt)) out.push("Pension");
+      if (/garderie|cr[èe]che|daycare|centre a[ée]r[ée]/.test(txt)) out.push("Garderie de jour");
+      if (/domicile|pet-?sitt|dogsitt|visites?\b|promenade/.test(txt)) out.push("Garde à domicile, pet-sitter");
+    }
+    return out;
+  });
   eleventyConfig.addFilter("suppTier", function (fiche) {
     if (!fiche || !fiche.data || fiche.data.breadcrumbCatId !== "hebergements") return null;
     const items = fiche.data.infoItems;
