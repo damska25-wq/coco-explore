@@ -7,3 +7,4 @@
 7|bb-hotel-quimper-sud-benodet|https://expedia.com/affiliate/DiGHZ54
 8|grand-hotel-abbatiale-benodet-29|https://expedia.com/affiliate/QAyhor7
 9|hebergement-best-western-kregenn-quimper|https://expedia.com/affiliate/TlrZmyn
+10|hotel-de-l-ocean-concarneau-29|https://expedia.com/affiliate/mM4jqoI
