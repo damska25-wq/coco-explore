@@ -7,7 +7,7 @@
 (function () {
   var TYPES = [["hotel", "Hôtels"], ["camping", "Campings"], ["gite", "Gîtes, chambres d'hôtes"], ["autre", "Résidences, villages"]];
   var STARS = [["12", "1-2 ★", function (s) { return s === 1 || s === 2; }], ["3", "3 ★", function (s) { return s === 3; }], ["45", "4-5 ★", function (s) { return s >= 4; }]];
-  var ORDER = ["Réservable en ligne", "Sans supplément", "Supplément ≤ 10 €/nuit", "Terrasse", "Sans laisse (espace dédié)", "Tracé officiel", "Pension", "Garderie de jour", "Garde à domicile, pet-sitter", "Ouvert 24h/24", "Ouvert 7j/7", "Carte bancaire", "À domicile ou salon mobile", "Chats aussi", "Balnéo", "Toute l'année", "Saisonnier", "Zones limitées", "Restrictions", "Interdits", "Urgences 24h/24", "Règle à vérifier"];
+  var ORDER = ["Réservable en ligne", "Sans supplément", "Supplément ≤ 10 €/nuit", "Terrasse", "Sans laisse (espace dédié)", "Tracé officiel", "Pension", "Garderie de jour", "Garde à domicile, pet-sitter", "Ouvert 24h/24", "Ouvert 7j/7", "Carte bancaire", "À domicile ou salon mobile", "Chats aussi", "Balnéo", "Toute l'année", "Saisonnier", "Zones limitées", "Restrictions", "Interdits", "Urgences 24h/24", "Ouvert le samedi", "NAC, animaux exotiques", "Visites à domicile", "Règle à vérifier"];
   document.querySelectorAll(".fiche-grid[data-filterable]").forEach(function (grid) {
     var cards = Array.prototype.slice.call(grid.querySelectorAll(".fiche-card"));
     if (cards.length < 4) return;
