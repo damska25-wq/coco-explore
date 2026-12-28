@@ -3,3 +3,4 @@
 3|bw-hotel-du-loch-auray-56|https://expedia.com/affiliate/U5tW2QU
 4|diana-hotel-spa-carnac-56|https://expedia.com/affiliate/xEa4hWt
 5|golfe-hotel-logis-vannes-56|https://expedia.com/affiliate/lR1Mosa
+6|hebergement-hotel-le-rohan-pontivy-56|https://expedia.com/affiliate/Xmf0U8U
