@@ -2,7 +2,10 @@
 
 ## Mairie de Coti-Chiavari
 
-Adresse : répondre directement au mail de la mairie (bouton « Répondre »).
+Adresse :
+```
+mairie.cotichiavari@orange.fr
+```
 
 Objet :
 ```
