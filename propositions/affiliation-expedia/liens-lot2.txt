@@ -17,3 +17,4 @@
 17|chateau-cheneviere-commes-14|https://expedia.com/affiliate/ir7lSJ4
 18|grand-hotel-cabourg-mgallery-14|https://expedia.com/affiliate/DmSS39F
 19|grand-hotel-esperance-lisieux-14|https://expedia.com/affiliate/aD9iCX7
+20|hebergement-auberge-des-aulnettes-houlgate-14|https://expedia.com/affiliate/uaQDSDJ
