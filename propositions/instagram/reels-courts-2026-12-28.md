@@ -10,7 +10,7 @@ Plans :
 3. (8-11 s) Coco tôt le matin ou au coucher du soleil. Texte : « Tôt le matin ou en fin de journée : c'est bon ✅ » (en été : interdit de 6 h à 22 h)
 4. (11-14 s) Fiche Bonporteau sur le site. Texte : « Toutes les règles plage par plage : cocoexplore.com »
 Légende :
-« Bonporteau, l'une des plus belles criques de Cavalaire 🌊 Mais attention aux horaires pour les chiens ! En hiver, interdit de 10 h à 17 h ; en été, de 6 h à 22 h. Enregistre ce reel pour ta prochaine balade 🐾 Toutes les règles des plages pour les chiens sur cocoexplore.com (lien en bio). #chienacceptée #plagechien #cavalairesurmer #var #voyageravecsonchien »
+« Bonporteau, l'une des plus belles criques de Cavalaire 🌊 Mais attention aux horaires pour les chiens ! En hiver, interdit de 10 h à 17 h ; en été, de 6 h à 22 h. Enregistre ce reel pour ta prochaine balade 🐾 Toutes les règles des plages pour les chiens sur cocoexplore.com (lien en bio). #chienaccepte #plagechien #cavalairesurmer #var #voyageravecsonchien »
 
 ## Reel 2 : L'Escalet (Ramatuelle)
 Plans :
@@ -19,7 +19,7 @@ Plans :
 3. (8-11 s) Coco en laisse. Texte : « En laisse, toute l'année ✅ »
 4. (11-14 s) Fiche Escalet sur le site. Texte : « Accès, parking, règles : cocoexplore.com »
 Légende :
-« L'Escalet, entre le cap Camarat et le cap Taillat 💙 Ici, ton chien est accepté en laisse toute l'année, d'après l'office de tourisme de Ramatuelle. Dis-moi en commentaire ta plage préférée avec ton chien 👇 Accès et infos pratiques sur cocoexplore.com (lien en bio). #plagechien #ramatuelle #var #chienacceptée #voyageravecsonchien »
+« L'Escalet, entre le cap Camarat et le cap Taillat 💙 Ici, ton chien est accepté en laisse toute l'année, d'après l'office de tourisme de Ramatuelle. Dis-moi en commentaire ta plage préférée avec ton chien 👇 Accès et infos pratiques sur cocoexplore.com (lien en bio). #plagechien #ramatuelle #var #chienaccepte #voyageravecsonchien »
 
 ## Reel 3 : Caniludique du Grand Jardin (Le Lavandou)
 Plans :
