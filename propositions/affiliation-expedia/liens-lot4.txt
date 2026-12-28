@@ -5,3 +5,4 @@
 5|hotel-base-camp-lodge-bourg-saint-maurice|https://expedia.com/affiliate/BstDuAR
 6|hotel-beau-rivage-aix-les-bains|https://expedia.com/affiliate/AOoBvpH
 7|hotel-des-princes-chambery|https://expedia.com/affiliate/yH6xaxn
+8|best-western-canet-plage|https://expedia.com/affiliate/hNYeCt7
