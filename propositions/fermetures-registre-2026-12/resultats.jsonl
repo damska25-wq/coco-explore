@@ -3342,3 +3342,4 @@
 {"fiche": "src/fiches/toiletteur-hachienda-bures-sur-yvette-91.njk", "nom": "L'Hachienda", "dep": "91", "lieu": "Bures-sur-Yvette", "tag": "Toiletteur", "hits": []}
 {"fiche": "src/fiches/toiletteur-hair-dog-toilettage-chamalieres.njk", "nom": "Hair Dog Toilettage", "dep": "63", "lieu": "Chamalières", "tag": "Toiletteur", "hits": []}
 {"fiche": "src/fiches/toiletteur-hairdogs-bolbec-76.njk", "nom": "Hairdog's", "dep": "76", "lieu": "Bolbec (76210)", "tag": "Toiletteur", "hits": [{"nom": "HAIRDOG'S (HAIRDOG'S)", "siren": "884034125", "etat": "C", "loc": [["88403412500010", "F", "30 RUE DE LA REPUBLIQUE 76210 BOLBEC", "2024-01-15"]], "date_fermeture": "2024-04-15"}, {"nom": "FLORENT LEVASSEUR", "siren": "520812470", "etat": "A", "loc": [], "date_fermeture": null}]}
+{"fiche": "src/fiches/toiletteur-halteopoils-lucenay.njk", "nom": "Halteopoils", "dep": "69", "lieu": "Secteur Lucenay (service à domicile)", "tag": "Toiletteur", "hits": []}
