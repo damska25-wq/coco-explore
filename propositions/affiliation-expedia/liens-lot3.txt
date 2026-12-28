@@ -15,3 +15,4 @@
 15|hebergement-cerise-grand-hotel-plage-royan|https://expedia.com/affiliate/TluqlrU
 16|hebergement-hotel-de-toiras-saint-martin-de-re|https://expedia.com/affiliate/G7afmHf
 17|hebergement-hotel-la-belle-poule-rochefort|https://expedia.com/affiliate/O3z8qY9
+18|hebergement-hotel-les-bleuets-royan|https://expedia.com/affiliate/wYR9JFG
