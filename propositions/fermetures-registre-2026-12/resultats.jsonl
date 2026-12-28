@@ -1436,3 +1436,9 @@
 {"fiche": "src/fiches/restaurant-brasserie-le-riche-bergerac-24.njk", "nom": "Brasserie Le Riche", "dep": "24", "lieu": "Bergerac", "tag": "Restaurant", "hits": []}
 {"fiche": "src/fiches/restaurant-brasserie-les-quatre-g-honfleur-14.njk", "nom": "Brasserie Les quatre G", "dep": "14", "lieu": "Honfleur", "tag": "Restaurant", "hits": []}
 {"fiche": "src/fiches/restaurant-brasserie-les-sales-gosses-annemasse.njk", "nom": "Brasserie Les Sales Gosses", "dep": "74", "lieu": "Annemasse", "tag": "Restaurant", "hits": []}
+{"fiche": "src/fiches/restaurant-brasserie-les-tuileries-macon-71.njk", "nom": "Brasserie Les Tuileries", "dep": "71", "lieu": "Mâcon (71000)", "tag": "Restaurant", "hits": []}
+{"fiche": "src/fiches/restaurant-brasserie-lexpress-cognac.njk", "nom": "Brasserie l'Express", "dep": "16", "lieu": "Cognac", "tag": "Restaurant", "hits": [{"nom": "STMD (BRASSERIE L'EXPRESS)", "siren": "815038039", "etat": "C", "loc": [["81503803900013", "F", "17 PL FRANCOIS 1ER 16100 COGNAC", "2022-04-29"]], "date_fermeture": "2023-05-31"}]}
+{"fiche": "src/fiches/restaurant-brasserie-maine-bouchemaine-49.njk", "nom": "Brasserie de la Maine", "dep": "49", "lieu": "Bouchemaine", "tag": "Restaurant", "hits": []}
+{"fiche": "src/fiches/restaurant-brasserie-marche-montbard.njk", "nom": "Brasserie du Marché", "dep": "21", "lieu": "Montbard", "tag": "Restaurant", "hits": []}
+{"fiche": "src/fiches/restaurant-brasserie-marche-semur-en-auxois.njk", "nom": "Brasserie du Marché", "dep": "21", "lieu": "Semur-en-Auxois", "tag": "Restaurant", "hits": []}
+{"fiche": "src/fiches/restaurant-brasserie-marguerite-naucelles.njk", "nom": "Brasserie Marguerite", "dep": "15", "lieu": "Naucelles", "tag": "Restaurant", "hits": [{"nom": "MABE CANTAL", "siren": "922055876", "etat": "A", "loc": [["92205587600028", "A", "2 PL DE LARDENNES 15250 NAUCELLES", null]], "date_fermeture": null}]}
