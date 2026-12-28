@@ -1,0 +1,33 @@
+Tu travailles pour le site « Coco Explore » (guide pour voyager avec son chien), dépôt /home/user/coco-explore. Tu ne modifies AUCUN fichier, tu ne lances ni build ni git : tu vérifies et tu rapportes.
+
+Chaque ligne du lot ci-dessous est une alerte du registre national des entreprises : le slug de la fiche (src/fiches/<slug>.njk), le nom et la commune, puis l'établissement du registre qui est indiqué « F » (fermé) avec sa date de fermeture. Une alerte n'est PAS une preuve : souvent, une ancienne société a fermé et l'établissement continue sous une autre société, ou c'est un homonyme.
+
+Pour chaque fiche :
+1. Lis la fiche (adresse, site, téléphone).
+2. Vérifie avec au moins une deuxième source, avec les outils mcp__Parallel_Search__web_search / web_fetch (charge-les avec ToolSearch « select:mcp__Parallel_Search__web_search,mcp__Parallel_Search__web_fetch ») : site de l'établissement, page Google (mention « définitivement fermé »), Facebook ou Instagram récents, presse locale, Pages Jaunes, BODACC, registre (recherche-entreprises.api.gouv.fr/search?q=… autorisé) pour voir si un autre établissement actif existe à la même adresse.
+3. Classe : FERMÉ (preuve claire d'une fermeture définitive, avec 2 sources), REPRIS (autre exploitant ou autre nom à la même adresse, encore ouvert : dis le nouveau nom et si une règle chiens est publiée), DÉMÉNAGÉ (nouvelle adresse publiée par l'établissement), ACTIF (encore ouvert : fausse alerte), INCERTAIN (pas assez de preuves).
+
+Réponds UNIQUEMENT par un tableau, une ligne par fiche, au format :
+slug | verdict | preuves (sources lues, avec leurs dates) | action conseillée (supprimer / corriger le nom ou l'adresse / rien / appeler)
+Aucune invention ; si une page n'est lue que dans le cache de l'outil, dis « copie du JJ/MM/AAAA ».
+
+LOT :
+restaurant-terrasse-de-so-narbonne-plage | La Terrasse de Sô (Narbonne-Plage) | registre : J & M SIREN 819783531 entreprise A ; établissement 81978353100018 F BD DE LA MEDITERANNEE NARBONNE PLAGE RUE DES PECHEURS (PLAGE) 11100 NARBONNE 2026-08-01
+restaurant-villa-loca-gerardmer-88 | Villa Loca (Gérardmer) | registre : VEGAS (VILLA LOCA) SIREN 833144264 entreprise A ; établissement 83314426400011 F 5 BOULEVARD KELSCH 88400 GERARDMER 2026-05-13
+toiletteur-a-tout-poil-saint-sever | A Tout Poil (Saint-Sever) | registre : LUDIVINE BECFEVRE SIREN 515028967 entreprise C ; établissement 51502896700013 F 35 RUE DU BELLOCQ 40500 SAINT-SEVER 2024-12-31
+toiletteur-allo-toutou-bayonne | Allo Toutou (Bayonne) | registre : ALLO TOUTOU SIREN 490879806 entreprise C ; établissement 49087980600019 F 11 RUE ALBERT 1ER 64100 BAYONNE 2024-06-30
+toiletteur-amour-de-chiens-chasseneuil-du-poitou | Amour de chiens (Chasseneuil-du-Poitou) | registre : CHRISTINE PAROT (BERGEONNEAU) (AMOUR DE CHIENS) SIREN 819119314 entreprise C ; établissement 81911931400014 F 9 RUE DES ECOLES 86360 CHASSENEUIL-DU-POITOU 2024-09-30
+toiletteur-amour-de-poils-martel | Amour De Poils (Martel) | registre : LENA CHANET (ALVES CARRILHO) SIREN 524214756 entreprise C ; établissement 52421475600016 F 5194 PL DE LA BRIDE 46600 MARTEL 2024-06-06
+toiletteur-anim-allie-beaute-yenne | Anim'Allié Beauté (Yenne) | registre : NATHALIE HASCOET (GIACOMIN) SIREN 879891091 entreprise C ; établissement 87989109100024 F 77 PLACE CHARLES DULLIN 73170 YENNE 2025-02-10
+toiletteur-atelier-caline-nimes | L'Atelier Câline (Nîmes) | registre : L'ATELIER CALINE SIREN 887822997 entreprise C ; établissement 88782299700011 F 37 B RUE EMILE JAMAIS 30900 NIMES 2025-06-30
+toiletteur-au-bien-etre-canin-bergerac | Au Bien Être Canin (Bergerac) | registre : ANNE ZOPPI (SAMAT) SIREN 384778338 entreprise C ; établissement 38477833800028 F 44 BOULEVARD MONTAIGNE 24100 BERGERAC 2026-08-31
+toiletteur-aux-doux-calins-chapelle-d-huin | Aux Doux Câlins (Chapelle-d) | registre : MAGALIE NICOD (PUGIN) (AUX DOUX CALINS) SIREN 814130043 entreprise C ; établissement 81413004300023 F 3 ROUTE DE LEVIER 25270 CHAPELLE-D'HUIN 2025-03-01
+toiletteur-beaute-canine-fossat | Beauté Canine (Le Fossat) | registre : JOCELYNE DUPONT (MAUGER) (BEAUTE CANINE) SIREN 439291956 entreprise C ; établissement 43929195600027 F 28 CHEMIN DU BUGAT 09130 LE FOSSAT 2025-09-01
+toiletteur-biotifful-dog-chapelle-saint-luc-10 | Biotifull Dog (La Chapelle-Saint-Luc) | registre : SARL BIOTIFULL DOG (BIOTIFULL DOG) SIREN 910243377 entreprise C ; établissement 91024337700017 F CENTRE COMMERCIAL CARREFOUR LOCAL N 10 4 BOULEVARD DE L'OUEST 10600 LA CHAPELLE-SAINT-LUC 2026-12-02
+toiletteur-briva-dog-vieille-brioude | Briva'Dog (Vieille-Brioude) | registre : CAROLE PENIDE (BRIVA'DOG) SIREN 812092633 entreprise C ; établissement 81209263300013 F 19 ALLEE DU PANORAMA 43100 VIEILLE-BRIOUDE 2024-12-31
+toiletteur-cabotoubo-rumilly | Cabotoubo (Rumilly) | registre : ANGELIQUE VANSTEEN (CABOTOUBO) SIREN 817541303 entreprise A ; établissement 81754130300019 F 8 RUE FILATERIE 74150 RUMILLY 2024-10-01
+toiletteur-cani-coiff-riberac | Cani Coiff' (Ribérac) | registre : RACHEL SERRANO (CANI COIFF) SIREN 894561588 entreprise C ; établissement 89456158800027 F 86 RUE DU 26 MARS 1944 24600 RIBERAC 2026-11-01
+toiletteur-caylus-dogs-saint-affrique | Caylus Dogs (Saint-Affrique) | registre : MARINE CABANEL (CAYLUS DOGS TOILETTAGE) SIREN 828933127 entreprise C ; établissement 82893312700015 F 55 BOULEVARD EMILE BOREL 12400 SAINT-AFFRIQUE 2024-12-31
+toiletteur-choupinette-toilettage-meyras | Choupinette Toilettage (Meyras) | registre : LUCIE BRUN (CHOUPINETTE TOILETTAGE) SIREN 881001812 entreprise A ; établissement 88100181200018 F 11 IMP IMPASSE DU TEMPLE 07380 MEYRAS 2025-02-01
+toiletteur-dog-attitude-sens | Dog'attitude (Sens) | registre : DOG'ATTITUDE SIREN 831817291 entreprise C ; établissement 83181729100014 F 9 RUE D'ALSACE-LORRAINE 89100 SENS 2026-07-16
+toiletteur-dog-de-bigorre-bagneres | Dog De Bigorre (Bagnères-de-Bigorre) | registre : MYRIAM DALL OSTO (DOG DE BIGORRE) SIREN 834011462 entreprise A ; établissement 83401146200019 F 19 RUE DU MARECHAL FOCH 65200 BAGNERES-DE-BIGORRE 2025-03-31

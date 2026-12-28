@@ -1,0 +1,14 @@
+Tu travailles pour le site « Coco Explore » (guide pour voyager avec son chien), dépôt /home/user/coco-explore. Tu ne modifies AUCUN fichier, tu ne lances ni build ni git : tu vérifies et tu rapportes.
+
+Chaque ligne du lot ci-dessous est une alerte du registre national des entreprises : le slug de la fiche (src/fiches/<slug>.njk), le nom et la commune, puis l'établissement du registre qui est indiqué « F » (fermé) avec sa date de fermeture. Une alerte n'est PAS une preuve : souvent, une ancienne société a fermé et l'établissement continue sous une autre société, ou c'est un homonyme.
+
+Pour chaque fiche :
+1. Lis la fiche (adresse, site, téléphone).
+2. Vérifie avec au moins une deuxième source, avec les outils mcp__Parallel_Search__web_search / web_fetch (charge-les avec ToolSearch « select:mcp__Parallel_Search__web_search,mcp__Parallel_Search__web_fetch ») : site de l'établissement, page Google (mention « définitivement fermé »), Facebook ou Instagram récents, presse locale, Pages Jaunes, BODACC, registre (recherche-entreprises.api.gouv.fr/search?q=… autorisé) pour voir si un autre établissement actif existe à la même adresse.
+3. Classe : FERMÉ (preuve claire d'une fermeture définitive, avec 2 sources), REPRIS (autre exploitant ou autre nom à la même adresse, encore ouvert : dis le nouveau nom et si une règle chiens est publiée), DÉMÉNAGÉ (nouvelle adresse publiée par l'établissement), ACTIF (encore ouvert : fausse alerte), INCERTAIN (pas assez de preuves).
+
+Réponds UNIQUEMENT par un tableau, une ligne par fiche, au format :
+slug | verdict | preuves (sources lues, avec leurs dates) | action conseillée (supprimer / corriger le nom ou l'adresse / rien / appeler)
+Aucune invention ; si une page n'est lue que dans le cache de l'outil, dis « copie du JJ/MM/AAAA ».
+
+LOT :
