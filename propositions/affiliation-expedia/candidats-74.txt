@@ -1,0 +1,25 @@
+74 | big-sky-hotel-spa-chamonix | Big Sky Hotel & Spa, Chamonix : chien accepté
+74 | chalet-hotel-le-prieure-chamonix | Chalet Hôtel Le Prieuré, Chamonix : chien accepté, 25 €/nuit
+74 | grand-hotel-soleil-dor-megeve | Grand Hôtel Soleil d'Or, Megève : chien accepté, supplément 30 €/nuit
+74 | hebergement-arboisie-megeve | Hôtel L'Arboisie, Megève : chien accepté
+74 | hebergement-hotel-clef-des-champs-morzine | Hôtel La Clef des Champs, Morzine : chien accepté
+74 | hebergement-hotel-les-aiglons-chamonix | Hôtel Les Aiglons, Chamonix : chien accepté
+74 | hebergement-hotel-spa-le-dahu-morzine | Hôtel & Spa Le Dahu, Morzine : chien accepté
+74 | hebergement-la-sapiniere-chamonix | Chalet Hôtel La Sapinière, Chamonix-Mont-Blanc : chien accepté
+74 | hotel-alpina-eclectic-spa-chamonix | Alpina Eclectic Hôtel, Chamonix : chien accepté, supplément 25 €/nuit
+74 | hotel-beau-sejour-menthon-saint-bernard | Hôtel Beau Séjour, Menthon-Saint-Bernard : chien accepté
+74 | hotel-des-cygnes-evian-les-bains | Hôtel des Cygnes, Évian-les-Bains : chien accepté, sans supplément
+74 | hotel-des-dromonts-avoriaz | Hôtel des Dromonts, Avoriaz : chien accepté, pas dans les espaces communs
+74 | hotel-imperial-palace-annecy | Hôtel Impérial Palace, Annecy : chien accepté, supplément 20 €/nuit
+74 | hotel-la-feline-blanche-saint-gervais-les-bains | Hôtel La Féline Blanche, Saint-Gervais-les-Bains : chien accepté
+74 | hotel-la-montagne-la-clusaz | Hôtel La Montagne, La Clusaz : chien accepté
+74 | hotel-la-pointe-percee-le-grand-bornand | Hôtel La Pointe Percée, Le Grand-Bornand : chien accepté
+74 | hotel-le-dahu-argentiere | Hôtel Le Dahu, Argentière : chien accepté
+74 | hotel-le-pre-de-la-cure-yvoire | Hôtel Le Pré de la Cure, Yvoire : chien accepté
+74 | hotel-le-saint-antoine-les-houches | Hôtel Le Saint Antoine, Les Houches : chien accepté
+74 | hotel-les-gentianettes-la-chapelle-abondance | Hôtel Les Gentianettes, La Chapelle-d’Abondance : chien accepté, 25 €/jour
+74 | hotel-les-sapins-la-clusaz | Hôtel Les Sapins, La Clusaz : chien accepté
+74 | hotel-les-tresoms-annecy | Hôtel Les Trésoms, Annecy : chien accepté
+74 | hotel-lykke-spa-chamonix | Lykke Hôtel & Spa Chamonix : chien accepté, supplément 25 €/nuit
+74 | hotel-rivage-hotel-spa-annecy | Rivage Hôtel & Spa, Annecy : chien accepté, supplément 25 €/nuit
+74 | hotel-royal-annecy | Royal Annecy appart-hôtel, Annecy : chien accepté

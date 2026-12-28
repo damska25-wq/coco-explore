@@ -1,0 +1,22 @@
+Tu prépares un test d'affiliation Expedia pour Coco Explore (/home/user/coco-explore). Tu ne modifies AUCUNE fiche, pas de git, pas de build.
+
+Liste de départ : /home/user/coco-explore/propositions/affiliation-expedia/candidats-66.txt (une ligne par hôtel : département | slug de la fiche | titre). Les fiches sont dans src/fiches/<slug>.njk (lis l'adresse et le site officiel dans chacune).
+
+Objectif : retenir 6 hôtels (variés : villes, gammes) dont la page Expedia France existe, avec l'URL EXACTE de cette page.
+Pour chaque candidat, dans l'ordre de la liste :
+1. Cherche la page de l'hôtel sur expedia.fr (outils Parallel Search : ToolSearch "select:mcp__Parallel_Search__web_search,mcp__Parallel_Search__web_fetch", session_id c0c0e7a1b2c34d5e6f7081920a1b2c3d, model_name claude-sonnet-5-6 ; requêtes du type « expedia.fr <nom de l'hôtel> <commune> »). Les URL Expedia d'hôtel ont la forme https://www.expedia.fr/<Ville>-Hotel-<Nom>.h<NUMÉRO>.Information-Hotel (ou .Hotel-Information). Garde l'URL nette, sans paramètres après le « ? ».
+2. Vérifie que c'est le même établissement : même nom (ou ancien nom connu) ET même commune ou adresse. En cas de doute, écarte.
+3. Si possible, note ce que la page Expedia dit des animaux (« animaux acceptés », supplément, « animaux non admis »). RÈGLE DU LOT 2 : ne retiens QUE les hôtels dont la page Expedia indique que les animaux sont acceptés (« animaux acceptés », « animaux de compagnie admis », supplément animaux…) ; écarte ceux où Expedia dit « animaux non admis » ET ceux où Expedia ne dit rien des animaux.
+4. Écarte les hôtels fermés définitivement.
+Arrête-toi à 6 hôtels retenus.
+
+Écris le résultat dans /home/user/coco-explore/propositions/affiliation-expedia/LOT4-66.md, au format :
+# Expedia lot 4 : 6 hôtels (29/12/2026)
+Puis, pour chaque hôtel retenu, numéroté :
+## N. <Nom>, <Commune>
+- Fiche : <slug>
+- Page Expedia : <URL exacte>
+- Animaux selon Expedia : <ce que dit la page, ou « non affiché »>
+Puis une section « Écartés » : nom | raison (pas de page Expedia trouvée, établissement différent, animaux non admis chez Expedia, fermé).
+
+Rapport final court en français : nombre retenu, nombre écarté, principales raisons.

@@ -1,0 +1,28 @@
+73 | fahrenheit-seven-courchevel | Hôtel Fahrenheit Seven, Courchevel : chien accepté
+73 | hebergement-alpes-hotel-du-pralong-courchevel | Alpes Hôtel du Pralong, Courchevel : chien accepté, supplément 90 €/nuit
+73 | hebergement-araucaria-hotel-spa-plagne-centre-73 | Araucaria Hôtel & Spa, La Plagne : chien accepté, sans supplément
+73 | hebergement-grand-hotel-courchevel | Grand Hôtel Courchevel : chien accepté, supplément 40 €/jour
+73 | hebergement-hameau-du-kashmir-val-thorens-73 | Hôtel-résidence Hameau du Kashmir, Val Thorens : chien accepté
+73 | hebergement-hotel-la-vanoise-tignes | Hôtel La Vanoise, Tignes : chien accepté
+73 | hebergement-hotel-le-blizzard-val-disere | Hôtel Le Blizzard, Val-d’Isère : chien accepté
+73 | hebergement-hotel-le-lana-courchevel | Hôtel Le Lana, Courchevel : chien accepté
+73 | hebergement-hotel-le-mottaret-meribel-73 | Hôtel Le Mottaret, Méribel-Mottaret : chien accepté
+73 | hebergement-hotel-le-paquis-tignes | Hôtel Le Paquis, Tignes : chien accepté
+73 | hebergement-hotel-le-tremplin-meribel-73 | Hôtel Le Tremplin, Méribel : chien accepté, supplément 15 €/nuit
+73 | hebergement-hotel-le-val-disere-val-disere | Hôtel Le Val d'Isère, Val-d'Isère : chien accepté
+73 | hebergement-hotel-les-sherpas-courchevel | Hôtel Les Sherpas, Courchevel : chien accepté
+73 | hebergement-hotel-ours-blanc-les-menuires-73 | Ours Blanc Hôtel et Spa, Les Menuires : chien accepté
+73 | hebergement-sivoliere-courchevel | Hôtel Sivolière, Courchevel : chien accepté
+73 | hotel-auberge-les-clarines-le-chatelard | Hôtel-Auberge Les Clarines, Le Châtelard (Bauges) : chien accepté
+73 | hotel-base-camp-lodge-bourg-saint-maurice | Hôtel Base Camp Lodge, Bourg-Saint-Maurice : chien accepté
+73 | hotel-beau-rivage-aix-les-bains | Hôtel Beau Rivage, Aix-les-Bains : chien accepté
+73 | hotel-campanile-chambery | Hôtel Campanile Chambéry, Chambéry : chien accepté
+73 | hotel-de-la-poste-valloire | Hôtel de la Poste, Valloire : chien accepté
+73 | hotel-des-princes-chambery | Hôtel des Princes, Chambéry : chien accepté selon la chambre
+73 | hotel-du-fornet-val-d-isere | Hôtel du Fornet, Val-d'Isère : chien accepté
+73 | hotel-du-poete-aix-les-bains | Hôtel du Poète, Aix-les-Bains : chien accepté
+73 | hotel-fer-a-cheval-yenne | Hôtel du Fer à Cheval, Yenne : chien accepté
+73 | hotel-la-cachette-arc-1600-bourg-saint-maurice | Hôtel La Cachette, Arc 1600 : chien accepté, supplément 15 €/nuit
+73 | hotel-le-cervolan-voglans | Hôtel Miura (ex-Le Cervolan), Voglans : chien accepté
+73 | hotel-marina-adelphia-aix-les-bains | Hôtel Marina Adelphia, Aix-les-Bains : chien accepté, 20 €/nuit
+73 | le-yule-hotel-spa-val-disere | Le Yule Hotel & Spa, Val-d'Isère : hôtel 5 étoiles, chien accepté

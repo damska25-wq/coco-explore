@@ -1,0 +1,30 @@
+66 | best-western-canet-plage | Best Western Plus Hôtel Canet-Plage : chien accepté, supplément 15 €/jour
+66 | cote-thalasso-banyuls | Hôtel Côté Thalasso, Banyuls-sur-Mer : chien accepté
+66 | hebergement-bb-hotel-perpignan-sud-marche-international-66 | B&B Hôtel Perpignan Sud Marché International : chien accepté
+66 | hebergement-espassole-thuir | L'Espassole, Thuir : chien accepté
+66 | hebergement-flamants-roses-canet | Hôtel Les Flamants Roses, Canet-en-Roussillon : chien accepté
+66 | hebergement-hotel-acajou-argeles-sur-mer-66 | Hôtel Acajou, Argelès-sur-Mer : chien accepté
+66 | hebergement-hotel-bleu-azur-argeles-sur-mer-66 | Hôtel Bleu Azur, Argelès-sur-Mer : chien accepté, supplément 8 €/jour
+66 | hebergement-hotel-carlit-font-romeu | Hôtel Carlit, Font-Romeu : chien accepté, supplément 10 €/nuit
+66 | hebergement-hotel-celisol-cerdagne-bourg-madame | Hôtel Celisol Cerdagne, Bourg-Madame : chien accepté
+66 | hebergement-hotel-centre-plage-argeles-sur-mer-66 | Hôtel Centre Plage, Argelès-sur-Mer : chien accepté, 11 €/jour
+66 | hebergement-hotel-des-bains-et-des-gorges-amelie-les-bains | Hôtel des Bains et des Gorges, Amélie-les-Bains : chien accepté
+66 | hebergement-hotel-des-templiers-collioure | Hôtel des Templiers, Collioure : chien accepté
+66 | hebergement-hotel-du-port-canet-en-roussillon-66 | Hôtel du Port, Canet-en-Roussillon : chien accepté
+66 | hebergement-hotel-la-fregate-collioure | Hôtel La Frégate, Collioure : chien accepté
+66 | hebergement-hotel-la-pinede-amelie-les-bains | Hôtel La Pinède, Amélie-les-Bains : chien accepté, supplément 8 €/nuit
+66 | hebergement-hotel-le-canetois-canet-en-roussillon-66 | Hôtel Le Canetois, Canet-en-Roussillon : chien accepté
+66 | hebergement-hotel-le-grand-tetras-font-romeu | Hôtel Le Grand Tétras, Font-Romeu : chien accepté
+66 | hebergement-hotel-le-jardin-saillagouse | Hôtel Le Jardin (Roussill'hôtel), Saillagouse : chien accepté
+66 | hebergement-hotel-le-triton-collioure | Hôtel Le Triton, Collioure : chien accepté
+66 | hebergement-hotel-les-sables-canet | Hôtel Les Sables, Canet-en-Roussillon : chien accepté, supplément 12 €/nuit
+66 | hebergement-hotel-mas-des-citronniers-collioure | Hôtel Le Mas des Citronniers, Collioure : chien accepté
+66 | hebergement-hotel-mediterranee-collioure | Hôtel Méditerranée, Collioure : chien accepté
+66 | hebergement-hotel-princes-de-catalogne-collioure | Hôtel Princes de Catalogne, Collioure : chien accepté, supplément 8 €/nuit
+66 | hebergement-ibis-styles-collioure-port-vendres | Hôtel Ibis Styles Collioure Port-Vendres : chien accepté
+66 | hebergement-ibis-styles-perpignan-canet-en-roussillon-66 | Hôtel ibis Styles Perpignan Canet-en-Roussillon : chien accepté
+66 | hebergement-la-casa-pairal-collioure | Hôtel La Casa Païral, Collioure : chien accepté
+66 | hebergement-le-madeloc-hotel-spa-collioure | Le Madeloc Hôtel & Spa, Collioure : chien accepté, supplément 20 €/nuit
+66 | hotel-mar-i-sol-saint-cyprien | Hôtel Mar I Sol, Saint-Cyprien : chien accepté
+66 | hotel-villa-duflot-perpignan | Hôtel La Villa Duflot, Perpignan : chien accepté
+66 | kyriad-prestige-perpignan | Hôtel Kyriad Prestige Centre del Mon, Perpignan : chien accepté

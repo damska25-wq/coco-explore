@@ -1,0 +1,7 @@
+1|fahrenheit-seven-courchevel|Fahrenheit Seven, Courchevel (Courchevel 1650)|https://www.expedia.fr/Courchevel-Hotel-Fahrenheit-Seven-Courchevel.h18523506.Description-Hotel
+2|hebergement-araucaria-hotel-spa-plagne-centre-73|Araucaria Hotel & Spa, La Plagne (Plagne Centre)|https://www.expedia.fr/La-Plagne-Tarentaise-Hotel-Araucaria-Hotel-Spa.h1680001.Description-Hotel
+3|hebergement-hameau-du-kashmir-val-thorens-73|Le Hameau du Kashmir, Val Thorens|https://www.expedia.fr/Les-Belleville-Hotel-Le-Hameau-Du-Kashmir.h6485166.Description-Hotel
+4|hebergement-hotel-la-vanoise-tignes|Hôtel La Vanoise, Tignes (Val Claret)|https://www.expedia.fr/Tignes-Hotel-Hotel-La-Vanoise.h134517949.Description-Hotel
+5|hotel-base-camp-lodge-bourg-saint-maurice|Hotel Base Camp Lodge, Bourg-Saint-Maurice|https://www.expedia.fr/Bourg-Saint-Maurice-Hotel-Hotel-Base-Camp-Lodge.h36476660.Description-Hotel
+6|hotel-beau-rivage-aix-les-bains|Hôtel Beau Rivage, Aix-les-Bains|https://www.expedia.fr/Aix-Les-Bains-Hotel-Hotel-Beau-Rivage.h49066130.Description-Hotel
+7|hotel-des-princes-chambery|Hôtel des Princes, Chambéry|https://www.expedia.fr/Aix-Les-Bains-Hotel-Hotel-Des-Princes-Chambery-Centre.h1142610.Description-Hotel
