@@ -11,3 +11,10 @@
 11|mercure-roscoff-bord-de-mer|Hôtel Mercure Roscoff Bord de Mer, Roscoff|https://www.expedia.fr/Roscoff-Hotel-Hotel-Mercure-Roscoff-Bord-De-Mer.h16276553.Description-Hotel
 12|hotel-valdys-escale-marine-douarnenez|Hôtel Valdys L'Escale Marine, Douarnenez|https://www.expedia.fr/Douarnenez-Hotel-Premiere-Classe-Douarnenez.h1621082.Description-Hotel
 13|hebergement-hotel-de-la-plage-saint-jean-de-luz|Hôtel de la Plage, Saint-Jean-de-Luz|https://www.expedia.fr/Saint-Jean-De-Luz-Hotel-Hotel-De-La-Plage.h33403097.Description-Hotel
+14|hebergement-bb-hotel-la-rochelle-centre|B&B HOTEL La Rochelle Centre, La Rochelle|https://www.expedia.fr/La-Rochelle-Hotel-BB-Hotel-La-Rochelle-Centre.h17359151.Description-Hotel
+15|hebergement-cerise-grand-hotel-plage-royan|CERISE Royan - Le Grand Hôtel de la Plage, Royan|https://www.expedia.fr/Royan-Hotel-CERISE-Royan-Le-Grand-Hotel-De-La-Plage.h1584181.Description-Hotel
+16|hebergement-hotel-de-toiras-saint-martin-de-re|Hôtel de Toiras, Saint-Martin-de-Ré|https://www.expedia.fr/Saint-Martin-De-Re-Hotel-Hotel-De-Toiras.h1085707.Description-Hotel
+17|hebergement-hotel-la-belle-poule-rochefort|La Belle Poule, Rochefort|https://www.expedia.fr/Rochefort-Hotel-La-Belle-Poule.h4099865.Description-Hotel
+18|hebergement-hotel-les-bleuets-royan|Logis Hôtel Les Bleuets, Royan|https://www.expedia.fr/Royan-Hotel-Les-Bleuets.h2685060.Description-Hotel
+19|hebergement-thalazur-royan|Hôtel & Spa Thalazur Royan, Royan|https://www.expedia.fr/Royan-Hotel-Hotel-Spa-Cordouan-By-Thalazur.h23902.Description-Hotel
+20|hotel-hermitage-royan|Brit Hotel Hermitage, Royan|https://www.expedia.fr/Royan-Hotel-Brit-Hotel-Hermitage.h5563062.Description-Hotel
