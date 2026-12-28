@@ -10,3 +10,4 @@
 10|hebergement-bb-hotel-perpignan-sud-marche-international-66|https://expedia.com/affiliate/9JcqBqA
 11|hebergement-flamants-roses-canet|https://expedia.com/affiliate/6TKEH44
 12|hebergement-espassole-thuir|https://expedia.com/affiliate/33Oodx8
+13|hebergement-hotel-acajou-argeles-sur-mer-66|https://expedia.com/affiliate/bcbMyzd
