@@ -5,3 +5,9 @@
 5|hotel-base-camp-lodge-bourg-saint-maurice|Hotel Base Camp Lodge, Bourg-Saint-Maurice|https://www.expedia.fr/Bourg-Saint-Maurice-Hotel-Hotel-Base-Camp-Lodge.h36476660.Description-Hotel
 6|hotel-beau-rivage-aix-les-bains|Hôtel Beau Rivage, Aix-les-Bains|https://www.expedia.fr/Aix-Les-Bains-Hotel-Hotel-Beau-Rivage.h49066130.Description-Hotel
 7|hotel-des-princes-chambery|Hôtel des Princes, Chambéry|https://www.expedia.fr/Aix-Les-Bains-Hotel-Hotel-Des-Princes-Chambery-Centre.h1142610.Description-Hotel
+8|best-western-canet-plage|Best Western Plus Hotel Canet-Plage, Canet-en-Roussillon|https://www.expedia.fr/Canet-En-Roussillon-Hotel-Best-Western-Hotel-Canet-Plage.h797269.Description-Hotel
+9|cote-thalasso-banyuls|Côté Thalasso, Banyuls-sur-Mer|https://www.expedia.fr/Banyuls-Sur-Mer-Hotel-Cote-Thalasso.h1343409.Description-Hotel
+10|hebergement-bb-hotel-perpignan-sud-marche-international-66|B&B HOTEL Perpignan Sud Marché International, Perpignan|https://www.expedia.fr/Perpignan-Hotel-BB-Hotel-Perpignan-Sud-Marche-International.h8843775.Description-Hotel
+11|hebergement-flamants-roses-canet|Grand Hôtel Les Flamants Roses, Canet-en-Roussillon|https://www.expedia.fr/Canet-En-Roussillon-Hotel-Grand-Hotel-Les-Flamants-Roses.h1129135.Description-Hotel
+12|hebergement-espassole-thuir|Hôtel restaurant L'Espassole, Thuir|https://www.expedia.fr/Thuir-Hotel-Hotel-Restaurant-LEspassole.h22331735.Description-Hotel
+13|hebergement-hotel-acajou-argeles-sur-mer-66|Hôtel Acajou, Argelès-sur-Mer|https://www.expedia.fr/Argeles-Sur-Mer-Hotel-Hotel-Acajou.h10075756.Description-Hotel
