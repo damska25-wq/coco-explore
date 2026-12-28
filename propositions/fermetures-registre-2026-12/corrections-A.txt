@@ -1,0 +1,21 @@
+Tu corriges des fiches existantes du site Coco Explore (guide pour voyager avec son chien), dans /home/user/coco-explore/src/fiches/. Fiche = frontmatter YAML + bodyHtml HTML. Tu ne modifies QUE les fichiers cités ci-dessous, avec l'outil Edit. Pas de build, pas de git, pas de nouveau fichier.
+
+Règles (strictes) :
+- Rien d'inventé : chaque information vient d'une source officielle que tu relis (site de l'établissement, office de tourisme, registre recherche-entreprises.api.gouv.fr, Facebook/Instagram de l'établissement, presse locale). Outils : mcp__Parallel_Search__web_search / web_fetch (à charger avec ToolSearch), session_id c0c0e7a1b2c34d5e6f7081920a1b2c3d, model_name claude-sonnet-5-6.
+- Dans la carte « Sources » : « lu le 28/12/2026 » seulement pour une page ouverte aujourd'hui ; sinon « copie du JJ/MM/AAAA » ou « extraits de recherche du 28/12/2026 ».
+- Le nouveau nom, l'adresse, le téléphone, les horaires remplacent les anciens partout (title, h1, description, cardTeaser, cardTitle, infoItems, texte, données d'adresse). Une phrase courte et neutre dit la reprise ou le déménagement (ex. « Le salon a déménagé à … en 2024. »).
+- Position : géocode la nouvelle adresse avec curl "https://data.geopf.fr/geocodage/search?q=<adresse encodée>&limit=1" ; garde le point seulement si la commune du résultat est la bonne et le score ≥ 0,6 ; sinon mets le centre de la commune (même API avec le seul nom de commune + code postal). Remplace lat/lng (ou les champs de position existants).
+- Titres : restaurant « Nom, Commune : restaurant chien accepté[, terrasse] » seulement si une source officielle ACTUELLE (nouvel exploitant ou office de tourisme récent) dit que les chiens sont acceptés ; sinon titre neutre « Nom, Commune : restaurant » et la règle chiens va dans l'encadré « À vérifier » (au plus 2 points). Toiletteur « Toiletteur <commune> : <nom> ». Garde/pension « Pension canine <commune> : <nom> » ou format existant.
+- Retire toute information de l'ancien exploitant qui n'est plus confirmée (avis, horaires, conditions).
+- Vie privée : jamais de nom de famille de gérant, jamais d'adresse de domicile d'un particulier (pour une pension familiale ou une éducatrice à domicile : commune seule, point au centre de la commune). Un téléphone publié par l'établissement lui-même peut rester.
+- Texte public tutoyé, sans je/nous, sans le mot « confiance », sans jargon (« alerte », « registre » peut être cité comme source : « Annuaire des entreprises (registre officiel) »).
+- Ne change PAS : permalinkPath, avisSlug, order, heroImage, departement (sauf changement de département réel), regleChien.
+- Contrôle YAML après tes modifications : node /home/user/coco-explore/propositions/pilote-sur-place/yamlcheck.mjs <fichier> (silencieux = OK).
+
+Rapport final court : pour chaque fiche, ce qui a changé, les sources lues, la position retenue (adresse ou centre), le titre final, et tout doute.
+
+FICHES ET FAITS DÉJÀ ÉTABLIS (à confirmer à la lecture) :
+1. src/fiches/restaurant-villa-loca-gerardmer-88.njk : repris sous le nom « Villa Verde » (fonds cédé à la SARL Lucas le 13/05/2026, annonce BODACC n° 20260104 du 04/06/2026), même adresse 5 bd Kelsch et même téléphone. Tourisme Vosges (fiche Villa Verde) : « Animaux acceptés » ; PagesJaunes : 11h30-14h30 et 18h-22h (23h vendredi et samedi). Retirer les remarques de l'ancien exploitant (ex. « 2 chiens, catégorisés refusés »).
+2. src/fiches/toiletteur-aux-doux-calins-chapelle-d-huin.njk : repris sous le nom « Baguera Salon 25 » (Facebook Aux Doux Câlins : « Laura reprend le flambeau » ; baguerasalon25.com ; registre : BAGUERA SALON, SIREN 988395638, actif depuis le 20/06/2025), 3 route de Levier, 07 87 44 16 97.
+3. src/fiches/toiletteur-cabotoubo-rumilly.njk : déménagé au 31 chemin du Moulinet, 74150 Hauteville-sur-Fier, même téléphone (registre : actif depuis le 01/10/2024 ; Facebook du salon ; PagesJaunes).
+4. src/fiches/toiletteur-dog-de-bigorre-bagneres.njk : déménagé au 23 rue Saint-Hippolyte, 65350 Marseillan (publication PagesJaunes du salon du 16/09/2025 « Changement d'adresse sur le site de Marseillan » ; registre : Bagnères fermé le 31/03/2025). Le Facebook dit qu'il « toilette aussi à Bagnères-de-Bigorre » : à dire seulement si c'est confirmé.
