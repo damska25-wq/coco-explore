@@ -1,0 +1,15 @@
+MISSION (site Coco Explore, dépôt /home/user/coco-explore) : écrire 8 courts mails de question à des mairies, offices ou gestionnaires, pour lever un doute sur la règle des chiens d'un lieu qui a une fiche. Aucune modification de fiche, ni build ni git.
+
+Liste : propositions/liens-entrants/incertitudes-2026-12-28/liste.txt (numéro|slug de fiche|destinataire et question).
+MODÈLE À SUIVRE (structure, ton, longueur, formules) : propositions/liens-entrants/A-COPIER-2026-12-28-mairies-6.md (lis-le en entier d'abord), et pour le contexte A-COPIER-2026-12-18.md (questions aux gestionnaires de balades).
+
+Pour chaque ligne :
+1. Lis src/fiches/<slug>.njk (titre, commune, ce que dit la fiche, encadré « À vérifier », sources) pour poser la question précisément, avec les deux versions qui divergent et leur source.
+2. Trouve l'adresse e-mail officielle du bon destinataire (site de la mairie, de l'office, du gestionnaire ; jamais une adresse nominative d'élu ou d'agent si une adresse générique existe). Outil : ToolSearch "select:mcp__Parallel_Search__web_search,mcp__Parallel_Search__web_fetch", session_id c0c0e7a1b2c34d5e6f7081920a1b2c3d, model_name claude-sonnet-5-6. Si seul un formulaire existe, écris « Formulaire : <url> » dans le bloc Adresse.
+3. Mail court : présentation en une phrase (« Je m'occupe de Coco Explore, un site gratuit qui aide les propriétaires de chiens à savoir où ils peuvent aller avec leur compagnon. »), la question précise (une seule, éventuellement en deux points), pourquoi (informer juste), remerciement, signature exactement :
+Damien
+Coco Explore — cocoexplore.com
+Vouvoiement. Aucune demande de lien. Jamais la formule « Et si l'envie vous en dit ». Pas de nom de famille.
+4. Écris tout dans propositions/liens-entrants/A-COPIER-2026-12-28-incertitudes.md : titre « # Questions écrites sur les règles des chiens (28/12/2026) », puis pour chacun « ## N. <Destinataire> (<lieu>) » et trois blocs de code séparés : Adresse, Objet, Texte (comme le modèle, avec les lignes « Adresse : », « Objet : », « Texte : » au-dessus de chaque bloc).
+
+RAPPORT final court : 8 mails écrits ? adresses trouvées (source) ou formulaire ; lignes sans destinataire trouvé.

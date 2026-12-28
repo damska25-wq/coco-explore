@@ -1,0 +1,10 @@
+1|activite-abbeville-agility-80|club.abbeville.agility@gmail.com
+2|camping-du-clos-imbert-thouars|campingduclosimbert@onlycamp.fr
+3|hebergement-camping-grenettes-oree-anjou-49|campinglesgrenettes@onlycamp.fr
+4|hebergement-camping-paradis-belle-dune-berck-62|contact@camping-belledune.com
+5|dogsitter-chez-marth-87-oradour-sur-vayres|contact87@chezmarth.com
+6|activite-accrobranche-foret-adrenaline-rennes-35|rennes@foretadrenaline.com
+7|activite-maison-animal-jane-goodall-paris-12|animalenville@paris.fr
+8|restaurant-ithurria-ainhoa|hotel@ithurria.com
+9|toiletteur-croquett-pontarlier|info@croquett.fr
+10|auberge-gare-pougues-les-eaux|contact@laubergedelagare.com
