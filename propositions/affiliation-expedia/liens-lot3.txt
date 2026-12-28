@@ -17,3 +17,4 @@
 17|hebergement-hotel-la-belle-poule-rochefort|https://expedia.com/affiliate/O3z8qY9
 18|hebergement-hotel-les-bleuets-royan|https://expedia.com/affiliate/wYR9JFG
 19|hebergement-thalazur-royan|https://expedia.com/affiliate/Qb6LjSY
+20|hotel-hermitage-royan|https://expedia.com/affiliate/HJrx7T3
