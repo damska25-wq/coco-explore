@@ -913,6 +913,23 @@ export default function (eleventyConfig) {
         if (has(/baln[ée]o/)) out.push("Balnéo");
       }
     }
+    if (cat === "veterinaires") {
+      const items = Array.isArray(d.infoItems) ? d.infoItems : [];
+      const H = items.filter((i) => /horaire/i.test(String((i && i.label) || ""))).map((i) => String(i.value || "")).join(" ;; ");
+      if (/samedi/i.test(H) && !/samedi\s*(:|et dimanche)?\s*ferm|ferm[ée]e?s?\s+(le\s+)?samedi|sauf\s+(le\s+)?samedi/i.test(H)) out.push("Ouvert le samedi");
+      const vals = items.map((i) => String((i && i.value) || "")).concat([title, tag]).join(" ;; ");
+      const NEG = /(pas|non|aucun|jamais|\bni|sans)\b[^.;]{0,25}$/i;
+      const has = (re) => {
+        let ok = false;
+        for (const m of vals.matchAll(new RegExp(re.source, "gi"))) {
+          if (NEG.test(vals.slice(Math.max(0, m.index - 40), m.index)) || /^.{0,30}\b(non propos|pas propos|exclu)/i.test(vals.slice(m.index + m[0].length))) return false;
+          ok = true;
+        }
+        return ok;
+      };
+      if (has(/\bNAC\b|nouveaux animaux de compagnie|animaux exotiques|exotiques/)) out.push("NAC, animaux exotiques");
+      if (has(/(consultations?|visites?|d[ée]placements?|vétérinaire)\s+[àa] domicile|[àa] domicile/)) out.push("Visites à domicile");
+    }
     if (cat === "dogsitters") {
       if (/pension|h[ôo]tel (canin|pour chiens)|chenil/.test(txt)) out.push("Pension");
       if (/garderie|cr[èe]che|daycare|centre a[ée]r[ée]/.test(txt)) out.push("Garderie de jour");
