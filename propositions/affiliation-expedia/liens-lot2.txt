@@ -15,3 +15,4 @@
 15|campanile-caen-centre-gare-14|https://expedia.com/affiliate/cPIXMlp
 16|chateau-bellefontaine-bayeux-14|https://expedia.com/affiliate/fuHBf1w
 17|chateau-cheneviere-commes-14|https://expedia.com/affiliate/ir7lSJ4
+18|grand-hotel-cabourg-mgallery-14|https://expedia.com/affiliate/DmSS39F
