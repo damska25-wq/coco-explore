@@ -41,6 +41,16 @@ for f in sorted(glob.glob('src/fiches/*.njk')):
     c[t] += 1
     if st: cs[(t, st)] += 1
     if t == 'autre': doute.append(f"{slug} : type non reconnu ({g('tag')} | {g('title')[:80]})")
+# Corrections relues à la main (corrections.txt : slug|type|étoiles ; « aucun » = page de synthèse, sans type)
+for l in open('propositions/filtres-hebergements/corrections.txt'):
+    l = l.strip()
+    if not l or l.startswith('#'): continue
+    sl, t, st = (l.split('|') + ['', ''])[:3]
+    if sl not in out: continue
+    if t == 'aucun': out.pop(sl); continue
+    out[sl] = {'t': t} | ({'s': int(st)} if st else {})
+doute = [d for d in doute if d.split(' : ')[0] not in {l.split('|')[0] for l in open('propositions/filtres-hebergements/corrections.txt') if '|' in l}]
+c = collections.Counter(v['t'] for v in out.values()); cs = collections.Counter((v['t'], v.get('s')) for v in out.values() if v.get('s'))
 json.dump(out, open('data/hebFiltres.json', 'w'), ensure_ascii=False, separators=(',', ':'))
 open('propositions/filtres-hebergements/DOUTES.txt', 'w').write('\n'.join(doute) + '\n')
 print(len(out), dict(c)); print(sorted(cs.items())); print(len(doute), 'doutes')
