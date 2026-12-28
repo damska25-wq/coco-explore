@@ -6,3 +6,4 @@
 6|hebergement-hotel-le-rohan-pontivy-56|https://expedia.com/affiliate/Xmf0U8U
 7|hotel-brit-hotel-confort-cleria-lorient-56|https://expedia.com/affiliate/NSJiRho
 8|best-western-bains-perros-guirec-22|https://expedia.com/affiliate/tshAgYr
+9|brit-hotel-saint-brieuc-plerin-22|https://expedia.com/affiliate/M1tIyM0
