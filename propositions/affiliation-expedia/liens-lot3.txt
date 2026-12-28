@@ -11,3 +11,4 @@
 11|mercure-roscoff-bord-de-mer|https://expedia.com/affiliate/HOSCeQW
 12|hotel-valdys-escale-marine-douarnenez|https://expedia.com/affiliate/s1z1OEe
 13|hebergement-hotel-de-la-plage-saint-jean-de-luz|https://expedia.com/affiliate/Lbr38yi
+14|hebergement-bb-hotel-la-rochelle-centre|https://expedia.com/affiliate/fktbOyP
