@@ -1150,6 +1150,14 @@ a.brand:hover .paw { transform: rotate(-8deg) scale(1.08); }
 .dept-filter-btn.active .dept-filter-count { background: rgba(0,0,0,0.12); }
 
 .card-filter-row { margin: 0 0 18px; }
+/* Plusieurs lignes de filtres (hébergements) : sur téléphone, chaque ligne défile
+   horizontalement au lieu de s'empiler (28/12/2026). */
+.card-filter-row + .card-filter-row { margin-top: -10px; padding-top: 0; }
+@media (max-width: 700px) {
+  .card-filter-row { flex-wrap: nowrap; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; margin-bottom: 10px; padding-bottom: 4px; }
+  .card-filter-row::-webkit-scrollbar { display: none; }
+  .card-filter-row .dept-filter-btn { flex: 0 0 auto; white-space: nowrap; }
+}
 .fiche-card[hidden] { display: none !important; }
 
 .hiver-stations { padding-left: 1.2em; }
