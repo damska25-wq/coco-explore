@@ -6,3 +6,4 @@
 6|hebergement-hotel-paix-lodeve|https://expedia.com/affiliate/qBOdGYm
 7|hotel-les-arbousiers-calvi-2b|https://expedia.com/affiliate/Fork7yL
 8|hotel-domaine-du-reginu-feliceto-2b|https://expedia.com/affiliate/c85ZwqW
+9|hotel-restaurant-spa-e-caselle-venaco-2b|https://expedia.com/affiliate/xEQBJ68
