@@ -9,3 +9,4 @@
 9|hebergement-chateau-de-mazan-mazan|https://expedia.com/affiliate/2jLRUB0
 10|hebergement-chene-vert-bollene|https://expedia.com/affiliate/y7jY0qH
 11|hebergement-forum-carpentras|https://expedia.com/affiliate/Pt5dbQT
+12|hebergement-grand-hotel-henri-isle-sur-la-sorgue|https://expedia.com/affiliate/aEJFnkY
