@@ -10,3 +10,4 @@
 10|hebergement-chene-vert-bollene|https://expedia.com/affiliate/y7jY0qH
 11|hebergement-forum-carpentras|https://expedia.com/affiliate/Pt5dbQT
 12|hebergement-grand-hotel-henri-isle-sur-la-sorgue|https://expedia.com/affiliate/aEJFnkY
+13|hebergement-hotel-escapade-bedoin|https://expedia.com/affiliate/eBm3bWu
