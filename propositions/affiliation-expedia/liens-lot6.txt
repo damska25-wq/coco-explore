@@ -1,3 +1,4 @@
 1|hebergement-ariane-fos-sur-mer|https://expedia.com/affiliate/3Bx49cb
 2|hebergement-bb-hotel-la-valentine-saint-menet-marseille-13|https://expedia.com/affiliate/o1qYxlN
 3|hebergement-benvengudo-baux-de-provence|https://expedia.com/affiliate/YFobsIZ
+4|hebergement-campanile-aix-meyreuil|https://expedia.com/affiliate/gAWALAM
