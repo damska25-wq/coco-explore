@@ -15,3 +15,4 @@
 15|chalet-hotel-ecureuil-vars|https://expedia.com/affiliate/3j4uTES
 16|hebergement-anova-montgenevre|https://expedia.com/affiliate/VRMy8Fm
 17|hebergement-chaussee-briancon|https://expedia.com/affiliate/Qs6T9xZ
+18|hebergement-connetable-saint-bonnet-en-champsaur|https://expedia.com/affiliate/yzIJgTE
