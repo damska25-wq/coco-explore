@@ -50,5 +50,99 @@
       "w": 900,
       "h": 506
     }
+  ],
+  "plage-debarquement-dramont-saint-raphael-83": [
+    {
+      "src": "/assets/coco-dramont-galets-voilier.jpg",
+      "alt": "Coco sur les galets de la plage du Débarquement au coucher du soleil, un voilier au mouillage",
+      "legende": "Les galets de la plage du Débarquement au coucher du soleil",
+      "w": 768,
+      "h": 1024,
+      "commentaire": "Hors saison balnéaire, la plage se vide en fin de journée. Coco a fait le tour des galets pendant que le soleil passait derrière l'Estérel."
+    },
+    {
+      "src": "/assets/coco-dramont-cap-roche-rouge.jpg",
+      "alt": "Coco et son copain labrador sur les galets de la plage du Débarquement, les roches rouges du cap Dramont derrière",
+      "legende": "Sur la plage du Débarquement, côté cap",
+      "w": 900,
+      "h": 1200
+    },
+    {
+      "src": "/assets/coco-dramont-pattes-dans-l-eau.jpg",
+      "alt": "Coco qui met les pattes dans l'eau sur la plage du Débarquement",
+      "legende": "Les pattes dans l'eau, plage du Débarquement",
+      "w": 900,
+      "h": 1200,
+      "commentaire": "Les banquettes de posidonies l'hiver : Coco y a passé un long moment à renifler."
+    },
+    {
+      "src": "/assets/coco-dramont-esplanade.jpg",
+      "alt": "Coco sur la plage au pied du mur de l'esplanade",
+      "legende": "Au pied de l'esplanade",
+      "w": 900,
+      "h": 1200
+    },
+    {
+      "src": "/assets/dramont-port-poussai-ile-d-or.jpg",
+      "alt": "Le port du Poussaï, avec l'île d'Or et sa tour au loin",
+      "legende": "Le port du Poussaï, face à l'île d'Or",
+      "w": 900,
+      "h": 1200
+    },
+    {
+      "src": "/assets/dramont-panneau-port-poussai.jpg",
+      "alt": "Panneau à l'entrée du port du Poussaï : baignade interdite, pictogramme interdit aux animaux",
+      "legende": "Le panneau à l'entrée du port du Poussaï",
+      "w": 900,
+      "h": 1200,
+      "commentaire": "Pictogramme « interdit aux animaux » sur le panneau de la Ville : on reste en dehors du port avec son chien."
+    }
+  ],
+  "balade-cap-dramont-saint-raphael": [
+    {
+      "src": "/assets/coco-dramont-sentier.jpg",
+      "alt": "Coco sur la piste du Cap Dramont, entre les chênes-lièges et les pins",
+      "legende": "Sur la piste qui monte au sémaphore",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "src": "/assets/coco-dramont-chemin-foret.jpg",
+      "alt": "Coco sur le chemin ombragé en forêt au départ du Cap Dramont",
+      "legende": "Le chemin à l'ombre, au départ",
+      "w": 900,
+      "h": 1200,
+      "commentaire": "La première partie est bien ombragée, même en fin de journée."
+    },
+    {
+      "src": "/assets/coco-dramont-roches-rouges.jpg",
+      "alt": "Coco sur le sentier de roches rouges au-dessus de la mer",
+      "legende": "Le sentier de roches rouges",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "src": "/assets/coco-dramont-belvedere.jpg",
+      "alt": "Coco assise au belvédère du Cap Dramont au coucher du soleil",
+      "legende": "Au belvédère, au coucher du soleil",
+      "w": 768,
+      "h": 1024,
+      "commentaire": "Coco a pris la pose devant les ganivelles pendant que le soleil descendait sur la mer."
+    },
+    {
+      "src": "/assets/coco-dramont-rochers-sommet.jpg",
+      "alt": "Coco qui grimpe sur les roches rouges près du sommet du Cap Dramont",
+      "legende": "Les rochers avant le sommet",
+      "commentaire": "Le dernier passage est plus rocheux : Coco l'a monté sans hésiter, mais il faut de bonnes pattes.",
+      "w": 900,
+      "h": 1200
+    },
+    {
+      "src": "/assets/dramont-vue-baie-agay.jpg",
+      "alt": "Vue sur la baie d'Agay et les roches rouges de l'Estérel depuis le sentier du Cap Dramont",
+      "legende": "La baie d'Agay depuis le sentier",
+      "w": 900,
+      "h": 1200
+    }
   ]
 }
