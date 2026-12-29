@@ -6,3 +6,4 @@
 6|hotel-henry-ii-beaune|https://expedia.com/affiliate/5dtCne9
 7|auberge-colombien-villandry-37|https://expedia.com/affiliate/YRhhaud
 8|best-western-artist-hotel-tours-37|https://expedia.com/affiliate/1KBugGA
+9|best-western-central-hotel-tours-37|https://expedia.com/affiliate/7dgESVw
