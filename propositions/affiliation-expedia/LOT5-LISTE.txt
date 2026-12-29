@@ -4,3 +4,17 @@
 4|hebergement-hotel-neptune-carnon|The Originals Boutique, Hôtel Neptune, Carnon-Plage|https://www.expedia.fr/Montpellier-Hotel-The-Originals-Boutique.h1183614.Description-Hotel
 5|hebergement-hotel-imperial-sete|Hôtel Impérial, Sète|https://www.expedia.fr/Montpellier-Hotel-Hotel-Imperial.h1567469.Description-Hotel
 6|hebergement-hotel-paix-lodeve|Hôtel de la Paix, Lodève|https://www.expedia.fr/Montpellier-Hotel-Hotel-De-La-Paix.h18698691.Description-Hotel
+7|hotel-les-arbousiers-calvi-2b|Hôtel Les Arbousiers, Calvi|https://www.expedia.fr/Calvi-Hotel-Hotel-Les-Arbousiers.h22157036.Description-Hotel
+8|hotel-domaine-du-reginu-feliceto-2b|Domaine du Reginu, Feliceto|https://www.expedia.fr/Feliceto-Hotel-Domaine-Du-Reginu.h88346249.Description-Hotel
+9|hotel-restaurant-spa-e-caselle-venaco-2b|Hotel E Caselle, Venaco|https://www.expedia.fr/Venaco-Hotel-Hotel-E-Caselle.h1489882.Description-Hotel
+10|hotel-u-ricordu-macinaggio-2b|Hôtel U Ricordu (URICORDU and SPA chez Expedia), Macinaggio (Rogliano)|https://www.expedia.fr/Rogliano-Hotel-Hotel-URICORDU-And-SPA.h1087220.Description-Hotel
+11|hotel-sud-bastia-2b|Sud Hôtel, Bastia|https://www.expedia.fr/Bastia-Hotel-Sud-Hotel.h2105981.Description-Hotel
+12|hotel-duc-de-padoue-corte-2b|Hôtel Duc de Padoue, Corte|https://www.expedia.fr/Corte-Hotel-Hotel-Duc-De-Padoue.h9777258.Description-Hotel
+13|hebergement-bb-hotel-bastia-2b|B&B HOTEL Bastia|https://www.expedia.fr/Bastia-Hotel-BB-Hotel-Bastia.h132811441.Description-Hotel
+14|hotel-ibis-budget-ajaccio-2a|Hôtel ibis budget Ajaccio, Ajaccio|https://www.expedia.fr/Ajaccio-Hotel-Ibis-Budget-Ajaccio.h18381365.Description-Hotel
+15|hotel-moderne-porto-vecchio-2a|Hôtel Moderne, Porto-Vecchio|https://www.expedia.fr/Porto-Vecchio-Hotel-Hotel-Moderne.h95261028.Description-Hotel
+16|hotel-ibis-styles-porto-vecchio-2a|Ibis Styles Porto Vecchio, Porto-Vecchio|https://www.expedia.fr/Porto-Vecchio-Hotel-Ibis-Styles-Porto-Vecchio.h91758061.Description-Hotel
+17|hotel-fesch-spa-ajaccio-2a|Hôtel Fesch & Spa, Ajaccio|https://www.expedia.fr/Ajaccio-Hotel-Hotel-Fesch-Spa.h2315104.Description-Hotel
+18|hotel-version-maquis-bonifacio-2a|Hôtel et Spa Version Maquis Citadelle, Bonifacio|https://www.expedia.fr/Bonifacio-Hotel-Hotel-Et-SPA-Version-Maquis-Citadelle.h16012132.Description-Hotel
+19|hotel-pozzo-di-borgo-ajaccio-2a|Hôtel Pozzo di Borgo, Ajaccio|https://www.expedia.fr/Ajaccio-Hotel-Hotel-Pozzo-Di-Borgo.h83060926.Description-Hotel
+20|hotel-marinca-spa-olmeto-2a|Hôtel Marinca & Spa, Olmeto|https://www.expedia.fr/Olmeto-Hotel-Hotel-Marinca-Spa.h1175867.Description-Hotel
