@@ -16,3 +16,4 @@
 16|hebergement-anova-montgenevre|https://expedia.com/affiliate/VRMy8Fm
 17|hebergement-chaussee-briancon|https://expedia.com/affiliate/Qs6T9xZ
 18|hebergement-connetable-saint-bonnet-en-champsaur|https://expedia.com/affiliate/yzIJgTE
+19|hebergement-hotel-de-la-gare-eygliers|https://expedia.com/affiliate/2tGTCJG
