@@ -16,3 +16,4 @@
 16|hebergement-chenes-sisteron|https://expedia.com/affiliate/MlpwlBa
 17|hebergement-chez-franz-allos|https://expedia.com/affiliate/pO0JWKf
 18|hebergement-hotel-de-la-placette-barcelonnette|https://expedia.com/affiliate/0fIlaKR
+19|hebergement-la-bonne-etape-chateau-arnoux|https://expedia.com/affiliate/m6qAKOJ
