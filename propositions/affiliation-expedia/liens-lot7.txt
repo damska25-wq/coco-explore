@@ -10,3 +10,4 @@
 10|bistrot-la-poste-sainte-maure-de-touraine-37|https://expedia.com/affiliate/V9I4Wv9
 11|brit-hotel-confort-loches-37|https://expedia.com/affiliate/K29AAjk
 12|chateau-artigny-montbazon-37|https://expedia.com/affiliate/tiM8rMb
+13|chateau-belmont-tours-37|https://expedia.com/affiliate/36R4TAl
