@@ -4,3 +4,4 @@
 4|hebergement-campanile-aix-meyreuil|https://expedia.com/affiliate/gAWALAM
 5|hebergement-hotel-les-volets-rouges-cassis|https://expedia.com/affiliate/B2Zmh9r
 6|hebergement-ibis-la-ciotat|https://expedia.com/affiliate/TkrhAub
+7|hebergement-intercontinental-hotel-dieu-marseille-13|https://expedia.com/affiliate/Pc5G90n
