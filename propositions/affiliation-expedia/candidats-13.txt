@@ -1,0 +1,18 @@
+13 | hebergement-ariane-fos-sur-mer | Hôtel Ariane, Fos-sur-Mer : chien accepté
+13 | hebergement-bb-hotel-la-valentine-saint-menet-marseille-13 | B&B Hôtel La Valentine Saint-Menet, Marseille : chien accepté
+13 | hebergement-benvengudo-baux-de-provence | Hôtel Restaurant Benvengudo, Les Baux-de-Provence : chien accepté
+13 | hebergement-calanque-figuerolles-la-ciotat | Hôtel Calanque de Figuerolles, La Ciotat : chien accepté
+13 | hebergement-campanile-aix-meyreuil | Hôtel Campanile Aix Meyreuil, Meyreuil : chien accepté
+13 | hebergement-hotel-de-la-plage-mahogany-cassis | Hôtel de la Plage – Mahogany, Cassis : chien accepté
+13 | hebergement-hotel-les-volets-rouges-cassis | Hôtel Les Volets Rouges, Cassis : chien accepté, supplément 15 €/nuit
+13 | hebergement-hotel-plage-saint-jean-la-ciotat | Hôtel Plage Saint-Jean, La Ciotat : chien accepté
+13 | hebergement-ibis-la-ciotat | Hôtel ibis La Ciotat : chien accepté, supplément 8 €/nuit
+13 | hebergement-intercontinental-hotel-dieu-marseille-13 | InterContinental Marseille Hôtel-Dieu : chien accepté, supplément 55 €/séjour
+13 | hebergement-la-feniere-bouilladisse | Logis Hôtel La Fenière, La Bouilladisse : chien accepté, avec supplément
+13 | hebergement-le-grand-puech-mimet | Le Grand Puech, hôtel-restaurant, Mimet : chien accepté
+13 | hebergement-letape-bouc-bel-air | L'Étape, Bouc-Bel-Air : chien accepté, gratuit jusqu'à 5 kg
+13 | hebergement-marseille | Hôtels de chaîne, Marseille : chien accepté
+13 | hebergement-vallee-arc-trets | Hôtel de la Vallée de l'Arc, Trets : chien accepté
+13 | hotel-augustins-aix | Hôtel des Augustins, Aix-en-Provence : chien accepté
+13 | hotel-roches-blanches-cassis | Hôtel Les Roches Blanches, Cassis : chien accepté
+13 | restaurant-hotel-sainte-victoire-vauvenargues | Restaurant de l'Hôtel Sainte Victoire, Vauvenargues : chien accepté

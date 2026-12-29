@@ -1,0 +1,17 @@
+84 | hebergement-campanile-bollene | Hôtel Campanile Bollène, Bollène : chien accepté
+84 | hebergement-chateau-de-mazan-mazan | Château de Mazan, Mazan : chien accepté, supplément 15 €/nuit
+84 | hebergement-chene-vert-bollene | Hôtel-Restaurant Le Chêne Vert, Bollène : chien accepté, supplément 10 €/nuit
+84 | hebergement-forum-carpentras | Hôtel du Forum, Carpentras : chien accepté
+84 | hebergement-grand-hotel-henri-isle-sur-la-sorgue | Grand Hôtel Henri, L'Isle-sur-la-Sorgue : chien accepté, 15 €/nuit
+84 | hebergement-guintrand-bedoin | Hôtel-Restaurant Le Guintrand, Bédoin : chien accepté
+84 | hebergement-hotel-escapade-bedoin | Hôtel L'Escapade, Bédoin : chien accepté
+84 | hebergement-hotel-la-ferme-avignon | Hôtel La Ferme, Avignon : chien accepté
+84 | hebergement-hotel-la-maison-des-ocres-roussillon | Hôtel La Maison des Ocres, Roussillon : chien accepté
+84 | hebergement-ibis-cavaillon | Hôtel Ibis Cavaillon : chien accepté
+84 | hebergement-jas-de-joucas-joucas | Hôtel Le Jas de Joucas : chien accepté
+84 | hebergement-la-margelle-pernes-les-fontaines | Hôtel La Margelle, Pernes-les-Fontaines : chien accepté
+84 | hebergement-val-de-sault-sault | Domaine du Val de Sault, Sault : chien accepté, supplément 15 €/nuit
+84 | hotel-de-cambis-avignon | Hôtel De Cambis, Avignon : chien accepté
+84 | hotel-les-nevons-isle-sur-la-sorgue | Hôtel Les Névons, L'Isle-sur-la-Sorgue : chien accepté, supplément 15 €/nuit
+84 | hotel-terre-de-provence-pontet | Terre de Provence Hôtel & Spa, Le Pontet : chien accepté
+84 | hotel-ventoux-provence-malaucene | Hôtel Ventoux Provence, Malaucène : petit chien accepté, supplément 10 €/nuit

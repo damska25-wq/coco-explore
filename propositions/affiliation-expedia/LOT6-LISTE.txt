@@ -1,0 +1,20 @@
+1|hebergement-ariane-fos-sur-mer|Hôtel Ariane, Fos-sur-Mer|https://www.expedia.fr/Arles-Hotel-Hotel-Ariane.h2521313.Description-Hotel
+2|hebergement-bb-hotel-la-valentine-saint-menet-marseille-13|B&B Hôtel Marseille La Valentine Saint-Menet, Marseille|https://www.expedia.fr/Marseille-Hotel-BB-Hotel-Marseille-La-Valentine-Saint-Menet.h22513222.Description-Hotel
+3|hebergement-benvengudo-baux-de-provence|Hôtel Restaurant Benvengudo, Les Baux-de-Provence|https://www.expedia.fr/St-Remy-De-Provence-Hotel-Benvengudo.h1089714.Description-Hotel
+4|hebergement-campanile-aix-meyreuil|Campanile NATURE Aix-en-Provence Meyreuil, Meyreuil|https://www.expedia.fr/Aix-En-Provence-Hotel-Hotel-Campanile-Aix-En-Provence-Est-Meyreuil.h1150158.Description-Hotel
+5|hebergement-hotel-les-volets-rouges-cassis|Hôtel Les Volets Rouges, Cassis|https://www.expedia.fr/Marseille-Hotel-Hotel-Les-Volets-Rouges-Cassis.h18639969.Description-Hotel
+6|hebergement-ibis-la-ciotat|Hôtel ibis La Ciotat, La Ciotat|https://www.expedia.fr/Marseille-Hotel-Ibis-La-Ciotat.h1074493.Description-Hotel
+7|hebergement-intercontinental-hotel-dieu-marseille-13|InterContinental Marseille Hôtel-Dieu, Marseille|https://www.expedia.fr/Marseille-Hotel-InterContinental-Marseille-Hotel-Dieu.h5094762.Description-Hotel
+8|hebergement-campanile-bollene|Campanile NATURE - Bollène, Bollène|https://www.expedia.fr/Bollene-Hotel-Campanile-Bollene.h1609488.Description-Hotel
+9|hebergement-chateau-de-mazan-mazan|Château de Mazan, Mazan|https://www.expedia.fr/Mazan-Hotel-Chateau-De-Mazan-Handwritten-Collection.h901196.Description-Hotel
+10|hebergement-chene-vert-bollene|Hôtel-Restaurant Le Chêne Vert, Bollène|https://www.expedia.fr/Bollene-Hotel-Hotel-Le-Chene-Vert.h32461569.Description-Hotel
+11|hebergement-forum-carpentras|Hôtel du Forum, Carpentras|https://www.expedia.fr/Carpentras-Hotel-Hotel-Du-Forum.h1431217.Description-Hotel
+12|hebergement-grand-hotel-henri-isle-sur-la-sorgue|Grand Hôtel Henri, L'Isle-sur-la-Sorgue|https://www.expedia.fr/LIsle-Sur-La-Sorgue-Hotel-Grand-Hotel-Henri.h12777604.Description-Hotel
+13|hebergement-hotel-escapade-bedoin|Hôtel-Restaurant L'Escapade, Bédoin|https://www.expedia.fr/Bedoin-Hotel-Hotel-Restaurant-LEscapade.h27710071.Description-Hotel
+14|hebergement-hotel-la-ferme-avignon|Hôtel Restaurant La Ferme, Avignon|https://www.expedia.fr/Avignon-Hotel-Hotel-Restaurant-La-Ferme.h2528950.Description-Hotel
+15|chalet-hotel-ecureuil-vars|Chalet Hôtel L'Ecureuil, Vars|https://www.expedia.fr/Vars-Hotel-Chalet-Hotel-LEcureuil.h6931430.Description-Hotel
+16|hebergement-anova-montgenevre|Anova Hotel & Spa, Montgenèvre|https://www.expedia.fr/Montgenevre-Hotel-Anova-Hotel-Spa.h5281982.Description-Hotel
+17|hebergement-chaussee-briancon|Hôtel de la Chaussée, Briançon|https://www.expedia.fr/Briancon-Hotel-Hotel-De-La-Chaussee.h16303002.Description-Hotel
+18|hebergement-connetable-saint-bonnet-en-champsaur|Hôtel Le Connetable, Saint-Bonnet-en-Champsaur|https://www.expedia.fr/Saint-Bonnet-En-Champsaur-Hotel-Hotel-Le-Connetable.h11578608.Description-Hotel
+19|hebergement-hotel-de-la-gare-eygliers|Hotel de la Gare, Eygliers|https://www.expedia.fr/Eygliers-Hotel-HOTEL-DE-LA-GARE.h74061028.Description-Hotel
+20|hebergement-hotel-la-robeyere-embrun-05|Hotel la Robeyere, BW Signature Collection, Embrun|https://www.expedia.fr/Embrun-Hotel-Hotel-La-Robeyere.h7070265.Description-Hotel

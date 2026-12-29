@@ -1,0 +1,26 @@
+05 | chalet-hotel-ecureuil-vars | Chalet Hôtel Écureuil, Vars : chien accepté, supplément 15 €/jour
+05 | hebergement-aigliere-puy-saint-vincent | Hôtel L'Aiglière, Puy-Saint-Vincent : chien accepté
+05 | hebergement-anova-montgenevre | Anova Hôtel & Spa, Montgenèvre : chien accepté, supplément 15 €/nuit
+05 | hebergement-chalets-grand-hotel-chantemerle | Les Chalets du Grand Hôtel, Serre Chevalier : chien accepté
+05 | hebergement-chaussee-briancon | Hôtel La Chaussée, Briançon : chien accepté
+05 | hebergement-connetable-saint-bonnet-en-champsaur | Hôtel-restaurant Le Connétable, Saint-Bonnet-en-Champsaur : chien accepté, supplément 10 €/nuit
+05 | hebergement-edelweiss-briancon | Hôtel Edelweiss, Briançon : chien accepté
+05 | hebergement-eden-lac-savines-le-lac | Logis Hôtel Eden Lac, Savines-le-Lac : chien accepté
+05 | hebergement-engilberge-pelvoux-ailefroide | Hôtel-restaurant Engilberge, Pelvoux : chien accepté
+05 | hebergement-equipe-molines-en-queyras | Hôtel-Restaurant L'Equipe, Molines-en-Queyras : chien accepté
+05 | hebergement-gioberney-chapelle-en-valgaudemar | Chalet-hôtel du Gioberney, La Chapelle-en-Valgaudemar : chien accepté
+05 | hebergement-glaizette-argentiere-la-bessee | Hôtel Restaurant Glaizette, L'Argentière-la-Bessée : chien accepté
+05 | hebergement-hotel-de-la-gare-eygliers | Hôtel de la Gare, Eygliers : chien accepté, supplément 15 €/nuit
+05 | hebergement-hotel-la-robeyere-embrun-05 | Hôtel La Robéyère, Embrun : chien accepté
+05 | hebergement-hotel-paris-briancon | Hôtel de Paris, Briançon : chien accepté
+05 | hebergement-ibis-gap-centre-gap | Ibis Gap Centre, Gap : chien accepté, supplément 8 €/nuit
+05 | hebergement-les-sources-savines-le-lac | Hôtel Les Sources, Savines-le-Lac : chien accepté
+05 | hebergement-les-terrasses-laragne-monteglin | Hôtel-Restaurant Les Terrasses, Laragne-Montéglin : chien accepté
+05 | hebergement-nuxe-saint-chaffrey | Grand Hôtel & Spa Nuxe, Saint-Chaffrey : chien accepté
+05 | hebergement-trinite-saint-firmin | Hôtel-restaurant La Trinité, Saint-Firmin : chien accepté
+05 | hotel-grand-aigle-villeneuve | Hôtel Le Grand Aigle, La Salle-les-Alpes : chien accepté, supplément 15 €/nuit
+05 | hotel-le-monetier-monetier-les-bains | Hôtel Le Monêtier, Le Monêtier-les-Bains : chien accepté, supplément 20 €/nuit
+05 | hotel-les-catrems-et-montagnou-orcieres | Hôtel Les Catrems et Montagnou, Orcières : chien accepté
+05 | hotel-mont-brison-briancon | Hôtel Mont-Brison, Briançon : chien accepté
+05 | hotel-sowell-family-vars | Hôtel SOWELL Family Vars, Vars : chien accepté, supplément 10 €/nuit
+05 | restaurant-hotel-gare-briancon | Restaurant Hôtel de la Gare, Briançon : chien accepté
