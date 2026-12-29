@@ -17,3 +17,4 @@
 17|hotel-fesch-spa-ajaccio-2a|https://expedia.com/affiliate/1N4CiD1
 18|hotel-version-maquis-bonifacio-2a|https://expedia.com/affiliate/8gXdqT7
 19|hotel-pozzo-di-borgo-ajaccio-2a|https://expedia.com/affiliate/JNMkTf8
+20|hotel-marinca-spa-olmeto-2a|https://expedia.com/affiliate/O14kJBA
