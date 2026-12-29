@@ -2,3 +2,4 @@
 2|hebergement-clos-de-la-vouge-vougeot|https://expedia.com/affiliate/SSFdDJp
 3|hostellerie-aussois-semur-en-auxois|https://expedia.com/affiliate/rAUpaHP
 4|hotel-des-ducs-dijon-21|https://expedia.com/affiliate/ImihIu6
+5|hotel-grand-cloche-dijon|https://expedia.com/affiliate/fSXFQU8
