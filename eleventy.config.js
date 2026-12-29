@@ -328,6 +328,58 @@ export default function (eleventyConfig) {
     return best;
   });
 
+  // Bloc « À proximité » des fiches plages, lacs et balades (25/12/2026) :
+  // autres plages et lacs, balades, hébergements et restaurants proches, à vol
+  // d'oiseau. Seuls les lieux où le chien n'est pas refusé sont proposés
+  // (plage ou lac « interdit », restaurant ou hébergement à titre neutre ou
+  // refus écartés). Index par carreaux de 0,1° calculé une seule fois.
+  eleventyConfig.addCollection("proxFiches", (collectionApi) =>
+    collectionApi
+      .getFilteredByGlob("src/fiches/*.njk")
+      .filter((f) => {
+        const d = f.data;
+        if (!["plages", "lacs", "balades", "hebergements", "restaurants"].includes(d.breadcrumbCatId)) return false;
+        if (!Number.isFinite(Number(d.lat)) || !Number.isFinite(Number(d.lng))) return false;
+        if (d.regleChien === "interdit") return false;
+        // Fiches de regroupement « Secteur <ville> » des hébergements : pas un lieu précis.
+        if (d.breadcrumbCatId === "hebergements" && /^Secteur /.test(String(d.cardTitle || ""))) return false;
+        return dogStatusOf(f) === "ok";
+      })
+  );
+  const PROX_GROUPS = [
+    { key: "eau", label: "Plages et lacs", cats: ["plages", "lacs"], n: 3, km: 20 },
+    { key: "balades", label: "Balades", cats: ["balades"], n: 3, km: 20 },
+    { key: "dormir", label: "Où dormir avec ton chien", cats: ["hebergements"], n: 3, km: 15 },
+    { key: "manger", label: "Où manger avec ton chien", cats: ["restaurants"], n: 2, km: 10 },
+  ];
+  let proxIndex = null, proxSource = null;
+  eleventyConfig.addFilter("nearbyGroups", (fiches, lat, lng, selfUrl) => {
+    const la = Number(lat), ln = Number(lng);
+    if (!Number.isFinite(la) || !Number.isFinite(ln)) return [];
+    if (proxSource !== fiches) {
+      proxSource = fiches; proxIndex = new Map();
+      for (const f of fiches || []) {
+        const k = Math.floor(Number(f.data.lat) * 10) + ":" + Math.floor(Number(f.data.lng) * 10);
+        if (!proxIndex.has(k)) proxIndex.set(k, []);
+        proxIndex.get(k).push(f);
+      }
+    }
+    const cy = Math.floor(la * 10), cx = Math.floor(ln * 10), cos = Math.cos((la * Math.PI) / 180);
+    const near = [];
+    for (let dy = -3; dy <= 3; dy++) for (let dx = -4; dx <= 4; dx++) {
+      for (const f of proxIndex.get(cy + dy + ":" + (cx + dx)) || []) {
+        if (f.url === selfUrl) continue;
+        const km = Math.hypot((Number(f.data.lat) - la) * 111, (Number(f.data.lng) - ln) * 111 * cos);
+        near.push({ fiche: f, km });
+      }
+    }
+    near.sort((a, b) => a.km - b.km);
+    return PROX_GROUPS.map((g) => ({
+      label: g.label,
+      items: near.filter((x) => x.km <= g.km && g.cats.includes(x.fiche.data.breadcrumbCatId)).slice(0, g.n),
+    })).filter((g) => g.items.length);
+  });
+
   // Pages ville choisies pour le bloc de l'accueil, dans l'ordre donné (villes sans page ignorées).
   eleventyConfig.addFilter("pickCities", (cities, villes) =>
     villes.map((v) => (cities || []).find((c) => c.ville === v)).filter(Boolean)
