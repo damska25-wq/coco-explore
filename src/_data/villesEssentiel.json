@@ -800,15 +800,15 @@
     ]
   },
   "canet-en-roussillon-avec-son-chien": {
-    "html": "<p>À Canet-en-Roussillon, la ville présente la <a href=\"/fiche-plage-lido-canet-roussillon\">plage du Lido</a>, le long de la D81 entre Canet Sud et l'embouchure de l'étang, comme sa « Dog Beach » ; elle n'est pas surveillée et la page ne donne ni dates ni règle de laisse. Le guide « plages dog friendly » 2026 de Perpignan Méditerranée cite aussi Canet (plage Nord, plage du Lido, étang de Canet), mais le texte lu ne permet pas d'associer clairement chaque plage à ses dates ni à sa règle de laisse, et rappelle que les arrêtés municipaux peuvent changer : appelle la mairie (04 68 86 70 00) avant de venir.</p>",
+    "html": "<p>À Canet-en-Roussillon, l'arrêté municipal de police des plages ART2026-0777 du 20 août 2026 (article 7.10) interdit les chiens 24h/24 sur les plages surveillées du centre, du poste Sardinal au poste Marestang, du 1er mai au 31 octobre ; l'interdiction est levée du 1er novembre au 30 avril. Toute l'année, les chiens tenus en laisse sont admis sur les parties non surveillées : au sud, la <a href=\"/fiche-plage-lido-canet-roussillon\">plage du Lido</a>, au-delà du panneau de fin de plage surveillée, et au nord, la plage de la Crouste.</p>",
     "sources": [
+      {
+        "label": "Mairie de Canet-en-Roussillon : arrêté ART2026-0777 du 20/08/2026 (police des plages), transmis par la mairie le 29/12/2026",
+        "url": "https://www.canetenroussillon.fr/ma-ville/actes-reglementaires"
+      },
       {
         "label": "Mairie de Canet-en-Roussillon : plage du Lido",
         "url": "https://www.canetenroussillon.fr/prestataires/plage-du-lido/"
-      },
-      {
-        "label": "Perpignan Méditerranée Tourisme : guide des plages dog friendly 2026",
-        "url": "https://cdt66.media.tourinsoft.eu/upload/PERPIGNAN-MEDITERRANEE---GUIDE-DES-PLAGES-DOG-FRIENDLY--2-.pdf"
       }
     ]
   },
