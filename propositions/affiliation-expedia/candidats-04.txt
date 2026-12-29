@@ -1,0 +1,22 @@
+04 | hebergement-auberge-les-galets-peyruis | Auberge Les Galets, Peyruis : chien accepté
+04 | hebergement-becassier-annot | Hôtel Le Bécassier, Annot : chien accepté, avec supplément
+04 | hebergement-brit-hotel-manosque | Brit Hotel Manosque Cadarache, Manosque : chien accepté, supplément 10 €/nuit
+04 | hebergement-callunes-annot | Hôtel Les Callunes, Annot : chien accepté
+04 | hebergement-chemin-neuf-greoux-les-bains | Hôtel-Restaurant Le Chemin Neuf, Gréoux-les-Bains : chien accepté
+04 | hebergement-chenes-sisteron | Hôtel Les Chênes, Sisteron : chien accepté
+04 | hebergement-chez-franz-allos | Hôtel Chez Franz, Allos : chien accepté, sans supplément
+04 | hebergement-hotel-de-la-placette-barcelonnette | Hôtel de la Placette, Barcelonnette : chien accepté
+04 | hebergement-hotel-verdon-greoux-les-bains | Hôtel Le Verdon, Gréoux-les-Bains : chien accepté
+04 | hebergement-la-bonne-auberge-moustiers-sainte-marie | Logis La Bonne Auberge, Moustiers-Sainte-Marie : chien accepté
+04 | hebergement-la-bonne-etape-chateau-arnoux | Hôtel La Bonne Étape, Château-Arnoux-Saint-Auban : chien accepté
+04 | hebergement-lac-et-foret-saint-andre-les-alpes | Hôtel Lac et Forêt, Saint-André-les-Alpes : chien accepté
+04 | hebergement-le-belvedere-moustiers-sainte-marie | Hôtel Le Belvédère, Moustiers-Sainte-Marie : chien accepté
+04 | hebergement-le-clos-des-iris-moustiers-sainte-marie | Hôtel Le Clos des Iris, Moustiers-Sainte-Marie : chien accepté
+04 | hebergement-lou-paradou-greoux-les-bains | Hôtel-Résidence Lou Paradou, Gréoux-les-Bains : chien accepté
+04 | hebergement-loup-blanc-pra-loup | Hôtel-restaurant Le Loup Blanc, Pra-Loup : chien accepté
+04 | hebergement-moulin-verdon-greoux-les-bains | Appart'hôtel Le Moulin du Verdon, Gréoux-les-Bains : chien accepté
+04 | hebergement-provence-adonis-digne-les-bains | Hôtel de Provence-Adonis, Digne-les-Bains : chien accepté
+04 | hebergement-source-allos | Hôtel La Source, Allos : chien accepté
+04 | hebergement-vauban-entrevaux | Hôtel-Restaurant Le Vauban, Entrevaux : chien accepté
+04 | hebergement-villa-castellane-greoux-les-bains | Hôtel Villa Castellane, Gréoux-les-Bains : chien accepté
+04 | hotel-cheval-blanc-barcelonnette | Hôtel du Cheval Blanc, Barcelonnette : chien accepté

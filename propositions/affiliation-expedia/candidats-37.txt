@@ -1,0 +1,25 @@
+37 | auberge-colombien-villandry-37 | Logis Auberge Le Colombien, Villandry : chien accepté
+37 | best-western-artist-hotel-tours-37 | Best Western Plus L’Artist Hôtel, Tours : chien accepté, supplément 15 €/jour
+37 | best-western-central-hotel-tours-37 | Best Western Central Hôtel, Tours : chien accepté, supplément 10 €/jour
+37 | bistrot-la-poste-sainte-maure-de-touraine-37 | Hostellerie Les Hauts de Sainte Maure et bistrot La Poste, Sainte-Maure-de-Touraine : chien accepté
+37 | brit-hotel-confort-loches-37 | Brit Hôtel Confort Loches : chien accepté
+37 | chateau-artigny-montbazon-37 | Château d’Artigny, Montbazon : chien accepté, supplément 20 €/jour
+37 | chateau-belmont-tours-37 | Château Belmont Tours by The Crest Collection : chien accepté, supplément 25 €/nuit
+37 | hebergement-hotel-de-france-chinon-37 | Best Western Hôtel de France, Chinon : chien accepté, supplément 15 €/nuit
+37 | hotel-au-sans-souci-chinon-37 | Hôtel Au Sans Souci, Chinon : chien accepté, supplément 6 €/nuit
+37 | hotel-chaptal-amboise-37 | Logis Hôtel Restaurant Chaptal, Amboise : chien accepté
+37 | hotel-cite-royale-loches-37 | Best Western Premier Hôtel de la Cité Royale, Loches : chien accepté
+37 | hotel-de-france-loches-37 | Hôtel de France, Loches : chien accepté
+37 | hotel-le-choiseul-amboise-37 | Hôtel Relais d’Amboise (ex-Le Choiseul), Amboise : chien accepté
+37 | hotel-le-clos-d-amboise-amboise-37 | Hôtel Le Clos d'Amboise, Amboise : chien accepté, supplément 10 €/nuit
+37 | hotel-le-george-loches-37 | Hôtel Le George, Loches : chien accepté
+37 | hotel-le-relais-chenonceaux-37 | Hôtel Le Relais Chenonceaux : chien accepté
+37 | hotel-lion-dor-chinon-37 | Brit Hotel L'Auberge des Rois (ex-Lion d’Or), Chinon : chien accepté
+37 | hotel-novotel-amboise-37 | Hôtel Novotel Amboise : chien accepté
+37 | hotel-novotel-tours-centre-gare-37 | Hôtel Novotel Tours Centre Gare : chien accepté
+37 | hotel-oceania-l-univers-tours-37 | Hôtel Oceania L'Univers Tours : chien accepté, supplément 20 €/nuit
+37 | hotel-spa-domaine-thomeaux-mosnes-37 | Hôtel du Domaine des Thomeaux, Mosnes : chien accepté en rez-de-chaussée, supplément 8 €/nuit
+37 | hotel-troglododo-azay-le-rideau-37 | Hôtel Troglododo, Azay-le-Rideau : chien accepté, supplément 10 €/nuit
+37 | hotellerie-cheval-blanc-sainte-maure-de-touraine-37 | Logis Hôtellerie du Cheval Blanc, Sainte-Maure-de-Touraine : chien accepté
+37 | logis-puits-dore-richelieu-37 | Logis Hôtel Le Puits Doré, Richelieu : chien accepté
+37 | restaurant-hotel-de-la-treille-chinon-37 | Hôtel de la Treille, Chinon : restaurant chien accepté, terrasse

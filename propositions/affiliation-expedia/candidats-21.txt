@@ -1,0 +1,23 @@
+21 | abbaye-bussiere-la-bussiere-sur-ouche | Abbaye de la Bussière, La Bussière-sur-Ouche : chien accepté
+21 | appart-hotel-vign-appart-nuits-saint-georges | Vign'Appart, Nuits-Saint-Georges : chien accepté
+21 | chateau-gilly-gilly-les-citeaux | Hôtel Les Sources de Vougeot, Gilly-lès-Cîteaux : chien accepté
+21 | hebergement-clos-de-la-vouge-vougeot | Hôtel Le Clos de la Vouge, Vougeot : chien accepté
+21 | hostellerie-aussois-semur-en-auxois | Hostellerie d'Aussois, Semur-en-Auxois : chien accepté
+21 | hostellerie-levernois-beaune | Hostellerie de Levernois, Levernois : chien accepté
+21 | hotel-clos-badan-agencourt | Hôtel Le Clos Badan, Agencourt : chien accepté
+21 | hotel-des-ducs-dijon-21 | Hôtel des Ducs, Dijon : chien accepté, pas au petit-déjeuner
+21 | hotel-grand-cloche-dijon | Grand Hôtel La Cloche, Dijon : chien accepté
+21 | hotel-henry-ii-beaune | Hôtel Henry II, Beaune : chien accepté, supplément 20 €/nuit
+21 | hotel-ibis-dijon-centre-clemenceau | Ibis Dijon Centre Clemenceau, Dijon : chien accepté
+21 | hotel-ibis-dijon-gare | Ibis Dijon Gare : chien accepté
+21 | hotel-ibis-dijon-sud-perrigny-les-dijon | Ibis Dijon Sud, Perrigny-lès-Dijon : chien accepté
+21 | hotel-ibis-styles-dijon-nord-valmy | ibis Styles Dijon Nord Valmy, Dijon : chien accepté
+21 | hotel-kyriad-nuits-saint-georges | Kyriad Nuits-Saint-Georges : chien accepté
+21 | hotel-les-nomades-beaune | Hôtel Les Nomades, Beaune : chien accepté
+21 | hotel-mama-shelter-dijon | Mama Shelter Dijon : chien accepté
+21 | hotel-mercure-dijon-centre-clemenceau | Mercure Dijon Centre Clémenceau, Dijon : chien accepté, supplément 15 €/nuit
+21 | hotel-relais-cote-dor-semur-en-auxois | Hôtel Relais de la Côte d'Or, Semur-en-Auxois : chien accepté
+21 | hotel-republique-dijon-21 | Hôtel République, Dijon : chien accepté
+21 | hotel-villa-fleurie-beaune | Hôtel La Villa Fleurie, Beaune : chien accepté
+21 | hotel-wilson-dijon | Hôtel Wilson, Dijon : chien accepté, supplément 15 €/nuit
+21 | relais-bernard-loiseau-saulieu | Relais Bernard Loiseau, Saulieu : chien accepté
