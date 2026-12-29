@@ -8,3 +8,4 @@
 8|hebergement-campanile-bollene|https://expedia.com/affiliate/CZlyF9n
 9|hebergement-chateau-de-mazan-mazan|https://expedia.com/affiliate/2jLRUB0
 10|hebergement-chene-vert-bollene|https://expedia.com/affiliate/y7jY0qH
+11|hebergement-forum-carpentras|https://expedia.com/affiliate/Pt5dbQT
