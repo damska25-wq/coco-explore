@@ -5,3 +5,4 @@
 5|hotel-grand-cloche-dijon|https://expedia.com/affiliate/fSXFQU8
 6|hotel-henry-ii-beaune|https://expedia.com/affiliate/5dtCne9
 7|auberge-colombien-villandry-37|https://expedia.com/affiliate/YRhhaud
+8|best-western-artist-hotel-tours-37|https://expedia.com/affiliate/1KBugGA
