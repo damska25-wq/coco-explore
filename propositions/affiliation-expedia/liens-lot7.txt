@@ -12,3 +12,4 @@
 12|chateau-artigny-montbazon-37|https://expedia.com/affiliate/tiM8rMb
 13|chateau-belmont-tours-37|https://expedia.com/affiliate/36R4TAl
 14|hebergement-brit-hotel-manosque|https://expedia.com/affiliate/xp2nmae
+15|hebergement-callunes-annot|https://expedia.com/affiliate/txfWJW4
