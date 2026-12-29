@@ -7,3 +7,4 @@
 7|hebergement-intercontinental-hotel-dieu-marseille-13|https://expedia.com/affiliate/Pc5G90n
 8|hebergement-campanile-bollene|https://expedia.com/affiliate/CZlyF9n
 9|hebergement-chateau-de-mazan-mazan|https://expedia.com/affiliate/2jLRUB0
+10|hebergement-chene-vert-bollene|https://expedia.com/affiliate/y7jY0qH
