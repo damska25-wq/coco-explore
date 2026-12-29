@@ -6,3 +6,4 @@
 6|hebergement-ibis-la-ciotat|https://expedia.com/affiliate/TkrhAub
 7|hebergement-intercontinental-hotel-dieu-marseille-13|https://expedia.com/affiliate/Pc5G90n
 8|hebergement-campanile-bollene|https://expedia.com/affiliate/CZlyF9n
+9|hebergement-chateau-de-mazan-mazan|https://expedia.com/affiliate/2jLRUB0
