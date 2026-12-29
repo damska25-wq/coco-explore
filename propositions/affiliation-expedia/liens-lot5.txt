@@ -5,3 +5,4 @@
 5|hebergement-hotel-imperial-sete|https://expedia.com/affiliate/6qtPa8E
 6|hebergement-hotel-paix-lodeve|https://expedia.com/affiliate/qBOdGYm
 7|hotel-les-arbousiers-calvi-2b|https://expedia.com/affiliate/Fork7yL
+8|hotel-domaine-du-reginu-feliceto-2b|https://expedia.com/affiliate/c85ZwqW
