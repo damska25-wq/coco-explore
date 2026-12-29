@@ -15,3 +15,4 @@
 15|hebergement-callunes-annot|https://expedia.com/affiliate/txfWJW4
 16|hebergement-chenes-sisteron|https://expedia.com/affiliate/MlpwlBa
 17|hebergement-chez-franz-allos|https://expedia.com/affiliate/pO0JWKf
+18|hebergement-hotel-de-la-placette-barcelonnette|https://expedia.com/affiliate/0fIlaKR
