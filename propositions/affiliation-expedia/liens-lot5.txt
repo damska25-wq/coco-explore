@@ -3,3 +3,4 @@
 3|hebergement-hotel-de-paris-sete|https://expedia.com/affiliate/t8ILPrg
 4|hebergement-hotel-neptune-carnon|https://expedia.com/affiliate/Irv5sXO
 5|hebergement-hotel-imperial-sete|https://expedia.com/affiliate/6qtPa8E
+6|hebergement-hotel-paix-lodeve|https://expedia.com/affiliate/qBOdGYm
