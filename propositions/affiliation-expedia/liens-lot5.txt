@@ -10,3 +10,4 @@
 10|hotel-u-ricordu-macinaggio-2b|https://expedia.com/affiliate/vVuYYA0
 11|hotel-sud-bastia-2b|https://expedia.com/affiliate/hpsv1U4
 12|hotel-duc-de-padoue-corte-2b|https://expedia.com/affiliate/BhP1Ia3
+13|hebergement-bb-hotel-bastia-2b|https://expedia.com/affiliate/VsOqTld
