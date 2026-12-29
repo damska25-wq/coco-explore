@@ -1,3 +1,4 @@
 1|chateau-gilly-gilly-les-citeaux|https://expedia.com/affiliate/WDkhPH0
 2|hebergement-clos-de-la-vouge-vougeot|https://expedia.com/affiliate/SSFdDJp
 3|hostellerie-aussois-semur-en-auxois|https://expedia.com/affiliate/rAUpaHP
+4|hotel-des-ducs-dijon-21|https://expedia.com/affiliate/ImihIu6
