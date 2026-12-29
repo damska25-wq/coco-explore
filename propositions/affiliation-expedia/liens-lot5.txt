@@ -15,3 +15,5 @@
 15|hotel-moderne-porto-vecchio-2a|https://expedia.com/affiliate/8BcWVo2
 16|hotel-ibis-styles-porto-vecchio-2a|https://expedia.com/affiliate/Brict0H
 17|hotel-fesch-spa-ajaccio-2a|https://expedia.com/affiliate/1N4CiD1
+18|hotel-version-maquis-bonifacio-2a|https://expedia.com/affiliate/8gXdqT7
+19|hotel-pozzo-di-borgo-ajaccio-2a|https://expedia.com/affiliate/JNMkTf8
