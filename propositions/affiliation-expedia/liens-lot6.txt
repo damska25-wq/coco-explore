@@ -14,3 +14,4 @@
 14|hebergement-hotel-la-ferme-avignon|https://expedia.com/affiliate/ORzMqrA
 15|chalet-hotel-ecureuil-vars|https://expedia.com/affiliate/3j4uTES
 16|hebergement-anova-montgenevre|https://expedia.com/affiliate/VRMy8Fm
+17|hebergement-chaussee-briancon|https://expedia.com/affiliate/Qs6T9xZ
