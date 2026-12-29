@@ -17,3 +17,4 @@
 17|hebergement-chaussee-briancon|https://expedia.com/affiliate/Qs6T9xZ
 18|hebergement-connetable-saint-bonnet-en-champsaur|https://expedia.com/affiliate/yzIJgTE
 19|hebergement-hotel-de-la-gare-eygliers|https://expedia.com/affiliate/2tGTCJG
+20|hebergement-hotel-la-robeyere-embrun-05|https://expedia.com/affiliate/bfhM8Sf
