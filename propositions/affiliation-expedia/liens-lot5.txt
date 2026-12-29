@@ -13,3 +13,4 @@
 13|hebergement-bb-hotel-bastia-2b|https://expedia.com/affiliate/VsOqTld
 14|hotel-ibis-budget-ajaccio-2a|https://expedia.com/affiliate/bnDPufP
 15|hotel-moderne-porto-vecchio-2a|https://expedia.com/affiliate/8BcWVo2
+16|hotel-ibis-styles-porto-vecchio-2a|https://expedia.com/affiliate/Brict0H
