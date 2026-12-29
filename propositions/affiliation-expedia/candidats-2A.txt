@@ -1,0 +1,19 @@
+2A | hotel-ibis-budget-ajaccio-2a | Hôtel ibis budget Ajaccio : chien accepté
+2A | hotel-moderne-porto-vecchio-2a | Hôtel Moderne, Porto-Vecchio : chien accepté, supplément 25 €/nuit
+2A | hotel-ibis-styles-porto-vecchio-2a | Hôtel ibis Styles Porto-Vecchio : chien accepté
+2A | hotel-fesch-spa-ajaccio-2a | Hôtel Fesch & Spa, Ajaccio : chien accepté, supplément 10 €/nuit
+2A | hotel-version-maquis-bonifacio-2a | Hôtel & Spa Version Maquis, Bonifacio : chien accepté
+2A | hotel-pozzo-di-borgo-ajaccio-2a | Hôtel Pozzo di Borgo, Ajaccio : chien accepté, supplément 20 €/nuit
+2A | hotel-marinca-spa-olmeto-2a | Hôtel Marinca & Spa, Olmeto : chien accepté
+2A | hotel-roi-theodore-porto-vecchio-2a | Hôtel Le Roi Théodore, Porto-Vecchio : chien accepté
+2A | hotel-les-roches-blanches-porto-vecchio-2a | Hôtel Les Roches Blanches, Porto-Vecchio : chien accepté
+2A | hotel-restaurant-le-royal-bonifacio-2a | Hôtel Le Royal, Bonifacio : chien accepté
+2A | hebergement-hotel-roc-e-mare-propriano-2a | Hôtel Roc e Mare, Propriano : chien accepté
+2A | hotel-u-capu-biancu-bonifacio-2a | Hôtel U Capu Biancu, Bonifacio : chien accepté
+2A | hebergement-hotel-neptune-propriano-2a | Hôtel Le Neptune, Propriano : chien accepté
+2A | hebergement-hotel-a-stretta-propriano-2a | Hôtel A Stretta, Propriano : chien accepté
+2A | hotel-les-calanques-piana-2a | Hôtel Les Calanques, Piana : chien accepté
+2A | hotel-ibis-styles-ajaccio-napoleon-2a | Hôtel ibis Styles Ajaccio Napoléon : chien accepté
+2A | hotel-alivi-di-santa-giulia-porto-vecchio-2a | Hôtel Alivi di Santa Giulia, Porto-Vecchio : chien accepté
+2A | hotel-cantu-di-fiumu-zonza-2a | Hôtel Cantu di Fiumu, Zonza : chien accepté, supplément 5 €/nuit
+2A | hotel-amare-corsica-propriano-2a | Hôtel A'mare Corsica, Propriano : chien accepté, supplément 35 €/jour

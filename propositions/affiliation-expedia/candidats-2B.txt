@@ -1,0 +1,20 @@
+2B | hotel-les-arbousiers-calvi-2b | Hôtel Les Arbousiers, Calvi : chien accepté
+2B | hotel-les-galets-saint-florent-2b | Hôtel Les Galets, Saint-Florent : chien accepté, supplément 15 €/jour
+2B | hotel-le-bastia-bastia-2b | Hôtel Le Bastia : chien accepté
+2B | hotel-domaine-du-reginu-feliceto-2b | Hôtel Domaine du Reginu, Feliceto : chien accepté, supplément 10 €/nuit
+2B | hotel-restaurant-spa-e-caselle-venaco-2b | Hôtel E Caselle, Venaco : chien accepté
+2B | hotel-u-ricordu-macinaggio-2b | Hôtel U Ricordu, Macinaggio : chien accepté
+2B | hotel-sud-bastia-2b | Sud Hôtel, Bastia : chien accepté
+2B | hotel-duc-de-padoue-corte-2b | Hôtel Duc de Padoue, Corte : chien accepté
+2B | hebergement-bb-hotel-bastia-2b | B&B Hôtel Bastia : chien accepté
+2B | hotel-posta-vecchia-bastia-2b | Hôtel Posta Vecchia, Bastia : chien accepté
+2B | hebergement-hotel-la-pietra-ile-rousse-2b | Hôtel La Pietra, L'Île-Rousse : chien accepté
+2B | hotel-ostella-bastia-2b | Hôtel Spa Restaurant l'Ostella, Bastia : chien accepté
+2B | hotel-casa-bianca-calvi-2b | Best Western Hôtel Casa Bianca, Calvi : chien accepté, supplément 10 €/nuit
+2B | hotel-les-voyageurs-bastia-2b | Hôtel Les Voyageurs, Bastia : chien accepté
+2B | hotel-des-gouverneurs-bastia-2b | Hôtel des Gouverneurs, Bastia : chien accepté, moins de 10 kg
+2B | hebergement-hotel-liberata-spa-ile-rousse-2b | Hôtel Liberata & Spa, L'Île-Rousse : chien accepté
+2B | hotel-restaurant-le-vieux-moulin-centuri-2b | Hôtel-restaurant Le Vieux Moulin, Centuri : chien accepté
+2B | calvi-hotel-calvi-2b | Calvi Hôtel : chien accepté
+2B | hotel-rocabella-ile-rousse-2b | Hôtel Rocabella, L'Île-Rousse : chien accepté
+2B | hebergement-hotel-la-bergerie-ile-rousse-2b | Hôtel La Bergerie, L'Île-Rousse : chien accepté

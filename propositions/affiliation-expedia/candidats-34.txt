@@ -1,0 +1,20 @@
+34 | hebergement-le-grand-hotel-sete | Le Grand Hôtel, Sète : chien accepté
+34 | hebergement-gil-de-france-cap-agde | Hôtel Gil de France, Cap d'Agde : chien accepté
+34 | hebergement-logis-mirador-portiragnes | Logis Hôtel Le Mirador, Portiragnes-Plage : chien accepté, avec supplément
+34 | hebergement-hotel-de-paris-sete | Hôtel de Paris, Sète : chien accepté, supplément 20 €/nuit
+34 | hebergement-hotel-neptune-carnon | Hôtel Neptune, Carnon : chien accepté
+34 | hebergement-hotel-imperial-sete | Hôtel Impérial, Sète : chien accepté
+34 | hebergement-hotel-paix-lodeve | Hôtel-Restaurant de la Paix, Lodève : chien accepté
+34 | hotel-du-midi-palavas-les-flots | Hôtel du Midi, Palavas-les-Flots : chien accepté
+34 | hotel-le-national-sete | Hôtel Le National, Sète : chien accepté
+34 | hotel-les-jardins-du-cap-cap-d-agde | Hôtel Les Jardins du Cap, Cap d'Agde : chien accepté, 10 €/nuit
+34 | hotel-miramar-valras-plage | Hôtel Mira-Mar, Valras-Plage : chien accepté
+34 | hebergement-eklo-montpellier | Hôtel Eklo Montpellier Centre Gare Saint-Roch : chien accepté
+34 | hotel-du-parc-euromedecine-montpellier | Hôtel du Parc Euromédecine, Montpellier : chien accepté
+34 | hebergement-hotel-la-plage-grande-motte-34 | Hôtel La Plage, La Grande-Motte : chien accepté, supplément 20 €/nuit
+34 | hebergement-vieux-moulin-gignac | Logis Hôtel du Vieux Moulin, Gignac : chien accepté
+34 | hebergement-hotel-thermes-lamalou | Hôtel des Thermes, Lamalou-les-Bains : petit chien accepté, supplément 8 €/jour
+34 | hotel-saint-germain-pezenas | Hôtel Le Saint-Germain, Pézenas : chien accepté
+34 | hotel-au-valery-sete | Hôtel Au Valéry, Sète : chien accepté
+34 | hotel-bb-pezenas | B&B Hotel Pézenas : chien accepté
+34 | hotel-amerique-palavas-les-flots | Hôtel Amérique, Palavas-les-Flots : chien accepté

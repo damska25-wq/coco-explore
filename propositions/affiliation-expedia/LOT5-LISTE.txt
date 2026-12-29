@@ -1,0 +1,6 @@
+1|hebergement-gil-de-france-cap-agde|Hôtel & Spa Gil de France, Cap d'Agde|https://www.expedia.fr/Beziers-Hotel-Hotel-Gil-De-France.h2384989.Description-Hotel
+2|hebergement-logis-mirador-portiragnes|Logis Hôtel Le Mirador, Portiragnes-Plage|https://www.expedia.fr/Beziers-Hotel-Hotel-Le-Mirador.h1929998.Description-Hotel
+3|hebergement-hotel-de-paris-sete|Hôtel de Paris, Sète|https://www.expedia.fr/Montpellier-Hotel-Hotel-De-Paris.h3609615.Description-Hotel
+4|hebergement-hotel-neptune-carnon|The Originals Boutique, Hôtel Neptune, Carnon-Plage|https://www.expedia.fr/Montpellier-Hotel-The-Originals-Boutique.h1183614.Description-Hotel
+5|hebergement-hotel-imperial-sete|Hôtel Impérial, Sète|https://www.expedia.fr/Montpellier-Hotel-Hotel-Imperial.h1567469.Description-Hotel
+6|hebergement-hotel-paix-lodeve|Hôtel de la Paix, Lodève|https://www.expedia.fr/Montpellier-Hotel-Hotel-De-La-Paix.h18698691.Description-Hotel
