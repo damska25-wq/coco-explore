@@ -534,6 +534,29 @@ export default function (eleventyConfig) {
     if (["hebergements", "restaurants", "toiletteurs", "dogwash", "dogsitters", "veterinaires", "education", "activites"].includes(cat) && /^https:\/\/[^\s"<>]+$/.test(w) && !/awin1|expedia\.com\/affiliate|cjevent|camping-and-co/i.test(w)) out.sameAs = [w];
     return out;
   });
+  // Lien cliquable de la ligne « Site » des fiches (31/12/2026, remarque de
+  // New Forest House) : siteWeb si présent, sinon le domaine écrit dans la ligne.
+  const SITE_LABELS = ["site", "site web", "site officiel", "site internet", "website", "official website"];
+  eleventyConfig.addFilter("isSiteLabel", (label) => SITE_LABELS.includes(String(label || "").trim().toLowerCase()));
+  eleventyConfig.addFilter("siteHref", (value, siteWeb) => {
+    const w = String(siteWeb || "");
+    if (/^https?:\/\/[^\s"<>]+$/.test(w)) return w;
+    const v = String(value || "").replace(/<[^>]+>/g, "").trim();
+    if (/^(?:https?:\/\/)?(?:www\.)?[a-z0-9][a-z0-9-]*(?:\.[a-z0-9-]+)+(?:\/[^\s<>"]*)?$/i.test(v)) return /^https?:/i.test(v) ? v : "https://" + v;
+    return "";
+  });
+  eleventyConfig.addFilter("siteItemIndex", (items, siteWeb) => {
+    const list = items || [];
+    for (let i = 0; i < list.length; i++) {
+      if (!SITE_LABELS.includes(String(list[i].label || "").trim().toLowerCase())) continue;
+      const w = String(siteWeb || "");
+      if (/^https?:\/\/[^\s"<>]+$/.test(w)) return i;
+      const v = String(list[i].value || "").replace(/<[^>]+>/g, "").trim();
+      if (/^(?:https?:\/\/)?(?:www\.)?[a-z0-9][a-z0-9-]*(?:\.[a-z0-9-]+)+(?:\/[^\s<>"]*)?$/i.test(v)) return i;
+    }
+    return -1;
+  });
+  eleventyConfig.addFilter("siteDomain", (url) => String(url || "").replace(/^https?:\/\//i, "").replace(/^www\./i, "").split(/[?#]/)[0].replace(/\/$/, ""));
   // Statut compact pour les fichiers /nearby-*.js (page « Autour de moi »,
   // case « accueil du chien confirmé ») : "" si confirmé, "r" si refus ou
   // interdiction, "n" si non établi (12/12/2026).

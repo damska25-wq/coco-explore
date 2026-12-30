@@ -582,10 +582,11 @@ a.brand:hover .paw { transform: rotate(-8deg) scale(1.08); }
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(20,32,26,0.55), rgba(20,32,26,0.88));
+  background: linear-gradient(180deg, rgba(20,32,26,0.30) 0%, rgba(20,32,26,0.22) 40%, rgba(20,32,26,0.72) 100%);
   z-index: 1;
 }
-.fiche-hero .wrap { position: relative; z-index: 2; }
+.fiche-hero .wrap { position: relative; z-index: 2; text-shadow: 0 1px 3px rgba(0,0,0,0.55), 0 0 18px rgba(0,0,0,0.35); }
+.fiche-hero .wrap .tag, .fiche-hero .wrap .fiche-partenaire-tag { text-shadow: none; }
 
 .fav-toggle {
   position: absolute;
@@ -851,6 +852,8 @@ a.brand:hover .paw { transform: rotate(-8deg) scale(1.08); }
   background: var(--pin-deep);
   color: rgba(255,253,248,0.9);
   box-shadow: 0 -6px 24px rgba(0,0,0,0.2);
+  /* place pour le badge Netlify en bas de page : rien ne doit cacher le bouton Accepter (31/12/2026) */
+  padding-bottom: calc(58px + env(safe-area-inset-bottom, 0px));
 }
 .cookie-banner-inner {
   display: flex;
@@ -878,7 +881,7 @@ a.brand:hover .paw { transform: rotate(-8deg) scale(1.08); }
 @media (max-width: 600px) {
   .cookie-banner-inner { gap: 10px; padding-top: 10px; padding-bottom: 10px; flex-wrap: nowrap; }
   .cookie-banner-inner p { font-size: 0.78rem; line-height: 1.35; }
-  .cookie-banner-actions { flex-direction: column; gap: 6px; }
+  .cookie-banner-actions { flex-direction: column-reverse; gap: 6px; }
   .cookie-btn { padding: 6px 14px; min-height: 40px; font-size: 0.82rem; }
 }
 
