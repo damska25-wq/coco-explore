@@ -4,6 +4,8 @@
 
 `fichiers.txt` : la liste des fichiers seule, pour découper en lots.
 
+`LISTE-EN-2026-12-30.txt` : 6 pages en anglais à dates écrites en anglais (dont la page Christmas et le guide ferry) ; les autres fiches EN suivent leur FR.
+
 Méthode (chantier du 02/01/2027, puis du 07/01 et du 12/01 pour les dates de janvier) :
 - date passée sans nouvelle information : reformuler au passé (« fermé jusqu'au 6 janvier 2027 » → retirer la fermeture ; « tarif 2026 » → « tarif 2026, tarif 2027 non encore publié ») ;
 - relire la source officielle quand elle peut avoir publié 2027 (tarifs, horaires de saison, cotisations des clubs) ;
