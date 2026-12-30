@@ -579,3 +579,16 @@ Belle fin d'année,
 Damien
 Coco Explore — cocoexplore.com
 ```
+
+## 18 bis. Nord Aveyron Mushing (Laguiole) : SMS (le mail à contact@nordaveyronmushing.com est revenu, adresse inexistante)
+
+Numéro :
+```
+06 86 66 99 47
+```
+Texte :
+```
+Bonjour, je suis Damien de Coco Explore (cocoexplore.com), un guide gratuit des sorties avec son chien en France. Vos balades en chiens de traîneau dans l'Aubrac y sont présentées : https://cocoexplore.com/fiche-activite-nord-aveyron-mushing-laguiole
+Si une info n'est plus à jour ou si vous voulez ajouter des photos, répondez-moi simplement. Belle fin d'année !
+Damien, Coco Explore
+```

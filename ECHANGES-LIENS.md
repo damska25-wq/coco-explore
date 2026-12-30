@@ -339,3 +339,4 @@ Statut : `envoyé` · `réponse` · `lien reçu` · `refus`. Textes dans `propos
 - **30/12/2026** : réponse à Aby Club envoyée par l'utilisateur sur Instagram.
 - **30/12/2026** : Vign'Appart (William) accepte de mettre un lien entre les deux sites (mail du 30/12) ; bouton « Voir le site » (siteWeb) ajouté à sa fiche ; réponse avec l'adresse de sa page prête (`A-COPIER-2026-12-30-vignappart-lien.md`) ; quand son lien est en place : ligne `fiche-collab` et entrée dans le tableau ci-dessus.
 - **30/12/2026** : réponse à Vign'Appart (adresse de sa page et texte du lien) envoyée par l'utilisateur ; vérifier dans quelques jours que le lien vers cocoexplore.com est sur vignappart.com, puis ajouter la ligne `fiche-collab`.
+- **30/12/2026** : série établissements n° 9 : mail à Nord Aveyron Mushing revenu (contact@nordaveyronmushing.com inexistante) ; adresse retirée de la fiche, SMS proposé au 06 86 66 99 47.
