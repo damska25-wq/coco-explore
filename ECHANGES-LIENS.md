@@ -336,3 +336,4 @@ Statut : `envoyé` · `réponse` · `lien reçu` · `refus`. Textes dans `propos
 - **30/12/2026** : remerciement à Vign'Appart envoyé par l'utilisateur (avec demande de lien).
 - **30/12/2026** : question à la mairie de Buzancy (communedebuzancy@orange.fr) sur les chiens autour de l'étang de la Samaritaine envoyée par l'utilisateur (`propositions/liens-entrants/A-COPIER-2026-12-30-buzancy.md`) ; fiche du stock publiée le 11/01 avec la règle prudente si pas de réponse.
 - **30/12/2026** : Aby Club (Rouen, Fanchon) a répondu sur Instagram : informations correctes, dogwash 15 € les 30 min et 25 € l'heure, horaires appelés à changer après les fêtes, 3 photos ; fiche mise à jour ; réponse prête (`propositions/liens-entrants/A-COPIER-2026-12-30-aby-club.md`).
+- **30/12/2026** : réponse à Aby Club envoyée par l'utilisateur sur Instagram.
