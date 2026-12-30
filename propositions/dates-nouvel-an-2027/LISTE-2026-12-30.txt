@@ -1,0 +1,787 @@
+317 fichiers
+== aires-autoroute-chien.njk
+    2026-12-27 | rmet aussi d'aller jusqu'au parcours d'agility de l'aire Est. Lors du passage de Coco, le 27 décembre 2026, les chiens ont été acceptés à l'intéri
+    2026-12-27 | ire et de son inauguration du 21/06/2023 sur vinci-autoroutes.com ( et passage de Coco le 27/12/2026. Si tu repères un changement ou une nou
+== fiches/activite-accroche-toi-aux-branches-vallon.njk
+    2026-12-31 | "i-clock"     label: "Ouverture 2026"     value: "Office de tourisme : du 1er janvier au 31 décembre 2026, tous les jours de 9h30 à 20h, d'octobr
+== fiches/activite-caniparc-joinville-94.njk
+    2026-12-31 | Jacques-Chirac, pointe Alfroi, pointe sud de l'île Fanac (arrêté n°248-2025, du 01/01 au 31/12/2026)"   - icon: "i-phone"     label: "Mairi
+    2026-12-31 | ndre. Pour le reste de la ville, l'arrêté municipal n°248-2025, valable du 1er janvier au 31 décembre 2026, interdit les chiens au parc du Parango
+== fiches/activite-cec-villeneuvois-villeneuve-sur-lot.njk
+    2026-12-31 | iée par le club, l'adhésion annuelle coûte 150 € pour le premier chien (du 1er janvier au 31 décembre 2026), plus 27 € par chien supplémentaire en
+== fiches/activite-cecs-merignac.njk
+    2026-12-31 | e supplémentaire pour une discipline de travail : +27 €. Cotisation 2026 valable jusqu'au 31/12/2026, sans prorata ; tarif 2027 non publié"
+    2026-12-31 | tiquer une discipline de travail. La cotisation 2026 est valable du 1er septembre 2025 au 31 décembre 2026, sans prorata (payer en juin coûte auta
+== fiches/activite-chateau-beynac-24.njk
+    2027-01-03 | 16h) jusqu'au 18 décembre, puis à 10h-18h pendant les vacances de Noël, du 19 décembre au 3 janvier 2027. De début avril au 3 juillet, le châtea
+== fiches/activite-chateau-bizy-vernon-27.njk
+    2027-01-03 | , du mardi au dimanche et jours fériés, 10h-18h, puis les week-ends du 5 décembre 2026 au 3 janvier 2027, 13h30-18h (visites du château à 14h, 1
+    2027-01-03 | fériés, de 10h à 18h. Le domaine rouvre ensuite tous les week-ends du 5 décembre 2026 au 3 janvier 2027, de 13h30 à 18h, avec des visites du ch
+== fiches/activite-chateau-bonaguil-47.njk
+    2026-12-31 | t des toilettes. Le pass Bonaguil / Biron, vendu sur les deux sites, est valable jusqu'au 31 décembre 2026 selon les périodes d'ouverture des deux
+== fiches/activite-chateau-chambord-41.njk
+    2027-01-03 | -18h jusqu'au 25 octobre ; 9h-17h du 26 octobre au 18 décembre ; 9h-18h du 19 décembre au 3 janvier 2027 (fermeture à 16h les 24 et 31 décembre)
+    2026-12-25 | h-18h du 19 décembre au 3 janvier 2027 (fermeture à 16h les 24 et 31 décembre) ; fermé le 25 décembre 2026. Jardins et billetterie ferment 30 minu
+== fiches/activite-chateau-chaumont-sur-loire-41.njk
+    2026-12-31 | mbre 2026) : plein tarif 21 €, réduit 13 €, enfant 6-11 ans 6 €. Basse saison (2 novembre-31 décembre 2026 et 2 janvier-21 avril) : 16 €, 9 € et 4
+== fiches/activite-chateau-ferte-saint-aubin-45.njk
+    2026-12-30 | e tourisme annonce aussi des ouvertures de 14h à 18h les 5, 12 et 13 décembre et du 26 au 30 décembre 2026, pour Noël au château. Les animations c
+== fiches/activite-chateau-maintenon-28.njk
+    2026-12-25 | Horaires"     value: "Horaires de la saison suivante : voir le site du château ; fermé le 25 décembre 2026 et le 1er janvier 2027"   - icon: "i-eu
+    2027-01-01 | oraires de la saison suivante : voir le site du château ; fermé le 25 décembre 2026 et le 1er janvier 2027"   - icon: "i-euro"     label: "Tarifs"
+== fiches/activite-chateau-royal-amboise-37.njk
+    2026-12-31 | Ouverture"     value: "Ouvert toute l'année sauf les 1er janvier et 25 décembre. Du 19 au 31 décembre 2026 : 9 h-17 h. Horaires de la billetterie
+    2026-12-31 | 7 ans. Le château est ouvert toute l'année, sauf les 1er janvier et 25 décembre. Du 19 au 31 décembre 2026, la billetterie ouvre de 9h à 17h ; le
+== fiches/activite-chateau-turenne.njk
+    2027-01-03 | res"     value: "Saison 2026 terminée le 11 novembre ; réouverture du 19 décembre 2026 au 3 janvier 2027 (animations de Noël). 3 avril-3 juillet
+    2027-01-03 | p>La saison 2026 s'est terminée le 11 novembre ; le château rouvre du 19 décembre 2026 au 3 janvier 2027 pour Noël. L'entrée adulte coûte 8,40 €
+== fiches/activite-chateau-valencay-36.njk
+    2027-01-03 | label: "Ouverture 2026"     value: "Tous les jours de 10 h à 18 h du 28 mars 2026 au 3 janvier 2027 (parc jusqu'à 19 h en juillet-août ; dé
+    2027-01-03 | t) ou 5 € (enfants de 4 à 6 ans). Le domaine est ouvert tous les jours du 28 mars 2026 au 3 janvier 2027 : de 10 h à 18 h de mars à novembre, av
+== fiches/activite-cherveux-agility-education-canine-cherveux-79.njk
+    2026-12-26 | chemin du Chevalleret : suis l'adresse du club. Le club annonce une fermeture les samedis 26 décembre 2026 et 2 janvier 2027 et une assemblée géné
+    2027-01-02 | t : suis l'adresse du club. Le club annonce une fermeture les samedis 26 décembre 2026 et 2 janvier 2027 et une assemblée générale le 9 janvier
+== fiches/activite-club-canin-bischheim-67.njk
+    2027-01-06 | clock"     label: "Fermeture"     value: "Fermeture de fin d'année du 18 décembre 2026 au 6 janvier 2027" bodyHtml: |   <section class="wrap fic
+    2027-01-06 | mulaire de renouvellement également disponible). Le club est fermé du 18 décembre 2026 au 6 janvier 2027.       À vérifier avant
+== fiches/activite-club-canin-de-la-heve-le-havre-76.njk
+    2027-01-09 | e prend plus d'inscription pour 2026. Les prochaines inscriptions auront lieu à partir du 9 janvier 2027, uniquement pour les chiens de moins de
+    2027-01-09 | Cours complets en 2026 ; inscriptions à partir du 9 janvier 2027, chiens de moins de 12 mois, petites ra
+== fiches/activite-cyno-club-pictave-fontaine-le-comte-86.njk
+    2026-12-31 | - icon: "i-euro"     label: "Adhésion"     value: "Adhésion 2026 valable du 01/09/2025 au 31/12/2026 ; montant non lu sur les documents du c
+== fiches/activite-education-canine-dardaillon-lunel-viel-34.njk
+    2027-01-06 | ue: "Reprise début septembre ; fermeture de fin d'année du samedi 19 décembre au mercredi 6 janvier 2027"   - icon: "i-alert"     label: "Terrai
+== fiches/activite-fontaines-petrifiantes-saint-nectaire.njk
+    2026-12-31 | value: "Sans réservation. Visite libre d'environ 1 h. Ouvert tous les jours du 19 au 31 décembre 2026 (fermé le 25). En juillet-août : visite
+    2026-12-31 | Les horaires changent avec la saison : le site est ouvert tous les jours du 19 au 31 décembre 2026 (fermé le 25).       <div class="ca
+== fiches/activite-fromagerie-duroux-salers.njk
+    2026-12-31 | clock"     label: "Horaires"     value: "Du lundi au samedi, 9h-12h30 et 14h-18h jusqu'au 31/12/2026 (office de tourisme) ; 9h-18h30 sans in
+    2026-12-31 | risme, la boutique est ouverte du lundi au samedi, de 9h à 12h30 et de 14h à 18h jusqu'au 31 décembre 2026, fermée les jours fériés ; le site de l
+== fiches/activite-golf-public-cabourg-14.njk
+    2026-12-24 | "i-clock"     label: "Ouverture"     value: "Tous les jours de 9h à 18h du 1er janvier au 24 décembre 2026, puis du 26 au 31 décembre 2026 (fermé
+    2026-12-31 | value: "Tous les jours de 9h à 18h du 1er janvier au 24 décembre 2026, puis du 26 au 31 décembre 2026 (fermé le 25 décembre) ; pas de réserva
+== fiches/activite-grotte-chauvet-2-ardeche.njk
+    2027-01-03 | ffices de tourisme de l'Ardèche, le site est ouvert tous les jours du 19 décembre 2026 au 3 janvier 2027 de 10h30 à 19h (24 décembre : 10h30-16h
+== fiches/activite-grottes-cornadore-saint-nectaire-63.njk
+    2027-01-03 | "i-clock"     label: "Calendrier (office de tourisme)"     value: "Du 19 décembre 2026 au 3 janvier 2027 et du 6 février au 2 juillet 2027 : tou
+== fiches/activite-jardin-arquebuse-dijon.njk
+    2027-01-03 | vembre, 25 décembre) ; l'exposition « Vivants ! Une aventure collective » y dure jusqu'au 3 janvier 2027. Si l'un de vous visite le muséum, l'au
+== fiches/activite-jardin-villa-perrusson-ecuisses.njk
+    2027-01-03 | ous"   - icon: "i-clock"     label: "Horaires 2026"     value: "Ouvert du 4 avril 2026 au 3 janvier 2027 : mercredi-dimanche 14h-18h d'avril à j
+    2027-01-03 | villa et jardin, dure environ 1h30.       La villa est ouverte du 4 avril 2026 au 3 janvier 2027 : du mercredi au dimanche de 14h à 18h
+== fiches/activite-jardins-chateau-villandry-37.njk
+    2026-12-25 | 47 50 02 09.       Les jardins sont ouverts tous les jours, toute l'année, sauf le 25 décembre 2026. Le château, lui, est ouvert du 7 févri
+    2027-01-03 | Le château, lui, est ouvert du 7 février au 11 novembre 2026, puis du 28 novembre 2026 au 3 janvier 2027 : il est donc fermé du 12 au 27 novembr
+== fiches/activite-le-doogo-club-ingersheim-68.njk
+    2027-01-03 | - icon: "i-clock"     label: "Fermetures et événements 2027"     value: "Fermé jusqu'au 3 janvier 2027, puis du 14 au 20 juin, du 30 août au 5
+    2027-01-03 | par écrit uniquement.            Fermé jusqu'au 3 janvier 2027 inclus.           <use hr
+== fiches/activite-maison-jean-ferrat-antraigues.njk
+    2026-12-31 | s moins de 18 ans)"   - icon: "i-clock"     label: "Horaires"     value: "Du 9 février au 31 décembre 2026 : en février 10h-12h et 14h-17h ; de ma
+== fiches/activite-memorial-verdun-55.njk
+    2026-12-31 | -Douaumont"   - icon: "i-clock"     label: "Horaires 2026"     value: "Du 21 septembre au 31 décembre 2026 : tous les jours 9h30-17h30 ; Mémorial
+    2026-12-25 | ovembre 2026 (les forts de Douaumont et de Vaux restent ouverts) ; sites fermés les 24 et 25 décembre 2026 et le 1er janvier 2027"   - icon: "i-ph
+== fiches/activite-musee-archeologique-gergovie.njk
+    2027-01-03 | 'intérieur, sauf chiens-guides ; plateau extérieur en laisse. Adulte 9 €, saison jusqu'au 3/01/2027." ogImage: "https://images.unsplash.com
+    2027-01-03 | e"   - icon: "i-clock"     label: "Horaires 2026"     value: "Saison du 7 février 2026 au 3 janvier 2027. Hors vacances scolaires : mercredi, sa
+== fiches/activite-musee-ceramique-lezoux.njk
+    2026-12-31 | irmer à l'accueil. L'exposition « Satyres, sérieux s'abstenir ! » se tient du 1er juin au 31 décembre 2026. Comptez environ 1h30 de visite.
+== fiches/activite-musee-crozatier-puy-en-velay.njk
+    2027-01-03 | ay. D'après Le Puy-en-Velay Tourisme, il est ouvert tous les jours du 19 décembre 2026 au 3 janvier 2027, de 10h à 12h30 et de 14h à 18h ; il es
+== fiches/activite-nougaterie-pont-arc.njk
+    2027-01-03 | pied.       Horaires publiés par les offices de tourisme : du 28 septembre 2026 au 3 janvier 2027, du lundi au samedi de 9h30 à 12h et de
+    2027-01-10 | et de 14h30 à 18h (fermé le dimanche, fermeture possible certains lundis) ; fermé du 4 au 10 janvier 2027 ; du 11 janvier au 4 avril 2027, tous l
+== fiches/activite-panoramique-des-domes-orcines.njk
+    2027-01-04 | tous les jours de 9 h à 19 h. Pendant les vacances de fin d'année (du 19 décembre 2026 au 4 janvier 2027), l'office de tourisme annonce des dépa
+== fiches/activite-parc-animalier-loups-chabrieres-gueret-23.njk
+    2027-01-03 | 30-18h du 11/03 au 1/04 et du 2/09 au 14/10, 10h-18h du 6/05 au 1/07 ; Noël : du 19/12 au 3/01/2027, 13h30-17h (sauf 24, 25, 31/12 et 1/01)
+== fiches/activite-parc-boutissaint-treigny-89.njk
+    2026-12-31 | terminée le 1er novembre ; ouvertures d'hiver annoncées par l'office de tourisme : 26 au 31/12/2026 (10h-17h), 2-3/01/2027 et 13 au 21/02/2
+    2027-01-03 | e ; ouvertures d'hiver annoncées par l'office de tourisme : 26 au 31/12/2026 (10h-17h), 2-3/01/2027 et 13 au 21/02/2027"   - icon: "i-globe
+== fiches/activite-pole-canin-cestas.njk
+    2026-12-31 | créneau. Agility : 10 € les 30 min, 15 € l'heure. Privatisation d'un parc : 35 € jusqu'au 31/12/2026, puis 50 €"   - icon: "i-phone"     lab
+    2026-12-31 | n parc peut être privatisé, par exemple pour un chien craintif ou réactif : 35 € jusqu'au 31 décembre 2026, puis 50 €, un chien inclus et 5 € par
+== fiches/activite-pont-saint-benezet-avignon.njk
+    2027-01-03 | 1er mars au 1er novembre, 10h-17h du 2 novembre au 18 décembre, 10h-18h du 19 décembre au 3 janvier 2027 ; dernier accès 30 minutes avant la fer
+== fiches/activite-puy-de-dome-chemin-chevres.njk
+    2027-01-04 | tre qui détient un abonnement. Seuls les chiens sont admis à bord. Du 19 décembre 2026 au 4 janvier 2027, le train circule tous les jours de 10h
+== fiches/activite-quai-cyrano-espace-vin-bergerac-24.njk
+    2026-12-31 | s Récollets, ainsi qu'une Micro-Folie ouverte du mercredi au samedi de 14h à 18h jusqu'au 31 décembre 2026. La règle pour les chiens n'y est pas p
+== fiches/activite-ranch-mene-grimaud.njk
+    2026-12-31 | let au 15/09, du mardi au samedi soir (19h-22h) ; l'office de tourisme donne, du 14/09 au 31/12/2026, mardi-vendredi 19h-21h, samedi 12h-14h
+== fiches/activite-remontees-mecaniques-chalmazel.njk
+    2027-01-03 | /p>       La fiche de la Maison du Tourisme indique une période du 19 décembre 2026 au 3 janvier 2027, de 9h15 à 17h, sous réserve d'enneigem
+== fiches/activite-tour-des-fromages-cluny-71.njk
+    2026-12-24 | au 23 décembre 2026, elle ouvre de 9h30 à 12h30 et de 14h à 17h, fermée le dimanche ; du 24 décembre 2026 au 3 janvier 2027, mêmes heures, mais f
+    2027-01-03 | , elle ouvre de 9h30 à 12h30 et de 14h à 17h, fermée le dimanche ; du 24 décembre 2026 au 3 janvier 2027, mêmes heures, mais fermée le jeudi, le
+== fiches/activite-we-can-dog-it-les-mesneux-51.njk
+    2026-12-27 | ental. Le planning se consulte dans l'agenda du site, qui affichait des créneaux du 21 au 27 décembre 2026. Certaines séances, comme le nosework e
+== fiches/activite-will-to-go-72-le-mans.njk
+    2027-01-07 | que vague, premier départ à 9h45 ; l'inscription coûte 8 € et les inscriptions ferment le 7 janvier 2027.       Conditions de la FFSLC po
+== fiches/auberge-du-lac-saint-marcel-les-annonay.njk
+    2026-12-31 | 3 h 30 et de 19 h 30 à 21 h, fermé le lundi et le mardi, pour la période du 15 octobre au 31 décembre 2026 ; les horaires changent selon la saison
+== fiches/balade-bois-de-lasserre-montauban.njk
+    2026-12-31 | - icon: "i-clock"     label: "Accès"     value: "Ouvert tous les jours du 1er janvier au 31 décembre 2026 ; gratuit"   - icon: "i-parking"     la
+== fiches/balade-cap-camarat-ramatuelle.njk
+    2026-12-29 | hone ; en hiver, les visites sont proposées le samedi, à 14 h et à 15 h, du 20 octobre au 29 décembre 2026. L'office ne publie pas de règle pour l
+== fiches/balade-chateau-breze-49.njk
+    2027-01-03 | Amiral de Maillé-Brézé, face au n° 27) ; tél. 02 41 51 60 15. Ouvert du 7 février 2026 au 3 janvier 2027"   - icon: "i-leash"     label: "Chien
+    2027-01-03 | /p>        Horaires et accès       Le château est ouvert du 7 février 2026 au 3 janvier 2027. Horaires publiés : 10h à 13h et 14h à
+== fiches/balade-chateau-parc-dampierre-78.njk
+    2027-01-03 | e officiel)"   - icon: "i-clock"     label: "Horaires"     value: "Du 19 décembre 2026 au 3 janvier 2027 : 10 h-18 h tous les jours, fermé le 25
+    2027-01-03 | du domaine est gratuit.       Pendant les vacances de Noël, du 19 décembre 2026 au 3 janvier 2027, il ouvre tous les jours de 10 h à 18 h
+== fiches/balade-combleux-45.njk
+    2026-12-31 | : balade des mariniers (4,2 km) entre canal et Loire. Halage fermé par endroits jusqu'au 31/12/2026 ; laisse imposée au Parc de Loire." ogI
+    2026-12-31 | al d'Orléans et Loire : balade des mariniers (4,2 km). Halage fermé par endroits jusqu'au 31/12/2026. Laisse au Parc de Loire." cardPictos:
+== fiches/balade-etang-eveque-sarrebourg-57.njk
+    2026-12-31 | surveillance a pris fin le 26 août. Pêche interdite sur l'ensemble du plan d'eau jusqu'au 31 décembre 2026. Camping, barbecues et feux interdits"
+    2026-12-31 | e est strictement interdite. La pêche est interdite sur l'ensemble du plan d'eau jusqu'au 31 décembre 2026, pour préserver l'étang. En été, la zon
+== fiches/balade-foret-othe-89.njk
+    2026-12-29 | c du 15 septembre au 1er mars, période de chasse (fiches de l'office et réponse écrite du 29/12/2026). La plupart des randonnées balisées de
+== fiches/balade-foret-saou-boucle-clos-26.njk
+    2027-01-11 | la Motte – Passage de Picourère). Chasse en battue les mardis et samedis du 12/09/2026 au 11/01/2027"   - icon: "i-sun"     label: "Ombre"
+    2027-01-11 | in, des chasses en battue ont lieu en forêt les mardis et samedis du 12 septembre 2026 au 11 janvier 2027 : prévois un chien bien visible.
+== fiches/balade-halte-nautique-saint-jean-de-losne.njk
+    2026-12-31 | s vélos, garde ton chien près de toi.       La halte est ouverte du 1er janvier au 31 décembre 2026 (fiche officielle) et accepte les carte
+== fiches/balade-jardin-des-plantes-capellans-saint-cyprien-66.njk
+    2026-12-25 | les jours de grand vent, et l'office de tourisme annonce aussi une fermeture le vendredi 25 décembre 2026 et le vendredi 1er janvier 2027.
+    2027-01-01 | ffice de tourisme annonce aussi une fermeture le vendredi 25 décembre 2026 et le vendredi 1er janvier 2027.       Si tu voyages avec ton ch
+== fiches/balade-parc-de-la-prade-saint-cyprien-66.njk
+    2026-12-31 | ille, créé avec le club canin ; ouvert tous les jours de 8h à 18h du 1er novembre 2025 au 31 décembre 2026"   - icon: "i-drop"     label: "Équipem
+    2026-12-31 | accès libre ; l'office la dit ouverte tous les jours de 8h à 18h du 1er novembre 2025 au 31 décembre 2026, les horaires 2027 n'étant pas encore p
+== fiches/balade-parc-louis-philippe-dreux-28.njk
+    2026-12-31 | es et tarif"     value: "Gratuit ; visites libres, tous les jours de 9h à 21h du 01/01 au 31/12/2026 (office de tourisme)"   - icon: "i-walk
+== fiches/balade-parc-saint-nicolas-angers-49.njk
+    2026-12-31 | année (Angers Loire Métropole) ; Destination Angers affiche 8 h à 18 h du 1er novembre au 31 décembre 2026. « En cas de vent fort (supérieur à 70k
+== fiches/balade-parc-themericourt-95.njk
+    2026-12-24 | i au vendredi 9h-18h ; en décembre, fermé les week-ends du 14 au 23/12 et complètement du 24/12/2026 au 03/01/2027 ; week-ends et jours féri
+    2027-01-03 | 9h-18h ; en décembre, fermé les week-ends du 14 au 23/12 et complètement du 24/12/2026 au 03/01/2027 ; week-ends et jours fériés 14h-18h le
+== fiches/balade-phare-chassiron-saint-denis-oleron.njk
+    2026-12-31 | nseillée"   - icon: "i-clock"     label: "Horaires du phare"     value: "Du 3 novembre au 31 décembre 2026 : tous les jours de 10h30 à 17h, derniè
+    2026-12-25 | au 31 décembre 2026 : tous les jours de 10h30 à 17h, dernière montée à 16h30 ; fermé les 25 décembre 2026 et 1er janvier 2027 (mairie de Saint-De
+== fiches/balade-remblai-port-sables-olonne-85.njk
+    2027-01-10 | ans la ville ; réservée aux piétons les dimanches et jours fériés de 12 h à 18 h jusqu'au 10 janvier 2027 ; calendrier de l'été 2027 non publié (
+    2027-01-10 | jours fériés, le Remblai est réservé aux piétons : de 12 h à 18 h du 1er novembre 2026 au 10 janvier 2027, (calendrier 2026 de l'office de touris
+== fiches/balade-roche-solutre-71.njk
+    2027-01-01 | re de 11h à 17h pendant les vacances de fin d'année, sauf les 24, 25 et 31 décembre et le 1er janvier 2027. Tarif adulte de 6 € (3 € pour les 6-17
+== fiches/balade-sentier-ocres-roussillon.njk
+    2026-12-31 | chiens admis en laisse, entrée 3,50 € par adulte, 350 marches, horaires du 16 novembre au 31 décembre 2026 : 11h-16h." ogImage: "https://images.un
+== fiches/balade-village-la-brigue.njk
+    2026-12-31 | Brigue (place Saint-Martin) est également indiqué « animaux acceptés » ; du 19 octobre au 31 décembre 2026 il est ouvert du lundi au mercredi et l
+== fiches/belle-ile-en-mer-traversee-plages-56.njk
+    2027-01-03 | nu en laisse. Pour BreizhGo Océane, la grille tarifaire de la compagnie (valable jusqu'au 3 janvier 2027) indique 6,80 € l'aller-retour pour un
+== fiches/bistrot-du-balto-loches-37.njk
+    2026-12-31 | en laisse.        Horaires       Selon l'office de tourisme, du 07/01 au 31/12/2026 : du lundi au samedi de 7h à 20h, fermé
+== fiches/camping-brise-camargue-saintes-maries.njk
+    2027-01-03 | label: "Ouverture"     value: "Du 6 février au 12 novembre 2026, du 18 décembre 2026 au 3 janvier 2027, puis du 26 mars au 12 novembre 2027" b
+== fiches/camping-ceyreste.njk
+    2027-01-02 | uit en locatif"   - icon: "i-check"     label: "Ouverture"     value: "Du 3 avril 2026 au 2 janvier 2027 (site officiel)" bodyHtml: |   <section
+    2027-01-02 | sorti du camping pour ses besoins.       Le camping est ouvert du 3 avril 2026 au 2 janvier 2027. Le terrain est vallonné. Le camping co
+== fiches/camping-escale-occitane-alzonne.njk
+    2026-12-31 | ié par le camping)"   - icon: "i-check"     label: "Ouverture"     value: "Du 1er mars au 31 décembre 2026 (Aude Tourisme et page officielle du ca
+== fiches/camping-la-civelle-capbreton.njk
+    2026-12-31 | vane ou camping-car (218 pour les mobil-homes). Son site l'annonce ouvert du 2 février au 31 décembre 2026, alors que la fiche de l'office de tour
+== fiches/camping-montaigu-plage.njk
+    2027-01-02 | s, île du Nid'O)"   - icon: "i-clock"     label: "Ouverture"     value: "Du 01/04/2026 au 02/01/2027, tous les jours (Tarn-et-Garonne Touris
+    2027-01-02 | ur : 3 € du 01/04 au 26/06, 4 € du 27/06 au 28/08, 3 € du 29/08 au 30/10, 2 € du 31/10 au 02/01/2027"   - icon: "i-phone"     label: "Téléph
+== fiches/camping-plage-damgan-56.njk
+    2027-01-02 | à confirmer"   - icon: "i-clock"     label: "Ouverture"     value: "Fermeture annoncée le 2 janvier 2027, camping fermé du 22 au 28 décembre (ba
+    2027-01-02 | v>        Saison et pratique       Le bandeau du site annonce la fermeture au 2 janvier 2027, avec une fermeture entre le 22 et le 2
+== fiches/camping-presquile-crozon.njk
+    2027-01-01 | abel: "Ouverture"     value: "Du 17/04 au 30/09/2027 ; réservations 2027 possibles dès le 1er janvier 2027"   - icon: "i-alert"     label: "Restri
+    2027-01-01 | camping annonce une ouverture du 17/04 au 30/09/2027, avec réservations possibles dès le 1er janvier 2027. Réception ouverte de 8h à 12h30 et de
+== fiches/camping-val-saint-jean-mauriac.njk
+    2027-01-03 | officiel annonce 140 emplacements, un terrain ombragé, et une ouverture du 9 mars 2026 au 3 janvier 2027.        Les chiens au Val Saint
+== fiches/cascade-sillans.njk
+    2026-12-31 | des travaux d'aménagement censés se terminer le 1er juin 2026 et des horaires du 27/07 au 31/12/2026 : confirme l'ouverture et l'accès avant
+== fiches/castor-bellux-dinard-35.njk
+    2026-12-31 | restaurant ferme le mardi et le mercredi du 1er janvier au 30 juin et du 1er septembre au 31 décembre 2026 (ouvert du jeudi au lundi) ; en juillet
+== fiches/chambre-hotes-vigneraie-fuisse.njk
+    2027-01-08 | 98 et 110 € la nuit pour deux personnes, petit-déjeuner compris (tarifs du 10/01/2026 au 08/01/2027). L'établissement ouvre toute l'année e
+== fiches/chambres-hotes-la-maison-de-marie-doussard.njk
+    2027-01-08 | ite)"   - icon: "i-clock"     label: "Ouverture"     value: "Fermée du 27 octobre 2026 au 8 janvier 2027 (annonce en page d'accueil du site) ; r
+    2027-01-08 | #i-alert"/> Dates d'ouverture : le site annonce une fermeture du 27 octobre 2026 au 8 janvier 2027 ; demande les dates exactes avant de ré
+== fiches/chambres-hotes-lasbourdettes-bourg-de-visa.njk
+    2027-01-03 | ref="#i-alert"/> Dates d'ouverture : l'office de tourisme indique du 8 juin 2026 au 3 janvier 2027, la mairie « toute l'année » ; accueil
+== fiches/chez-terrassier-negrepelisse.njk
+    2026-12-31 | es vendredis et dimanches soirs. Logis Hôtels annonce pour l'hôtel une fermeture du 21 au 31 décembre 2026 et du 1er au 13 janvier 2027, puis du 1
+== fiches/dogsitter-antibesdogz-antibes.njk
+    2027-01-10 | "Joignable"     value: "Lun-ven 9h-18h, sam-dim 10h-18h ; pension fermée du 19/12/2026 au 10/01/2027"   - icon: "i-pin"     label: "Adresse"
+    2027-01-10 | erver par email ou par téléphone. Attention, la pension est fermée du 19 décembre 2026 au 10 janvier 2027 inclus.       Conditions d'admi
+== fiches/dogsitter-chenil-de-la-rochette-vaunaveys-la-rochette.njk
+    2027-01-01 | p>        Ce qu'il faut savoir avant d'y aller       Tarifs 2027 (à partir du 1er janvier 2027) : 19 € par jour pour un chien de 10 kg
+    2027-01-03 | te saison (du 1er juillet au 31 août et, pour la période en cours, du 18 décembre 2026 au 3 janvier 2027), compte 1 € de plus par jour. Deux chi
+== fiches/dogsitter-chenil-kermestr-le-trevoux-29.njk
+    2026-12-31 | strict. Le chenil est fermé le jeudi, le dimanche et les jours fériés (dont les 24, 25 et 31 décembre 2026), et annonce ses congés 2027 : du 2 au
+== fiches/dogsitter-creche-de-theodore-grimaud-83.njk
+    2026-12-27 | -link"/> La Crèche de Théodore, réponse écrite à Coco Explore, message Instagram du 27/12/2026 (ouverte depuis mars 2026, accueil en p
+    2026-12-27 | , garde de chiens, Var 83 », certifiée ACACED, Golfe de Saint-Tropez/Grimaud), capture du 27/12/2026                       <
+== fiches/dogsitter-dog-valley-saint-cheron-91.njk
+    2027-01-01 | Chéron (Essonne)"   - icon: "i-euro"     label: "Tarifs"     value: "Pension, à partir du 1er janvier 2027 : 135 € la première nuit, puis 105 € la
+    2026-12-31 | € la nuit, tout inclus (suite, installations, nourriture, transport) ; 95 €/nuit jusqu'au 31 décembre 2026. Garderie « Journée Signature » : 95 €
+== fiches/dogsitter-parc-de-lorval-villethierry.njk
+    2026-12-31 | ller       Les tarifs publiés sur le site parcdelorval.com sont valables jusqu'au 31 décembre 2026 : 14,50 € la nuit pour un chien seul, 2
+    2026-12-31 | Tarifs publiés, valables jusqu'au 31/12/2026.           <use href="#i-
+== fiches/dogsitter-pension-canine-du-leman-perrignier.njk
+    2026-12-25 | res).       La pension annonce aussi ses fermetures : les 1er et 11 novembre et le 25 décembre 2026, le 1er janvier 2027, puis des vacances
+    2027-01-01 | pension annonce aussi ses fermetures : les 1er et 11 novembre et le 25 décembre 2026, le 1er janvier 2027, puis des vacances du 23 janvier au 5 f
+== fiches/dogsitter-pension-sables-vouzeron-18.njk
+    2027-01-03 | n des deux est très grand ou catégorisé. Une majoration s'applique du 19 décembre 2026 au 3 janvier 2027 et du 16 juillet au 23 août 2027 ; les
+== fiches/dogsitter-pignada-des-poilus-saint-yaguen.njk
+    2027-01-03 | rif standard, 25 € pour un chien de catégorie 2 ; en haute saison (du 18 décembre 2026 au 3 janvier 2027, puis du 1er juillet au 31 août 2027),
+    2026-12-26 | vec des jours de fermeture annoncés (par exemple les 8, 9 et 10 novembre 2026 et du 24 au 26 décembre 2026). Vérifie les dates avant de réserver,
+== fiches/dogsitter-poilus-et-compagnie-coulon.njk
+    2026-12-27 | gmail.com pour caler la pré-visite gratuite. Sa page contact annonce une absence du 24 au 27/12/2026 inclus.        Aux alentours<
+== fiches/dogsitter-transpattes-puylaurens.njk
+    2026-12-28 | pour toute la garde, et les coordonnées de ton vétérinaire. Le site annonce des congés du 28/12/2026 au 03/01/2027.           <a
+    2027-01-03 | garde, et les coordonnées de ton vétérinaire. Le site annonce des congés du 28/12/2026 au 03/01/2027.                  <d
+== fiches/dogwash-animalis-publier.njk
+    2027-01-01 | à 19h, le samedi de 10h à 19h30, et fermé le dimanche. Il annonce aussi une fermeture le 1er janvier 2027.       Sur place :</stro
+== fiches/dogwash-animalis-sainte-genevieve-des-bois-91.njk
+    2026-12-24 | - icon: "i-clock"     label: "Horaires du magasin"     value: "Tous les jours 10h-19h30 ; 24/12/2026 : 10h-17h30 ; fermé le 25/12/2026"   -
+    2026-12-25 | ires du magasin"     value: "Tous les jours 10h-19h30 ; 24/12/2026 : 10h-17h30 ; fermé le 25/12/2026"   - icon: "i-euro"     label: "Tarif"
+== fiches/dogwash-binoome-arcachon.njk
+    2026-12-31 | ss'in annonce une friandise de mastication offerte à la première visite au shop, jusqu'au 31 décembre 2026.       Infos pratiques
+== fiches/dogwash-eco-dog-orange-84.njk
+    2027-01-03 | edi 9h-17h30, samedi 10h-16h un samedi sur deux, jeudi fermé ; fermeture du 23/12/2026 au 03/01/2027 inclus"   - icon: "i-drop"     label: "
+    2027-01-03 | era ouvert du lundi au samedi, de 9h à 17h ou 17h30. Il sera fermé du 23 décembre 2026 au 3 janvier 2027 inclus.        Tarif
+== fiches/dogwash-jardiland-vernouillet-78.njk
+    2026-12-31 | value: "Lundi-samedi 10h-19h, dimanche 10h-13h et 14h30-19h ; fermeture à 16h45 les 24 et 31/12/2026" bodyHtml: |   <section class="wrap fic
+    2026-12-31 | h30 à 19h. Une fermeture exceptionnelle à 16h45 est annoncée pour le jeudi 24 et le jeudi 31 décembre 2026, ce qui concerne les réveillons de fin
+== fiches/dogwash-teddy-wash-marseille.njk
+    2026-12-26 | ash (adresse, horaires, tarif, paiement, programmes, fidélité, déménagement), captures du 26/12/2026           <use href="#i-l
+== fiches/dogwash-washme-grasse-06.njk
+    2026-12-31 | medi de 8 h 30 à 20 h, le dimanche de 9 h à 12 h 45 (ouverture exceptionnelle le 24 et le 31 décembre 2026 jusqu'à 18 h 30, fermeture le 25 décemb
+== fiches/dogwash-washme-pont-saint-esprit-30.njk
+    2026-12-25 | du lundi au samedi et de 8 h à 12 h 45 le dimanche (fermeture exceptionnelle le vendredi 25 décembre 2026) ; sa station-service est ouverte 24 h/
+== fiches/frioul-marseille.njk
+    2026-12-31 | réduit possible en cas de mauvais temps et des horaires d'hiver publiés du 17 octobre au 31 décembre 2026 : vérifie la grille avant de partir.</p
+== fiches/gite-la-grange-du-rouyre-realmont.njk
+    2027-01-08 | communes aux deux gîtes. Il est classé 3 étoiles et 3 épis et ouvert du 3 janvier 2026 au 8 janvier 2027 ; Tarn Tourisme indique de 560 € à 1 19
+== fiches/gite-le-tilleul-de-vaour.njk
+    2027-01-09 | €, le linge de toilette à 3 € par personne et les draps du lit double à 8 € la paire. Du 09/01/2027 au 07/01/2028, la semaine est affichée
+== fiches/gite-les-blanquets-rabastens.njk
+    2027-01-09 | nt interdites.       La semaine est affichée de 1 050 € à 1 575 € en 2026 comme du 09/01/2027 au 07/01/2028. Le ménage final est indi
+== fiches/hebergement-abbaye-alspach-kientzheim-68.njk
+    2027-01-02 | l: "Type"     value: "Hôtel 3 étoiles, 31 chambres dont 4 suites, ouvert du 15/03/2026 au 02/01/2027 selon l'office de tourisme (le site de
+    2027-01-02 | els de début janvier à mi-mars, alors que l'office indique une ouverture du 15/03/2026 au 02/01/2027 : vérifie les dates avant de réserver.<
+== fiches/hebergement-aire-camping-car-bonne-terrasse-ramatuelle.njk
+    2026-12-31 | acements, animaux acceptés uniquement en laisse, plage à moins de 300 m. Ouverte jusqu'au 31/12/2026." ogImage: "https://images.unsplash.com
+    2026-12-31 | r incluse"   - icon: "i-clock"     label: "Ouverture"     value: "Ouverte 24h/24 jusqu'au 31/12/2026 (la fermeture exceptionnelle du 16 au 2
+== fiches/hebergement-bon-abri-sanary.njk
+    2026-12-31 | et par personne"   - icon: "i-clock"     label: "Ouverture"     value: "Du 1er février au 31 décembre 2026, tous les jours" bodyHtml: |   <section
+== fiches/hebergement-callunes-annot.njk
+    2026-12-31 | les jours du 28 mars au 20 septembre, du 25 septembre au 8 novembre et du 16 novembre au 31 décembre 2026 : il est donc fermé quelques jours à la
+== fiches/hebergement-camping-kaysersberg-68.njk
+    2026-12-31 | inée ; 2027 à confirmer) ; l'office et la Route des Vins annoncent une ouverture jusqu'au 31/12/2026 (marché de Noël, accueil des camping-ca
+    2026-12-31 | e du 01/04 au 04/10/2026 ; l'office et la Route des Vins parlent d'une ouverture jusqu'au 31/12/2026 : saison 2026 en partie terminée, 2027
+== fiches/hebergement-camping-riquewihr-68.njk
+    2027-01-02 | abel: "Ouverture"     value: "Du 1er avril au 1er novembre 2026 et du 27 novembre 2026 au 2 janvier 2027 ; réception 8h-12h et 13h30-19h30 (avri
+    2027-01-02 | de 30 jours avant l'arrivée (acompte de 100 %). Le camping rouvre du 27 novembre 2026 au 2 janvier 2027, pendant les marchés de Noël.
+== fiches/hebergement-cerise-grand-hotel-plage-royan.njk
+    2026-12-31 | rtir de 14h30, départ avant 11h (site officiel CERISE). Ouvert tous les jours du 01/01 au 31/12/2026 selon l'office de tourisme"   - icon: "
+== fiches/hebergement-chateau-rose-grimaud.njk
+    2026-12-31 | le parking et la climatisation, et annonce l'hôtel ouvert tous les jours du 13 février au 31 décembre 2026.        Ce qu'il faut savoir av
+== fiches/hebergement-chene-vert-bollene.njk
+    2026-12-25 | 0 à 21h d'après Logis Hotels. L'office de tourisme annonce l'hôtel ouvert du 6 janvier au 25 décembre 2026.       Le cons
+== fiches/hebergement-cit-hotel-stimotel-agen.njk
+    2026-12-31 | nt de réserver : la fiche Logis Hotels annonce une fermeture de l'hôtel du 19 au 31 décembre 2026 et du 21 au 31 décembre 2027 ; confirme
+    2026-12-31 | 7 31 23.            Fermeture annoncée du 19 au 31 décembre 2026 par la fiche Logis Hotels.
+== fiches/hebergement-city-residence-avignon.njk
+    2026-12-31 | con: "i-euro"     label: "Tarif"     value: "À partir de 45 € la nuitée (du 01/11/2025 au 31/12/2026, d'après l'office)"   - icon: "i-parkin
+== fiches/hebergement-cleida-plampinet-nevache.njk
+    2026-12-27 | la réservation)"   - icon: "i-alert"     label: "Ouverture"     value: "Saisonnière : du 27 décembre 2026 au 4 avril 2027 et du 11 juin au 26 sep
+    2026-12-27 | u non).       L'ouverture est saisonnière. La fiche régionale du tourisme donne du 27 décembre 2026 au 4 avril 2027 et du 11 juin au 26 sep
+== fiches/hebergement-clos-de-la-vouge-vougeot.njk
+    2026-12-31 | jeuner est servi de 7h30 à 10h. Logis Hôtels annonce une fermeture de l'hôtel du 21/12 au 31/12/2026.       Le cons
+== fiches/hebergement-clos-des-vignes-ramatuelle.njk
+    2026-12-31 | groupe), tarif de 149 à 389 € la nuit petit-déjeuner compris, ouverture annoncée jusqu'au 31 décembre 2026, à confirmer pour 2027. Le logement est
+== fiches/hebergement-domaine-bellevue-neufmoutiers-77.njk
+    2027-01-01 | n. Le restaurant sera fermé le soir du 24 décembre et toute la journée des 25 décembre et 1er janvier 2027.       Le cons
+== fiches/hebergement-domaine-de-venascle-moustiers-sainte-marie.njk
+    2026-12-31 | ture"     value: "Du 1er mai au 30 octobre 2026 d'après la fiche du Parc ; du 15 avril au 31 décembre 2026 d'après l'office de tourisme de Moustie
+== fiches/hebergement-domaine-mer-hyeres.njk
+    2027-01-03 | vée, boulodrome"   - icon: "i-clock"     label: "Fermeture"     value: "Fermé à partir du 3 janvier 2027, réouverture début mars 2027 (date exac
+    2027-01-03 | oire d'après les mêmes conditions de vente.       Le Domaine est fermé à partir du 3 janvier 2027 et rouvre début mars ; la date exacte d
+== fiches/hebergement-eden-lac-savines-le-lac.njk
+    2026-12-31 | mbre à début février. La fiche de l'hôtel sur Logis Hôtels annonce une fermeture du 15 au 31 décembre 2026, puis du 1er au 30 janvier 2027 : confi
+== fiches/hebergement-grand-hotel-henri-isle-sur-la-sorgue.njk
+    2026-12-31 | d'Azur Tourisme, l'hôtel compte 17 chambres, dont deux suites, et ouvre du 10 février au 31 décembre 2026.        Avec ton chien
+== fiches/hebergement-haubette-meurville-10.njk
+    2027-01-01 | és pour deux personnes, petit-déjeuner inclus (à partir de 77 € la nuit, du 03/01/2026 au 01/01/2027, d'après Gîtes de France Aube).
+== fiches/hebergement-hotel-au-cerf-riquewihr-68.njk
+    2026-12-31 | la page) ; l'office de tourisme d'Alsace en compte 14, et ouvre l'hôtel du 1er janvier au 31 décembre 2026.       Le cons
+== fiches/hebergement-hotel-beau-rivage-gerardmer-88.njk
+    2027-01-04 | pplément de 40 € par jour hors nourriture (tarifs de l'hôtel). Piscine fermée à partir du 4 janvier 2027." ogImage: "https://images.unsplash.com
+    2027-01-04 | ure le 4 décembre à 19 h, puis fermé les mardis et mercredis ; piscine fermée à partir du 4 janvier 2027 (travaux)"   - icon: "i-parking"     la
+== fiches/hebergement-hotel-chalet-des-roches-la-bresse-88.njk
+    2026-12-31 | artir du 18 décembre 2026 (l'office de tourisme affiche des horaires d'ouverture du 15 au 31 décembre 2026)"   - icon: "i-pin"     label: "Adresse
+    2026-12-31 | e la fiche de l'office de tourisme de La Bresse affiche des horaires d'ouverture du 15 au 31 décembre 2026 : vérifie la date de réouverture avant
+== fiches/hebergement-hotel-d-avaugour-dinan-22.njk
+    2026-12-30 | u 1 place du Champ Clos. Selon l'office de tourisme, il est ouvert du 31 décembre 2025 au 30 décembre 2026. Le site de l'hôtel annonce une arrivée
+== fiches/hebergement-hotel-de-la-gare-eygliers.njk
+    2026-12-31 | à 12 h ; elle est fermée le samedi hors saison. L'hôtel annonce une ouverture du 18/05 au 31/12/2026.        Aux alentours
+== fiches/hebergement-hotel-de-la-poste-langres-52.njk
+    2026-12-25 | Fermetures annoncées par l'hôtel : 24 et 25 décembre 2026, du 31 décembre 2026 au 1er janvier 202
+    2026-12-31 | use href="#i-clock"/> Fermetures annoncées par l'hôtel : 24 et 25 décembre 2026, du 31 décembre 2026 au 1er janvier 2027, et du 17 au 31 jan
+== fiches/hebergement-hotel-de-toiras-saint-martin-de-re.njk
+    2027-01-03 | l: "Ouverture"     value: "Du 28 janvier au 22 novembre 2026, puis du 11 décembre 2026 au 3 janvier 2027, ouvert tous les jours (office de touri
+== fiches/hebergement-hotel-la-chaize-noirmoutier-85.njk
+    2026-12-31 | avec sauna et hammam, parking privé gratuit, location de vélos ; ouvert du 1er janvier au 31 décembre 2026 selon l'office de tourisme" bodyHtml: |
+== fiches/hebergement-hotel-la-ferme-avignon.njk
+    2026-12-31 | Fermeture annuelle du 1er au 10 janvier et du 24 au 31 décembre 2026 (site de l'hôtel) ; restaurant : dîner
+== fiches/hebergement-hotel-la-robeyere-embrun-05.njk
+    2026-12-29 | et par animal selon les conditions générales de vente de l'hôtel (extrait de recherche du 29/12/2026), à confirmer à la réservation"   - ico
+== fiches/hebergement-hotel-le-clos-saint-martin-saint-martin-de-re.njk
+    2026-12-31 | € et la taxe de séjour est de 2,53 €. L'hôtel est ouvert tous les jours du 1er février au 31 décembre 2026 et porte la marque Qualité Tourisme. Le
+== fiches/hebergement-hotel-les-jardins-d-hardelot-neufchatel-hardelot-62.njk
+    2026-12-25 | ammam"   - icon: "i-clock"     label: "Fermeture"     value: "Fermeture annoncée du 24 au 25 décembre 2026 (office de tourisme du Boulonnais)" bod
+    2026-12-25 | lonnais.            Fermeture annoncée du 24 au 25 décembre 2026 par l'office de tourisme ; confirme les
+== fiches/hebergement-hotel-les-tourelles-crotoy-80.njk
+    2026-12-31 | "     value: "35 chambres vue mer ou jardin, dont 5 chambres familiales ; ouvert jusqu'au 31 décembre 2026 (Somme Tourisme) ; dates 2027 à confirm
+    2026-12-31 | tel a un ascenseur, un jardin et le wifi. Somme Tourisme l'annonce ouvert du 2 février au 31 décembre 2026.       Le cons
+== fiches/hebergement-hotel-marguerite-dinan-22.njk
+    2026-12-30 | mbres familiales et une suite. L'office de tourisme publie une ouverture du 31/12/2025 au 30/12/2026.       Avec ton chien
+== fiches/hebergement-ibis-styles-segre-49.njk
+    2027-01-03 | e de tourisme indique une fermeture pour congés du 1er au 16 août, puis du 23 décembre au 3 janvier 2027.       Le cons
+    2027-01-03 | vg> Fermeture annoncée du 1er au 16 août et du 23 décembre au 3 janvier 2027 ; réception fermée le dimanche après-mi
+== fiches/hebergement-la-casa-pairal-collioure.njk
+    2026-12-31 | mail (contact@hotel-casa-pairal.com). L'office de tourisme annonce une ouverture jusqu'au 31 décembre 2026 : confirme les dates d'ouverture 2027 a
+== fiches/hebergement-les-sources-savines-le-lac.njk
+    2026-12-25 | 2 44 20 52"   - icon: "i-clock"     label: "Ouverture"     value: "Hôtel : fermé du 21 au 25 décembre 2026, ouvert du 26 décembre 2026 au 4 janvie
+    2026-12-26 | ck"     label: "Ouverture"     value: "Hôtel : fermé du 21 au 25 décembre 2026, ouvert du 26 décembre 2026 au 4 janvier 2027 inclus, fermé de 12h3
+== fiches/hebergement-logis-hotel-les-chatelmines-la-bresse-88.njk
+    2026-12-31 | artir de 15h et le départ avant 10h ; l'hôtel est ouvert tous les jours du 1er janvier au 31 décembre 2026 d'après l'office de tourisme. Le front
+== fiches/hebergement-logis-marguerite-danjou-angers-49.njk
+    2026-12-31 | e en 2027.       Le conseil de Coco : l'hôtel est fermé du 14 au 31 décembre 2026 : réserve en dehors de cette période.</
+    2026-12-31 | et unité non publiés.            Fermé du 14 au 31 décembre 2026.
+== fiches/hebergement-mercure-beauvais-centre-60.njk
+    2026-12-31 | n pratique       La fiche Visit Beauvais annonce l'hôtel ouvert du 1er janvier au 31 décembre 2026, avec 83 chambres, un ascenseur, un wif
+== fiches/hebergement-moulin-alexandre-sainte-eulalie-d-olt.njk
+    2026-12-31 | D'après la fiche de l'office de tourisme, le restaurant est ouvert du 26 octobre au 31 décembre 2026 de 12 h à 13 h 30, fermé le samedi et l
+== fiches/hebergement-novotel-metz-centre-57.njk
+    2026-12-30 | particulièrement bien placé en période de fêtes : la page indique que, du 20 novembre au 30 décembre 2026, le marché de Noël de la place Saint-Ja
+== fiches/hebergement-numero-7-caderousse.njk
+    2026-12-31 | - icon: "i-check"     label: "Ouverture"     value: "Tous les jours, du 1er janvier au 31 décembre 2026 (office de tourisme Pays d'Orange)"   -
+    2026-12-31 | 'est pas accessible en fauteuil roulant et reste ouverte tous les jours du 1er janvier au 31 décembre 2026.       Le cons
+== fiches/hebergement-platanes-sainte-maxime.njk
+    2026-12-31 | h et 14 h - 19 h, dimanche 9 h - 12 h, fermée le jeudi sauf en juillet-août) du 06/02 au 31/12/2026 d'après l'office de tourisme.
+== fiches/hebergement-port-marine-sainte-maxime.njk
+    2027-01-01 | Fermée jusqu'à la saison 2027 selon l'office de tourisme (ouverture annoncée à partir du 1er janvier 2027).           <use href="#i
+== fiches/hebergement-vauban-entrevaux.njk
+    2026-12-31 | e)"   - icon: "i-clock"     label: "Ouverture"     value: "Du mercredi au samedi jusqu'au 31/12/2026 (office de tourisme) ; dates 2027 à con
+    2026-12-31 | n'ouvre que du mercredi au samedi ; l'office de tourisme indique cette ouverture jusqu'au 31 décembre 2026, les dates 2027 sont à confirmer auprès
+== fiches/hebergement-vvf-belle-cite-mayenne-sainte-suzanne-53.njk
+    2026-12-31 | ourisme des Coëvrons"   - icon: "i-clock"     label: "Ouverture"     value: "Du 2 mars au 31 décembre 2026 (office de tourisme)"   - icon: "i-euro
+    2026-12-31 | à partir de 70 € et ceux de 8 personnes à partir de 80 €. La résidence ouvre du 2 mars au 31 décembre 2026. Les résidents ont un accès gratuit à l
+== fiches/hostellerie-corbieres-lagrasse.njk
+    2027-01-04 | l et le restaurant ferment le mercredi et le jeudi, et l'établissement est fermé jusqu'au 4 janvier 2027 selon l'office de tourisme : un séjour
+== fiches/hotel-best-western-cheval-blanc-honfleur-14.njk
+    2026-12-31 | risme, Best Western)"   - icon: "i-info"     label: "Ouverture"     value: "Du 27 mars au 31 décembre 2026 puis toute l'année 2027, d'après l'offi
+    2026-12-31 | c de 500 places se trouve près de l'hôtel.        L'hôtel est ouvert du 27 mars au 31 décembre 2026 puis toute l'année 2027 d'après l'offic
+== fiches/hotel-des-pins-lege-cap-ferret.njk
+    2027-01-03 | din"   - icon: "i-clock"     label: "Ouverture"     value: "Ouvert du 20 décembre 2026 au 3 janvier 2027, puis fermé jusqu'au printemps (date de
+    2027-01-03 | tel a fermé le 11 novembre 2026 : son site annonce une réouverture du 20 décembre 2026 au 3 janvier 2027, puis la reprise de la saison au printe
+== fiches/hotel-du-cap-capbreton.njk
+    2026-12-31 | erture"     value: "De fin février à mi-novembre selon le site de l'hôtel ; du 15 mars au 31 décembre 2026 selon l'office de tourisme"   - icon: "
+    2026-12-31 | vert de fin février à mi-novembre, alors que l'office annonce une ouverture du 15 mars au 31 décembre 2026 : vérifie qu'il est ouvert à tes dates.
+== fiches/hotel-du-lion-vesoul.njk
+    2026-12-25 | le dimanche et les jours fériés) d'après Contact Hôtel. L'hôtel annonce une fermeture du 25 décembre 2026 au 3 janvier 2027 inclus, avec réouvert
+    2027-01-03 | jours fériés) d'après Contact Hôtel. L'hôtel annonce une fermeture du 25 décembre 2026 au 3 janvier 2027 inclus, avec réouverture le 4 janvier.<
+== fiches/hotel-kyriad-lannion-perros-guirec-22.njk
+    2026-12-31 | k"     label: "Ouverture 2026"     value: "Période d'ouverture publiée : du 23 juillet au 31 décembre 2026 (Côtes d'Armor Destination, office de t
+    2026-12-31 | mor Destination et l'office de tourisme publient une période d'ouverture du 23 juillet au 31 décembre 2026 ; les dates d'ouverture pour 2027 ne so
+== fiches/hotel-le-saint-georges-vivonne.njk
+    2026-12-31 | es de fin d'année ; la fiche Logis indique des fermetures du 1er au 4 janvier et du 19 au 31 décembre 2026.        L'accueil de ton chien<
+== fiches/hotel-les-chardons-bleus-roscoff-29.njk
+    2026-12-31 | l ouvert 24h/24 ; arrivée dès 15h, départ à 11h. Ouverture annoncée du 2 décembre 2025 au 31 décembre 2026 par l'office de tourisme"   - icon: "i-
+    2026-12-31 | mardi midi. La fiche de l'office de tourisme annonce une ouverture du 2 décembre 2025 au 31 décembre 2026, avec une chambre double de 65 à 90 € e
+== fiches/hotel-les-remparts-salers.njk
+    2026-12-26 | € et un plat du jour à 14 €. Le réseau Logis annonce une fermeture du restaurant du 16 au 26 décembre 2026.        L'accueil de ton chien<
+== fiches/hotel-lesage-sarzeau-56.njk
+    2026-12-31 | h2>       Les fiches de Golfe du Morbihan Vannes Tourisme (ouverture du 1er janvier au 31 décembre 2026) et de Tourisme Bretagne listent « Anim
+== fiches/hotel-mur-du-roy-sarzeau-56.njk
+    2026-12-31 | : "Contact"     value: "02 97 67 34 08, contact@lemurduroy.com ; ouvert du 1er février au 31 décembre 2026 (office de tourisme)"   - icon: "i-chec
+    2026-12-31 | e sont à confirmer au 02 97 67 34 08 avant de venir. L'hôtel est ouvert du 1er février au 31 décembre 2026 d'après l'office.       <div class=
+== fiches/hotel-oustal-naves.njk
+    2026-12-31 | int-Sylvestre ; des plateaux-repas sont possibles sur demande. L'hôtel est fermé du 18 au 31 décembre 2026 d'après Logis Hôtels.        Ce
+== fiches/hotel-relais-des-remparts-allanche.njk
+    2026-12-31 | est pas ouvert toute l'année : l'office de tourisme indique une ouverture du 2 février au 31 décembre 2026, fermeture en janvier, et le site de l'
+== fiches/hotel-relais-saint-vincent-ligny-le-chatel.njk
+    2026-12-31 | entre 14 h et 22 h, avec départ avant 11 h. Logis Hôtels indique des fermetures du 18 au 31 décembre 2026, du 1er au 17 janvier 2027 et du 17 jui
+    2026-12-31 | use href="#i-alert"/> Taille et nombre d'animaux non précisés. Hôtel fermé du 18 au 31 décembre 2026 et du 1er au 17 janvier 2027.
+== fiches/hotel-residence-les-calanques-ajaccio-2a.njk
+    2027-01-02 | le 21 février 2026. L'office de tourisme d'Ajaccio indique une ouverture du 21/02/2026 au 02/01/2027. La réception est ouverte de 8h à 19h (
+== fiches/hotel-restaurant-des-planchettes-saint-flour.njk
+    2026-12-28 | ssées, et la terrasse domine le jardin en terrasses. Fermeture annuelle annoncée du 20 au 28 décembre 2026.       Le cons
+== fiches/hotel-restaurant-la-mire-mereau-18.njk
+    2026-12-31 | ses services de 12 h à 14 h et de 19 h à 22 h tous les jours, avec une fermeture du 23 au 31 décembre 2026.       Pour joindre l'hôtel : 02
+== fiches/hotel-restaurant-le-faisan-montlucon.njk
+    2026-12-31 | con: "i-alert"     label: "Ouverture"     value: "Ouvert tous les jours du 1er janvier au 31 décembre 2026 (office de tourisme de Montluçon, fiche
+== fiches/hotel-sport-ouessant-spa.njk
+    2026-12-26 | tion"   - icon: "i-clock"     label: "Ouverture"     value: "Du 28/03 au 04/10/2026 et du 26/12/2026 au 03/01/2027 ; en 2027 du 29/03 au 04/
+    2027-01-03 | : "i-clock"     label: "Ouverture"     value: "Du 28/03 au 04/10/2026 et du 26/12/2026 au 03/01/2027 ; en 2027 du 29/03 au 04/10"   - icon:
+== fiches/hotel-vieux-morvan-chateau-chinon.njk
+    2026-12-31 | mercredi au samedi midi et soir, et le dimanche midi. L'hôtel est fermé du 30 novembre au 31 décembre 2026 selon logishotels.com.       <div c
+== fiches/hotel-villa-fleurie-beaune.njk
+    2026-12-31 | villafleurie.fr"   - icon: "i-clock"     label: "Ouverture"     value: "Du 1er février au 31 décembre 2026 ; hôtel fermé entre 12 h et 14 h ; arri
+    2026-12-31 | confirmer au moment de réserver.       Les tarifs affichés sont valables jusqu'au 31 décembre 2026, avec une ouverture du 1er février au 3
+== fiches/ibis-chartres-ouest-luce-28.njk
+    2027-01-04 | k-end et la page Accor annonce une fermeture annuelle du samedi 19 décembre 2026 au lundi 4 janvier 2027 inclus, sans effet sur le petit-déjeune
+== fiches/ibis-styles-moulins-centre.njk
+    2026-12-31 | fiche de l'office de tourisme de Moulins et sa région (tarif « Animaux » du 01/01/2026 au 31/12/2026) ; l'unité (par animal, par nuit ou par
+== fiches/ile-de-groix-plages-56.njk
+    2027-01-03 | maritime de Lorient : animal de compagnie 6,80 € l'aller-retour (tarifs valables jusqu'au 3 janvier 2027), gratuit pour un petit animal en sac o
+    2027-01-03 | l de compagnie coûte 6,80 € l'aller-retour d'après les tarifs passagers valables jusqu'au 3 janvier 2027, et il est gratuit pour un petit animal
+== fiches/la-bastide-de-grignan.njk
+    2026-12-31 | ignan (mise à jour le 22/10/2026) indique elle aussi « Animaux : 20 € », valable jusqu'au 31 décembre 2026. L'unité de ce montant (par nuit, par s
+== fiches/lac-aubusson-auvergne-63.njk
+    2026-12-31 | manche et les jours fériés de 11h à 19h. La base est ouverte tous les jours du 13 juin au 31 décembre 2026. Le parking est payant les samedis, dim
+== fiches/lac-de-chamboux-saint-martin-de-la-mer.njk
+    2026-12-27 | té, c'est interdit à cause du gibier (mairie de Saint-Martin-de-la-Mer, réponse écrite du 27/12/2026 ; arrêté municipal pas encore pris). Ba
+== fiches/lac-etang-chatelets-dreux-28.njk
+    2026-12-31 | : "Accès"     value: "« Visites libres en permanence », ouvert tous les jours du 01/01 au 31/12/2026 selon l'office de tourisme ; l'Agglomér
+    2026-12-31 | és »), avec des visites libres en permanence et un site ouvert tous les jours du 01/01 au 31/12/2026. Aucune règle sur la laisse n'est publi
+== fiches/lac-lacanau.njk
+    2026-12-24 | ril au 30 novembre (arrêté municipal AR2020-1071 du 10/12/2020, confirmé par la mairie le 24/12/2026 : c'est lui qui fait foi)"   - icon: "i
+    2026-12-24 | e période plus courte (du 1er mai au 1er novembre), mais la mairie a précisé par écrit le 24/12/2026 qu'il s'agit d'un condensé et que l'arr
+== fiches/lacanau-ocean-plages.njk
+    2026-12-24 | une donnait d'autres dates (du 1er mai au 1er novembre). La mairie a précisé par écrit le 24/12/2026 que ce guide n'est qu'un condensé et qu
+== fiches/larbalaise-saint-brieuc-22.njk
+    2026-12-31 | n (office de tourisme)"   - icon: "i-clock"     label: "Horaires"     value: "Du 17/08 au 31/12/2026 : déjeuner de 12h à 14h du lundi au sam
+    2026-12-31 | 30.       Horaires publiés par l'office de tourisme pour la période du 17 août au 31 décembre 2026 : déjeuner de 12h à 14h du lundi au sam
+== fiches/lauthentique-ploermel-56.njk
+    2026-12-31 | nche, de 12h à 14h, ainsi que le samedi soir de 19h à 21h, sur la période du 2 janvier au 31 décembre 2026. Il ouvre aussi le soir du mardi au ven
+== fiches/le-berthoir-chambres-hotes-pelussin.njk
+    2026-12-31 | lte, ou demi-pension de 146 à 176 € pour deux. L'établissement est ouvert du 1er avril au 31 décembre 2026, avec arrivée à partir de 17h et départ
+== fiches/le-cloitre-cluny.njk
+    2026-12-31 | vre tous les jours de 9h à 23h, avec une fermeture un soir par semaine. Du 1er octobre au 31 décembre 2026 : tous les jours de 9h à 15h, et le sam
+== fiches/le-meeting-la-toque-deauville-14.njk
+    2026-12-31 | coordonnées"   - icon: "i-clock"     label: "Horaires"     value: "Ouvert du 1er avril au 31 décembre 2026 : du mercredi au dimanche, 12h-14h30 et
+    2026-12-31 | ches « Le Meeting », tu trouveras la même table. Le restaurant est ouvert du 1er avril au 31 décembre 2026, du mercredi au dimanche de 12h à 14h30
+== fiches/le-pourquoi-pas-dinard-35.njk
+    2027-01-04 | 1h, sur réservation ; fermé le lundi, le mardi et le mercredi midi du 1er juillet 2026 au 4 janvier 2027 ; fermeture annuelle du 3 janvier au 6
+    2027-01-04 | 30 à 13h30 et le dîner de 19h30 à 21h, uniquement sur réservation. Du 1er juillet 2026 au 4 janvier 2027, le restaurant est fermé le lundi, le m
+== fiches/lechappee-morlaix.njk
+    2026-12-24 | u bois de Coat Congar à Morlaix (29) : ouvert du mercredi au dimanche (congés à partir du 24 décembre 2026, retour le 13 janvier 2027), réservatio
+    2026-12-24 | h-15h dans une publication de l'établissement) ; fermé lundi et mardi. Congés à partir du 24 décembre 2026, retour le 13 janvier 2027"   - icon: "
+== fiches/logis-hotel-commerce-la-canourgue.njk
+    2026-12-31 | Tarn)"   - icon: "i-clock"     label: "Fermeture annuelle"     value: "Du 28 novembre au 31 décembre 2026, puis du 1er janvier au 1er mars 2027 (
+    2026-12-31 | départ avant 10 h, d'après la fiche Logis. L'hôtel ferme chaque hiver : du 28 novembre au 31 décembre 2026, puis du 1er janvier au 1er mars 2027.<
+== fiches/logis-hotel-du-chateau-tour-en-sologne-41.njk
+    2026-12-30 | sonne et 0,90 € de taxe de séjour par personne et par nuit. L'hôtel ouvre du 6 février au 30 décembre 2026 d'après cette fiche (l'office de touris
+== fiches/logis-hotel-le-bilboquet-le-puy-en-velay.njk
+    2026-12-26 | hoix de fondues et de raclettes. L'office de tourisme donne une ouverture du 5 janvier au 26 décembre 2026.       Les marcheurs de Saint-Ja
+== fiches/logis-hotel-tribunal-mortagne-au-perche-61.njk
+    2026-12-31 | bel Accueil Vélo.       Le site Logis indique une fermeture du restaurant du 21 au 31 décembre 2026, et Normandie Tourisme annonçait une fe
+== fiches/logis-hotel-voyageurs-malzieu-ville.njk
+    2026-12-31 | ot, bœuf de l'Aubrac, lentilles du Puy). Selon la fiche Logis, l'hôtel est fermé du 18 au 31 décembre 2026 et du 1er au 31 janvier 2027 ; le resta
+    2026-12-31 | rmé du 18 au 31 décembre 2026 et du 1er au 31 janvier 2027 ; le restaurant ferme du 19 au 31 décembre 2026 et en janvier 2027.       <div clas
+== fiches/logis-latitude-ouest-locronan.njk
+    2026-12-31 | la fiche Logis, qui annonce aussi des fermetures du 15 octobre au 5 novembre et du 20 au 31 décembre 2026, puis du 1er au 3 janvier, du 15 octobr
+== fiches/maison-parc-brenne-36.njk
+    2027-01-03 | ck"     label: "Horaires"     value: "Tous les jours de 10h à 17h30 du 2 novembre 2026 au 3 janvier 2027 ; 10h-17h du 18 janvier au 5 février 20
+    2027-01-03 | g>Horaires d'automne-hiver : tous les jours de 10h à 17h30 du 2 novembre 2026 au 3 janvier 2027, puis de 10h à 17h du 18 janvier au 5 f
+== fiches/mercure-blois-centre-blois-41.njk
+    2026-12-25 | age Accor : le restaurant Le Quai est fermé le soir du 24 décembre et toute la journée du 25 décembre 2026 ; l'espace détente est fermé du 4 au 17
+== fiches/miribel-jonage-69.njk
+    2027-01-04 | La Soie. L'atol' est ouvert de 9 h à 16 h, avec une fermeture annuelle du 20 décembre au 4 janvier 2027.       Le cons
+== fiches/plage-saumonards-boyardville-oleron.njk
+    2026-12-31 | 'y est pas surveillée. Sa fiche annonce la plage ouverte tous les jours du 1er janvier au 31 décembre 2026, avec la forêt domaniale pour toile de
+== fiches/plage-valais-saint-brieuc-22.njk
+    2026-12-31 | 26). Selon l'office de tourisme de la baie de Saint-Brieuc, l'interdiction court jusqu'au 31 décembre 2026 (page  ; la ville ne publie pas de date
+    2026-12-31 | a fiche de la grève : « baignade interdite et animaux non autorisés sur la plage jusqu'au 31 décembre 2026 » ( Après cette date, rien n'est annonc
+== fiches/relais-des-garrigues-grisolles.njk
+    2026-12-31 | et ferme du vendredi au dimanche. Logis Hôtels annonce des fermetures de l'hôtel du 20 au 31 décembre 2026 et du 1er au 5 janvier.       <div
+== fiches/restaurant-aby-club-rouen-76.njk
+    2026-12-30 | our sécher, serviette et brosse. Aby Club a précisé ses tarifs à Coco Explore (message du 30/12/2026) : 15 € la demi-heure et 25 € l'heure.<
+    2026-12-30 | y Club à Coco Explore sur Instagram (informations confirmées, tarifs du dogwash, photos), 30/12/2026           <use href="#i-l
+== fiches/restaurant-agneau-blanc-riquewihr-68.njk
+    2026-12-31 | ple pour réserver le jour même. La fiche régionale annonce une ouverture du 07/03/2026 au 31/12/2026 ; les jours et horaires peuvent changer
+== fiches/restaurant-aria-nova-bonifacio-2a.njk
+    2026-12-29 | ril à début novembre » selon le site du restaurant). Réouverture annoncée par l'office du 29 décembre 2026 au 12 janvier 2027 (marché de Noël), pu
+    2026-12-29 | novembre », tous les jours sauf le samedi midi. L'office annonce ensuite une présence du 29 décembre 2026 au 12 janvier 2027 (le restaurant parti
+== fiches/restaurant-arlequin-vieux-charmont.njk
+    2026-12-31 | Fermeture du 21 au 25 décembre et congés annuels du 1er au 13 janvier ; soirée du 31 décembre 2026.         60 couverts maximum ;
+== fiches/restaurant-asado-chateau-capitoul-narbonne.njk
+    2026-12-31 | s ne sont pas publiées. Les horaires d'ouverture de l'office de tourisme courent jusqu'au 31 décembre 2026.                  <div
+== fiches/restaurant-au-cheval-noir-ribeauville-68.njk
+    2027-01-03 | h et soir 18 h 30-21 h (Massif des Vosges) ; fiche Visit Alsace valable du 13/11/2026 au 03/01/2027"   - icon: "i-phone"     label: "Téléph
+== fiches/restaurant-au-vieux-porche-eguisheim-68.njk
+    2026-12-26 | llet 2027. Pour les fêtes : ouvert midi et soir du 16 au 23 décembre, fermé les 24, 25 et 26 décembre 2026 (carte traiteur), ouvert du 27 au 30 dé
+    2027-01-05 | 24, 25 et 26 décembre 2026 (carte traiteur), ouvert du 27 au 30 décembre, fermé du 1er au 5 janvier 2027.         Pratique
+== fiches/restaurant-aube-des-sens-creney-10.njk
+    2026-12-25 | 21h ; dimanche de 12h à 14h. L'office de tourisme signale une fermeture exceptionnelle le 25 décembre 2026. Le site précise la présence de bornes
+== fiches/restaurant-auberge-du-grominet-la-chaux-du-dombief.njk
+    2026-12-31 | li> Ouverture annoncée par l'office de tourisme jusqu'au 31/12/2026 : confirmer ensuite.
+== fiches/restaurant-auberge-vieilles-pierres-flers-61.njk
+    2027-01-05 | réservations possibles jusqu'au 20 décembre, puis les 26 et 27 décembre ; fermé du 1er au 5 janvier 2027 inclus, du dimanche 21 février au soir
+    2027-01-05 | es jusqu'au 20 décembre, puis les samedi 26 et dimanche 27 décembre ; fermeture du 1er au 5 janvier 2027 inclus ; ouverture le dimanche 14 févri
+== fiches/restaurant-aux-2-rivieres-fecamp-76.njk
+    2026-12-31 | asse non précisés"   - icon: "i-clock"     label: "Horaires"     value: "Du 11 février au 31 décembre 2026 : lundi au samedi 12h-14h et 19h-21h, d
+== fiches/restaurant-baie-des-voiles-grimaud.njk
+    2027-01-03 | non précisées"   - icon: "i-clock"     label: "Période"     value: "Du 2 novembre 2026 au 3 janvier 2027, du mercredi au dimanche de 8h à 14h30
+    2027-01-03 | à 22h30, fermé le lundi et le mardi (Golfe de Saint-Tropez Destination) ; dates après le 3 janvier 2027 à confirmer"   - icon: "i-phone"     la
+== fiches/restaurant-bistrot-de-teo-lamastre.njk
+    2026-12-31 | "Ouvert mercredi, jeudi, vendredi et le week-end (Ardèche Guide et Dolce Via, du 01/01 au 31/12/2026) — fermé lundi et mardi"   - icon: "i-p
+    2026-12-31 | ue       D'après les fiches touristiques, le bistrot est ouvert du 1er janvier au 31 décembre 2026 les mercredi, jeudi, vendredi et le wee
+== fiches/restaurant-bonheur-de-saigon-la-ciotat.njk
+    2026-12-30 | tourisme.            Fermeture annuelle du 5 au 30 décembre 2026.
+== fiches/restaurant-brasserie-agnes-verdun-55.njk
+    2026-12-31 | i-clock"     label: "Ouverture"     value: "Tous les jours de 8h à 23h59, du 1er avril au 31 décembre 2026 (service non-stop, Meuse Attractivité)
+    2026-12-31 | res annoncés par Meuse Attractivité sont tous les jours de 8 h à 23 h 59, du 1er avril au 31 décembre 2026 ; les dates de 2027 ne sont pas publiée
+== fiches/restaurant-brasserie-l-anicien-le-puy-en-velay.njk
+    2026-12-25 | h-19h, fermé le dimanche et le soir (office de tourisme, 2026) ; fermé les 1er janvier et 25 décembre 2026" bodyHtml: |   <section class="wrap fic
+== fiches/restaurant-brasserie-soleil-greoux-les-bains.njk
+    2026-12-24 | de tourisme indiquent tous les jours de 9h à 22h en 2026, avec une fermeture annoncée du 24 décembre 2026 au 6 janvier 2027 et une réouverture sa
+    2027-01-06 | nt tous les jours de 9h à 22h en 2026, avec une fermeture annoncée du 24 décembre 2026 au 6 janvier 2027 et une réouverture saison le 7 janvier
+== fiches/restaurant-brendelstub-riquewihr-68.njk
+    2026-12-31 | es de service non publiés sur le site (réservation en ligne) ; Visit Alsace : du 07/02 au 31/12/2026" bodyHtml: |   <section class="wrap fic
+== fiches/restaurant-cafe-du-midi-port-haliguen-quiberon-56.njk
+    2026-12-31 | l: "Ouverture"     value: "Midi et soir, toute l'année ; fermé le jeudi du 1er octobre au 31 décembre 2026 (office de tourisme) ; selon la page Fa
+    2026-12-31 | p>Le jour de fermeture hors saison diffère selon les sources : le jeudi du 1er octobre au 31 décembre 2026 d'après l'office de tourisme, le mardi
+== fiches/restaurant-cafe-geneves-macon-71.njk
+    2026-12-31 | é dimanche et lundi. Site de l'établissement : 9h30-22h. Office de tourisme : du 01/10 au 31/12/2026, midi seulement (9h30-14h)"   - icon: "
+    2026-12-31 | de tourisme précise, lui, un service du midi seulement (9 h 30 à 14 h) du 1er octobre au 31 décembre 2026.        Le con
+== fiches/restaurant-calumet-divonne-les-bains.njk
+    2026-12-31 | t dimanche 9h-12h30 (horaires du tabac, office de tourisme Montagnes du Jura, du 01/01 au 31/12/2026)"   - icon: "i-phone"     label: "Télép
+== fiches/restaurant-carre-gourmand-gigondas.njk
+    2026-12-30 | ng> menu adulte de 17 à 31 € ; formule brunch du samedi de 24 à 29 € (tarifs du 4 mars au 30 décembre 2026). Paiement par carte bancaire, chèque o
+== fiches/restaurant-case-tours-37.njk
+    2026-12-31 | asse, ni conditions)"   - icon: "i-clock"     label: "Horaires"     value: "Du 19 août au 31 décembre 2026 : mercredi à samedi 12h-14h et 18h45-21
+    2026-12-31 | 6 €.       Horaires publiés par l'agence touristique pour la période du 19 août au 31 décembre 2026 : du mercredi au samedi de 12 h à 14 h
+== fiches/restaurant-cave-golfe-sushis-vallauris.njk
+    2026-12-31 | oraires diffèrent un peu selon la source. L'office de tourisme indique, du 1er février au 31 décembre 2026, une ouverture du mardi au samedi de 9h
+== fiches/restaurant-chez-tibere-sommieres.njk
+    2026-12-31 | le site du restaurant"   - icon: "i-clock"     label: "Horaires"     value: "Du 13/03 au 31/12/2026 : jeudi, vendredi et samedi de 12 h à 2
+    2026-12-31 | ires, prix et accès       La fiche de l'office de tourisme annonce, du 13 mars au 31 décembre 2026, une ouverture le jeudi, le vendredi et
+== fiches/restaurant-comptoir-gourmand-pyreneen-saint-lary-soulan.njk
+    2026-12-31 | ur. Une fiche voisine du même lieu, « Bar au Balcon », annonce d'autres périodes (du 4 au 31 décembre 2026) et d'autres jours de fermeture (lundi
+== fiches/restaurant-cooperative-belesta.njk
+    2026-12-31 | en juillet et août. La fiche de l'office de tourisme annonce une ouverture du 28 mars au 31 décembre 2026. Le téléphone est le 04 68 50 30 10.</p
+== fiches/restaurant-coutume-toucy.njk
+    2027-01-03 | ; mardi et mercredi 12h-14h ; jeudi à samedi 12h-14h et 19h-21h (période du 10/07/2025 au 03/01/2027)"   - icon: "i-phone"     label: "Télép
+    2027-01-03 | ants acceptant les chiens.       Les horaires publiés valent du 10 juillet 2025 au 3 janvier 2027 : fermé le lundi, le dimanche et les jo
+== fiches/restaurant-creperie-de-la-source-pornic-44.njk
+    2026-12-31 | , samedi et dimanche, 19h-21h. Samedi et dimanche, 15h30-17h30 également (du 3 janvier au 31 décembre 2026, selon l'office de tourisme)"   - icon:
+== fiches/restaurant-creperie-estacade-saint-jean-de-monts-85.njk
+    2026-12-31 | - icon: "i-clock"     label: "Horaires"     value: "Office de tourisme (du 28 janvier au 31 décembre 2026) : mercredi à dimanche, 12h-14h30 et 19
+== fiches/restaurant-creperie-hulotte-evron-53.njk
+    2026-12-31 | 43 91 17 88"   - icon: "i-clock"     label: "Horaires"     value: "Ouvert du 2 janvier au 31 décembre 2026, fermé le lundi (offices de tourisme)"
+    2026-12-31 | ment le nom La Hulotte Breizh. Les offices de tourisme l'annoncent ouvert du 2 janvier au 31 décembre 2026, fermé le lundi. Le téléphone est le 02
+== fiches/restaurant-creperie-simone-anglet.njk
+    2026-12-31 | ce de tourisme)"   - icon: "i-clock"     label: "Ouverture"     value: "Du 1er janvier au 31 décembre 2026 (office de tourisme)" bodyHtml: |   <se
+    2026-12-31 | oraires : l'office de tourisme publie seulement la période d'ouverture (du 1er janvier au 31 décembre 2026), sans les jours ni les heures de servi
+== fiches/restaurant-creperie-sucre-sale-argentan-61.njk
+    2026-12-31 | es d'Argentan)"   - icon: "i-clock"     label: "Ouverture"     value: "Ouvert du 01/01 au 31/12/2026 selon l'office de tourisme ; jours et h
+    2026-12-31 | terrasse et un parking privé, un tarif « à la carte » et une ouverture du 1er janvier au 31 décembre 2026. On y règle par carte, chèque, chèques-
+== fiches/restaurant-diderot-cheval-blanc-langres-52.njk
+    2026-12-31 | 2 à 56 €.       Selon Logis Hôtels, le restaurant ferme du 24 au 26 décembre et le 31 décembre 2026.       Le cons
+== fiches/restaurant-dyades-domaine-des-etangs-massignac.njk
+    2027-01-03 | éouverture non publiée. Fiche Angoulême Tourisme : ouvert tous les jours du 28/02/2026 au 03/01/2027"   - icon: "i-paw"     label: "Chiens"
+    2027-01-03 | la fiche d'Angoulême Tourisme indique une ouverture tous les jours du 28 février 2026 au 3 janvier 2027. L'accès du chien à la salle n'est pas
+== fiches/restaurant-esquinade-plage.njk
+    2027-01-10 | fice de tourisme de Ramatuelle annonce une ouverture tous les jours du 14 février 2026 au 10 janvier 2027, avec service du midi, puis midi et soi
+== fiches/restaurant-euh-la-crepe-cabourg-14.njk
+    2027-01-03 | Horaires"     value: "Fermé le lundi. Service continu de 12h à 22h du 21 décembre 2026 au 3 janvier 2027 (ville de Cabourg)"   - icon: "i-phone"
+    2027-01-03 | annonce une fermeture le lundi et un service continu de 12h à 22h du 21 décembre 2026 au 3 janvier 2027. La réservation se fait au 06 25 45 05
+== fiches/restaurant-grappe-dor-riquewihr-68.njk
+    2026-12-31 | i et dimanche 12 h-13 h et 18 h 30-20 h (site officiel) ; période d'ouverture du 10/02 au 31/12/2026 (Visit Alsace)"   - icon: "i-phone"
+    2026-12-31 | de 12 h à 13 h et de 18 h 30 à 20 h. Visit Alsace indique une ouverture du 10 février au 31 décembre 2026, avec la mention que les dates sont sus
+== fiches/restaurant-guinguette-belle-isle-chateauroux-36.njk
+    2026-12-31 | i-clock"     label: "Horaires"     value: "Selon l'office de tourisme, du 16 septembre au 31 décembre 2026 : mardi et mercredi 10h-18h ; jeudi à d
+== fiches/restaurant-hegoa-cafe-hendaye.njk
+    2026-12-31 | l'office de tourisme d'Hendaye : 8h30-18h (jusqu'à 21h30 vendredi et samedi) du 01/09 au 31/12/2026, tous les jours 8h30-23h30 du 01/07 au
+== fiches/restaurant-hostellerie-normande-houlgate-14.njk
+    2027-01-03 | €, carte de 10 à 35 €. D'après l'office, le restaurant est ouvert du 21 décembre 2026 au 3 janvier 2027 tous les jours sauf le mardi ; les heur
+== fiches/restaurant-hotel-helvetia-le-mont-dore.njk
+    2027-01-02 | la chambre simple à 62 € et le petit déjeuner à 9 €. L'hôtel est ouvert du 20/12/2026 au 02/01/2027, du 08/01 au 13/03/2027, du 11/04 au 21
+== fiches/restaurant-hotel-voyageurs-argentan-61.njk
+    2026-12-31 | "i-clock"     label: "Horaires"     value: "Horaires non publiés ; ouverture du 01/01 au 31/12/2026 et du 01/01 au 31/12/2027 selon l'offic
+== fiches/restaurant-ilot-saint-cyprien.njk
+    2026-12-31 | "04 49 01 15 21"   - icon: "i-clock"     label: "Horaires"     value: "Du 1er novembre au 31 décembre 2026, du mardi au dimanche de 9h à 17h30 (of
+    2026-12-31 | ud (place de Marbre), 66750 Saint-Cyprien. Téléphone : 04 49 01 15 21. Du 1er novembre au 31 décembre 2026, l'office de tourisme indique une ouver
+== fiches/restaurant-jardin-alevio-marseille-13.njk
+    2027-01-03 | ires"     value: "De 9h à 18h (message de l'établissement) ; fermé du 20 décembre 2026 au 3 janvier 2027, réouverture le 4 janvier 2027"   - ico
+    2027-01-04 | message de l'établissement) ; fermé du 20 décembre 2026 au 3 janvier 2027, réouverture le 4 janvier 2027"   - icon: "i-phone"     label: "Téléph
+== fiches/restaurant-jeannette-giens-hyeres.njk
+    2027-01-03 | ciel)"   - icon: "i-clock"     label: "Période d'ouverture"     value: "Du 7 mars 2026 au 3 janvier 2027, tous les jours (office de tourisme Pro
+    2027-01-03 | 14h30 à 18h30. D'après l'office de tourisme, l'établissement est ouvert du 7 mars 2026 au 3 janvier 2027 ; il est donc fermé entre le 4 janvier
+== fiches/restaurant-kbane-donzenac.njk
+    2026-12-31 | , fermé le dimanche de septembre à juin, ouvert le dimanche en juillet-août ; du 01/09 au 31/12/2026 : lundi et mercredi 8h15-16h, samedi 8h
+    2026-12-31 | embre à juin et ouvert le dimanche en juillet et août. Pour la saison du 1er septembre au 31 décembre 2026, Corrèze Tourisme détaille : lundi et m
+== fiches/restaurant-koifhus-colmar-68.njk
+    2026-12-31 | de 12h à 13h30 et le dîner de 19h à 21h15, sur une période d'ouverture du 1er janvier au 31 décembre 2026.       Le cons
+== fiches/restaurant-l-arlequin-cap-d-agde.njk
+    2026-12-31 | ute l'année (site du restaurant) ; l'office de tourisme indique une ouverture du 01/01 au 31/12/2026"   - icon: "i-phone"     label: "Téléph
+== fiches/restaurant-l-espadon-saint-cyprien-66.njk
+    2026-12-31 | con: "i-clock"     label: "Ouverture"     value: "Ouvert tous les jours du 1er janvier au 31 décembre 2026 (horaires détaillés non publiés par l'o
+    2026-12-31 | à l'année », avec la mention « Ouvert » pour chaque jour de la semaine du 1er janvier au 31 décembre 2026. Les conditions d'accueil du chien (ter
+== fiches/restaurant-la-belle-epoque-gien-45.njk
+    2026-12-25 | t soir 19h15-20h30 (restaurant). L'office de tourisme indique une ouverture du 25 août au 25 décembre 2026, sans heures"   - icon: "i-globe"     l
+== fiches/restaurant-la-bergerie-confrancon.njk
+    2026-12-24 | our de forte affluence.        Horaires et budget       Du 3 janvier au 24 décembre 2026, l'office de tourisme indique une ouver
+== fiches/restaurant-la-cantine-de-candie-chambery.njk
+    2026-12-31 | e restaurant est annoncé ouvert tous les jours de 12h à 14h30 et de 19h à 22h du 02/01 au 31/12/2026 (fermé les jours fériés d'après Cœur de
+    2026-12-31 | s les jours » des autres fiches : appelle avant de venir un jour férié). Du 03/12/2025 au 31/12/2026, le menu adulte démarre à 28 € et le me
+== fiches/restaurant-la-comedie-saumur-49.njk
+    2026-12-31 | 20,50 € du lundi au vendredi, plats à la carte de 18 à 30,50 € (tarifs valables jusqu'au 31/12/2026).       Avec ton chien
+    2026-12-31 | hien et la taille acceptée (non précisées), ainsi que les horaires 2027 (publiés jusqu'au 31/12/2026).       Le con
+== fiches/restaurant-la-cuillere-en-bois-redon-35.njk
+    2026-12-31 | ir du lundi au mercredi (19h-20h) ; fermé samedi et dimanche (office, période du 01/01 au 31/12/2026)"   - icon: "i-pin"     label: "Adresse
+== fiches/restaurant-la-mangoune-limoges.njk
+    2027-01-01 | t fermé le dimanche, le 24 décembre au soir, le 25 décembre, le 31 décembre au soir et le 1er janvier 2027. On réserve au 05 55 37 35 67 ; ce n'es
+== fiches/restaurant-la-nouvelle-auberge-montlucon-03.njk
+    2026-12-30 | medi 12h-14h et 19h-22h ; fermé dimanche et lundi (site officiel) ; ouverture du 22/01 au 30/12/2026, fermeture exceptionnelle le 1er mai (o
+== fiches/restaurant-la-plage-gray.njk
+    2026-12-31 | t 19h-21h, dimanche 12h-14h, fermé le dimanche soir et le lundi ; ouvert du 03/06/2026 au 31/12/2026 (Bourgogne-Franche-Comté Tourisme)"   -
+    2026-12-31 | Selon Bourgogne-Franche-Comté Tourisme, le restaurant est ouvert du 03/06/2026 au 31/12/2026 : du mardi au samedi de 12h à 14h et de
+== fiches/restaurant-la-riviera-montargis-45.njk
+    2026-12-31 | el: "Horaires 2026"     value: "Mardi au samedi 12h-14h45 et 19h-23h30 (valables jusqu'au 31/12/2026)"   - icon: "i-phone"     label: "Télép
+    2026-12-31 | se), chèque, espèces ou titres-restaurant. Horaires d'après cette fiche, du 01/01/2024 au 31/12/2026 : fermé le lundi et le dimanche, ouvert
+== fiches/restaurant-la-sierra-cauterets.njk
+    2026-12-31 | e Cauterets"   - icon: "i-clock"     label: "Ouverture"     value: "Ouvert du 30 avril au 31 décembre 2026 d'après Hautes-Pyrénées Tourisme ; en n
+    2026-12-31 | iodes et horaires varient : Hautes-Pyrénées Tourisme indique une ouverture du 30 avril au 31 décembre 2026, et l'office de Cauterets annonce, pour
+== fiches/restaurant-la-terrasse-sable-sur-sarthe-72.njk
+    2026-12-31 | e: "Mardi au samedi, de 12h à 13h30 et de 19h à 21h30 ; fermé dimanche et lundi (jusqu'au 31/12/2026)"   - icon: "i-fork"     label: "Tarifs
+    2026-12-31 | ique, avec 40 couverts, et la terrasse compte 30 couverts. Les horaires annoncés jusqu'au 31 décembre 2026 sont du mardi au samedi, de 12h à 13h30
+== fiches/restaurant-la-vallee-dinard-35.njk
+    2026-12-25 | midi au dimanche midi » (site de l'hôtel-restaurant) ; fermeture exceptionnelle les 24 et 25 décembre 2026, ouverture le soir du 31 décembre"   -
+    2026-12-25 | 21h30, « du mercredi midi au dimanche midi », avec une fermeture exceptionnelle les 24 et 25 décembre 2026 et une ouverture le soir du 31 décembre
+== fiches/restaurant-la-voile-rouge-royan.njk
+    2026-12-31 | : "i-clock"     label: "Horaires"     value: "Tous les jours de 9h à 1h du 1er janvier au 31 décembre 2026 (office de tourisme)"   - icon: "i-fork
+    2026-12-31 | rasserie et des suggestions de saison, servis tous les jours de 9h à 1h du 1er janvier au 31 décembre 2026. Le restaurant n'a pas de wifi. La fich
+== fiches/restaurant-lardoise-chinon-37.njk
+    2026-12-31 | e tourisme donne des ouvertures du 1er janvier au 30 septembre 2026 puis du 16 octobre au 31 décembre 2026, et le site officiel affiche selon les
+    2026-12-31 | 'office donne les périodes d'ouverture du 1er janvier au 30 septembre et du 16 octobre au 31 décembre 2026 : confirme les jours avant de venir.</p
+== fiches/restaurant-le-comptoir-dalice-megeve.njk
+    2026-12-31 | € (Haute-Savoie Tourisme)"   - icon: "i-clock"     label: "Horaires"     value: "Du 18 au 31 décembre 2026 : tous les jours 10h-22h (Megève Touris
+    2026-12-31 | ée), dans trois salles. Selon Megève Tourisme, elle est ouverte tous les jours : du 18 au 31 décembre 2026 de 10h à 22h sans interruption. Le site
+== fiches/restaurant-le-duo-gourmand-mende.njk
+    2026-12-31 | demander au restaurant"   - icon: "i-clock"     label: "Horaires"     value: "Du 24/02 au 31/12/2026 : mar.-mer. 12h-13h30 ; jeu.-sam. 12h-1
+    2026-12-31 | arifs       Selon l'office de tourisme, le restaurant est ouvert du 24 février au 31 décembre 2026 : mardi et mercredi de 12h à 13h30, jeu
+== fiches/restaurant-le-george-loches-37.njk
+    2027-01-01 | h-20h30 (vendredi midi 12h30-13h30), dimanche 12h-13h30, fermé le lundi (du 07/01/2026 au 01/01/2027)" bodyHtml: |   <section class="wrap fi
+    2027-01-01 | res ci-contre sont ceux publiés par l'office de tourisme pour la période du 07/01/2026 au 01/01/2027. L'hôtel Le George se trouve à la même
+== fiches/restaurant-le-kiosque-de-la-prade-saint-cyprien.njk
+    2026-12-31 | re tous les jours de 8h à 18h d'après l'office (horaires affichés du 1er novembre 2025 au 31 décembre 2026), conçu avec le club canin de Saint-Cyp
+== fiches/restaurant-le-living-brive-la-gaillarde-19.njk
+    2026-12-30 | non précisé"   - icon: "i-clock"     label: "Horaires"     value: "Ouvert du 2 janvier au 30 décembre 2026 ; fermé le lundi et le dimanche (Brive
+== fiches/restaurant-le-martina-menton.njk
+    2026-12-31 | "     label: "Horaires"     value: "Tous les jours, 12h-14h et 19h-22h, du 1er février au 31 décembre 2026 (fiche de l'office de tourisme)" bodyHt
+    2026-12-31 | ouverture tous les jours, de 12h à 14h et de 19h à 22h, pour la période du 1er février au 31 décembre 2026.       Ce qu'il faut savoir ava
+== fiches/restaurant-le-mediterranee-saint-cyprien-66.njk
+    2026-12-31 | clock"     label: "Ouverture"     value: "Tous les jours de 9h à minuit du 1er janvier au 31 décembre 2026 (horaires de l'office)"   - icon: "i-eu
+    2026-12-31 | u chien. L'office annonce une ouverture tous les jours de 9 h à minuit, du 1er janvier au 31 décembre 2026 : appelle le 09 52 66 55 94 pour savoir
+== fiches/restaurant-le-mejane-espalion.njk
+    2026-12-31 | risme Aveyron)"   - icon: "i-clock"     label: "Horaires"     value: "Du 1er septembre au 31 décembre 2026 : lundi, jeudi, vendredi et samedi 12 h
+    2026-12-31 | sitions végétariennes ou vegan possibles à préciser à la réservation. Du 1er septembre au 31 décembre 2026, le restaurant sert le lundi, le jeudi,
+== fiches/restaurant-le-migon.njk
+    2027-01-03 | ce de tourisme annonce de 20 à 50 € et un plat du jour à 30 € (période du 5 avril 2026 au 3 janvier 2027). Le paiement se fait par carte bancair
+== fiches/restaurant-le-retro-perros-guirec-22.njk
+    2027-01-02 | es, glaces et desserts en continu jusqu'à 17h30 ; vacances de Noël du 19 décembre 2026 au 2 janvier 2027 de 12h à 17h30 (carte réduite) ; réouve
+    2027-01-02 | février à novembre, de 10h30 à 21h. Pour les fêtes, il est ouvert du 19 décembre 2026 au 2 janvier 2027 de 12h à 17h30, avec une carte réduite
+== fiches/restaurant-le-royalty-houlgate-14.njk
+    2026-12-31 | samedi et dimanche, avec un début de service à 12h, pour la période du 5 décembre 2025 au 31 décembre 2026 puis pour 2027 ; le mercredi et le jeud
+== fiches/restaurant-le-seizieme-perigueux.njk
+    2026-12-31 | label: "Horaires"     value: "Mardi au samedi, 12h-13h30 et 19h-21h (du 13 janvier au 31 décembre 2026, office de tourisme)" bodyHtml: |
+== fiches/restaurant-le-subvers-florac.njk
+    2026-12-24 | g> : de mars à novembre, tous les soirs pendant les vacances scolaires ; du 29 octobre au 24 décembre 2026, ouvert le jeudi et le vendredi de 12h
+== fiches/restaurant-le-surcouf-roscoff-29.njk
+    2027-01-01 | nche soir, le mardi soir et le mercredi toute la journée ; ouverture annoncée à partir du 1er janvier 2027 ; congés indiqués du 14 au 27 décembre"
+    2027-01-01 | r, le mardi soir et le mercredi toute la journée, avec une ouverture annoncée à partir du 1er janvier 2027. Elle mentionne aussi des congés du 14
+== fiches/restaurant-le-theatre-lavelanet.njk
+    2026-12-31 | terrasse non précisé"   - icon: "i-clock"     label: "Horaires"     value: "Du 15 mars au 31 décembre 2026 : mardi au samedi, 12h-14h et 19h-21h (
+    2026-12-31 | raires publiés par l'office de tourisme (fiche mise à jour le 30/06/2026) : du 15 mars au 31 décembre 2026, du mardi au samedi de 12h à 14h et de
+== fiches/restaurant-les-arcades-limoux.njk
+    2026-12-31 | il est fermé le mercredi et le dimanche. Logis annonce des fermetures annuelles du 23 au 31 décembre 2026 et du 1er au 7 janvier 2027.
+    2027-01-07 | e dimanche. Logis annonce des fermetures annuelles du 23 au 31 décembre 2026 et du 1er au 7 janvier 2027.        Aux alentours
+== fiches/restaurant-les-caudalies-arbois.njk
+    2026-12-25 | fant est à 20 € et la carte de 20 à 38 €. Logis annonce des fermetures annuelles du 24 au 25 décembre 2026 et du 15 février au 2 mars 2027.
+== fiches/restaurant-les-florets-gigondas.njk
+    2026-12-30 | au (« 2 toques » 2025)"   - icon: "i-clock"     label: "Horaires"     value: "Du 15/03 au 30/12/2026, lundi/mardi/vendredi/week-end 12h-14h
+    2026-12-30 | es de Vins Rhône Tourisme et de Vaucluse Provence, le restaurant est ouvert du 15 mars au 30 décembre 2026, le lundi, mardi, vendredi, samedi et d
+== fiches/restaurant-les-passantes-houlgate-14.njk
+    2027-01-08 | ent en terrasse, en réservant au 02 61 92 39 69. L'office publie les horaires à partir du 8 janvier 2027 : confirme-les avant de venir.
+== fiches/restaurant-les-petits-fourneaux-die.njk
+    2026-12-27 | p>        Jours et horaires       Le restaurant ferme tous les jours du 21 au 27 décembre 2026, puis rouvre du 28 au 31 décembre le ma
+    2026-12-27 | Horaires de fin d'année réduits, fermeture du 21 au 27 décembre 2026.
+== fiches/restaurant-lovebird-saint-cloud-92.njk
+    2026-12-31 | tes de tapas démarrent à 7 €. Une vente à emporter est proposée le midi du 1er juillet au 31 décembre 2026, utile pour un pique-nique avec ton chi
+== fiches/restaurant-maison-burger-mulhouse-68.njk
+    2026-12-31 | au 14 août, du 16 août au 31 octobre, du 2 au 10 novembre, du 12 au 24 décembre, du 27 au 31 décembre 2026, puis du 2 au 31 janvier 2027. Les 11 n
+== fiches/restaurant-martin-and-cow-saint-valery-sur-somme-80.njk
+    2026-12-31 | label: "Ouverture"     value: "Du 1er février au 14 novembre 2026, puis du 21 novembre au 31 décembre 2026 ; lundi 10h-14h, mercredi au dimanche 1
+== fiches/restaurant-moulin-gardiole-trans-en-provence.njk
+    2026-12-31 | e, 12h-13h30 et 19h30-21h15 ; fermé le lundi et le mardi (office de tourisme, du 22/05 au 31/12/2026)"   - icon: "i-phone"     label: "Télép
+    2026-12-31 | la météo le permet.        Horaires       Pour la période du 22 mai au 31 décembre 2026, l'office de tourisme indique l'ouvertu
+== fiches/restaurant-moulin-quatre-saisons-la-fleche-72.njk
+    2026-12-31 | ou sur la terrasse en belle saison.        Horaires       Du 18 août au 31 décembre 2026, le restaurant est fermé le lundi. Il s
+== fiches/restaurant-no-limit-nantua.njk
+    2026-12-31 | avant d'y aller       La fiche de l'office indique une ouverture du 8 octobre au 31 décembre 2026 (fermé le dimanche et le lundi soir, fe
+    2026-12-31 | e ouverture du 02/01 au 31/12 tandis que la liste des restaurants indique du 8 octobre au 31 décembre 2026 ; appelle le 04 74 75 02 87 avant de ve
+== fiches/restaurant-orangeraie-saumur-49.njk
+    2026-12-31 | u dimanche, 12h-15h, fermé lundi et mardi ; bar jusqu'à 17h. Office de tourisme (05/10 au 31/12/2026) : déjeuner 12h-14h30 du mercredi au di
+    2026-12-31 | 5h, fermé lundi et mardi, et un bar ouvert jusqu'à 17h ; l'office annonce du 5 octobre au 31 décembre 2026 un déjeuner de 12h à 14h30 et un bar ou
+== fiches/restaurant-ossa-ploumanach-perros-guirec-22.njk
+    2027-01-03 | rtir de 8 €"   - icon: "i-clock"     label: "Ouverture"     value: "Du 6 décembre 2026 au 3 janvier 2027, du 13 au 28 février 2027 et du 10 au 2
+    2027-01-03 | L'établissement n'est ouvert que sur certaines périodes : du 6 décembre 2026 au 3 janvier 2027, du 13 au 28 février 2027 et du 10 au 2
+== fiches/restaurant-pan-de-bois-breviandes-10.njk
+    2026-12-31 | 1 h 30. Logis Hôtels annonce aussi les fermetures annuelles : du 2 au 17 août et du 20 au 31 décembre 2026, puis du 1er au 16 août et du 24 au 31
+== fiches/restaurant-pasta-company-contrexeville-88.njk
+    2026-12-30 | ontact       Selon l'office de tourisme, le restaurant est ouvert du 2 janvier au 30 décembre 2026, le lundi, le mardi et le dimanche de 1
+== fiches/restaurant-petit-poucet-saint-palais-sur-mer.njk
+    2026-12-31 | ice de tourisme"   - icon: "i-clock"     label: "Ouverture"     value: "Du 1er février au 31 décembre 2026 : mercredi, jeudi, vendredi et week-end
+    2026-12-31 | laisse de la place à l'extérieur pour installer un chien. Il est ouvert du 1er février au 31 décembre 2026 les mercredi, jeudi, vendredi et le wee
+== fiches/restaurant-petit-rocher-baux-de-provence.njk
+    2026-12-31 | : "i-clock"     label: "Horaires"     value: "Service continu 11h45-17h30 du 1er avril au 31 décembre 2026, fermé le vendredi"   - icon: "i-check"
+    2026-12-31 | visite du village. La fiche de l'office de tourisme annonce une ouverture du 1er avril au 31 décembre 2026, avec une fermeture hebdomadaire le ven
+== fiches/restaurant-phocea-frontignan.njk
+    2026-12-31 | enue des Cormorans, Port Est, Frontignan Plages ; ouvert 7j/7 de 10h à 1h du 1er avril au 31 décembre 2026 d'après son site et l'office de tourism
+    2026-12-31 | repris ici. Les périodes d'ouverture varient selon la source : 10 h à 1 h du 1er avril au 31 décembre 2026 d'après le site et l'office de tourisme
+== fiches/restaurant-relais-guillaume-normandy-saint-valery-sur-somme-80.njk
+    2026-12-31 | fin du service à 15h et à 22h ; fermeture annuelle indiquée par Logis Hôtels du 15/11 au 31/12/2026"   - icon: "i-pin"     label: "Adresse"
+    2026-12-31 | 'équipe. Les calendriers divergent : Logis Hôtels indique une fermeture du 15 novembre au 31 décembre 2026, alors que l'office de tourisme annonça
+== fiches/restaurant-resto-dla-place-saint-gaudens.njk
+    2026-12-31 | s Haute-Garonne Tourisme.         Horaires (période du 06/03 au 31/12/2026 selon Haute-Garonne Tourisme) : lundi a
+== fiches/restaurant-table-laurene-la-fleche-72.njk
+    2026-12-31 | upplément non précisés"   - icon: "i-clock"     label: "Horaires"     value: "Du 20/08 au 31/12/2026 : lundi midi ; jeudi et dimanche midi e
+    2026-12-31 | che midi et soir, le lundi midi seulement, et fermé le mardi et le mercredi du 20 août au 31 décembre 2026.       Le cons
+== fiches/toiletteur-animalis-isle-adam-95.njk
+    2026-12-24 | label: "Horaires du magasin"     value: "Lundi-samedi 9h30-19h30, dimanche 10h-12h30 ; 24 décembre 2026 : 9h30-18h, fermé le 25 décembre"   - i
+    2026-12-24 | u samedi, et de 10h à 12h30 le dimanche. Pour les fêtes, la page annonce une ouverture le 24 décembre 2026 de 9h30 à 18h et une fermeture le 25 dé
+== fiches/toiletteur-moby-dog-seloncourt-25.njk
+    2027-01-03 | lage"   - icon: "i-info"     label: "Fermeture"     value: "Fermé pour les fêtes jusqu'au 3 janvier 2027 inclus (affichette sur la porte du salo
+    2027-01-03 | À vérifier avant de venir       Le salon est fermé pour les fêtes jusqu'au 3 janvier 2027 inclus. Les horaires précis diffèrent s
+== fiches/toiletteur-venus-toilettage-hyeres-83.njk
+    2026-12-25 | Vénus Toilettage, message adressé à Coco Explore le 25/12/2026 (adresse, téléphone, chiens jusqu'à 15
+== fiches/tribe-lyon-croix-rousse-caluire-et-cuire.njk
+    2027-01-01 | se, et Auvergne-Rhône-Alpes Tourisme donne le même tarif pour la période du 01/01/2026 au 01/01/2027. Si tu voyages avec un grand chien ou p
+== fiches/vacanceole-cap-camargue-grau-du-roi.njk
+    2027-01-03 | admis en supplément, 1 par logement, catégories 1 et 2 refusées. Ouverte du 18/12/2026 au 03/01/2027, puis du 02/04 au 07/11/2027." ogImage:
+    2027-01-03 | clock"     label: "Fermeture et réception"     value: "Résidence ouverte du 18/12/2026 au 03/01/2027 puis du 02/04 au 07/11/2027 (fermeture
+== fiches/veterinaire-cabinet-bienne-saint-claude.njk
+    2026-12-24 | - icon: "i-info"     label: "Fermetures annoncées"     value: "Le 21 décembre 2026 et du 24 décembre 2026 au 3 janvier 2027 inclus (site du cabin
+    2027-01-03 | label: "Fermetures annoncées"     value: "Le 21 décembre 2026 et du 24 décembre 2026 au 3 janvier 2027 inclus (site du cabinet)"   - icon: "i-
+== fiches/veterinaire-jean-jaures-nancy-54.njk
+    2027-01-01 | y (réseau Mon Véto) : fermée temporairement depuis le 12/10/2026, réouverture annoncée le 01/01/2027." ogImage: "https://images.unsplash.com
+    2027-01-01 | y, clinique Mon Véto. Fermée temporairement depuis le 12/10/2026, réouverture annoncée le 01/01/2027." cardPictos:   - "i-vet" order: 44970
+== fiches/veterinaire-mon-veto-chateauroux-argenton-36.njk
+    2026-12-25 | (page officielle du réseau Mon Véto). Fermé le 26/11, le 03/12, le 10/12, le 17/12 et le 25/12/2026 (horaires exceptionnels de la page)"
+== fiches/veterinaire-quetigny.njk
+    2026-12-31 | ditions de fonctionnement, alors que le tableau de la page Univet affiche 8h-12h30. Jeudi 31 décembre 2026 : fermeture à 17h au lieu de 19h"   - i
+    2026-12-31 | règle la question. La clinique annonce aussi une fermeture à 17h au lieu de 19h le jeudi 31 décembre 2026. On peut aussi réserver en ligne depuis
+== fiches/veterinaire-wepierre-legay-brie-comte-robert-77.njk
+    2026-12-24 | e site Univet demande de contacter le cabinet au 01 64 05 33 22 ; pendant la fermeture du 24/12/2026 au 03/01/2027 : Maison des Urgences de
+    2027-01-03 | demande de contacter le cabinet au 01 64 05 33 22 ; pendant la fermeture du 24/12/2026 au 03/01/2027 : Maison des Urgences de Brie-Comte-Rob
+== fiches/vvf-club-essentiel-lac-de-vouglans-maisod.njk
+    2027-01-03 | aisons d'hiver sont limitées : la page hiver indique une ouverture du 19 décembre 2026 au 3 janvier 2027 puis du 13 février au 7 mars 2027.
+== guides/ferry-chien.njk
+    2027-01-03 | g>6,80 € l'aller-retour sur toutes ces lignes (tarifs affichés valables jusqu'au 3 janvier 2027). Les animaux de petite taille transpor
+== guides/fetes-repas-chien.njk
+    2026-12-31 | " rel="sponsored noopener">Bimo, application de recettes maison pour chiens, jusqu'au 31 décembre 2026 à 23 h 59 (heure de Paris). Lien parten
+== guides/weekends-sans-voiture-chien.njk
+    2027-01-03 | -2026.pdf"   - label: "BreizhGo Océane — Tarifs passagers aller-retour, valables jusqu'au 3 janvier 2027 (     url: "https://oceane.breizhgo.bzh
+    2026-12-24 | ul>   Plages : selon la police municipale de Groix (réponse écrite du 24/12/2026), les chiens sont interdits sur les pla
+== noel-chien.njk
+    2026-12-24 | iens tenus en laisse sont acceptés dans les allées de tous les marchés (du 27 novembre au 24 décembre 2026), mais que la visite avec un animal est
+    2026-12-29 | Strasbourg →    Colmar   Pour les marchés de Noël (du 23 novembre au 29 décembre 2026), aucune règle sur les chiens</
