@@ -28,6 +28,7 @@ extraScripts: |
 {%- if ldc.telephone %}{% set jsonLdPlace = jsonLdPlace | ldMerge({ "telephone": ldc.telephone }) %}{% endif %}
 {%- if ldc.postalCode %}{% set jsonLdPlace = jsonLdPlace | ldMerge({ "address": { "@type": "PostalAddress", "streetAddress": ldc.streetAddress, "postalCode": ldc.postalCode, "addressLocality": ldc.addressLocality, "addressRegion": addressRegion or (departement | regionFor), "addressCountry": addressCountry or "FR" } }) %}{% endif %}
 {%- endif %}
+{%- set jsonLdPlace = jsonLdPlace | ldMerge({ "lang": lang, "breadcrumbCatId": breadcrumbCatId, "regleChien": regleChien, "title": title, "h1": h1, "cardTitle": cardTitle, "breadcrumbLast": breadcrumbLast, "description": description, "cardTeaser": cardTeaser, "siteWeb": siteWeb } | ldDog) %}
 <script type="application/ld+json">{{ jsonLdPlace | dump | safe }}</script>
 {%- set jsonLdBreadcrumb = {
   "@context": "https://schema.org",

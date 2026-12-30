@@ -491,6 +491,49 @@ export default function (eleventyConfig) {
     if (/chien|animaux|animal|toutou|dog/.test(t)) return "ok";
     return "neutre";
   };
+  // Données structurées enrichies (31/12/2026, conseil de New Forest House) :
+  // accueil des chiens lisible par les moteurs (petsAllowed pour les
+  // hébergements, amenityFeature pour tous), étoiles explicites, site officiel.
+  // Seulement ce que la fiche établit déjà (titre, regleChien) ; rien si le
+  // statut n'est pas établi.
+  eleventyConfig.addFilter("ldDog", (d) => {
+    d = d || {};
+    const out = {};
+    const en = d.lang === "en";
+    const cat = d.breadcrumbCatId;
+    let ok = null, name = en ? "Dogs allowed" : "Chiens acceptés";
+    const r = d.regleChien;
+    if (r) {
+      if (r === "interdit") ok = false;
+      else if (r === "toute-annee") { ok = true; name = en ? "Dogs allowed all year round" : "Chiens acceptés toute l'année"; }
+      else if (r === "saisonnier") { ok = true; name = en ? "Dogs allowed outside the summer season or at set hours" : "Chiens acceptés hors saison ou à certaines heures"; }
+      else if (r === "zones") { ok = true; name = en ? "Dogs allowed in some areas" : "Chiens acceptés dans certaines zones"; }
+    } else {
+      const st = dogStatusOf({ data: d });
+      if (["restaurants", "hebergements"].includes(cat)) ok = st === "ok" ? true : st === "refus" ? false : null;
+      else if (["balades", "activites", "lacs", "plages", "cote-azur"].includes(cat)) {
+        let t = String(d.title || "").toLowerCase();
+        for (const n of [d.cardTitle, d.h1, d.breadcrumbLast]) if (n) t = t.split(String(n).toLowerCase()).join(" ");
+        ok = /non accept|non admis|refus|interdit|pas accept|non autoris/.test(t) ? false : (cat === "balades" ? true : null);
+      }
+    }
+    if (ok !== null) {
+      if (ok === false) name = en ? "Dogs allowed" : "Chiens acceptés";
+      out.amenityFeature = [{ "@type": "LocationFeatureSpecification", name, value: ok }];
+      if (cat === "hebergements") out.petsAllowed = ok;
+    }
+    if (cat === "hebergements") {
+      const txt = [d.h1, d.title, d.description, d.cardTeaser].filter(Boolean).join(" ");
+      let n = 0, m;
+      if ((m = txt.match(/\b([1-5])\s*\*(?!\*)/))) n = Number(m[1]);
+      else if ((m = txt.match(/\b([1-5])\s*(?:étoiles?|etoiles?|stars?)\b(?![^.;]{0,25}michelin)/i))) n = Number(m[1]);
+      else if ((m = txt.match(/[A-Za-zÀ-ÿ](\*{2,5})(?!\*)/))) n = m[1].length;
+      if (n >= 1 && n <= 5) out.starRating = { "@type": "Rating", ratingValue: n };
+    }
+    const w = String(d.siteWeb || "");
+    if (["hebergements", "restaurants", "toiletteurs", "dogwash", "dogsitters", "veterinaires", "education", "activites"].includes(cat) && /^https:\/\/[^\s"<>]+$/.test(w) && !/awin1|expedia\.com\/affiliate|cjevent|camping-and-co/i.test(w)) out.sameAs = [w];
+    return out;
+  });
   // Statut compact pour les fichiers /nearby-*.js (page « Autour de moi »,
   // case « accueil du chien confirmé ») : "" si confirmé, "r" si refus ou
   // interdiction, "n" si non établi (12/12/2026).
