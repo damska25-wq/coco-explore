@@ -333,3 +333,4 @@ Statut : `envoyé` · `réponse` · `lien reçu` · `refus`. Textes dans `propos
 - **30/12/2026** : Gîtes Ki-Mor (Plouasne, Vera) ont répondu au mail des gîtes (mail du 30/12) : aucun supplément, clôtures de 1,50 m, 3 photos ; fiche sortie du stock et prête pour la mise en ligne du 31/12 ; remerciement préparé (`propositions/liens-entrants/A-COPIER-2026-12-30-ki-mor.md`).
 - **30/12/2026** : remerciement aux Gîtes Ki-Mor envoyé par l'utilisateur (avec demande de lien) ; fiche en ligne avec la mise en ligne du 31/12.
 - **30/12/2026** : Vign'Appart (Nuits-Saint-Georges, question du 29/12) a répondu (mail du 30/12, propriétaire) : supplément de 15 € rarement, voire jamais appliqué aux clients qui annoncent leur animal ; fiche mise à jour.
+- **30/12/2026** : remerciement à Vign'Appart envoyé par l'utilisateur (avec demande de lien).
