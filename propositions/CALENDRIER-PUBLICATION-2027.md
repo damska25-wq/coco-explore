@@ -27,7 +27,7 @@ Lot A = lot principal (environ 30 fiches). Lot B = dogwash (10 au plus par semai
 | Semaine (lundi) | Lot A | Lot B | Anglais / guides |
 |---|---|---|---|
 | 04/01 | — (déjà programmé : dates du Nouvel An) | Wash.ME semaine 3 (10, déjà programmé) | 05/01 : lot EN Méditerranée (122, déjà programmé) |
-| 11/01 | `test-stables-2026-12` (17) + espaces canins `caniparcs-villes-2026-12`, `-2-`, `-3-` (12) | Wash.ME semaine 4 (10, `SEMAINE-4.txt`) | Mi-janvier : bilan Expedia avant tout lot 7 |
+| 11/01 | `test-stables-2026-12` (17) + espaces canins `caniparcs-villes-2026-12`, `-2-`, `-3-` (11 ; doublon de Reims écarté le 30/12) | Wash.ME semaine 4 (10, `SEMAINE-4.txt`) | Mi-janvier : bilan Expedia avant tout lot 7 |
 | 18/01 | `hebergements-grand-est-2026-12/a` (15) + `restos-dog-friendly-2027-01` (16) | Wash.ME (10 suivants de la réserve) | |
 | 25/01 | `hebergements-grand-est-2026-12/b` et `/c` (25) + `annecy-2026-12` (7) | Wash.ME (10) | |
 | 01/02 | Campings Camping and Co (30 : Var, Provence, Méditerranée) | Wash.ME (10) | |

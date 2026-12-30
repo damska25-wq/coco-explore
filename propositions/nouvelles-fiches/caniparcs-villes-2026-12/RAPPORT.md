@@ -33,3 +33,5 @@ Aucun heroImage ni order (à attribuer). Copies de pages citées « copie du JJ/
 - Saint-Étienne : « divers espaces canins » sans liste ; parc de Montaud connu seulement par un site non officiel
 - Caen : page officielle limitée à la laisse
 - Toulon : voir doublons
+
+- 30/12/2026 : `activite-aire-canine-pierre-mendes-france-reims-51` mise dans `a-revoir/` : doublon de `test-stables-2026-12/marne-ardennes/activite-parc-canin-pierre-mendes-france-reims-51` (même aire, même position), qui est la plus complète. Ne pas publier.
