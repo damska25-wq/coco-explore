@@ -143,6 +143,47 @@
       "legende": "La baie d'Agay depuis le sentier",
       "w": 900,
       "h": 1200
+    },
+    {
+      "src": "/assets/dramont-vue-plage-debarquement.jpg",
+      "alt": "Vue plongeante depuis le Cap Dramont sur la plage du Débarquement, le port du Poussaï et la côte vers Saint-Raphaël",
+      "legende": "La plage du Débarquement vue depuis le cap",
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "src": "/assets/dramont-ile-d-or-sentier.jpg",
+      "alt": "L'île d'Or et sa tour vues depuis le sentier du Cap Dramont",
+      "legende": "L'île d'Or depuis le sentier",
+      "w": 1600,
+      "h": 900
+    }
+  ],
+  "dogwash-avia-entree-cavalaire": [
+    {
+      "src": "/assets/coco-cavalaire-washme-programme.jpg",
+      "alt": "Coco, labrador sable, mouillée dans le bac de la station Wash.ME de Cavalaire, l'écran affiche le programme gros chien",
+      "legende": "Programme « gros chien » à la station Wash.ME",
+      "w": 900,
+      "h": 1200,
+      "date": "30/12/2026",
+      "commentaire": "Jour de lavage pour Coco : le bac est à bonne hauteur et la chaîne d'attache permet de garder les deux mains libres pour le shampoing."
+    },
+    {
+      "src": "/assets/coco-cavalaire-washme-regard.jpg",
+      "alt": "Coco qui regarde l'objectif pendant le rinçage dans la station Wash.ME de Cavalaire",
+      "legende": "Pendant le rinçage",
+      "w": 900,
+      "h": 1200,
+      "date": "30/12/2026"
+    },
+    {
+      "src": "/assets/coco-cavalaire-washme-assise.jpg",
+      "alt": "Coco assise dans le bac de la station Wash.ME de Cavalaire, la langue sortie",
+      "legende": "Bientôt fini",
+      "w": 900,
+      "h": 1200,
+      "date": "30/12/2026"
     }
   ]
 }
