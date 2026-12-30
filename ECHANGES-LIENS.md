@@ -334,3 +334,4 @@ Statut : `envoyé` · `réponse` · `lien reçu` · `refus`. Textes dans `propos
 - **30/12/2026** : remerciement aux Gîtes Ki-Mor envoyé par l'utilisateur (avec demande de lien) ; fiche en ligne avec la mise en ligne du 31/12.
 - **30/12/2026** : Vign'Appart (Nuits-Saint-Georges, question du 29/12) a répondu (mail du 30/12, propriétaire) : supplément de 15 € rarement, voire jamais appliqué aux clients qui annoncent leur animal ; fiche mise à jour.
 - **30/12/2026** : remerciement à Vign'Appart envoyé par l'utilisateur (avec demande de lien).
+- **30/12/2026** : question à la mairie de Buzancy (communedebuzancy@orange.fr) sur les chiens autour de l'étang de la Samaritaine envoyée par l'utilisateur (`propositions/liens-entrants/A-COPIER-2026-12-30-buzancy.md`) ; fiche du stock publiée le 11/01 avec la règle prudente si pas de réponse.
