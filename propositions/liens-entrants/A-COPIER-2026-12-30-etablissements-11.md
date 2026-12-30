@@ -381,7 +381,7 @@ Coco Explore — cocoexplore.com
 
 Adresse :
 ```
-restaurant@barlapopie.com
+contact@barlapopie.fr
 ```
 Objet :
 ```
