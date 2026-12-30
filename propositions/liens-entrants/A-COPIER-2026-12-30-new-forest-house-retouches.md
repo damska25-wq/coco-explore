@@ -28,7 +28,7 @@ Voici ce qui change sur le site :
 
 Tout sera en ligne le 1er janvier.
 
-Et merci encore pour les deux liens vers Coco Explore sur votre site, cela me touche beaucoup. Votre proposition d'analyse plus complète me fait aussi très plaisir : quand vous aurez un moment, je la lirai avec beaucoup d'intérêt.
+Et merci encore pour les deux liens vers Coco Explore sur votre site, cela me touche beaucoup. Votre proposition d'analyse plus complète me fait aussi très plaisir : quand vous aurez un moment, je la lirai avec beaucoup d'intérêt. Et si vous voyez encore un problème ou une amélioration à faire, n'hésitez surtout pas à me le dire, sans aucun souci : chaque remarque m'aide à rendre le site meilleur.
 
 Je vous souhaite une très belle fin d'année, à vous, à Martine et à toute la tribu de New Forest House !
 
