@@ -11,3 +11,5 @@ Méthode (chantier du 02/01/2027, puis du 07/01 et du 12/01 pour les dates de ja
 - relire la source officielle quand elle peut avoir publié 2027 (tarifs, horaires de saison, cotisations des clubs) ;
 - garder la fiche EN alignée sur la FR ;
 - contrôles habituels (YAML, build, check-site) avant la mise en ligne.
+
+Fait le 30/12/2026 au soir : 22 fiches aux dates déjà passées (24-29/12) reformulées (fermetures et horaires de fêtes retirés, ouvertures annuelles « 2026 » mises au passé avec « dates 2027 non publiées »). Laissés tels quels : dates de lecture des sources, passages de Coco, ouvertures en cours (Cleida, Aria Nova), page Noël (bandeau jusqu'au 08/01).
