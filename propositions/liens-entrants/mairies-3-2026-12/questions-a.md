@@ -301,7 +301,7 @@ Coco Explore — cocoexplore.com
 
 Adresse :
 ```
-cabinet-maire@mairie-le-rove.fr
+t.chauvelot@le-rove.fr
 ```
 Objet :
 ```
