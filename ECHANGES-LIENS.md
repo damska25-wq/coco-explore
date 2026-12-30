@@ -358,3 +358,4 @@ Statut : `envoyé` · `réponse` · `lien reçu` · `refus`. Textes dans `propos
 - **30/12/2026 (soir)** : réponse au Camping Le Jardin de Sully (Thibault) avec demande de photos envoyée par l'utilisateur (`A-COPIER-2026-12-30-jardin-de-sully.md`) ; en attente des photos.
 - **30/12/2026** : série établissements n° 11 : le mail au Bar Lapopie (restaurant@barlapopie.com, ancienne adresse) est revenu ; adresse actuelle contact@barlapopie.fr (mentions légales du site barlapopie.fr et Tourisme Occitanie), fiche corrigée.
 - **30/12/2026 (soir)** : série établissements n° 11 (20 mails, `A-COPIER-2026-12-30-etablissements-11.md`) envoyée par l'utilisateur ; Bar Lapopie renvoyé à contact@barlapopie.fr (`A-COPIER-2026-12-30-bar-lapopie.md`) ; en attente des réponses.
+- **30/12/2026 (23 h 50)** : Bar Lapopie : mail renvoyé par l'utilisateur à contact@barlapopie.fr (le renvoi de 23 h 25 était reparti vers l'ancienne adresse).
