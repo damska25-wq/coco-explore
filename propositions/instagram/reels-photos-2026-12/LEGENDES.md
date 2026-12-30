@@ -16,3 +16,16 @@ L'Escalet, Bonporteau, la forêt des Maures, l'Estérel… l'hiver, c'est la mei
 #chien #labrador #var #esterel #ramatuelle #lelavandou #baladeavecsonchien #randonneechien #dogfriendly
 ```
 Story : autocollant « Lien » → https://cocoexplore.com/balade-chien-var
+
+## 3. Jour de jeu pour Coco (`coco-jour-de-jeu.mp4`), en réserve
+Vidéo de l'utilisateur (IMG_6205, Coco qui joue au bâton dans un petit terrain, 30/12/2026 ; son d'origine retiré), puis la page « Parcs canins » du site filmée sur téléphone (bouton « Me localiser », les plus proches autour du Lavandou), 30 s.
+```
+Jour de jeu pour Coco 🐾🪵
+Un petit terrain, un bâton, et c'est le bonheur !
+Ton chien a besoin de se défouler ? Sur Coco Explore, touche « Me localiser » et trouve les parcs canins et zones de liberté les plus proches de chez toi.
+
+🔗 cocoexplore.com (lien en bio)
+
+#chien #labrador #parccanin #caniparc #chienheureux #jeuxchien #dogfriendly #cocoexplore
+```
+Story : autocollant « Lien » → https://cocoexplore.com/parc-canin?autour=1
