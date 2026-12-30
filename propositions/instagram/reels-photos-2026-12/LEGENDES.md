@@ -29,3 +29,16 @@ Ton chien a besoin de se défouler ? Sur Coco Explore, touche « Me localiser »
 #chien #labrador #parccanin #caniparc #chienheureux #jeuxchien #dogfriendly #cocoexplore
 ```
 Story : autocollant « Lien » → https://cocoexplore.com/parc-canin?autour=1
+
+## 2 bis. 5 balades d'hiver avec ton chien dans le Var, version courte (`coco-balades-var-court.mp4`, 30/12/2026) : à publier à la place du n° 2, vers le 02-03/01/2027
+
+12,6 s ; Coco en gros plan et le titre dès la première image (leçon des statistiques du premier Reel, voir `STATS.md`) ; 5 balades : chemin du Lavandou, rochers de l'Escalet (Ramatuelle), passerelle de Bonporteau (Cavalaire), forêt des Maures (Collobrières), cap Dramont (Saint-Raphaël) ; musique `groove2.py` ; fabrication `fabrication/render5.py`.
+
+Légende :
+
+5 balades d'hiver avec ton chien dans le Var 🌿🐾
+Le Lavandou, l'Escalet, Bonporteau, la forêt des Maures, le cap Dramont : Coco les a toutes testées cet hiver.
+Et toi, c'est quoi ta balade préférée avec ton chien ? 👇
+Toutes les balades, avec les règles pour les chiens : lien en bio, cocoexplore.com
+
+#chien #balade #var #randonnee #labrador #chienheureux #provence #cocoexplore
