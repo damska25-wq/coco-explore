@@ -6,3 +6,4 @@
 6|hebergement-logis-fontarabie-fontenay-le-comte-85|https://expedia.com/affiliate/qOfGyAO
 7|hebergement-hotel-vertime-sables-olonne-85|https://expedia.com/affiliate/KKEAGtc
 8|hotel-de-la-plage-dieppe|https://expedia.com/affiliate/wObfCcS
+9|bb-hotel-rouen-centre-rive-gauche-76|https://expedia.com/affiliate/YN7NPll
