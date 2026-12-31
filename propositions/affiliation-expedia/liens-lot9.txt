@@ -2,3 +2,4 @@
 2|hebergement-atlantique-hotel-saint-jean-de-monts-85|https://expedia.com/affiliate/B0zudK3
 3|hebergement-hotel-la-chaize-noirmoutier-85|https://expedia.com/affiliate/4prsSZL
 4|hotel-ibis-styles-saint-gilles-croix-de-vie|https://expedia.com/affiliate/JtWdwVK
+5|hebergement-ibis-styles-sables-olonne-85|https://expedia.com/affiliate/26N83Za
