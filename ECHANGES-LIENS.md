@@ -368,3 +368,4 @@ Statut : `envoyé` · `réponse` · `lien reçu` · `refus`. Textes dans `propos
 - **31/12/2026** : 4e mise en ligne du jour (demande de l'utilisateur) : Domaine de Texota (règle chiens, édition 2027, photos).
 - **31/12/2026** : réponse au Domaine de Texota envoyée par l'utilisateur après la mise en ligne.
 - **31/12/2026** : série établissements n° 12 (20 mails, `propositions/liens-entrants/A-COPIER-2027-01-05-etablissements-12.md`) envoyée par l'utilisateur dès le 31/12 (prévue pour le 05/01) ; en attente des réponses.
+- **31/12/2026** : Xiaoqi Gallery (atelier de portraits gravés, Chongqing ; proposition de commission par commande) : refus poli envoyé par l'utilisateur (`propositions/liens-entrants/A-COPIER-2026-12-31-xiaoqi-gallery.md`) ; pas de partenariat commercial sans rapport avec les lieux en France.
