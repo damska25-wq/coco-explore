@@ -14,3 +14,4 @@
 14|hebergement-hotel-le-menestrel-ribeauville-68|https://expedia.com/affiliate/cCuflxl
 15|bb-hotel-rennes-parc-expo-aeroport-bruz-35|https://expedia.com/affiliate/m8ERa9V
 16|campanile-fougeres-35|https://expedia.com/affiliate/MJtaQGM
+17|campanile-rennes-centre-gare-35|https://expedia.com/affiliate/h9Kl8PH
