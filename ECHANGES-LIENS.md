@@ -365,3 +365,4 @@ Statut : `envoyé` · `réponse` · `lien reçu` · `refus`. Textes dans `propos
 - **31/12/2026** : remerciements envoyés par l'utilisateur au Camping Pyrénées Natura (photos en ligne) et à la police municipale de Trans-en-Provence (Nartuby).
 - **31/12/2026** : 3e mise en ligne du jour (demande de l'utilisateur) : crédit photo en double retiré (5 fiches), date de vérification par réponse écrite.
 - **31/12/2026** : Domaine de Texota (Houlle) : réponse écrite (chiens en laisse, édition du dimanche 5/09/2027, page Chiens de France et Facebook, 6 photos) ; fiche mise à jour avec 3 photos ; réponse dans `propositions/liens-entrants/A-COPIER-2026-12-31-texota.md`.
+- **31/12/2026** : 4e mise en ligne du jour (demande de l'utilisateur) : Domaine de Texota (règle chiens, édition 2027, photos).
