@@ -24,7 +24,7 @@ Nos conseils pour que ton chien passe une soirée sereine 👇
 
 ## 2. Début janvier : bonne année
 
-**Photo :** Coco au coucher de soleil au belvédère du Cap Dramont (`coco-dramont-belvedere.jpg`).
+**Photo :** Coco au coucher de soleil au belvédère du Cap Dramont (`coco-dramont-belvedere.jpg`) ; visuels prêts : `bonne-annee-2027-post.jpg` (4:5) et `bonne-annee-2027-story.jpg` (31/12/2026).
 
 **Légende :**
 ```
