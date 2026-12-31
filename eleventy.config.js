@@ -1217,7 +1217,7 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("latestReadDate", (html) => {
     if (!html) return "";
     const today = new Date().toISOString().slice(0, 10);
-    const re = /\b(?:(?:re)?lu(?:e)?s?|consultée?s?|read|consulted|checked)(?: on| le)? (\d{2})\/(\d{2})\/(20\d{2})\b/g;
+    const re = /\b(?:(?:re)?lu(?:e)?s?|consultée?s?|read|consulted|checked|mails? du|email of)(?: on| le)? (\d{2})\/(\d{2})\/(20\d{2})\b/g;
     let best = "";
     for (const m of String(html).matchAll(re)) {
       const d = `${m[3]}-${m[2]}-${m[1]}`;
