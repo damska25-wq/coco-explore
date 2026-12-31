@@ -1,20 +1,20 @@
-62|:|:|Hôtel Barrière Le Westminster, Le Touquet-Paris-Plage
-62|:|:|B&B HOTEL Arras, Arras
-62|:|:|Le Grand Hôtel, Le Touquet-Paris-Plage
-62|:|:|Campanile Arras - Saint Nicolas, Saint-Nicolas
-62|:|:|Hôtel Villa des 2 Caps, Wimereux
-62|:|:|The Originals Boutique, Hôtel Neptune, Berck-sur-Mer
-62|:|:|Hôtel Métropole, Boulogne-sur-Mer
-68|:|:|Hôtel L'Abbaye d'Alspach, Kientzheim
-68|:|:|Au Cheval Blanc Hôtel et Restaurant, Ribeauvillé
-68|:|:|Hôtel La Couronne, Riquewihr
-68|:|:|Hôtel des Deux Clefs, Turckheim
-68|:|:|The Originals Boutique, Hôtel La Ferme du Pape, Eguisheim
-68|:|:|Hôtel de la Tour, Ribeauvillé
-68|:|:|Logis Hôtel Le Ménestrel, Ribeauvillé
-35|:|:|B&B Hotel Rennes Parc Expo Aéroport, Bruz
-35|:|:|Hôtel Campanile Fougères, Fougères
-35|:|:|Campanile Rennes Centre - Gare, Rennes
-35|:|:|Hôtel Barrière Le Grand Hôtel Dinard, Dinard
-35|:|:|Grand Hôtel des Thermes, Saint-Malo
-35|:|:|Logis Hôtel du Château, Combourg
+62|hebergement-barriere-westminster-touquet-62|https://www.expedia.fr/Le-Touquet-Paris-Plage-Hotel-Hotel-Barriere-Le-Westminster.h1097592.Description-Hotel|Hôtel Barrière Le Westminster, Le Touquet-Paris-Plage
+62|hebergement-bb-arras-62|https://www.expedia.fr/Arras-Hotel-BB-Hotel-Arras.h11565953.Description-Hotel|B&B HOTEL Arras, Arras
+62|hebergement-grand-hotel-le-touquet-62|https://www.expedia.fr/Le-Touquet-Paris-Plage-Hotel-Le-Grand-Hotel-Le-Touquet.h44662.Description-Hotel|Le Grand Hôtel, Le Touquet-Paris-Plage
+62|hebergement-campanile-arras-saint-nicolas-62|https://www.expedia.fr/Saint-Nicolas-Hotel-Campanile-Arras-Saint-Nicolas.h1609487.Description-Hotel|Campanile Arras - Saint Nicolas, Saint-Nicolas
+62|hebergement-hotel-villa-des-2-caps-wimereux-62|https://www.expedia.fr/Wimereux-Hotel-Hotel-Le-Carnot.h17304829.Description-Hotel|Hôtel Villa des 2 Caps, Wimereux
+62|hebergement-originals-neptune-berck-62|https://www.expedia.fr/Berck-Sur-Mer-Hotel-The-Originals-Boutique.h1584245.Description-Hotel|The Originals Boutique, Hôtel Neptune, Berck-sur-Mer
+62|hebergement-hotel-metropole-boulogne-sur-mer-62|https://www.expedia.fr/Boulogne-Sur-Mer-Hotel-Hotel-Metropole.h1381999.Description-Hotel|Hôtel Métropole, Boulogne-sur-Mer
+68|hebergement-abbaye-alspach-kientzheim-68|https://www.expedia.fr/Kaysersberg-Vignoble-Hotel-Hotel-LAbbaye-DAlspach.h1691655.Description-Hotel|Hôtel L'Abbaye d'Alspach, Kientzheim
+68|hebergement-au-cheval-blanc-ribeauville-68|https://www.expedia.fr/Ribeauville-Hotel-Au-Cheval-Blanc-Hotel-Et-Restaurant.h15289790.Description-Hotel|Au Cheval Blanc Hôtel et Restaurant, Ribeauvillé
+68|hebergement-couronne-riquewihr-68|https://www.expedia.fr/Riquewihr-Hotel-Hotel-De-La-Couronne.h2542964.Description-Hotel|Hôtel La Couronne, Riquewihr
+68|hebergement-deux-clefs-turckheim-68|https://www.expedia.fr/Turckheim-Hotel-Hotel-Des-Deux-Clefs.h2750180.Description-Hotel|Hôtel des Deux Clefs, Turckheim
+68|hebergement-ferme-du-pape-eguisheim-68|https://www.expedia.fr/Eguisheim-Hotel-Brit-Hotel-Confort-La-Ferme-Du-Pape.h2257146.Description-Hotel|The Originals Boutique, Hôtel La Ferme du Pape, Eguisheim
+68|hebergement-hotel-de-la-tour-ribeauville-68|https://www.expedia.fr/Ribeauville-Hotel-Hotel-De-La-Tour.h6973683.Description-Hotel|Hôtel de la Tour, Ribeauvillé
+68|hebergement-hotel-le-menestrel-ribeauville-68|https://www.expedia.fr/Ribeauville-Hotel-Hotel-Le-Menestrel.h4493797.Description-Hotel|Logis Hôtel Le Ménestrel, Ribeauvillé
+35|bb-hotel-rennes-parc-expo-aeroport-bruz-35|https://www.expedia.fr/Bruz-Hotel-BB-Hotel-Rennes-Parc-Expo-Aeroport.h83106723.Description-Hotel|B&B Hotel Rennes Parc Expo Aéroport, Bruz
+35|campanile-fougeres-35|https://www.expedia.fr/Fougeres-Hotel-Hotel-Campanile-Fougeres.h1133219.Description-Hotel|Hôtel Campanile Fougères, Fougères
+35|campanile-rennes-centre-gare-35|https://www.expedia.fr/Rennes-Hotel-Campanile-Rennes-Centre-Gare.h1150169.Description-Hotel|Campanile Rennes Centre - Gare, Rennes
+35|grand-hotel-barriere-dinard-35|https://www.expedia.fr/Dinard-Hotel-Hotel-Barriere-Le-Grand-Hotel-Dinard.h20699.Description-Hotel|Hôtel Barrière Le Grand Hôtel Dinard, Dinard
+35|grand-hotel-des-thermes-saint-malo-35|https://www.expedia.fr/Saint-Malo-Hotel-Grand-Hotel-Des-Thermes.h34874.Description-Hotel|Grand Hôtel des Thermes, Saint-Malo
+35|hotel-chateau-combourg-35|https://www.expedia.fr/Combourg-Hotel-Hotel-Du-Chateau.h1165904.Description-Hotel|Logis Hôtel du Château, Combourg
