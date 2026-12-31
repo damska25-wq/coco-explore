@@ -1,3 +1,4 @@
 1|hebergement-barriere-westminster-touquet-62|https://expedia.com/affiliate/C9D5xVo
 2|hebergement-bb-arras-62|https://expedia.com/affiliate/H2UI1az
 3|hebergement-grand-hotel-le-touquet-62|https://expedia.com/affiliate/X77T8Qx
+4|hebergement-campanile-arras-saint-nicolas-62|https://expedia.com/affiliate/eJDtR7b
