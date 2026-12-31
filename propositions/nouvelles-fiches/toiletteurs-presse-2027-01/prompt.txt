@@ -1,0 +1,24 @@
+Tu prépares des fiches « Garde de chien » (ou « Toiletteur ») pour le site Coco Explore (guide gratuit pour voyager avec son chien en France), à partir de pistes repérées dans la presse locale. Les fiches restent HORS DU SITE : tu les écris dans propositions/nouvelles-fiches/toiletteurs-presse-2027-01/ (dépôt /home/user/coco-explore). Pas de build, pas de git.
+
+MODÈLE : copie exactement la structure de propositions/nouvelles-fiches/gardes-instagram-2027-01/dogsitter-aux-chiens-perches-chalons-sur-vesle-51.njk (frontmatter + bodyHtml : « L'ambiance », « Ce qu'il faut savoir avant d'y aller », encadré « Le conseil de Coco » à la 1re personne de Coco, encadré « À vérifier » 2 points au plus, carte « Sources » dans l'aside avec « lue le 31/12/2026 » seulement pour une page réellement ouverte aujourd'hui, sinon « copie du JJ/MM/AAAA » ou « extraits de recherche du 31/12/2026 »). Toiletteur : breadcrumbCatId "toiletteurs", tag "Toiletteur", titre « Toiletteur <commune> : <nom> ». Garde : titre « Garde de chien <commune> : <nom> » (ou « Pension canine <commune> : <nom> » pour une pension). heroImage, ogImage, photoUsername, photoName vides. order : celui donné dans ta liste. Icônes autorisées seulement : i-pin, i-paw, i-drop, i-euro, i-clock, i-check, i-phone, i-info, i-link, i-alert, i-mail, i-globe.
+
+OUTILS : charge mcp__Parallel_Search__web_search et mcp__Parallel_Search__web_fetch avec ToolSearch (session_id "c0c0e7a1b2c34d5e6f7081920a1b2c3d", model_name "claude-sonnet-5-6"). Registre des entreprises : curl -s "https://recherche-entreprises.api.gouv.fr/search?q=<nom+commune>&per_page=5" (instable, réessaie 2-3 fois avec 15 s de pause). Géocodage : curl -s "https://data.geopf.fr/geocodage/search?q=<adresse>&limit=1" (vérifie la commune).
+
+RÈGLES (strictes) :
+- Rien d'inventé : chaque fait vient d'une source lue (site de l'établissement, son Instagram/Facebook, presse locale, registre). Annuaire seul = pas de fiche.
+- Un établissement doit être actif (publication récente ou site à jour ; registre non cessé). Fermé ou introuvable = pas de fiche, signale-le.
+- Vie privée : jamais de nom de famille d'un particulier, jamais d'adresse de domicile (garde chez un particulier → point au centre de la commune, ligne GPS-CENTRE dans ton rapport), un portable n'est publié que s'il est affiché par l'activité elle-même comme numéro professionnel. Prénom publié par la personne : accepté. Mineur : jamais de fiche.
+- Hors de France (Suisse, Belgique…) : pas de fiche.
+- Doublon : avant de créer, cherche dans src/fiches et propositions/ (grep sur le nom et la commune). Si une fiche existe déjà, ne crée rien et signale ce que la fiche existante pourrait gagner.
+- Pas de « confiance », pas de je/nous hors du conseil de Coco, tutoiement du lecteur, pas de jargon de travail.
+- Après écriture : node propositions/pilote-sur-place/yamlcheck.mjs <fichier> doit être silencieux.
+
+RAPPORT FINAL court : pour chaque piste, une ligne : fichier créé | titre | sources | point à vérifier, ou « écartée : raison ». Ajoute les lignes GPS: ou GPS-CENTRE: utilisées.
+
+CETTE SÉRIE (2e vague ; modèle de toiletteur : propositions/nouvelles-fiches/toiletteurs-presse-2027-01/toiletteur-muddly-pawg-saint-sauveur-le-vicomte-50.njk ; ne touche pas aux fiches déjà présentes dans ce dossier). Pistes repérées dans la presse, à vérifier une par une (page propre de l'activité de préférence) :
+1. Les Bulles Dogs de Linda, L'Huisserie (53), ouvert le 01/12/2026 ; order 106988.
+2. Toutou Douce, Boissy-le-Châtel (77), ouvert vers le 12/11/2026 ; order 106989.
+3. Aux Pattes à bulles, Monclar-de-Quercy (82), salon ouvert le 23/11/2026 ; order 106990.
+4. Douce'heure animale, Falaise (14), ouvert vers le 03/09/2026 ; order 106991.
+5. Une harmonie canine, Mingoval (62), fin octobre 2026 (toilettage, garde ou éducation : à préciser) ; order 106992.
+Pour un salon chez un particulier sans local distinct : adresse non publiée, point au centre (GPS-CENTRE), portable repris seulement s'il est affiché par l'activité elle-même (pas s'il vient seulement de la presse).
