@@ -8,3 +8,4 @@
 8|hotel-de-la-plage-dieppe|https://expedia.com/affiliate/wObfCcS
 9|bb-hotel-rouen-centre-rive-gauche-76|https://expedia.com/affiliate/YN7NPll
 10|hotel-bonne-adresse-sainte-adresse-76|https://expedia.com/affiliate/cvnMWr3
+11|hotel-litteraire-gustave-flaubert-rouen-76|https://expedia.com/affiliate/gl27C54
