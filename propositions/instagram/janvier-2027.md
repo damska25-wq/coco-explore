@@ -10,7 +10,7 @@ Déjà publié le 30/12/2026 : Reel « Jour de bain pour Coco » (Wash.ME de Cav
 
 ## 1. Le 31/12 : feux d'artifice (story seulement, le 31 dans l'après-midi)
 
-**Photo :** Coco au calme à la maison (photo de l'utilisateur).
+**Photo :** Coco au calme à la maison (`coco-portrait-maison.jpg`) ; visuel prêt avec le texte : `story-feux-artifice-2026-12-31.jpg` (30/12/2026).
 
 **Texte de la story :**
 ```
