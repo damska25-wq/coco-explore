@@ -8,3 +8,4 @@
 8|hebergement-abbaye-alspach-kientzheim-68|https://expedia.com/affiliate/Q4V6oLL
 9|hebergement-au-cheval-blanc-ribeauville-68|https://expedia.com/affiliate/ojSu4hr
 10|hebergement-couronne-riquewihr-68|https://expedia.com/affiliate/xIX5blf
+11|hebergement-deux-clefs-turckheim-68|https://expedia.com/affiliate/2slnnb2
