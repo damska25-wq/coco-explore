@@ -1,0 +1,14 @@
+30 | maison-uzes-chien-accepte | Hôtel La Maison d'Uzès : chien accepté
+30 | hotel-ibis-nimes-ouest | Hôtel ibis Nîmes Ouest : chien accepté
+30 | chateau-arpaillargues-uzes | Hôtel Château d’Arpaillargues, Arpaillargues-et-Aureillac : chien accepté, supplément 15 €/jour
+30 | hebergement-hotel-plazza-nimes-30 | Hôtel Plazza, Nîmes : chien accepté
+30 | hotel-spa-vatel-nimes | Hôtel & Spa Vatel, Nîmes : chien accepté
+30 | royal-hotel-nimes | Royal Hôtel, Nîmes : chien accepté
+30 | hotel-sowell-family-grau-du-roi | Hôtel SOWELL Family Le Grau du Roi : chien accepté, supplément 10 €/nuit
+30 | hotel-atelier-villeneuve-avignon | Hôtel de l'Atelier, Villeneuve-lès-Avignon : chien accepté, supplément 7 €/nuit
+30 | boutique-hotel-entraigues-uzes | Boutique Hôtel Entraigues, Uzès : chien accepté, supplément 15 €/jour
+30 | hotel-mercure-nimes-centre-arenes | Hôtel Mercure Nîmes Centre Arènes : chien accepté
+30 | hotel-novotel-atria-nimes-centre | Hôtel Novotel Atria Nîmes Centre : chien accepté
+30 | najeti-magnaneraie-villeneuve-avignon | Najeti Hôtel La Magnaneraie, Villeneuve-lès-Avignon : chien accepté
+30 | hebergement-thalazur-port-camargue-grau-du-roi | Hôtel Thalazur Port-Camargue, Le Grau-du-Roi : chien accepté
+30 | hotel-begude-saint-pierre-vers-pont-du-gard | Hôtel La Bégude Saint-Pierre, Vers-Pont-du-Gard : chien accepté, supplément 20 €/nuit

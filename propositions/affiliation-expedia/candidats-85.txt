@@ -1,0 +1,17 @@
+85 | hebergement-hotel-autre-mer-noirmoutier-85 | Hôtel Autre Mer, Noirmoutier-en-l'Île : chien accepté
+85 | hebergement-atlantique-hotel-saint-jean-de-monts-85 | Atlantique Hôtel, Saint-Jean-de-Monts : chien accepté, supplément 7 €/nuit
+85 | hebergement-hotel-la-chaize-noirmoutier-85 | Hôtel La Chaize, Noirmoutier-en-l'Île : chien accepté
+85 | hotel-ibis-styles-saint-gilles-croix-de-vie | Hôtel ibis Styles Saint-Gilles-Croix-de-Vie : chien accepté
+85 | hebergement-hotel-ile-o-chateau-noirmoutier-85 | Hôtel l’Île Ô Château, Noirmoutier-en-l’Île : chien accepté
+85 | hebergement-ibis-styles-sables-olonne-85 | Hôtel ibis Styles Les Sables-d'Olonne : chien accepté
+85 | hebergement-logis-fontarabie-fontenay-le-comte-85 | Logis Hôtel Le Fontarabie, Fontenay-le-Comte : chien accepté, supplément 8 €/nuit
+85 | hotel-ansylade-ile-d-yeu | Hôtel Ansylade, L'Île-d'Yeu : chien accepté
+85 | hebergement-hotel-vertime-sables-olonne-85 | Hôtel Vertime, Les Sables-d'Olonne : chien accepté, supplément 15 €/nuit
+85 | hebergement-hotel-de-la-gare-roche-sur-yon-85 | Hôtel de la Gare, La Roche-sur-Yon : chien accepté
+85 | hebergement-square-lodge-hotel-roche-sur-yon-85 | Square Lodge Hôtel, La Roche-sur-Yon : chien accepté, supplément 18 €/nuit
+85 | hebergement-bb-hotel-sables-olonne-centre-gare-85 | B&B Hôtel Les Sables-d'Olonne Centre Gare : chien accepté
+85 | hebergement-hotel-saint-paul-noirmoutier-85 | Hôtel Saint Paul, Noirmoutier-en-l’Île : chien accepté, supplément 9 €/nuit
+85 | hebergement-hotel-inn-design-challans-85 | Hôtel Inn Design & Restaurant, Challans : chien accepté
+85 | hebergement-hotel-la-chaumiere-saint-jean-de-monts-85 | Hôtel La Chaumière, Saint-Jean-de-Monts : chien accepté
+85 | hebergement-logis-rabelais-fontenay-le-comte-85 | Logis Hôtel Le Rabelais, Fontenay-le-Comte : chien accepté
+85 | hotel-sea-view-saint-gilles-croix-de-vie | Hôtel Sea View, Saint-Gilles-Croix-de-Vie : chien accepté

@@ -1,0 +1,17 @@
+76 | hotel-de-la-plage-dieppe | Hôtel de la Plage, Dieppe : chien accepté
+76 | bb-hotel-rouen-centre-rive-gauche-76 | B&B Hôtel Rouen Centre Rive Gauche : chien accepté
+76 | hotel-bonne-adresse-sainte-adresse-76 | Hôtel La Bonne Adresse, Sainte-Adresse : chien accepté
+76 | hotel-litteraire-gustave-flaubert-rouen-76 | Hôtel Littéraire Gustave Flaubert, Rouen : chien accepté, supplément 15 €/nuit
+76 | hotel-du-casino-saint-valery-en-caux-76 | Hôtel du Casino, Saint-Valery-en-Caux : chien accepté
+76 | hotel-de-la-plage-fecamp-76 | Hôtel de la Plage, Fécamp : chien accepté
+76 | hotel-donjon-domaine-saint-clair-etretat-76 | Hôtel Le Donjon, Étretat : chien accepté
+76 | hotel-bourgtheroulde-rouen-76 | Hôtel de Bourgtheroulde, Rouen : chien accepté, supplément 25 €/séjour
+76 | birgit-hotel-le-havre-centre-76 | Birgit Hôtel Le Havre Centre : chien accepté
+76 | bb-hotel-yvetot-76 | B&B Hôtel Yvetot : chien accepté, supplément 6 €/nuit
+76 | ibis-budget-fecamp-76 | Hôtel ibis budget Fécamp : chien accepté
+76 | hotel-le-normandie-caudebec-en-caux-76 | Hôtel Le Normandie, Caudebec-en-Caux : chien accepté
+76 | hotel-dormy-house-etretat-76 | Hôtel Dormy House, Étretat : chien accepté
+76 | eklo-hotels-le-havre-76 | Eklo Hotels Le Havre : chien accepté
+76 | hotel-lilybloom-le-havre-76 | Hôtel Lilybloom, Le Havre : chien accepté
+76 | hotel-mercure-dieppe-la-presidence | Hôtel Mercure Dieppe La Présidence : chien accepté
+76 | hotel-rayon-vert-etretat-76 | Hôtel Le Rayon Vert, Étretat : chien accepté, supplément 10 €/nuit

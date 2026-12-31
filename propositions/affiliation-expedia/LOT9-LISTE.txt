@@ -1,0 +1,20 @@
+1|85|hebergement-hotel-autre-mer-noirmoutier-85|https://www.expedia.fr/Noirmoutier-En-LIle-Hotel-Autre-Mer.h3720699.Description-Hotel|Hôtel Autre Mer, Noirmoutier-en-l'Île
+2|85|hebergement-atlantique-hotel-saint-jean-de-monts-85|https://www.expedia.fr/Saint-Jean-De-Monts-Hotel-LAtlantique-Hotel.h23241838.Description-Hotel|Atlantique Hôtel, Saint-Jean-de-Monts
+3|85|hebergement-hotel-la-chaize-noirmoutier-85|https://www.expedia.fr/Noirmoutier-En-LIle-Hotel-Hotel-La-Chaize.h41798763.Description-Hotel|Hôtel La Chaize, Noirmoutier-en-l'Île
+4|85|hotel-ibis-styles-saint-gilles-croix-de-vie|https://www.expedia.fr/Saint-Gilles-Croix-De-Vie-Hotel-Ibis-Styles-Saint-Gilles-Croix-De-Vie.h1451499.Description-Hotel|Hôtel ibis Styles Saint-Gilles-Croix-de-Vie
+5|85|hebergement-ibis-styles-sables-olonne-85|https://www.expedia.fr/Les-Sables-DOlonne-Hotel-Ibis-Styles-Les-Sables-Olonne-Sur-Mer.h7757454.Description-Hotel|Hôtel ibis Styles Les Sables-d'Olonne
+6|85|hebergement-logis-fontarabie-fontenay-le-comte-85|https://www.expedia.fr/Fontenay-Le-Comte-Hotel-Hotel-Fontarabie.h2542750.Description-Hotel|Logis Hôtel Le Fontarabie, Fontenay-le-Comte
+7|85|hebergement-hotel-vertime-sables-olonne-85|https://www.expedia.fr/Les-Sables-DOlonne-Hotel-Vertime-Les-Sables.h102454409.Description-Hotel|Hôtel Vertime, Les Sables-d'Olonne
+8|76|hotel-de-la-plage-dieppe|https://www.expedia.fr/Dieppe-Hotel-Hotel-De-La-Plage.h106620.Description-Hotel|Hôtel de la Plage, Dieppe
+9|76|bb-hotel-rouen-centre-rive-gauche-76|https://www.expedia.fr/Rouen-Hotel-Ibis-Rouen-Centre-Rive-Gauche-Saint-Sever.h13748.Description-Hotel|B&B HOTEL Rouen Centre Rive Gauche, Rouen
+10|76|hotel-bonne-adresse-sainte-adresse-76|https://www.expedia.fr/Sainte-Adresse-Hotel-Hotel-La-Bonne-Adresse.h2392923.Description-Hotel|Logis Hôtel La Bonne Adresse, Sainte-Adresse
+11|76|hotel-litteraire-gustave-flaubert-rouen-76|https://www.expedia.fr/Rouen-Hotel-Best-Western-Plus-Hotel-Litteraire-Gustave-Flaubert.h419708.Description-Hotel|Hôtel Littéraire Gustave Flaubert, Rouen
+12|76|hotel-du-casino-saint-valery-en-caux-76|https://www.expedia.fr/Saint-Valery-En-Caux-Hotel-Hotel-Du-Casino.h4612876.Description-Hotel|Hôtel du Casino, Saint-Valery-en-Caux
+13|76|hotel-donjon-domaine-saint-clair-etretat-76|https://www.expedia.fr/Etretat-Hotel-Domaine-Saint-Clair-Le-Donjon-Etretat.h905212.Description-Hotel|Domaine Saint Clair Le Donjon, Étretat
+14|76|hotel-bourgtheroulde-rouen-76|https://www.expedia.fr/Rouen-Hotel-Hotel-De-Bourgtheroulde.h3594164.Description-Hotel|Hotel de Bourgtheroulde, Autograph Collection, Rouen
+15|30|maison-uzes-chien-accepte|https://www.expedia.fr/Uzes-Hotel-La-Maison-DUzes.h8082092.Description-Hotel|Hôtel La Maison d'Uzès, Uzès
+16|30|hotel-ibis-nimes-ouest|https://www.expedia.fr/Nimes-Hotel-Ibis-Nimes-Ouest.h26915.Description-Hotel|ibis Nîmes Ouest, Nîmes
+17|30|chateau-arpaillargues-uzes|https://www.expedia.fr/Arpaillargues-Et-Aureillac-Hotel-Chateau-DArpaillargues.h3954806.Description-Hotel|Château d'Arpaillargues, Arpaillargues-et-Aureillac
+18|30|hebergement-hotel-plazza-nimes-30|https://www.expedia.fr/Nimes-Hotel-Hotel-Kyriad-Nimes-Centre.h1150041.Description-Hotel|Plazza hôtel, Nîmes
+19|30|hotel-spa-vatel-nimes|https://www.expedia.fr/Nimes-Hotel-Hotel-Spa-Vatel.h1104472.Description-Hotel|Hôtel & Spa Vatel, Nîmes
+20|30|royal-hotel-nimes|https://www.expedia.fr/Nimes-Hotel-Royal-Hotel.h3738330.Description-Hotel|Royal Hôtel, Nîmes
