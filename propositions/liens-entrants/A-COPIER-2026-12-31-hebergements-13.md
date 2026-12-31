@@ -410,7 +410,7 @@ Coco Explore — cocoexplore.com
 
 Adresse :
 ```
-contact@hotel-lons-foix.com
+reception.lons@gmail.com
 ```
 Objet :
 ```
