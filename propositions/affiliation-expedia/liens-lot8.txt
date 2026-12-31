@@ -12,3 +12,4 @@
 12|hebergement-ferme-du-pape-eguisheim-68|https://expedia.com/affiliate/NB33Fbw
 13|hebergement-hotel-de-la-tour-ribeauville-68|https://expedia.com/affiliate/4d4HB5m
 14|hebergement-hotel-le-menestrel-ribeauville-68|https://expedia.com/affiliate/cCuflxl
+15|bb-hotel-rennes-parc-expo-aeroport-bruz-35|https://expedia.com/affiliate/m8ERa9V
