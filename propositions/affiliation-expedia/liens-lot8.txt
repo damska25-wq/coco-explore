@@ -4,3 +4,4 @@
 4|hebergement-campanile-arras-saint-nicolas-62|https://expedia.com/affiliate/eJDtR7b
 5|hebergement-hotel-villa-des-2-caps-wimereux-62|https://expedia.com/affiliate/VaXqNwM
 6|hebergement-originals-neptune-berck-62|https://expedia.com/affiliate/ZezJqQZ
+7|hebergement-hotel-metropole-boulogne-sur-mer-62|https://expedia.com/affiliate/yGh5eN0
