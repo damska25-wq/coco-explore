@@ -16,3 +16,4 @@
 16|campanile-fougeres-35|https://expedia.com/affiliate/MJtaQGM
 17|campanile-rennes-centre-gare-35|https://expedia.com/affiliate/h9Kl8PH
 18|grand-hotel-barriere-dinard-35|https://expedia.com/affiliate/VUNozcP
+19|grand-hotel-des-thermes-saint-malo-35|https://expedia.com/affiliate/5oVjvCK
