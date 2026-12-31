@@ -369,3 +369,4 @@ Statut : `envoyé` · `réponse` · `lien reçu` · `refus`. Textes dans `propos
 - **31/12/2026** : réponse au Domaine de Texota envoyée par l'utilisateur après la mise en ligne.
 - **31/12/2026** : série établissements n° 12 (20 mails, `propositions/liens-entrants/A-COPIER-2027-01-05-etablissements-12.md`) envoyée par l'utilisateur dès le 31/12 (prévue pour le 05/01) ; en attente des réponses.
 - **31/12/2026** : Xiaoqi Gallery (atelier de portraits gravés, Chongqing ; proposition de commission par commande) : refus poli envoyé par l'utilisateur (`propositions/liens-entrants/A-COPIER-2026-12-31-xiaoqi-gallery.md`) ; pas de partenariat commercial sans rapport avec les lieux en France.
+- **31/12/2026** : DogSitting à Nice (garde chez la dog-sitter, fiche `dogsitter-dogsitting-nice`) : SMS envoyé par l'utilisateur au numéro publié sur son site (activité toujours en cours ? tarif 18 €/jour en 2027 ? précisions, photo) ; en attente de réponse.
