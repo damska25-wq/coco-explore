@@ -10,3 +10,4 @@
 10|hebergement-couronne-riquewihr-68|https://expedia.com/affiliate/xIX5blf
 11|hebergement-deux-clefs-turckheim-68|https://expedia.com/affiliate/2slnnb2
 12|hebergement-ferme-du-pape-eguisheim-68|https://expedia.com/affiliate/NB33Fbw
+13|hebergement-hotel-de-la-tour-ribeauville-68|https://expedia.com/affiliate/4d4HB5m
