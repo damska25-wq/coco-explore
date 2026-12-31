@@ -3,3 +3,4 @@
 3|hebergement-hotel-la-chaize-noirmoutier-85|https://expedia.com/affiliate/4prsSZL
 4|hotel-ibis-styles-saint-gilles-croix-de-vie|https://expedia.com/affiliate/JtWdwVK
 5|hebergement-ibis-styles-sables-olonne-85|https://expedia.com/affiliate/26N83Za
+6|hebergement-logis-fontarabie-fontenay-le-comte-85|https://expedia.com/affiliate/qOfGyAO
