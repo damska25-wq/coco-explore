@@ -16,3 +16,4 @@
 16|hotel-ibis-nimes-ouest|https://expedia.com/affiliate/jqbrV7d
 17|chateau-arpaillargues-uzes|https://expedia.com/affiliate/I55nruM
 18|hebergement-hotel-plazza-nimes-30|https://expedia.com/affiliate/ZynWBvV
+19|hotel-spa-vatel-nimes|https://expedia.com/affiliate/jxqeB87
