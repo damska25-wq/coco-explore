@@ -1,0 +1,17 @@
+35 | balzac-hotel-fougeres-35 | Balzac Hôtel, Fougères : chien accepté
+35 | bb-hotel-rennes-parc-expo-aeroport-bruz-35 | B&B Hôtel Rennes Parc Expo Aéroport, Bruz : chien accepté
+35 | campanile-fougeres-35 | Hôtel Campanile Fougères : chien accepté, supplément 5 €/nuit
+35 | campanile-rennes-centre-gare-35 | Hôtel Campanile Rennes Centre Gare : chien accepté
+35 | grand-hotel-barriere-dinard-35 | Hôtel Barrière Le Grand Hôtel, Dinard : chien accepté
+35 | grand-hotel-des-thermes-saint-malo-35 | Grand Hôtel des Thermes, Saint-Malo : chien accepté
+35 | hebergement-emeria-dinard-35 | EMERIA Dinard Hôtel Thalasso & Spa, Dinard : chien accepté
+35 | hotel-chateau-combourg-35 | Hôtel du Château, Combourg : chien accepté
+35 | hotel-de-la-cite-saint-malo-35 | Hôtel de la Cité, Saint-Malo : chien accepté, supplément 10 €/nuit
+35 | hotel-la-grenouillere-vitre-35 | Hôtel-restaurant La Grenouillère, Vitré : chien accepté
+35 | hotel-la-voilerie-cancale-35 | Hôtel La Voilerie, Cancale : chien accepté
+35 | hotel-lesperance-vitre-35 | Hôtel-restaurant l’Espérance, Vitré : chien accepté
+35 | hotel-restaurant-le-bretagne-vivier-sur-mer-35 | Hôtel-Restaurant Le Bretagne, Le Vivier-sur-Mer : chien accepté
+35 | hotel-restaurant-le-cancalais-cancale-35 | Hôtel-restaurant Le Cancalais, Cancale : chien accepté
+35 | logis-hotel-bretagne-dol-de-bretagne-35 | Hôtel de Bretagne, Dol-de-Bretagne : chien accepté
+35 | mama-shelter-rennes-35 | Hôtel Mama Shelter Rennes : chien accepté
+35 | restaurant-hotel-chandouineau-redon-35 | Hôtel Restaurant Chandouineau, Redon : restaurant chien accepté

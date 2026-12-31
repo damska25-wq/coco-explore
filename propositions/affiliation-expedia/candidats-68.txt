@@ -1,0 +1,19 @@
+68 | hebergement-abbaye-alspach-kientzheim-68 | Hôtel L'Abbaye d'Alspach, Kientzheim : chien accepté
+68 | hebergement-au-cheval-blanc-ribeauville-68 | Hôtel Au Cheval Blanc, Ribeauvillé : chien accepté
+68 | hebergement-couronne-riquewihr-68 | Hôtel La Couronne, Riquewihr : chien accepté
+68 | hebergement-deux-clefs-turckheim-68 | Hôtel des Deux Clefs, Turckheim : chien accepté, supplément 10 €/nuit
+68 | hebergement-ferme-du-pape-eguisheim-68 | Hôtel La Ferme du Pape, Eguisheim : chien accepté
+68 | hebergement-hotel-colmar-vignes-eguisheim-68 | Logis Hôtel Colmar Vignes, Eguisheim : chien accepté, supplément 10 €/nuit
+68 | hebergement-hotel-de-la-tour-ribeauville-68 | Logis Hôtel de la Tour, Ribeauvillé : chien accepté
+68 | hebergement-hotel-du-mouton-ribeauville-68 | Hôtel du Mouton, Ribeauvillé : chien accepté
+68 | hebergement-hotel-le-menestrel-ribeauville-68 | Logis Hôtel Le Ménestrel, Ribeauvillé : chien accepté
+68 | hebergement-hotel-spa-ribeauville-68 | L'Hôtel & Spa, Ribeauvillé : chien accepté
+68 | hebergement-ibis-budget-colmar-gare-68 | Hôtel ibis budget Colmar Centre Gare : chien accepté
+68 | hebergement-ibis-budget-mulhouse-gare-68 | Hôtel ibis budget Mulhouse Centre Gare : chien accepté
+68 | hebergement-ibis-styles-colmar-centre-68 | Hôtel ibis Styles Colmar Centre : chien accepté, supplément 10 €/jour
+68 | hebergement-originals-colmar-gare-68 | Hôtel The Originals Colmar Gare, Colmar : chien accepté
+68 | hebergement-remparts-kaysersberg-68 | Hôtel Les Remparts, Kaysersberg : chien accepté
+68 | hebergement-saint-nicolas-riquewihr-68 | Hôtel Saint Nicolas, Riquewihr : chien accepté, supplément 18 €/nuit
+68 | hebergement-salvator-mulhouse-68 | Hôtel Best Western Salvator Centre, Mulhouse : chien accepté, moins de 10 kg
+68 | hebergement-sarment-dor-riquewihr-68 | Hôtel Le Sarment d'Or, Riquewihr : chien accepté, supplément 15 €/nuit
+68 | hotel-mercure-colmar-centre-unterlinden-68 | Hôtel Mercure Colmar Centre Unterlinden : chien accepté
