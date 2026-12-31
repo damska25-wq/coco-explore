@@ -12,3 +12,4 @@
 12|hotel-du-casino-saint-valery-en-caux-76|https://expedia.com/affiliate/u1aWBPQ
 13|hotel-donjon-domaine-saint-clair-etretat-76|https://expedia.com/affiliate/aTPLd9h
 14|hotel-bourgtheroulde-rouen-76|https://expedia.com/affiliate/seqjvBM
+15|maison-uzes-chien-accepte|https://expedia.com/affiliate/3QzmDqu
