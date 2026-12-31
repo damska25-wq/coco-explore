@@ -10,3 +10,4 @@
 10|hotel-bonne-adresse-sainte-adresse-76|https://expedia.com/affiliate/cvnMWr3
 11|hotel-litteraire-gustave-flaubert-rouen-76|https://expedia.com/affiliate/gl27C54
 12|hotel-du-casino-saint-valery-en-caux-76|https://expedia.com/affiliate/u1aWBPQ
+13|hotel-donjon-domaine-saint-clair-etretat-76|https://expedia.com/affiliate/aTPLd9h
