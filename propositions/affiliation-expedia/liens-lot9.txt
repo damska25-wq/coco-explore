@@ -17,3 +17,4 @@
 17|chateau-arpaillargues-uzes|https://expedia.com/affiliate/I55nruM
 18|hebergement-hotel-plazza-nimes-30|https://expedia.com/affiliate/ZynWBvV
 19|hotel-spa-vatel-nimes|https://expedia.com/affiliate/jxqeB87
+20|royal-hotel-nimes|https://expedia.com/affiliate/AD54tcJ
