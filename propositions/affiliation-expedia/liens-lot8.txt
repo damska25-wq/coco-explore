@@ -11,3 +11,4 @@
 11|hebergement-deux-clefs-turckheim-68|https://expedia.com/affiliate/2slnnb2
 12|hebergement-ferme-du-pape-eguisheim-68|https://expedia.com/affiliate/NB33Fbw
 13|hebergement-hotel-de-la-tour-ribeauville-68|https://expedia.com/affiliate/4d4HB5m
+14|hebergement-hotel-le-menestrel-ribeauville-68|https://expedia.com/affiliate/cCuflxl
