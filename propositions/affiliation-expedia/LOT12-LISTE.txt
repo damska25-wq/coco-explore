@@ -1,0 +1,20 @@
+1|carre-py-hotel-bagneres-de-bigorre|Carré Py' Hôtel, Bagnères-de-Bigorre|https://www.expedia.fr/Bagneres-De-Bigorre-Hotel-Carre-Py-Hotel.h6317348.Description-Hotel
+2|hebergement-hotel-astrid-sanctuaires-lourdes|Hôtel Astrid Sanctuaires, Lourdes|https://www.expedia.fr/Lourdes-Hotel-Hotel-Astrid.h8427631.Description-Hotel
+3|hebergement-hotel-foch-tarbes|Hôtel Foch, Tarbes|https://www.expedia.fr/Tarbes-Hotel-Hotel-Foch.h3620767.Description-Hotel
+4|hebergement-hotel-nevers-lourdes|Hôtel de Nevers, Lourdes|https://www.expedia.fr/Lourdes-Hotel-Hotel-De-Nevers.h192323.Description-Hotel
+5|hotel-mercure-saint-lary-soulan|Mercure Saint-Lary, Saint-Lary-Soulan|https://www.expedia.fr/Saint-Lary-Soulan-Hotel-Hotel-Mercure-De-Saint-Lary.h903867.Description-Hotel
+6|residence-des-thermes-bagneres-de-bigorre|Résidence des Thermes, Bagnères-de-Bigorre|https://www.expedia.fr/Bagneres-De-Bigorre-Hotel-La-Residence-Des-Thermes.h44335013.Description-Hotel
+7|residence-lagrange-chalets-de-l-adet-saint-lary-soulan|Résidence Lagrange Les Chalets de l'Adet, Saint-Lary-Soulan (Pla d'Adet)|https://www.expedia.fr/Saint-Lary-Soulan-Hotel-Residence-Lagrange-Vacances-Les-Chalets-De-LAdet.h1939088.Description-Hotel
+8|appart-hotel-zenitude-narbonne-centre|Zenitude Hôtel - Résidences Narbonne Centre, Narbonne|https://www.expedia.fr/Narbonne-Hotel-Zenitude-Hotel-Residences-Narbonne-Centre.h5637503.Description-Hotel
+9|cerise-carcassonne-sud|Cerise Carcassonne Sud, Carcassonne|https://www.expedia.fr/Carcassonne-Hotel-Cerise-Carcassonne-Sud.h2202360.Description-Hotel
+10|hebergement-chateau-le-bouis-gruissan|Château le Bouïs, Gruissan|https://www.expedia.fr/Narbonne-Hotel-Chateau-Le-Bouis.h24146990.Description-Hotel
+11|hebergement-hotel-phoebus-gruissan|Hotel Phoebus Garden & Spa, Gruissan|https://www.expedia.fr/Narbonne-Hotel-Hotel-Phoebus-Garden-Spa.h901345.Description-Hotel
+12|hebergement-ile-du-gua-suites-narbonne|Île du Gua Suites, Narbonne|https://www.expedia.fr/Narbonne-Hotel-Iles-Du-Gua-Suites.h5027453.Description-Hotel
+13|hotel-cite-carcassonne-mgallery|Hotel de la Cité Carcassonne - MGallery Collection, Carcassonne|https://www.expedia.fr/Carcassonne-Hotel-Hotel-De-La-Cite-Carcassonne-MGallery-Collection.h438449.Description-Hotel
+14|hotel-de-la-clape-narbonne-plage|Hotel De la Clape, Narbonne-Plage|https://www.expedia.fr/Narbonne-Hotel-Hotel-De-La-Clape.h2543321.Description-Hotel
+15|hebergement-bb-hotel-cholet-nord-49|B&B Hôtel Cholet Nord, Cholet|https://www.expedia.fr/Cholet-Hotel-Premiere-Classe-Cholet.h2614266.Description-Hotel
+16|hebergement-bb-hotel-cholet-sud-49|B&B Hôtel Cholet Sud, Cholet|https://www.expedia.fr/Cholet-Hotel-BB-Hotel-Cholet-Centre.h11114261.Description-Hotel
+17|hebergement-campanile-saumur-49|Campanile Saumur, Saumur|https://www.expedia.fr/Saumur-Hotel-Campanile-Saumur.h1233456.Description-Hotel
+18|hebergement-chateau-des-forges-angers-49|Hôtel Château des Forges, Angers|https://www.expedia.fr/Angers-Hotel-SLOW-VILLAGE-Chateau-Des-Forges.h54042661.Description-Hotel
+19|hebergement-cristal-hotel-saumur-49|Cristal Hôtel Restaurant (Logis), Saumur|https://www.expedia.fr/Saumur-Hotel-Cristal-Hotel-Restaurant.h1223234.Description-Hotel
+20|hebergement-hotel-du-parc-saumur-49|Hôtel du Parc, Saumur|https://www.expedia.fr/Saumur-Hotel-Hotel-Du-Parc.h2685259.Description-Hotel

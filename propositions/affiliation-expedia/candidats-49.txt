@@ -1,0 +1,19 @@
+49 | hebergement-bb-hotel-cholet-nord-49 | B&B Hôtel Cholet Nord, Cholet : chien accepté
+49 | hebergement-bb-hotel-cholet-sud-49 | B&B Hôtel Cholet Sud, Cholet : chien accepté, supplément 6 €/nuit
+49 | hebergement-campanile-saumur-49 | Campanile Saumur, Saumur : chien accepté
+49 | hebergement-chateau-des-forges-angers-49 | Hôtel Château des Forges, Angers : chien accepté, supplément 12 €/nuit
+49 | hebergement-cristal-hotel-saumur-49 | Cristal Hôtel Restaurant, Saumur : chien accepté
+49 | hebergement-hotel-du-parc-saumur-49 | Hôtel du Parc, Saumur : chien accepté
+49 | hebergement-hotel-les-terrasses-saumur-49 | Hôtel Les Terrasses de Saumur : chien accepté, supplément 12 €/nuit
+49 | hebergement-hotelf1-cholet-49 | hotelF1 Cholet : chien accepté, supplément 5 €/nuit
+49 | hebergement-ibis-angers-centre-chateau-49 | ibis Angers Centre Château : chien accepté
+49 | hebergement-ibis-budget-angers-parc-expo-49 | ibis budget Angers Parc des Expositions, Verrières-en-Anjou : chien accepté
+49 | hebergement-ibis-styles-cholet-49 | Hôtel ibis Styles Cholet : chien accepté
+49 | hebergement-ibis-styles-segre-49 | Hôtel ibis Styles Segré, Segré : chien accepté
+49 | hebergement-logis-hotel-angers-sud-49 | Logis Hôtel Angers Sud : chien accepté
+49 | hebergement-logis-marguerite-danjou-angers-49 | Logis Hôtel Marguerite d'Anjou, Angers : chien accepté
+49 | hebergement-mercure-cholet-centre-49 | Mercure Cholet Centre : chien accepté
+49 | hebergement-premiere-classe-saumur-49 | Hôtel Première Classe Saumur : chien accepté
+49 | hotel-du-mail-angers-49 | Hôtel du Mail, Angers : chien accepté
+49 | hotel-ibis-styles-saumur-gare-centre-49 | Hôtel ibis Styles Saumur Gare Centre : chien accepté
+49 | hotel-mercure-angers-centre-gare-49 | Hôtel Mercure Angers Centre Gare : chien accepté
