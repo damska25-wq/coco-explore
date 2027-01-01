@@ -15,10 +15,9 @@ Liste à ressortir quand l'utilisateur demande « les établissements à appeler
 | Passion Canine (toiletteur) | Trévoux (01) | 04 74 08 87 35 | société fermée en 2018 |
 | Tom&Co (toilettage du magasin) | Coignières (78) | 01 30 49 54 63 | le toilettage fonctionne-t-il encore ? |
 | Kanimo (toiletteur) | Saint-Galmier (42) | aucun ; salon Beaux Chiens Belles Gueules à la même adresse : 04 77 75 42 31 | fermé depuis 2016 ? |
-| Le Relais de Montignac (hôtel) | Montignac-Lascaux (24) | 05 53 51 80 22 | au printemps, si pas de réponse au mail : réouverture en 2027 ? |
 | Zoomalia (dogwash) | Guipavas (29) | 02 98 48 00 72 | Google « définitivement fermé », page du magasin en ligne |
 
-Écrits à la place d'un appel le 01/01/2027 (réponse attendue ; à appeler seulement sans réponse d'ici fin janvier) : Domaine du Plec, Hôtel Foulquier, Relais de Montignac, Poil à Poil, La Bichonnerie, Toutounet (mails) ; Toutounet, Toutou d'Amour (Facebook, envoyés le 01/01) ; Bulles de Poils (SMS) ; Pil'Poil : retraitée, fiche supprimée le 01/01 à sa demande ; voir `propositions/liens-entrants/A-COPIER-2027-01-01-verif-ouverture.md`.
+Écrits à la place d'un appel le 01/01/2027 (réponse attendue ; à appeler seulement sans réponse d'ici fin janvier) : Domaine du Plec, Hôtel Foulquier, Poil à Poil, La Bichonnerie (mails ; Relais de Montignac a répondu le 01/01 : fermé pour une durée indéterminée, fiche mise à jour) ; Toutounet (Facebook ; le mail contact@toilettagetoutounet.com revient « domaine introuvable » : sans réponse Facebook fin janvier, SMS au 07 88 08 08 32 ou suppression), Toutou d'Amour (Facebook, envoyés le 01/01) ; Bulles de Poils (SMS) ; Pil'Poil : retraitée, fiche supprimée le 01/01 à sa demande ; voir `propositions/liens-entrants/A-COPIER-2027-01-01-verif-ouverture.md`.
 
 ## 2. Fermeture possible (registre, 28/12/2026)
 
