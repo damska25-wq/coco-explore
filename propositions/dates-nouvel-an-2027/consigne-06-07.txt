@@ -1,0 +1,33 @@
+Chantier « dates du Nouvel An » de Coco Explore (guide pour voyager avec son chien). Les fichiers du lot lot-06 et lot-07 (liste ci-dessous) contiennent des dates qui sont passées depuis le 1er janvier 2027 (fin 2026, ou jusqu'au 3 janvier 2027).
+
+Pour chaque fichier, avec l'outil Edit seulement (pas de build, pas de git) :
+1. Repère chaque phrase dont la date est passée (jusqu'au 31/12/2026, cotisation ou tarif 2026, horaires des vacances de Noël, « du 19 décembre au 3 janvier 2027 », etc.). Les dates de lecture des sources (« lu le », « copie du », « mail du ») ne se touchent jamais.
+2. Si la source officielle (site de l'établissement, mairie, office de tourisme) publie déjà l'information 2027, ouvre-la et remplace par la nouvelle (date de lecture : « lue le JJ/MM/2027 » seulement si tu as ouvert la page aujourd'hui, sinon « copie du … »), et ajoute-la à la carte Sources.
+3. Sinon, reformule au passé sans rien inventer, par exemple : « Tarif 2026 : 150 € ; tarif 2027 non publié » ou « Ouvert pendant les vacances de Noël 2026 ; horaires de l'hiver 2027 à confirmer ». Supprime une mention seulement si elle n'a plus aucune utilité (animation de Noël terminée), sans toucher au reste.
+4. Règles : tutoiement, jamais « je/nous » hors « Le conseil de Coco », jamais le mot « confiance », au plus 2 points dans l'encadré « À vérifier », YAML valide (pas de clé en double, guillemets doubles échappés), titres inchangés sauf s'ils contiennent eux-mêmes une date passée.
+5. Si une fiche anglaise existe (src/en/fiches/<slug>-en.njk), fais la même correction en anglais.
+
+RAPPORT FINAL court : fichier | ce qui a changé | source 2027 trouvée ou non.
+
+Date du jour : 01/01/2027.
+Fichiers :
+src/fiches/dogsitter-chenil-de-la-rochette-vaunaveys-la-rochette.njk
+src/fiches/dogsitter-dog-valley-saint-cheron-91.njk
+src/fiches/dogsitter-parc-de-lorval-villethierry.njk
+src/fiches/dogsitter-pension-sables-vouzeron-18.njk
+src/fiches/dogsitter-pignada-des-poilus-saint-yaguen.njk
+src/fiches/dogsitter-poilus-et-compagnie-coulon.njk
+src/fiches/dogsitter-transpattes-puylaurens.njk
+src/fiches/dogwash-binoome-arcachon.njk
+src/fiches/dogwash-eco-dog-orange-84.njk
+src/fiches/hebergement-abbaye-alspach-kientzheim-68.njk
+src/fiches/hebergement-aire-camping-car-bonne-terrasse-ramatuelle.njk
+src/fiches/hebergement-bon-abri-sanary.njk
+src/fiches/hebergement-callunes-annot.njk
+src/fiches/hebergement-camping-kaysersberg-68.njk
+src/fiches/hebergement-camping-riquewihr-68.njk
+src/fiches/hebergement-cerise-grand-hotel-plage-royan.njk
+src/fiches/hebergement-chateau-rose-grimaud.njk
+src/fiches/hebergement-chene-vert-bollene.njk
+src/fiches/hebergement-cit-hotel-stimotel-agen.njk
+src/fiches/hebergement-city-residence-avignon.njk

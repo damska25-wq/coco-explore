@@ -1,0 +1,33 @@
+Chantier « dates du Nouvel An » de Coco Explore (guide pour voyager avec son chien). Les fichiers du lot lot-08 et lot-09 (liste ci-dessous) contiennent des dates qui sont passées depuis le 1er janvier 2027 (fin 2026, ou jusqu'au 3 janvier 2027).
+
+Pour chaque fichier, avec l'outil Edit seulement (pas de build, pas de git) :
+1. Repère chaque phrase dont la date est passée (jusqu'au 31/12/2026, cotisation ou tarif 2026, horaires des vacances de Noël, « du 19 décembre au 3 janvier 2027 », etc.). Les dates de lecture des sources (« lu le », « copie du », « mail du ») ne se touchent jamais.
+2. Si la source officielle (site de l'établissement, mairie, office de tourisme) publie déjà l'information 2027, ouvre-la et remplace par la nouvelle (date de lecture : « lue le JJ/MM/2027 » seulement si tu as ouvert la page aujourd'hui, sinon « copie du … »), et ajoute-la à la carte Sources.
+3. Sinon, reformule au passé sans rien inventer, par exemple : « Tarif 2026 : 150 € ; tarif 2027 non publié » ou « Ouvert pendant les vacances de Noël 2026 ; horaires de l'hiver 2027 à confirmer ». Supprime une mention seulement si elle n'a plus aucune utilité (animation de Noël terminée), sans toucher au reste.
+4. Règles : tutoiement, jamais « je/nous » hors « Le conseil de Coco », jamais le mot « confiance », au plus 2 points dans l'encadré « À vérifier », YAML valide (pas de clé en double, guillemets doubles échappés), titres inchangés sauf s'ils contiennent eux-mêmes une date passée.
+5. Si une fiche anglaise existe (src/en/fiches/<slug>-en.njk), fais la même correction en anglais.
+
+RAPPORT FINAL court : fichier | ce qui a changé | source 2027 trouvée ou non.
+
+Date du jour : 01/01/2027.
+Fichiers :
+src/fiches/hebergement-clos-de-la-vouge-vougeot.njk
+src/fiches/hebergement-clos-des-vignes-ramatuelle.njk
+src/fiches/hebergement-coq-hotel-cogolin.njk
+src/fiches/hebergement-domaine-de-venascle-moustiers-sainte-marie.njk
+src/fiches/hebergement-eden-lac-savines-le-lac.njk
+src/fiches/hebergement-grand-hotel-henri-isle-sur-la-sorgue.njk
+src/fiches/hebergement-haubette-meurville-10.njk
+src/fiches/hebergement-hotel-au-cerf-riquewihr-68.njk
+src/fiches/hebergement-hotel-beau-rivage-gerardmer-88.njk
+src/fiches/hebergement-hotel-chalet-des-roches-la-bresse-88.njk
+src/fiches/hebergement-hotel-d-avaugour-dinan-22.njk
+src/fiches/hebergement-hotel-de-la-gare-eygliers.njk
+src/fiches/hebergement-hotel-de-la-poste-langres-52.njk
+src/fiches/hebergement-hotel-de-toiras-saint-martin-de-re.njk
+src/fiches/hebergement-hotel-la-chaize-noirmoutier-85.njk
+src/fiches/hebergement-hotel-la-ferme-avignon.njk
+src/fiches/hebergement-hotel-le-clos-saint-martin-saint-martin-de-re.njk
+src/fiches/hebergement-hotel-les-jardins-d-hardelot-neufchatel-hardelot-62.njk
+src/fiches/hebergement-hotel-les-tourelles-crotoy-80.njk
+src/fiches/hebergement-hotel-marguerite-dinan-22.njk
