@@ -379,3 +379,4 @@ Statut : `envoyé` · `réponse` · `lien reçu` · `refus`. Textes dans `propos
 - **01/01/2027** : série hébergements n° 15 (20 mails, `propositions/liens-entrants/A-COPIER-2027-01-01-hebergements-15.md`) envoyée par l'utilisateur ; réponses attendues.
 - **01/01/2027** : série Qualidog n° 1 (10 mails sans demande de lien, `propositions/liens-entrants/A-COPIER-2027-01-01-qualidog-1.md`) envoyée par l'utilisateur ; réponses attendues.
 - **01/01/2027** : Camping Les Argousiers : réponse automatique du 01/01 donnant de nouvelles adresses (accueil@lesargousiers.com) ; e-mail ajouté à la fiche, mail de la série Qualidog n° 1 renvoyé à la nouvelle adresse (`A-COPIER-2027-01-01-argousiers-renvoi.md`).
+- **01/01/2027** : renvoi aux Argousiers (accueil@lesargousiers.com) envoyé par l'utilisateur, avec la question sur les chiens au restaurant La Table d'Olivier ; réponse attendue (fiche restaurant à créer si oui).
