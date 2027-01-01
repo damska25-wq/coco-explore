@@ -1,3 +1,4 @@
 1|hebergement-brit-hotel-europ-bergerac|https://expedia.com/affiliate/X8scZoF
 2|hebergement-hotel-de-france-bergerac-24|https://expedia.com/affiliate/PKqZNdx
 3|hebergement-hotel-montaigne-sarlat|https://expedia.com/affiliate/dt2OrRh
+4|hebergement-ibis-budget-perigueux-24|https://expedia.com/affiliate/6kwpoeD
