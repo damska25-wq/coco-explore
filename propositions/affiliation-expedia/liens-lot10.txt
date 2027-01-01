@@ -7,3 +7,4 @@
 7|hebergement-barriere-royal-la-baule-44|https://expedia.com/affiliate/shvkS5E
 8|hebergement-hotel-mercator-vendome-41|https://expedia.com/affiliate/fBvekcy
 9|hotel-saint-hubert-cour-cheverny-41|https://expedia.com/affiliate/zJTDWUp
+10|relais-de-la-loire-montlivault-41|https://expedia.com/affiliate/SYx0dpv
