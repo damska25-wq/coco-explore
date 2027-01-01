@@ -8,3 +8,4 @@
 8|hebergement-hotel-emeraude-des-bois-mimizan-40|https://expedia.com/affiliate/TWUglbX
 9|hebergement-hotel-le-relais-biscarrosse|https://expedia.com/affiliate/nPjNElD
 10|hebergement-hotel-les-vagues-biscarrosse|https://expedia.com/affiliate/1K9tCTi
+11|hotel-du-parc-soorts-hossegor|https://expedia.com/affiliate/Zk2xA9y
