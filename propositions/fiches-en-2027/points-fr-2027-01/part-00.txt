@@ -1,0 +1,41 @@
+- plage-anse-du-vieux-moulin-grimaud : accès des chiens 21h-6h l'été, mais le conseil de Coco parle de baignade « hors des horaires autorisés ».
+- Cavalaire (Dauphins, Grande Plage) : règle attribuée à l'office alors que la source est cavalairesurmer.fr (site de la commune).
+- Teddy Wash Marseille : adresse 13006 contre « 8e arrondissement ».
+- Plage de Verghia : conseil de Coco « eau classée excellente », non sourcé.
+- La Marana : titre FR neutre, `regleChien: incertain`, « animaux acceptés » selon l'Agence du tourisme.
+- Lacs de Melo et Capitello : règles différentes pour une même consigne du Parc.
+- Balaruc-les-Bains : h1 « chiens interdits » malgré deux consignes contradictoires.
+- lac-de-balcere-les-angles, lac-de-matemale : « Cerdagne » au lieu de « Capcir ».
+- plage-embouchure-torreilles : conseil vers Le Racou (bain des chiens interdit 9h30-19h) ; « pataugeage » contre « baignade dans l'Agly ».
+- Liens vers balade-parc-lez-montpellier-34 : ancre « Domaine de Méric » (Animalis Lattes) contre « parc du Lez » (Jardiland Lattes).
+- lac-de-vinca : lieu « La Devèze, Conflent » contre Vinça.
+- grande-plage-miramar-biarritz : Côte des Basques « plus incertaine hors week-end », non repris ailleurs.
+- plages-bidart : interdiction 1er juin-30 septembre attribuée à l'office dans l'encadré, à l'arrêté 2020-163 dans le texte.
+- lac-bious-artigues-laruns : « dans le cœur du Parc national » (chiens interdits) contre point de départ avec chien (fiche lacs d'Ayous).
+- vieux-boucau-plages : surveillance dès le 1er mai (infos) contre 4 avril (texte) ; Comité du Tourisme « tolère » contre « animaux non autorisés ».
+- messanges-plages (plage Sud) : « quelques centaines de mètres » contre « une vingtaine de minutes à pied ».
+- lac-fabreges-laruns : « en plein cœur du Parc » contre « Parc national voisin ».
+- plage-verdon-sur-mer : Saint-Nicolas « non surveillée » (description) contre surveillée 1er juillet-31 août (mairie).
+- dogwash-youpi-dog-talence : titre « Toiletteur Talence » en catégorie Dogwash ; horaires infos/texte différents ; « non relues » puis « lues le 13/11 ».
+- lac-base-loisirs-cantefrene : « Cantefrêne » et « Cantefrène ».
+- conche-des-baleines-saint-clement : surveillance « juillet-août » contre « 4 juillet-30 août ».
+- etang-aureilhan : surveillance jusqu'au 31 août (Sur place) contre 30 août (texte).
+- lac-soustons : `toute-annee` alors qu'une page de l'office dit « animaux interdits du 1er mai au 30 septembre » (lac marin).
+- le-teich-sentier-littoral : « boucle d'environ 8 km aller-retour ».
+- plage-gouillauds-bois-plage-en-re : Gros Jonc interdite « 1er mai-15 sept » contre « 1er avril-30 sept ».
+- dogwash-toutoupropre-la-flotte : « Culquoiles » contre « Culquoilés ».
+- plages-saint-georges-de-didonne : arrêtés ARR_001/003 (texte) contre ARR_002 (sources).
+- plage-chatelaillon : fin le 30/10 (arrêté) contre 31/10 (profil), sans doute signalé.
+- Wash.ME Notre-Dame-de-Monts : numéro 9 (actu.fr, non cité en source) contre 14.
+- Grande Plage de Saint-Nazaire : « sous la garde de leur maître » contre « en laisse toute l'année ».
+- Noëveillard (Pornic) : « tire-à-l'eau » pour « tiralo ».
+- Zoomalia Luçon : lecture des annuaires non datée.
+- Plages de La Tranche-sur-Mer : « Corps des Gardes » contre « Corps de Garde ».
+- plages-pays-bigouden-29 : Loctudy 1er juin contre 1er mai (fiche plage-loctudy-29).
+- lac-drennec-sizun-commana-29 : 6,4 km contre 6,4-7,5 km ; 113 ha contre 110 ha.
+- dogwash-zoomalia-guipavas-29 : Google Maps « définitivement fermé » selon la fiche Google citée — à vérifier en priorité.
+- plage-lerret-kerlouan-29 : baignade interdite depuis 2016 seulement dans l'encadré.
+- dogwash-planet-animal-auray-56 : « pas de téléphone publié » mais téléphone donné.
+- mer-blanche-polders-mousterlin-benodet-29 : arrêté de Bénodet toute l'année, encadré incomplet.
+- dogwash-tom-co-dinan-22 : ouverture « octobre 2023 » (actu.fr) contre 3 mai 2023 (Le Télégramme).
+- anse-guesclin-saint-coulomb-35 : « arrêté de juin 2023 » contre arrêté du 31/05/2024 cité.

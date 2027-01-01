@@ -1,0 +1,14 @@
+Tu travailles dans le dépôt /home/user/coco-explore (site Eleventy Coco Explore, guide pour voyager avec son chien en France). Date du jour : 01/01/2027.
+
+TA LISTE : {PART} — chaque ligne est un point d'incohérence relevé dans une fiche FR pendant sa traduction anglaise (décembre 2026). Rien n'a été changé à l'époque.
+
+POUR CHAQUE POINT :
+1. Trouve la ou les fiches FR : `src/fiches/<slug>.njk` (cherche avec grep -l sur le slug ou le nom si la ligne ne donne pas le slug exact). Certaines fiches ont été corrigées depuis : vérifie d'abord si l'incohérence existe encore ; si elle a disparu, note « déjà corrigé ».
+2. Tranche à partir des sources citées dans la fiche et, si besoin, d'une source officielle (mairie, arrêté, office de tourisme, gestionnaire, site de l'établissement) lue avec les outils mcp__Parallel_Search__web_search / web_fetch (charge-les avec ToolSearch "select:mcp__Parallel_Search__web_search,mcp__Parallel_Search__web_fetch" ; session_id c0c0e7a1b2c34d5e6f7081920a1b2c3d ; model_name claude-sonnet-5-6).
+3. Corrige la FR avec l'outil Edit seulement (jamais de script, jamais d'autre fichier que les fiches concernées). Si les sources restent contradictoires, ne choisis pas : dis la divergence une seule fois dans l'encadré « À vérifier… » (au plus 2 points dans cet encadré). Simple coquille, répétition, chiffre incohérent entre deux endroits de la même fiche : aligne sur la source.
+4. Aligne la version anglaise avec les mêmes faits : `src/en/fiches/<slug>-en.njk` si elle existe, sinon la fiche du stock `propositions/fiches-en-2027/lot-*/<slug>-en.njk` (find). Même correction, en anglais.
+5. Vérifie la syntaxe YAML de chaque fichier modifié : `node propositions/pilote-sur-place/yamlcheck.mjs <fichier>` (silencieux si OK).
+
+RÈGLES DU SITE : rien d'inventé ; « lu le JJ/MM/AAAA » seulement pour une page réellement ouverte aujourd'hui (sinon « copie du » ou « extraits de recherche du ») ; ajoute la source lue dans la carte « Sources » de l'aside ; tutoiement ; jamais « je/nous », « confiance », « lors de cette recherche », « fiche d'origine » ; champ `regleChien` des plages et lacs : toute-annee / saisonnier / zones / interdit / incertain (ne le change que sur source officielle nette ; un titre « chien accepté » seulement sur source officielle) ; ne touche jamais `order`, `heroImage`, `permalinkPath`. Ne supprime aucune fiche (une fermeture probable : note-la seulement). Pas de build, pas de git.
+
+RAPPORT FINAL (court, en français) : une ligne par point : slug | corrigé / déjà corrigé / divergence ajoutée / rien fait (raison) | ce qui a changé | EN alignée oui/non. Puis la liste des fermetures ou suppressions à proposer.

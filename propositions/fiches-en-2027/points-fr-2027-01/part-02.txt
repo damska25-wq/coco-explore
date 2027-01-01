@@ -1,0 +1,44 @@
+- lac-de-villerest-base-loisirs-chien : 371 places contre 108 + 234.
+- lac-de-parisot : horaire le dimanche contre samedi, dimanche et fériés.
+- lac-du-bouchet-chien : tour de 3 km en 2-3 h.
+- lac-disaby-beaucens : laisse « recommandée » contre obligatoire.
+- lac-etang-des-bois-vieilles-maisons-sur-joudry-45 : « samedi 30 août 2026 » (dimanche ; date passée).
+- lac-etang-vaux-la-collancelle-58 : sentier 2,2 km (encadré) contre 1,5 km.
+- lac-narlay-le-frasnois-39 : camping interdit contre « petit camping nature » ; répétition « Montagnes du Jura ».
+- lac-hommes-37 : baignade « gratuite toute l'année » contre saison surveillée.
+- lac-plan-eau-saint-genou-36 : 30 ha contre 36 ha.
+- lac-saint-quentin-en-yvelines-78 : « aucune règle publiée » contre règlement intérieur cité.
+- lac-saint-etienne-cantales : Saint-Santin-Cantalès contre Saint-Étienne-Cantalès.
+- lac-sylans-neyrolles : description « balade et baignade » contre baignade déconseillée/interdite.
+- dogwash-animalis-cesson-77 : titre « libre-service » sur la foi d'annuaires seuls.
+- passerelles-himalayennes-monteynard-avignonet : fausse divergence 8 € + 2 € = 10 €.
+- lac-zone-loisirs-arrou-28 : « Val d'Yerre » contre « Vald'Yerre ».
+- dogwash-compagnie-07-privas : « présente elle-même » sans page officielle ; « Recherche faite le… » (jargon).
+- dogwash-doggybain-issoire : conseil « monnaie ou carte » sans paiement publié.
+- dogwash-bulles-dogs-puteaux-92 : avis 2026 « en panne » non sourcés, statut « accessible ».
+- dogwash-croc-beaute-monistrol-sur-loire : formule confuse sur les jours/horaires.
+- dogwash-carrefour-ormesson-sur-marne-94 : « bord du lac et de la Marne » non sourcé.
+- 21 fiches avec un photoUsername contenant un espace (lien du crédit Unsplash cassé) : liste dans photo-username-espace.txt.
+- dogwash-jardiland-lieusaint-77 : tarif donné mais conseil « renseigne-toi sur le prix ».
+- dogwash-jardiland-limoges-sud : classée Dogwash sans libre-service.
+- dogwash-esthetichien-saint-chely-dapcher : libre-service affirmé au titre mais non confirmé.
+- dogwash-jardiland-saint-clement-89 : coupure 12h-14h (page) contre 9h30-19h (téléphone).
+- dogwash-loki-wash-pontarlier : numéro 16 ou 15.
+- dogwash-point-vert-nature-et-culture-isle : « chemin du Meynieux » contre « chemin Meynieux ».
+- dogwash-my-doggy-wash-lyon : icône ciseaux sur la ligne Tarifs.
+- dogwash-truffaut-chambray-les-tours-37 : « Petite Madelaine » contre « Ma Petite Madelaine ».
+- dogwash-tomco-dreux-28 : pas de carte Sources.
+- dogwash-tom-co-chinon-37 : horaires 2022 en description ; « iCleanDogwash » non sourcé dans l'accroche.
+- dogwash-station-replonges-01 : « à toute heure » contre 7h-20h.
+- dogwash-tomandco-mantes-buchelay-78 (et Coignières) : « horaires issus d'annuaires » sans horaires.
+- dogwash-washme-pierres-28 : « installée » contre « prévue en 2026 ».
+- Zoomalia Azay-le-Brûlé, Flourens, Barbezieux, Bergerac, Bressuire : dog wash annoncé sans preuve sur la page du magasin.
+- **dogwash-washme-moyenmoutier-88 : supermarché hôte peut-être fermé en juin 2026, à vérifier.**
+- **Doggy Spa Besançon : présenté ouvert, Google Maps « fermé définitivement » — à vérifier en priorité.**
+- Zoomalia Lannemezan, Terrasson-Lavilledieu, Villeneuve-sur-Lot : dog wash annoncé sans preuve sur la page du magasin.
+- Gourg de Bades (Millau) : titre et texte couvrent aussi Massebiau, `regleChien: interdit` ne repose que sur l'arrêté de Gourg de Bades.
+- Roches Noires (974) : titre « interdits en journée » alors que le chien est admis en laisse avant 8 h et après 17 h 30 / 18 h 30.
+- Base de loisirs de Brou : picto laisse alors que les chiens sont interdits dans l'enceinte du parc.
+- Saint-Nicolas-de-la-Grave : conseil de Coco à resserrer ; mention « animaux non acceptés » du camping (office) disparue.
+- Anses-d'Arlet : « Ville de Les Anses d'Arlet » dans les sources ; Diamant : « cinq autres plages » contre « quatre » pour le même tableau Toploc.
+- Lac du Luitel : la page ONF figure trois fois dans les sources (15/11, 01/12, 24/12).
