@@ -13,3 +13,4 @@
 13|hotel-cite-carcassonne-mgallery|https://expedia.com/affiliate/nIyFrqH
 14|hotel-de-la-clape-narbonne-plage|https://expedia.com/affiliate/SY3aAfA
 15|hebergement-bb-hotel-cholet-nord-49|https://expedia.com/affiliate/YX1iDkM
+16|hebergement-bb-hotel-cholet-sud-49|https://expedia.com/affiliate/tRHgCgf
