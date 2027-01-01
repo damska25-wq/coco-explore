@@ -9,3 +9,4 @@
 9|cerise-carcassonne-sud|https://expedia.com/affiliate/6eaOqWE
 10|hebergement-chateau-le-bouis-gruissan|https://expedia.com/affiliate/GLqeIUr
 11|hebergement-hotel-phoebus-gruissan|https://expedia.com/affiliate/YbxYsfi
+12|hebergement-ile-du-gua-suites-narbonne|https://expedia.com/affiliate/TYXxkUO
