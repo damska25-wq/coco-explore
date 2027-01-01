@@ -6,3 +6,4 @@
 6|residence-des-thermes-bagneres-de-bigorre|https://expedia.com/affiliate/boo0Cvh
 7|residence-lagrange-chalets-de-l-adet-saint-lary-soulan|https://expedia.com/affiliate/gDoDapQ
 8|appart-hotel-zenitude-narbonne-centre|https://expedia.com/affiliate/TAuQ9la
+9|cerise-carcassonne-sud|https://expedia.com/affiliate/6eaOqWE
