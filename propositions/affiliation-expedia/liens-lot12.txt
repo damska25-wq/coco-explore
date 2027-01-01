@@ -16,3 +16,4 @@
 16|hebergement-bb-hotel-cholet-sud-49|https://expedia.com/affiliate/tRHgCgf
 17|hebergement-campanile-saumur-49|https://expedia.com/affiliate/Dld2mrB
 18|hebergement-chateau-des-forges-angers-49|https://expedia.com/affiliate/X5YZq4V
+19|hebergement-cristal-hotel-saumur-49|https://expedia.com/affiliate/9eVykf5
