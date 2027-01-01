@@ -1,0 +1,17 @@
+67 | hebergement-cour-d-alsace-obernai-67 | Hôtel À la Cour d'Alsace, Obernai : chien accepté, supplément 15 €/jour
+67 | hebergement-alsace-wissembourg-67 | Hôtel d'Alsace, Wissembourg : chien accepté sous conditions
+67 | hotel-beaucour-strasbourg-67 | Hôtel Beaucour, Strasbourg : chien accepté
+67 | hebergement-bb-strasbourg-nord-mundolsheim-67 | B&B Hôtel Strasbourg Nord, Mundolsheim : chien accepté, supplément 6 €/nuit
+67 | hebergement-bb-selestat-67 | B&B Hôtel Sélestat Centre-Alsace : chien accepté, supplément 6 €/jour
+67 | hebergement-regent-petite-france-strasbourg-67 | Hôtel Régent Petite France & Spa, Strasbourg : chien accepté
+67 | hebergement-hotelf1-strasbourg-pont-europe-67 | HotelF1 Strasbourg Pont de l'Europe : chien accepté
+67 | hotel-ibis-styles-strasbourg-centre-petite-france-67 | ibis Styles Strasbourg Centre Petite France : chien accepté
+67 | hebergement-diligence-obernai-67 | Hôtel de la Diligence, Obernai : chien accepté
+67 | hotel-ibis-strasbourg-centre-gare-67 | ibis Strasbourg Centre Gare : chien accepté
+67 | hotel-mercure-strasbourg-centre-petite-france-67 | Hôtel Mercure Strasbourg Centre Petite France : chien accepté
+67 | hebergement-ibis-budget-strasbourg-gare-67 | Hôtel ibis budget Strasbourg Centre Gare : chien accepté
+67 | hebergement-ibis-budget-selestat-67 | Hôtel ibis budget Sélestat : chien accepté
+67 | hotel-ibis-strasbourg-centre-petite-france-67 | ibis Strasbourg Centre Petite France : chien accepté
+67 | hebergement-adagio-strasbourg-petite-france-67 | Aparthotel Adagio Access Petite France, Strasbourg : chien accepté
+67 | hotel-ibis-styles-strasbourg-centre-gare-67 | ibis Styles Strasbourg Centre Gare : chien accepté
+67 | hebergement-maison-rouge-strasbourg-67 | Hôtel Maison Rouge, Strasbourg : chien accepté

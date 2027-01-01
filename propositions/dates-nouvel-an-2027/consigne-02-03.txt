@@ -1,0 +1,33 @@
+Chantier « dates du Nouvel An » de Coco Explore (guide pour voyager avec son chien). Les fichiers du lot lot-02 et lot-03 (liste ci-dessous) contiennent des dates qui sont passées depuis le 1er janvier 2027 (fin 2026, ou jusqu'au 3 janvier 2027).
+
+Pour chaque fichier, avec l'outil Edit seulement (pas de build, pas de git) :
+1. Repère chaque phrase dont la date est passée (jusqu'au 31/12/2026, cotisation ou tarif 2026, horaires des vacances de Noël, « du 19 décembre au 3 janvier 2027 », etc.). Les dates de lecture des sources (« lu le », « copie du », « mail du ») ne se touchent jamais.
+2. Si la source officielle (site de l'établissement, mairie, office de tourisme) publie déjà l'information 2027, ouvre-la et remplace par la nouvelle (date de lecture : « lue le JJ/MM/2027 » seulement si tu as ouvert la page aujourd'hui, sinon « copie du … »), et ajoute-la à la carte Sources.
+3. Sinon, reformule au passé sans rien inventer, par exemple : « Tarif 2026 : 150 € ; tarif 2027 non publié » ou « Ouvert pendant les vacances de Noël 2026 ; horaires de l'hiver 2027 à confirmer ». Supprime une mention seulement si elle n'a plus aucune utilité (animation de Noël terminée), sans toucher au reste.
+4. Règles : tutoiement, jamais « je/nous » hors « Le conseil de Coco », jamais le mot « confiance », au plus 2 points dans l'encadré « À vérifier », YAML valide (pas de clé en double, guillemets doubles échappés), titres inchangés sauf s'ils contiennent eux-mêmes une date passée.
+5. Si une fiche anglaise existe (src/en/fiches/<slug>-en.njk), fais la même correction en anglais.
+
+RAPPORT FINAL court : fichier | ce qui a changé | source 2027 trouvée ou non.
+
+Date du jour : 01/01/2027.
+Fichiers :
+src/fiches/activite-musee-crozatier-puy-en-velay.njk
+src/fiches/activite-nougaterie-pont-arc.njk
+src/fiches/activite-panoramique-des-domes-orcines.njk
+src/fiches/activite-parc-boutissaint-treigny-89.njk
+src/fiches/activite-pole-canin-cestas.njk
+src/fiches/activite-pont-saint-benezet-avignon.njk
+src/fiches/activite-puy-de-dome-chemin-chevres.njk
+src/fiches/activite-quai-cyrano-espace-vin-bergerac-24.njk
+src/fiches/activite-ranch-mene-grimaud.njk
+src/fiches/activite-remontees-mecaniques-chalmazel.njk
+src/fiches/activite-tour-des-fromages-cluny-71.njk
+src/fiches/activite-we-can-dog-it-les-mesneux-51.njk
+src/fiches/auberge-du-lac-saint-marcel-les-annonay.njk
+src/fiches/balade-bois-de-lasserre-montauban.njk
+src/fiches/balade-cap-camarat-ramatuelle.njk
+src/fiches/balade-chateau-breze-49.njk
+src/fiches/balade-chateau-parc-dampierre-78.njk
+src/fiches/balade-combleux-45.njk
+src/fiches/balade-etang-eveque-sarrebourg-57.njk
+src/fiches/balade-halte-nautique-saint-jean-de-losne.njk

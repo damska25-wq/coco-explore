@@ -2,10 +2,11 @@
 # Usage : python3 registre.py [limite]   -> écrit resultats.jsonl (reprise automatique)
 import glob,re,json,sys,time,urllib.request,urllib.parse,unicodedata,os
 D='propositions/fermetures-registre-2026-12/'
-OUT=D+'resultats.jsonl'
+OUT=os.environ.get('OUT') or D+'resultats.jsonl'
 done=set()
-if os.path.exists(OUT):
-    for l in open(OUT): done.add(json.loads(l)['fiche'])
+for P in {OUT, D+'resultats.jsonl'}:
+    if os.path.exists(P):
+        for l in open(P): done.add(json.loads(l)['fiche'])
 def norm(s):
     s=unicodedata.normalize('NFD',s.lower()); s=''.join(c for c in s if unicodedata.category(c)!='Mn')
     return re.sub(r'[^a-z0-9]+',' ',s).strip()

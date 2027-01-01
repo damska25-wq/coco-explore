@@ -1,0 +1,13 @@
+44 | hebergement-adagio-nantes-centre-44 | Aparthotel Adagio Nantes Centre : chien accepté
+44 | hebergement-ibis-nantes-tour-bretagne-44 | Hôtel ibis Nantes Centre Tour Bretagne : chien accepté, supplément 5 €/jour
+44 | hebergement-mercure-nantes-centre-grand-hotel-44 | Hôtel Mercure Nantes Centre Grand Hôtel, Nantes : chien accepté
+44 | hebergement-hotel-de-la-marine-saint-herblain-44 | Hôtel de la Marine, Saint-Herblain : chien accepté, 10 €/jour
+44 | hebergement-hotel-mauritia-pornic-44 | Hôtel Le Mauritia, Pornic : chien accepté
+44 | hebergement-hotel-akena-nantes-atlantis-44 | Hôtel Akena Nantes Atlantis, Saint-Herblain : chien accepté
+44 | hebergement-barriere-royal-la-baule-44 | Hôtel Barrière Le Royal, La Baule : chien accepté, panier et gamelle offerts
+44 | hebergement-hotel-akena-reze-aeroport-44 | Akena Nantes Rezé Aéroport, Rezé : chien accepté, supplément 10 €/jour
+44 | hebergement-bb-hotel-saint-nazaire-pornichet-44 | B&B Hôtel Saint-Nazaire Pornichet : chien accepté, supplément 6 €/nuit
+44 | hebergement-ibis-styles-nantes-gare-44 | Hôtel ibis Styles Nantes Centre Gare : chien accepté
+44 | hebergement-les-cimes-bleues-la-baule-44 | Hôtel Les Cimes Bleues, La Baule : chien accepté, supplément 25 €/nuit
+44 | hebergement-ibis-nantes-gare-sud-44 | Hôtel ibis Nantes Centre Gare Sud : chien accepté
+44 | hebergement-mercure-nantes-centre-gare-44 | Hôtel Mercure Nantes Centre Gare, Nantes : chien accepté

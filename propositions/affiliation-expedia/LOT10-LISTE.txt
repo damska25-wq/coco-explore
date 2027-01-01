@@ -1,0 +1,20 @@
+1|hebergement-adagio-nantes-centre-44|https://www.expedia.fr/Nantes-Hotel-Aparthotel-Adagio-Nantes-Centre.h2875853.Description-Hotel|Aparthotel Adagio Nantes Centre, Nantes
+2|hebergement-ibis-nantes-tour-bretagne-44|https://www.expedia.fr/Nantes-Hotel-Ibis-Nantes-Centre-Tour-Bretagne.h1175.Description-Hotel|Hôtel ibis Nantes Centre Tour Bretagne, Nantes
+3|hebergement-mercure-nantes-centre-grand-hotel-44|https://www.expedia.fr/Nantes-Hotel-Mercure-Nantes-Centre-Grand-Hotel.h14528.Description-Hotel|Hôtel Mercure Nantes Centre Grand Hotel, Nantes
+4|hebergement-hotel-de-la-marine-saint-herblain-44|https://www.expedia.fr/Nantes-Hotel-Hotel-Restaurant-De-La-Marine.h23198468.Description-Hotel|Hôtel de la Marine, Saint-Herblain
+5|hebergement-hotel-mauritia-pornic-44|https://www.expedia.fr/Pornic-Hotel-Hotel-Le-Mauritia.h2841585.Description-Hotel|Le Mauritia Hotel & Spa, Pornic
+6|hebergement-hotel-akena-nantes-atlantis-44|https://www.expedia.fr/Nantes-Hotel-Bho-Hotel.h4897273.Description-Hotel|Hôtel Akena Nantes Atlantis, Saint-Herblain
+7|hebergement-barriere-royal-la-baule-44|https://www.expedia.fr/La-Baule-Escoublac-Hotel-Hotel-Barriere-Le-Royal-La-Baule.h445226.Description-Hotel|Hôtel Barrière Le Royal La Baule, La Baule-Escoublac
+8|hebergement-hotel-mercator-vendome-41|https://www.expedia.fr/Vendome-Hotel-Hotel-Mercator.h17720027.Description-Hotel|Hôtel Le Mercator, Vendôme
+9|hotel-saint-hubert-cour-cheverny-41|https://www.expedia.fr/Cour-Cheverny-Hotel-Hotel-Saint-Hubert.h16720654.Description-Hotel|Hôtel Saint-Hubert, Cour-Cheverny
+10|relais-de-la-loire-montlivault-41|https://www.expedia.fr/Montlivault-Hotel-Relais-De-La-Loire.h100945324.Description-Hotel|Hôtel Relais de la Loire, Montlivault
+11|hotel-le-monarque-blois-41|https://www.expedia.fr/Blois-Hotel-Hotel-Restaurant-Le-Monarque.h17964084.Description-Hotel|Hôtel Le Monarque, Blois
+12|hotel-la-pyramide-romorantin-lanthenay-41|https://www.expedia.fr/Romorantin-Lanthenay-Hotel-Hotel-La-Pyramide.h25180672.Description-Hotel|Cit' Hôtel La Pyramide, Romorantin-Lanthenay
+13|hotel-saint-georges-vendome-41|https://www.expedia.fr/Vendome-Hotel-Le-Saint-Georges-Vendome.h1141871.Description-Hotel|Logis Hôtel Le Saint Georges, Vendôme
+14|hebergement-cour-d-alsace-obernai-67|https://www.expedia.fr/Strasbourg-Hotel-Hotel-A-La-Cour-DAlsace.h1219973.Description-Hotel|Hotel & Spa À la Cour d'Alsace, Obernai
+15|hebergement-alsace-wissembourg-67|https://www.expedia.fr/Niederbronn-Les-Bains-Hotel-Hotel-DAlsace.h1382030.Description-Hotel|Hôtel d'Alsace, Wissembourg
+16|hotel-beaucour-strasbourg-67|https://www.expedia.fr/Strasbourg-Hotel-Hotel-Beaucour.h565291.Description-Hotel|Hôtel Beaucour, Strasbourg
+17|hebergement-bb-strasbourg-nord-mundolsheim-67|https://www.expedia.fr/Strasbourg-Hotel-Hotel-Roi-Soleil-Strasbourg-Mundolsheim.h3554848.Description-Hotel|B&B HOTEL Strasbourg Nord Mundolsheim, Mundolsheim
+18|hebergement-bb-selestat-67|https://www.expedia.fr/Selestat-Hotel-BB-Hotel-Selestat-Centre-Alsace.h92438764.Description-Hotel|B&B HOTEL Sélestat Centre-Alsace, Sélestat
+19|hebergement-regent-petite-france-strasbourg-67|https://www.expedia.fr/Strasbourg-Hotel-Hotel-Spa-REGENT-PETITE-FRANCE.h9176.Description-Hotel|Hôtel & Spa Régent Petite France, Strasbourg
+20|hebergement-diligence-obernai-67|https://www.expedia.fr/Strasbourg-Hotel-Hotel-La-Diligence.h4516976.Description-Hotel|Hôtel La Diligence, Obernai

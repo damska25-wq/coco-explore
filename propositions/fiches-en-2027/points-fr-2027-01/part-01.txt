@@ -1,0 +1,42 @@
+- plages-pordic-plouha-22 : Petit Havre « interdit 10h-19h » contre conseil de ne pas y aller l'été.
+- plages-greves-paimpol-22, lac-guerledan-22 : jargon dans les Sources (« déjà cité dans cette fiche ») ; Saint-Quay sans date.
+- etang-boulet-feins-35 (pas de carte Sources), plages-baie-mont-saint-michel-35 (Cherrueix sans date).
+- etang-chevre-la-boueixiere-35 : « 3 km, circuits 6-9 km » contre 3,6 / 9 / 16 km.
+- Pirou présenté « en laisse toute l'année » dans 4 fiches voisines (Saint-Germain-sur-Ay, Hauteville, Agon-Coutainville, Blainville) alors que sa fiche signale une interdiction possible l'été (cale Louis Robert).
+- plage-saint-germain-sur-ay-50 : titre « en laisse l'été » sans la zone de baignade interdite.
+- dogwash-jardiland-cesson-sevigne-35 : pas de carte Sources.
+- plages-omaha-beach-vierville-colleville-14 : source « Plage et poste de secours » dite non relue dans la fiche Saint-Laurent ; interdiction 12h-19h hors zone surveillée absente.
+- plages-gold-beach-ver-sur-mer-14 : formule sur Arromanches dépassée.
+- plages-granville-50 : Normandie Tourisme « dès le 15 septembre » contre interdiction jusqu'au 15 septembre.
+- **plages-villers-sur-mer-14 : titre et résumé « libre » hors saison alors que l'arrêté de 2021 impose la laisse (à corriger en priorité).**
+- **plage-le-havre-76 : « baignade des humains autorisée du 1er octobre au 31 mars » semble inversé (à vérifier en priorité).**
+- plage-quiberville-76 : parking, sanitaires et falaises répétés dans deux paragraphes.
+- balade-plage-dunes-touquet-62 : position de la Baie de Canche incohérente (nord/sud).
+- balade-plage-aux-oies-wimereux-62 : plage principale interdite toute l'année contre tolérance du 1er oct. au 14 avril (autre fiche).
+- balade-plage-leffrinckoucke-59 : Bray-Dunes jusqu'au 30 sept. (carte 2022) contre 31 oct. (fiche Bray-Dunes).
+- dogwash-jardiland-amiens-80 : avis du 05/11/2026 évoquant une fermeture prochaine, à vérifier.
+- lac-de-gers-chien : refuge ouvert l'été contre « ouvert en hiver le week-end ».
+- dogwash-tom-co-leers-59 : communiqué 28/09/2017 contre 02/10/2017.
+- dogwash-tomandco-faches-thumesnil-59 : 7 rue des Fourmestraux contre route de Vendeville.
+- lac-annecy-plages-municipales : description sans le coin d'herbe de Bredannaz.
+- lac-de-la-plagne-rosuel : « Ponturin » contre « Ponthurin ».
+- site-pointe-messery : Beauregard présentée accessible 20h-9h (réponse de la mairie de Chens attendue).
+- dogwash-animalis-publier : classée Dogwash sans libre-service confirmé.
+- Saint-Pierre (974) : interdiction 8h-18h (balade-plage-etang-sale-974, Linfo 2023) contre interdiction à toute heure (balade-plage-roches-noires-974, presse 2021).
+- balade-plages-sainte-anne-972 : Serenitrip cité dans l'encadré seulement.
+- balade-grande-anse-deshaies-971 : « environ 2 km » contre « plus de 2 km ».
+- plage-theoule-eyrieux : tag « Plage surveillée » alors que non surveillée.
+- plage-sauze-saint-martin-ardeche : surveillée (office) contre absente de la liste des 3 plages surveillées.
+- plage-lignon-chambon-sur-lignon-chien : trois horaires de surveillance différents.
+- plage-eaux-douces-crots, plage-rives-de-beaugency-45 : paragraphes répétés ; Beaugency « lu précédemment » sans date.
+- plage-pont-arc-vallon : « la plage la plus large » (= période).
+- etang-loubiere-vesdun-18 : code postal 18245 contre 18360.
+- base-loisirs-xtrem-village-lamontjoie : accroche avec jet-ski alors que la base nautique est fermée jusqu'en juin 2027.
+- trou-de-la-lune-ibie : cardTag « Saint-Maurice-d'Ibie » contre Lagorce.
+- lac-achard-chamrousse : teaser « laisse sur le plateau de l'Arselle » contre conseil de ne pas y aller.
+- lac-de-lavalette-chien : baignade surveillée juillet-août (infos) contre zone fermée jusqu'à l'été 2027 (texte).
+- lac-de-la-mirande-allevard : 1,5 ha contre 1,7 ha.
+- lac-de-guery : cardTag Rochefort-Montagne contre Orcival / Le Mont-Dore.
+- lac-de-champos-saint-donat : 15 ha contre 40 ha dont 15 de loisirs.
+- lac-de-lourdes : travaux de 6 semaines depuis fin octobre 2026, à revérifier.
+- lac-de-servieres-orcival : 30 min contre 45-50 min.
