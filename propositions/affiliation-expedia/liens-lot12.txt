@@ -2,3 +2,4 @@
 2|hebergement-hotel-astrid-sanctuaires-lourdes|https://expedia.com/affiliate/tvuC3um
 3|hebergement-hotel-foch-tarbes|https://expedia.com/affiliate/nJBJEeE
 4|hebergement-hotel-nevers-lourdes|https://expedia.com/affiliate/F9XeizJ
+5|hotel-mercure-saint-lary-soulan|https://expedia.com/affiliate/H0REasY
