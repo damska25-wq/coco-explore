@@ -9,3 +9,4 @@
 9|hotel-saint-hubert-cour-cheverny-41|https://expedia.com/affiliate/zJTDWUp
 10|relais-de-la-loire-montlivault-41|https://expedia.com/affiliate/SYx0dpv
 11|hotel-le-monarque-blois-41|https://expedia.com/affiliate/BLAMIqh
+12|hotel-la-pyramide-romorantin-lanthenay-41|https://expedia.com/affiliate/Bf9HnEN
