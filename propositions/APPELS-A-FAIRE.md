@@ -19,7 +19,7 @@ Liste à ressortir quand l'utilisateur demande « les établissements à appeler
 | Le Relais de Montignac (hôtel) | Montignac-Lascaux (24) | 05 53 51 80 22 | au printemps, si pas de réponse au mail : réouverture en 2027 ? |
 | Zoomalia (dogwash) | Guipavas (29) | 02 98 48 00 72 | Google « définitivement fermé », page du magasin en ligne |
 
-Écrits à la place d'un appel le 01/01/2027 (réponse attendue ; à appeler seulement sans réponse d'ici fin janvier) : Domaine du Plec, Hôtel Foulquier, Relais de Montignac, Poil à Poil, La Bichonnerie, Toutounet (mails) ; Toutou d'Amour (Facebook) ; Bulles de Poils, Pil'Poil (SMS) ; voir `propositions/liens-entrants/A-COPIER-2027-01-01-verif-ouverture.md`.
+Écrits à la place d'un appel le 01/01/2027 (réponse attendue ; à appeler seulement sans réponse d'ici fin janvier) : Domaine du Plec, Hôtel Foulquier, Relais de Montignac, Poil à Poil, La Bichonnerie, Toutounet (mails) ; Toutou d'Amour (Facebook) ; Bulles de Poils (SMS) ; Pil'Poil : retraitée, fiche supprimée le 01/01 à sa demande ; voir `propositions/liens-entrants/A-COPIER-2027-01-01-verif-ouverture.md`.
 
 ## 2. Fermeture possible (registre, 28/12/2026)
 
