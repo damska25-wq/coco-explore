@@ -1,0 +1,15 @@
+24 | hebergement-auberge-des-platanes-la-roque-gageac | Auberge des Platanes (hébergement), La Roque-Gageac : chien accepté
+24 | hebergement-brit-hotel-europ-bergerac | Brit Hotel Europ, Bergerac : chien accepté
+24 | hebergement-hotel-de-france-bergerac-24 | Hôtel de France, Bergerac : chien accepté
+24 | hebergement-hotel-montaigne-sarlat | Hôtel Montaigne, Sarlat-la-Canéda : chien accepté, supplément 8 €/nuit
+24 | hebergement-ibis-budget-perigueux-24 | Hôtel ibis budget Périgueux Centre : chien accepté
+24 | hebergement-ibis-perigueux-centre | Hôtel ibis Périgueux Centre : chien accepté
+24 | hebergement-la-verperie-sarlat | Hôtel La Verperie, Sarlat : chien accepté
+24 | hebergement-le-cygne-le-bugue | Hôtel Le Cygne, Le Bugue : chien accepté
+24 | hebergement-regina-perigueux-24 | The Originals City Hôtel Régina, Périgueux : chien accepté
+24 | hotel-du-chateau-beynac-et-cazenac | Hôtel du Château, Beynac : chien accepté, supplément 8 €/nuit
+24 | restaurant-auberge-de-layotte-tursac-24 | Auberge de Layotte, Tursac : restaurant chien accepté, terrasse
+24 | restaurant-auberge-des-platanes-la-roque-gageac | Auberge des Platanes, La Roque-Gageac : chien accepté
+24 | restaurant-auberge-medievale-audrix-24 | L'Auberge Médiévale, Audrix : restaurant chien accepté, terrasse
+24 | restaurant-le-relais-de-montignac | Le Relais de Montignac, Montignac-Lascaux : restaurant chien accepté
+24 | restaurant-le-vieux-logis-tremolat-24 | Le Vieux Logis, Trémolat : restaurant chien accepté, terrasse

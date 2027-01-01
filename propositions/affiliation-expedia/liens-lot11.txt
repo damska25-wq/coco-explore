@@ -1,0 +1,20 @@
+1|hebergement-brit-hotel-europ-bergerac|https://expedia.com/affiliate/X8scZoF
+2|hebergement-hotel-de-france-bergerac-24|https://expedia.com/affiliate/PKqZNdx
+3|hebergement-hotel-montaigne-sarlat|https://expedia.com/affiliate/dt2OrRh
+4|hebergement-ibis-budget-perigueux-24|https://expedia.com/affiliate/6kwpoeD
+5|hebergement-ibis-perigueux-centre|https://expedia.com/affiliate/nnldLFk
+6|hebergement-regina-perigueux-24|https://expedia.com/affiliate/iBV0bbb
+7|hebergement-70-hectares-et-locean-seignosse-40|https://expedia.com/affiliate/1JVQJFV
+8|hebergement-hotel-emeraude-des-bois-mimizan-40|https://expedia.com/affiliate/TWUglbX
+9|hebergement-hotel-le-relais-biscarrosse|https://expedia.com/affiliate/nPjNElD
+10|hebergement-hotel-les-vagues-biscarrosse|https://expedia.com/affiliate/1K9tCTi
+11|hotel-du-parc-soorts-hossegor|https://expedia.com/affiliate/Zk2xA9y
+12|hotel-logis-lacotel-hossegor|https://expedia.com/affiliate/2qgzaS5
+13|hotel-splendid-dax|https://expedia.com/affiliate/ZKQjaFD
+14|chateau-grand-barrail-saint-emilion|https://expedia.com/affiliate/nDY2NMJ
+15|hebergement-hotel-la-baignoire-lacanau|https://expedia.com/affiliate/moLWokw
+16|hebergement-hotel-point-france-arcachon|https://expedia.com/affiliate/TYpj5if
+17|hebergement-thalazur-arcachon|https://expedia.com/affiliate/pg9z5bi
+18|hotel-des-pins-lege-cap-ferret|https://expedia.com/affiliate/CRoTe1c|ECARTE: la page expedia.fr renvoie vers la recherche (capture du 01/01/2027)
+19|hotel-ibis-styles-arcachon-gujan-mestras|https://expedia.com/affiliate/05eAW7f
+20|hotel-madame-bordeaux|https://expedia.com/affiliate/xmNeCgH
