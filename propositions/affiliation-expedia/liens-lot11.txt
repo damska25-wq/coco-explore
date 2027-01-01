@@ -9,3 +9,4 @@
 9|hebergement-hotel-le-relais-biscarrosse|https://expedia.com/affiliate/nPjNElD
 10|hebergement-hotel-les-vagues-biscarrosse|https://expedia.com/affiliate/1K9tCTi
 11|hotel-du-parc-soorts-hossegor|https://expedia.com/affiliate/Zk2xA9y
+12|hotel-logis-lacotel-hossegor|https://expedia.com/affiliate/2qgzaS5
