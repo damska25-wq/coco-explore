@@ -11,3 +11,4 @@
 11|hotel-du-parc-soorts-hossegor|https://expedia.com/affiliate/Zk2xA9y
 12|hotel-logis-lacotel-hossegor|https://expedia.com/affiliate/2qgzaS5
 13|hotel-splendid-dax|https://expedia.com/affiliate/ZKQjaFD
+14|chateau-grand-barrail-saint-emilion|https://expedia.com/affiliate/nDY2NMJ
