@@ -1,2 +1,3 @@
 1|hebergement-adagio-nantes-centre-44|https://expedia.com/affiliate/ngW8pLa
 2|hebergement-ibis-nantes-tour-bretagne-44|https://expedia.com/affiliate/hXLCxUw
+3|hebergement-mercure-nantes-centre-grand-hotel-44|https://expedia.com/affiliate/1xvoZzF
