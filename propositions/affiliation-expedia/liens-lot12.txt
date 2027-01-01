@@ -4,3 +4,4 @@
 4|hebergement-hotel-nevers-lourdes|https://expedia.com/affiliate/F9XeizJ
 5|hotel-mercure-saint-lary-soulan|https://expedia.com/affiliate/H0REasY
 6|residence-des-thermes-bagneres-de-bigorre|https://expedia.com/affiliate/boo0Cvh
+7|residence-lagrange-chalets-de-l-adet-saint-lary-soulan|https://expedia.com/affiliate/gDoDapQ
