@@ -15,4 +15,4 @@
 15|hebergement-hotel-la-baignoire-lacanau|https://expedia.com/affiliate/moLWokw
 16|hebergement-hotel-point-france-arcachon|https://expedia.com/affiliate/TYpj5if
 17|hebergement-thalazur-arcachon|https://expedia.com/affiliate/pg9z5bi
-18|hotel-des-pins-lege-cap-ferret|https://expedia.com/affiliate/CRoTe1c
+18|hotel-des-pins-lege-cap-ferret|https://expedia.com/affiliate/CRoTe1c|ECARTE: la page expedia.fr renvoie vers la recherche (capture du 01/01/2027)
