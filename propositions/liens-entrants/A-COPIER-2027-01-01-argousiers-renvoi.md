@@ -20,7 +20,9 @@ Votre camping est présenté sur Coco Explore avec son label Qualidog, ses « to
 
 Voici votre page : https://cocoexplore.com/fiche-hebergement-camping-argousiers-oye-plage-62
 
-Elle est gratuite. Si une information n'est plus à jour (supplément, nombre ou taille des chiens, services pour eux), ou si vous voulez ajouter des photos, il suffit de me répondre.
+Votre message automatique mentionne aussi votre restaurant, La Table d'Olivier. Les chiens y sont-ils les bienvenus, en salle comme en terrasse ? Si c'est le cas, je serais ravi de lui consacrer une page sur Coco Explore.
+
+Votre page est gratuite. Si une information n'est plus à jour (supplément, nombre ou taille des chiens, services pour eux), ou si vous voulez ajouter des photos, il suffit de me répondre.
 
 Très belle année 2027,
 Damien
