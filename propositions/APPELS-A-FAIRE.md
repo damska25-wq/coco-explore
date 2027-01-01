@@ -9,7 +9,6 @@ Liste à ressortir quand l'utilisateur demande « les établissements à appeler
 | Hôtel du Lion Vert | Luxeuil-les-Bains (70) | 03 84 40 50 66 | société exploitante fermée fin 2025 |
 | Hôtel Sylvia | Châtillon-sur-Seine (21) | 03 80 91 02 44 | aucun exploitant actif depuis 2020 |
 | Hostel20 Ramuntcho | Saint-Jean-Pied-de-Port (64) | 09 61 07 00 23 | repris en 2025 : chiens acceptés ? |
-| Polisson (toiletteur) | Montgeron (91) | 01 69 03 74 73 | Facebook sans publication depuis le 07/09/2019 |
 | Josie (toiletteur) | Franconville (95) | 01 30 72 41 97 | société radiée en 2019 |
 | Juste aux Poils (toiletteur) | Thiviers (24) | 05 24 17 12 87 | société fermée en 2017 |
 | Le Cabotin (toiletteur) | Ruffec (16) | 05 45 30 04 68 | société fermée en 2016 |
@@ -19,7 +18,7 @@ Liste à ressortir quand l'utilisateur demande « les établissements à appeler
 | Le Relais de Montignac (hôtel) | Montignac-Lascaux (24) | 05 53 51 80 22 | au printemps, si pas de réponse au mail : réouverture en 2027 ? |
 | Zoomalia (dogwash) | Guipavas (29) | 02 98 48 00 72 | Google « définitivement fermé », page du magasin en ligne |
 
-Écrits à la place d'un appel le 01/01/2027 (réponse attendue ; à appeler seulement sans réponse d'ici fin janvier) : Domaine du Plec, Hôtel Foulquier, Relais de Montignac, Poil à Poil, La Bichonnerie, Toutounet (mails) ; Polisson, Toutounet, Toutou d'Amour (Facebook, envoyés le 01/01) ; Bulles de Poils (SMS) ; Pil'Poil : retraitée, fiche supprimée le 01/01 à sa demande ; voir `propositions/liens-entrants/A-COPIER-2027-01-01-verif-ouverture.md`.
+Écrits à la place d'un appel le 01/01/2027 (réponse attendue ; à appeler seulement sans réponse d'ici fin janvier) : Domaine du Plec, Hôtel Foulquier, Relais de Montignac, Poil à Poil, La Bichonnerie, Toutounet (mails) ; Toutounet, Toutou d'Amour (Facebook, envoyés le 01/01) ; Bulles de Poils (SMS) ; Pil'Poil : retraitée, fiche supprimée le 01/01 à sa demande ; voir `propositions/liens-entrants/A-COPIER-2027-01-01-verif-ouverture.md`.
 
 ## 2. Fermeture possible (registre, 28/12/2026)
 
