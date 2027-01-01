@@ -5,3 +5,4 @@
 5|hebergement-hotel-mauritia-pornic-44|https://expedia.com/affiliate/xObgMpL
 6|hebergement-hotel-akena-nantes-atlantis-44|https://expedia.com/affiliate/pOyImWB
 7|hebergement-barriere-royal-la-baule-44|https://expedia.com/affiliate/shvkS5E
+8|hebergement-hotel-mercator-vendome-41|https://expedia.com/affiliate/fBvekcy
