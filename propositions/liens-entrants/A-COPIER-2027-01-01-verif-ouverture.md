@@ -24,7 +24,8 @@ Votre page : https://cocoexplore.com/fiche-domaine-du-plec-salaunes
 
 Elle est gratuite, et il suffit de me répondre pour la corriger ou ajouter des photos.
 
-Merci d'avance, et belle année 2027,
+Merci d'avance, et belle année 2027 !
+
 Bien cordialement,
 Damien
 Coco Explore — cocoexplore.com
@@ -52,7 +53,8 @@ Votre page : https://cocoexplore.com/fiche-hotel-foulquier-decazeville
 
 Elle est gratuite, et il suffit de me répondre pour la corriger ou ajouter des photos.
 
-Merci d'avance, et belle année 2027,
+Merci d'avance, et belle année 2027 !
+
 Bien cordialement,
 Damien
 Coco Explore — cocoexplore.com
@@ -80,7 +82,8 @@ Votre page : https://cocoexplore.com/fiche-hebergement-le-relais-de-montignac
 
 Elle est gratuite, et il suffit de me répondre pour la corriger ou ajouter des photos.
 
-Merci d'avance, et belle année 2027,
+Merci d'avance, et belle année 2027 !
+
 Bien cordialement,
 Damien
 Coco Explore — cocoexplore.com
@@ -108,7 +111,8 @@ Votre page : https://cocoexplore.com/fiche-toiletteur-poil-a-poil-montbrison
 
 Elle est gratuite, et il suffit de me répondre pour la corriger ou ajouter des photos.
 
-Merci d'avance, et belle année 2027,
+Merci d'avance, et belle année 2027 !
+
 Bien cordialement,
 Damien
 Coco Explore — cocoexplore.com
@@ -136,7 +140,8 @@ Votre page : https://cocoexplore.com/fiche-toiletteur-la-bichonnerie-montgeron-9
 
 Elle est gratuite, et il suffit de me répondre pour la corriger ou ajouter des photos.
 
-Merci d'avance, et belle année 2027,
+Merci d'avance, et belle année 2027 !
+
 Bien cordialement,
 Damien
 Coco Explore — cocoexplore.com
@@ -166,7 +171,8 @@ Votre page : https://cocoexplore.com/fiche-toiletteur-toutounet-castelnau-le-lez
 
 Elle est gratuite, et il suffit de me répondre pour la corriger ou ajouter des photos.
 
-Merci d'avance, et belle année 2027,
+Merci d'avance, et belle année 2027 !
+
 Bien cordialement,
 Damien
 Coco Explore — cocoexplore.com

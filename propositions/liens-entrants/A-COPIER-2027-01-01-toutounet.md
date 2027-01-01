@@ -1,6 +1,6 @@
 # Toutounet (Castelnau-le-Lez) : mail seul (01/01/2027)
 
-## 7. Toutounet (Castelnau-le-Lez)
+## Toutounet (Castelnau-le-Lez)
 
 Adresse :
 ```
@@ -22,7 +22,8 @@ Votre page : https://cocoexplore.com/fiche-toiletteur-toutounet-castelnau-le-lez
 
 Elle est gratuite, et il suffit de me répondre pour la corriger ou ajouter des photos.
 
-Merci d'avance, et belle année 2027,
+Merci d'avance, et belle année 2027 !
+
 Bien cordialement,
 Damien
 Coco Explore — cocoexplore.com
