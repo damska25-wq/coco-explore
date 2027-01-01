@@ -144,26 +144,32 @@ Coco Explore — cocoexplore.com
 
 # Messages courts (Facebook ou SMS)
 
-## 6. Polisson (Montgeron)
-
-Adresse :
-```
-Message Facebook : facebook.com/polissonmontgeron
-```
-Message :
-```
-Bonjour, je m'occupe de Coco Explore, un guide gratuit pour sortir et voyager avec son chien. Votre salon est sur Coco Explore. Êtes-vous toujours ouverts au 1 avenue de la République ? Je mets la page à jour avec votre réponse : https://cocoexplore.com/fiche-toiletteur-polisson-montgeron-91 Merci et belle année ! Damien, Coco Explore
-```
-
 ## 7. Toutounet (Castelnau-le-Lez)
 
 Adresse :
 ```
-Message Facebook : facebook.com/toutounet.castelnau.le.lez
+contact@toilettagetoutounet.com
 ```
-Message :
+Objet :
 ```
-Bonjour, je m'occupe de Coco Explore, un guide gratuit pour sortir et voyager avec son chien. Votre salon est sur Coco Explore. Google l'indique fermé, mais votre page est active : êtes-vous toujours place du Forum, ou ailleurs ? Je mets la page à jour avec votre réponse : https://cocoexplore.com/fiche-toiletteur-toutounet-castelnau-le-lez Merci et belle année ! Damien, Coco Explore
+Votre salon sur Coco Explore
+```
+Texte :
+```
+Bonjour,
+
+Je m'occupe de Coco Explore, un site gratuit qui aide les propriétaires de chiens à trouver où partir en vacances et en balade avec leur compagnon, partout en France (https://cocoexplore.com).
+
+Votre salon est présenté sur Coco Explore. Je mets les pages à jour en ce début d'année : Google indique le salon fermé, alors que votre page Facebook est toujours active. Êtes-vous toujours au 2 place du Forum à Castelnau-le-Lez, et proposez-vous toujours le toilettage à domicile ?
+
+Votre page : https://cocoexplore.com/fiche-toiletteur-toutounet-castelnau-le-lez
+
+Elle est gratuite, et il suffit de me répondre pour la corriger ou ajouter des photos.
+
+Merci d'avance, et belle année 2027,
+Bien cordialement,
+Damien
+Coco Explore — cocoexplore.com
 ```
 
 ## 8. Toutou d'Amour (Gap)
@@ -211,5 +217,6 @@ Texte :
 - Le Cabotin (Ruffec) : 05 45 30 04 68
 - Passion Canine (Trévoux) : 04 74 08 87 35
 - Tom&Co (Coignières) : 01 30 49 54 63
+- Polisson (Montgeron) : 01 69 03 74 73 (page Facebook sans publication depuis le 07/09/2019 : fermeture probable)
 - Kanimo (Saint-Galmier) : aucun numéro (Beaux Chiens Belles Gueules, à la même adresse : 04 77 75 42 31)
 ```
