@@ -296,7 +296,6 @@ propositions/fiches-en-2027/lot-016/balade-plage-sud-baie-authie-berck-62-en.njk
 propositions/fiches-en-2027/lot-016/balade-plage-sud-dune-aval-wissant-62-en.njk|src/fiches/balade-plage-sud-dune-aval-wissant-62.njk
 propositions/fiches-en-2027/lot-016/balade-plage-wimereux-principale-digue-62-en.njk|src/fiches/balade-plage-wimereux-principale-digue-62.njk
 propositions/fiches-en-2027/lot-016/balade-plages-bray-dunes-59-en.njk|src/fiches/balade-plages-bray-dunes-59.njk
-propositions/fiches-en-2027/lot-016/dogwash-jardiland-amiens-80-en.njk|src/fiches/dogwash-jardiland-amiens-80.njk
 propositions/fiches-en-2027/lot-016/dogwash-jardiland-calais-62-en.njk|src/fiches/dogwash-jardiland-calais-62.njk
 propositions/fiches-en-2027/lot-016/dogwash-leclerc-attin-62-en.njk|src/fiches/dogwash-leclerc-attin-62.njk
 propositions/fiches-en-2027/lot-016/dogwash-tom-co-amiens-80-en.njk|src/fiches/dogwash-tom-co-amiens-80.njk

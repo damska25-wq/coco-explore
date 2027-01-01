@@ -326,7 +326,6 @@ propositions/fiches-en-2027/lot-030/dogwash-jardiland-gueret-23-en.njk|src/fiche
 propositions/fiches-en-2027/lot-030/dogwash-jardiland-jaux-60-en.njk|src/fiches/dogwash-jardiland-jaux-60.njk
 propositions/fiches-en-2027/lot-030/dogwash-jardiland-jouy-aux-arches-57-en.njk|src/fiches/dogwash-jardiland-jouy-aux-arches-57.njk
 propositions/fiches-en-2027/lot-030/dogwash-jardiland-lieusaint-77-en.njk|src/fiches/dogwash-jardiland-lieusaint-77.njk
-propositions/fiches-en-2027/lot-030/dogwash-jardiland-limoges-sud-en.njk|src/fiches/dogwash-jardiland-limoges-sud.njk
 propositions/fiches-en-2027/lot-030/dogwash-jardiland-niort-en.njk|src/fiches/dogwash-jardiland-niort.njk
 propositions/fiches-en-2027/lot-030/dogwash-jardiland-poitiers-en.njk|src/fiches/dogwash-jardiland-poitiers.njk
 propositions/fiches-en-2027/lot-030/dogwash-jardiland-saint-berthevin-53-en.njk|src/fiches/dogwash-jardiland-saint-berthevin-53.njk
