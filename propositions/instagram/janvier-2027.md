@@ -84,3 +84,7 @@ Merci au Clos des Laves et à New Forest House, deux gîtes pensés pour les chi
 
 218 vues (51 Instagram, 167 Facebook grâce au partage croisé), 40 spectateurs, 10 j'aime (22,5 %, supérieur), 1 commentaire, 1 republication, 0 nouvel abonné. Durée moyenne 5 s sur 10 s, taux d'abandon 85 % (supérieur : beaucoup partent dans les 3 premières secondes). Sources : fil 61 %, onglet Reels 28 %, Découvrir 8 %, recherche 4 %.
 À retenir pour les prochains reels : du mouvement dès la 1re seconde (Coco qui court ou qui arrive), reel de 6-7 s, texte court qui apparaît après 1 s, un seul message ; garder le partage sur Facebook.
+
+## Reel « Mode pelleteuse » (préparé le 01/01/2027, pas encore publié)
+
+Vidéo de 7 s sans musique : `propositions/instagram/coco-pelleteuse-7s.mp4` (Coco qui creuse sur la plage, d'après IMG_6454). Texte « Mode pelleteuse activé ! » à 0,6 s, encadré « cocoexplore.com — Les plages où ton chien a le droit » à 3,9 s. Ajouter une musique Instagram et partager sur Facebook.
