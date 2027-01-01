@@ -14,3 +14,4 @@
 14|chateau-grand-barrail-saint-emilion|https://expedia.com/affiliate/nDY2NMJ
 15|hebergement-hotel-la-baignoire-lacanau|https://expedia.com/affiliate/moLWokw
 16|hebergement-hotel-point-france-arcachon|https://expedia.com/affiliate/TYpj5if
+17|hebergement-thalazur-arcachon|https://expedia.com/affiliate/pg9z5bi
