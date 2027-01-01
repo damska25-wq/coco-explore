@@ -1,0 +1,22 @@
+65 | carre-py-hotel-bagneres-de-bigorre | Carré Py' Hôtel, Bagnères-de-Bigorre : chien accepté
+65 | hebergement-auberge-jeunesse-cascades-luz-saint-sauveur | Auberge de Jeunesse Les Cascades, Luz-Saint-Sauveur : chien accepté
+65 | hebergement-hotel-astrid-sanctuaires-lourdes | Hôtel Astrid Sanctuaires, Lourdes : chien accepté
+65 | hebergement-hotel-europe-lourdes | Hôtel de l'Europe, Lourdes : chien accepté
+65 | hebergement-hotel-foch-tarbes | Hôtel Foch, Tarbes : chien accepté
+65 | hebergement-hotel-louvre-vincenette-lourdes | Hôtel Louvre Vincenette, Lourdes : chien accepté, supplément 5 €/nuit
+65 | hebergement-hotel-nevers-lourdes | Hôtel de Nevers, Lourdes : chien accepté
+65 | hotel-alphee-bareges | Hôtel Alphée, Barèges : chien accepté
+65 | hotel-de-la-demi-lune-lannemezan | Hôtel de la Demi-Lune, Lannemezan : chien accepté
+65 | hotel-les-edelweiss-cauterets | Hôtel Les Edelweiss, Cauterets : chien accepté
+65 | hotel-loredon-saint-lary-soulan | Hôtel L'Orédon, Saint-Lary-Soulan : chien accepté
+65 | hotel-mercure-saint-lary-soulan | Mercure Saint-Lary, Saint-Lary-Soulan : chien accepté, supplément 20 €/jour
+65 | hotel-mir-la-pergola-saint-lary-soulan | Hôtel Mir (La Pergola), Saint-Lary-Soulan : chien accepté
+65 | hotel-neste-de-jade-saint-lary-soulan | Hôtel Neste de Jade, Saint-Lary-Soulan : chien accepté
+65 | hotel-residence-le-lys-cauterets | Hôtel Résidence Le Lys, Cauterets : chien accepté, supplément 8 €/nuit
+65 | ibis-budget-tarbes | ibis budget Tarbes : chien accepté
+65 | residence-des-thermes-bagneres-de-bigorre | Résidence des Thermes, Bagnères-de-Bigorre : chien accepté
+65 | residence-lagrange-chalets-de-l-adet-saint-lary-soulan | Résidence Les Chalets de l'Adet, Saint-Lary-Soulan : chien accepté
+65 | residence-odalys-soleil-d-aure-saint-lary-soulan | Résidence Odalys Le Soleil d'Aure, Saint-Lary-Soulan : chien accepté
+65 | residence-rives-de-laure-saint-lary-soulan | Résidence Les Rives de l’Aure, Saint-Lary-Soulan : chien accepté
+65 | residence-val-de-roland-luz-saint-sauveur | Résidence Val de Roland, Luz-Saint-Sauveur : chien accepté
+65 | vvf-saint-lary-soulan | VVF Saint-Lary-Soulan Hautes-Pyrénées : chien accepté

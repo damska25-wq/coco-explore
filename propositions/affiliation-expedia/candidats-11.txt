@@ -1,0 +1,21 @@
+11 | appart-hotel-zenitude-narbonne-centre | Zenitude Narbonne Centre, Narbonne : chien accepté
+11 | cerise-carcassonne-sud | Cerise Carcassonne Sud : chien accepté, supplément 10 €/nuit
+11 | hebergement-chateau-le-bouis-gruissan | Château Le Bouïs, Gruissan : chien accepté
+11 | hebergement-hotel-phoebus-gruissan | Hôtel Le Phoebus Garden & Spa, Gruissan : chien accepté
+11 | hebergement-ile-du-gua-suites-narbonne | Île du Gua Suites, Narbonne : chien accepté
+11 | hebergement-sunrise-beach-hotel-gruissan | Sunrise Beach Hôtel, Gruissan : chien accepté, supplément 6 €/nuit
+11 | hostellerie-corbieres-lagrasse | Hostellerie des Corbières, Lagrasse : chien accepté, supplément 10 €/nuit
+11 | hotel-cite-carcassonne-mgallery | Hôtel de la Cité, Carcassonne : chien accepté
+11 | hotel-de-la-clape-narbonne-plage | Hôtel de la Clape, Narbonne-Plage : chien accepté
+11 | hotel-des-2-golfs-port-leucate | Hôtel des 2 Golfs, Port-Leucate : chien accepté, supplément 8 €/nuit
+11 | hotel-du-mas-vinassan | Hôtel du Mas, Vinassan : chien accepté
+11 | hotel-du-port-port-la-nouvelle | Hôtel du Port, Port-la-Nouvelle : chien accepté
+11 | hotel-ibis-styles-carcassonne-la-cite | ibis Styles Carcassonne La Cité : chien accepté
+11 | hotel-la-residence-narbonne | Hôtel La Résidence, Narbonne : chien accepté
+11 | hotel-mercure-carcassonne-la-cite | Hôtel Mercure Carcassonne La Cité : chien accepté
+11 | hotel-rev-hotel-port-leucate | Rêv'Hôtel, Port-Leucate : chien accepté, supplément 9 €/nuit
+11 | hotel-sowell-les-chevaliers-carcassonne | Sowell Hôtels Les Chevaliers, Carcassonne : chien accepté
+11 | hotel-tournedos-lezignan-corbieres | Hôtel-Restaurant Le Tournedos, Lézignan-Corbières : chien accepté
+11 | ibis-budget-carcassonne-cite | ibis budget Carcassonne La Cité : chien accepté
+11 | residence-chateau-jouarres-azille | Résidence du Château de Jouarres, Azille : chien accepté
+11 | residence-vvf-port-leucate | Résidence VVF Port-Leucate, Leucate : chien accepté
