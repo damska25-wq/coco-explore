@@ -17,3 +17,4 @@
 17|hebergement-bb-strasbourg-nord-mundolsheim-67|https://expedia.com/affiliate/lQMgP4t
 18|hebergement-bb-selestat-67|https://expedia.com/affiliate/XAtd2rA
 19|hebergement-regent-petite-france-strasbourg-67|https://expedia.com/affiliate/wYsRo8w
+20|hebergement-diligence-obernai-67|https://expedia.com/affiliate/EKUiuP9
