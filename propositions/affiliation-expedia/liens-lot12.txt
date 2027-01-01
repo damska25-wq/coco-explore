@@ -1,2 +1,3 @@
 1|carre-py-hotel-bagneres-de-bigorre|https://expedia.com/affiliate/RBWMZVE
 2|hebergement-hotel-astrid-sanctuaires-lourdes|https://expedia.com/affiliate/tvuC3um
+3|hebergement-hotel-foch-tarbes|https://expedia.com/affiliate/nJBJEeE
