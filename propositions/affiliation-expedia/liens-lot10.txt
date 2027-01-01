@@ -12,3 +12,4 @@
 12|hotel-la-pyramide-romorantin-lanthenay-41|https://expedia.com/affiliate/Bf9HnEN
 13|hotel-saint-georges-vendome-41|https://expedia.com/affiliate/mzGYqVL
 14|hebergement-cour-d-alsace-obernai-67|https://expedia.com/affiliate/qWnC4GR
+15|hebergement-alsace-wissembourg-67|https://expedia.com/affiliate/HYqX5AE
