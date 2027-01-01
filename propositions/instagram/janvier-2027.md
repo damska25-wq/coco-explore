@@ -79,3 +79,8 @@ Mes petits conseils pour l'hiver : coussinets, manteau, et pas trop longtemps da
 ```
 Merci au Clos des Laves et à New Forest House, deux gîtes pensés pour les chiens, qui recommandent Coco Explore à leurs hôtes 🧡🐾
 ```
+
+## Bilan du reel « Bonne année 2027 » (capture du 01/01/2027, environ 7 h après)
+
+218 vues (51 Instagram, 167 Facebook grâce au partage croisé), 40 spectateurs, 10 j'aime (22,5 %, supérieur), 1 commentaire, 1 republication, 0 nouvel abonné. Durée moyenne 5 s sur 10 s, taux d'abandon 85 % (supérieur : beaucoup partent dans les 3 premières secondes). Sources : fil 61 %, onglet Reels 28 %, Découvrir 8 %, recherche 4 %.
+À retenir pour les prochains reels : du mouvement dès la 1re seconde (Coco qui court ou qui arrive), reel de 6-7 s, texte court qui apparaît après 1 s, un seul message ; garder le partage sur Facebook.
