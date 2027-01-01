@@ -15,3 +15,4 @@
 15|hebergement-alsace-wissembourg-67|https://expedia.com/affiliate/HYqX5AE
 16|hotel-beaucour-strasbourg-67|https://expedia.com/affiliate/g4uA1qX
 17|hebergement-bb-strasbourg-nord-mundolsheim-67|https://expedia.com/affiliate/lQMgP4t
+18|hebergement-bb-selestat-67|https://expedia.com/affiliate/XAtd2rA
