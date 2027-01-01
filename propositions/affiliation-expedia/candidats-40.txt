@@ -1,0 +1,13 @@
+40 | baya-hotel-spa-capbreton | BAYA Hôtel & Spa, Capbreton : chien accepté
+40 | hebergement-70-hectares-et-locean-seignosse-40 | Hôtel 70 Hectares & l'Océan, Seignosse : chien accepté
+40 | hebergement-hotel-emeraude-des-bois-mimizan-40 | Hôtel L’Émeraude des Bois, Mimizan : chien accepté
+40 | hebergement-hotel-le-relais-biscarrosse | Hôtel Le Relais, Biscarrosse : chien accepté
+40 | hebergement-hotel-les-fougeres-soorts-hossegor | Hôtel Les Fougères, Soorts-Hossegor : chien accepté
+40 | hebergement-hotel-les-vagues-biscarrosse | Hôtel Les Vagues, Biscarrosse : chien accepté
+40 | hebergement-hotel-mercedes-soorts-hossegor | Hôtel Mercedes, Soorts-Hossegor : chien accepté, supplément 13 €/nuit
+40 | hotel-de-la-plage-soorts-hossegor | Hôtel de la Plage, Soorts-Hossegor : chien accepté (petit gabarit)
+40 | hotel-du-parc-soorts-hossegor | Hôtel du Parc, Soorts-Hossegor : chien accepté, supplément 7 €/nuit
+40 | hotel-la-baine-capbreton | Logis Hôtel La Baïne, Capbreton : chien accepté sur demande
+40 | hotel-les-pyrenees-mont-de-marsan | Hôtel Les Pyrénées, Mont-de-Marsan : chien accepté, supplément 9 €/nuit
+40 | hotel-logis-lacotel-hossegor | Hôtel Logis Lacotel, Soorts-Hossegor : chien accepté, supplément 5 €/nuit
+40 | hotel-splendid-dax | Hôtel & Spa Le Splendid, Dax : chien accepté, supplément 14 €/jour

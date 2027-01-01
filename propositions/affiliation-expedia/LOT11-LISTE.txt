@@ -1,0 +1,20 @@
+1|hebergement-brit-hotel-europ-bergerac|Brit Hotel Europ Bergerac, Bergerac|https://www.expedia.fr/Bergerac-Hotel-EuropHotel.h1223231.Description-Hotel
+2|hebergement-hotel-de-france-bergerac-24|Hôtel de France Bergerac, Bergerac|https://www.expedia.fr/Bergerac-Hotel-Hotel-De-France-Bergerac.h14896647.Description-Hotel
+3|hebergement-hotel-montaigne-sarlat|Hôtel Montaigne, Sarlat-la-Canéda|https://www.expedia.fr/Sarlat-La-Caneda-Hotel-Hotel-Montaigne.h44066525.Description-Hotel
+4|hebergement-ibis-budget-perigueux-24|Hôtel ibis budget Périgueux Centre, Périgueux|https://www.expedia.fr/Perigueux-Hotel-Ibis-Budget-Perigueux.h14927875.Description-Hotel
+5|hebergement-ibis-perigueux-centre|Hôtel ibis Périgueux Centre, Périgueux|https://www.expedia.fr/Perigueux-Hotel-Ibis-Perigueux-Centre.h18673.Description-Hotel
+6|hebergement-regina-perigueux-24|The Originals City Hôtel Régina, Périgueux|https://www.expedia.fr/Perigueux-Hotel-Comfort-Hotel-Regina-Perigueux.h884990.Description-Hotel
+7|hebergement-70-hectares-et-locean-seignosse-40|70 Hectares ... & L'Océan, Seignosse|https://www.expedia.fr/Seignosse-Hotel-70-Hectares-LOcean.h65728082.Description-Hotel
+8|hebergement-hotel-emeraude-des-bois-mimizan-40|Hôtel L'Émeraude des Bois, Mimizan|https://www.expedia.fr/Mimizan-Hotel-Emeraude-Des-Bois.h3629223.Description-Hotel
+9|hebergement-hotel-le-relais-biscarrosse|Hôtel Le Relais, Biscarrosse|https://www.expedia.fr/Biscarrosse-Hotel-Hotel-Le-Relais.h3208767.Description-Hotel
+10|hebergement-hotel-les-vagues-biscarrosse|Logis Les Vagues, Biscarrosse-Plage|https://www.expedia.fr/Biscarrosse-Hotel-LOGIS-Les-Vagues.h1468557.Description-Hotel
+11|hotel-du-parc-soorts-hossegor|Hôtel du Parc, Soorts-Hossegor|https://www.expedia.fr/Soorts-Hossegor-Hotel-Hotel-Du-Parc.h21153376.Description-Hotel
+12|hotel-logis-lacotel-hossegor|Lacotel, Soorts-Hossegor|https://www.expedia.fr/Soorts-Hossegor-Hotel-Lacotel.h3134291.Description-Hotel
+13|hotel-splendid-dax|Hotel & Spa Vacances Bleues Le Splendid, Dax|https://www.expedia.fr/Dax-Hotel-Hotel-Spa-Le-Splendid.h912777.Description-Hotel
+14|chateau-grand-barrail-saint-emilion|Château Hotel Grand Barrail, Saint-Émilion|https://www.expedia.fr/Saint-Emilion-Hotel-Chateau-Hotel-Spa-Grand-Barrail.h20374.Description-Hotel
+15|hebergement-hotel-la-baignoire-lacanau|Hôtel La Baignoire, Lacanau|https://www.expedia.fr/Lacanau-Hotel-Hotel-La-Baignoire.h94831734.Description-Hotel
+16|hebergement-hotel-point-france-arcachon|Hôtel Point France, Arcachon|https://www.expedia.fr/Arcachon-Hotel-Hotel-Point-France.h2525351.Description-Hotel
+17|hebergement-thalazur-arcachon|Hôtel & Spa Thalazur, Arcachon|https://www.expedia.fr/Arcachon-Hotel-Hotel-Spa-Les-Bains-DArguin-By-Thalazur.h788284.Description-Hotel
+18|hotel-des-pins-lege-cap-ferret|Hôtel des Pins, Lège-Cap-Ferret|https://www.expedia.fr/Lege-Cap-Ferret-Hotel-Hotel-Des-Pins.h28411729.Description-Hotel
+19|hotel-ibis-styles-arcachon-gujan-mestras|ibis Styles Arcachon Gujan-Mestras, Gujan-Mestras|https://www.expedia.fr/Gujan-Mestras-Hotel-Ibis-Styles-Arcachon-Gujan-Mestras.h36503478.Description-Hotel
+20|hotel-madame-bordeaux|Hotel Madame, Bordeaux|https://www.expedia.fr/Bordeaux-Hotel-Hotel-Madame.h82966819.Description-Hotel
