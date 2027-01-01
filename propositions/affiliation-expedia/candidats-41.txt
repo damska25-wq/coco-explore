@@ -1,0 +1,15 @@
+41 | grand-hotel-saint-aignan-saint-aignan-41 | Grand Hôtel Saint-Aignan : chien accepté, supplément 20 €/nuit
+41 | hebergement-hotel-mercator-vendome-41 | Hôtel Le Mercator, Vendôme : chien accepté
+41 | hotel-saint-hubert-cour-cheverny-41 | Hôtel Saint-Hubert, Cour-Cheverny : chien accepté
+41 | relais-de-la-loire-montlivault-41 | Hôtel Relais de la Loire, Montlivault : chien accepté, 2 chiens maximum par chambre
+41 | hotel-le-monarque-blois-41 | Hôtel Le Monarque, Blois : chien accepté, supplément 8 €/nuit
+41 | hotel-la-pyramide-romorantin-lanthenay-41 | Hôtel La Pyramide, Romorantin-Lanthenay : chien accepté
+41 | hotel-saint-georges-vendome-41 | Logis Hôtel Le Saint Georges, Vendôme : chien accepté
+41 | les-pagodes-de-beauval-saint-aignan-41 | Hôtel Les Pagodes de Beauval, Saint-Aignan : chien accepté, supplément 20 €/nuit
+41 | ibis-blois-centre-chateau-blois-41 | Hôtel ibis Blois Centre Château : chien accepté
+41 | logis-hotel-du-chateau-tour-en-sologne-41 | Hôtel du Château, Tour-en-Sologne : chien accepté, supplément 5 €/jour
+41 | beelodge-hotel-blois-centre-blois-41 | Beelodge Hotel Blois Centre : chien accepté, supplément 10 €/jour
+41 | les-sources-de-cheverny-cheverny-41 | Hôtel Les Sources de Cheverny : chien accepté, supplément 30 €/nuit
+41 | mercure-blois-centre-blois-41 | Hôtel Mercure Blois Centre : chien accepté
+41 | fasthotel-vendome-saint-ouen-41 | Fasthôtel Vendôme, Saint-Ouen : chien accepté
+41 | les-jardins-de-beauval-saint-aignan-41 | Hôtel Les Jardins de Beauval, Saint-Aignan : chien accepté, supplément 20 €/nuit
