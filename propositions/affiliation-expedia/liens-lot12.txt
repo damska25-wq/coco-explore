@@ -11,3 +11,4 @@
 11|hebergement-hotel-phoebus-gruissan|https://expedia.com/affiliate/YbxYsfi
 12|hebergement-ile-du-gua-suites-narbonne|https://expedia.com/affiliate/TYXxkUO
 13|hotel-cite-carcassonne-mgallery|https://expedia.com/affiliate/nIyFrqH
+14|hotel-de-la-clape-narbonne-plage|https://expedia.com/affiliate/SY3aAfA
