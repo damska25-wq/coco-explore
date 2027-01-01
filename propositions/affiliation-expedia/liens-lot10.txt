@@ -3,3 +3,4 @@
 3|hebergement-mercure-nantes-centre-grand-hotel-44|https://expedia.com/affiliate/1xvoZzF
 4|hebergement-hotel-de-la-marine-saint-herblain-44|https://expedia.com/affiliate/DNYMAsl
 5|hebergement-hotel-mauritia-pornic-44|https://expedia.com/affiliate/xObgMpL
+6|hebergement-hotel-akena-nantes-atlantis-44|https://expedia.com/affiliate/pOyImWB
