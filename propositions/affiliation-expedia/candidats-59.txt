@@ -1,0 +1,18 @@
+59 | hebergement-appartcity-lille-euralille-59 | Appart'City Confort Lille Euralille, La Madeleine : chien accepté
+59 | hebergement-appartcity-lille-grand-palais-59 | Appart'City Confort Lille Grand Palais : chien accepté
+59 | hebergement-bb-roubaix-campus-gare-59 | B&B Hôtel Lille Roubaix Campus Gare : chien accepté, supplément 6 €/nuit
+59 | hebergement-bb-roubaix-centre-grand-place-59 | B&B Hôtel Lille Roubaix Centre Grand-Place : chien accepté
+59 | hebergement-beatus-cambrai-59 | Hôtel Beatus, Cambrai : chien accepté
+59 | hebergement-brit-hotel-lille-centre-59 | Brit Hotel Lille Centre, Lille : chien accepté, supplément 15 €/nuit
+59 | hebergement-brueghel-lille-59 | Hôtel Brueghel, Lille : chien accepté
+59 | hebergement-eklo-lille-59 | Hôtel Eklo Lille : chien accepté
+59 | hebergement-evancy-etoile-des-dunes-bray-dunes-59 | Résidence Evancy Étoile des Dunes, Bray-Dunes : chien accepté
+59 | hebergement-grand-hotel-valenciennes-59 | Grand Hôtel de Valenciennes, Valenciennes : chien accepté
+59 | hebergement-hotelf1-lille-metropole-59 | hotelF1 Lille Métropole, Mons-en-Barœul : chien accepté
+59 | hebergement-ibis-douai-centre-59 | Hôtel ibis Douai Centre : chien accepté
+59 | hebergement-ibis-dunkerque-centre-59 | Hôtel ibis Dunkerque Centre, Dunkerque : chien accepté
+59 | hebergement-mercure-valenciennes-centre-59 | Hôtel Mercure Valenciennes Centre, Valenciennes : chien accepté
+59 | hebergement-quai-central-tourcoing-59 | Quai Central (Najeti Hôtel), Tourcoing : chien accepté, supplément 15 €/nuit
+59 | hebergement-quality-aparthotel-valenciennes-59 | Quality Aparthotel Valenciennes : chien accepté, supplément 8 €/nuit
+59 | hebergement-radisson-blu-grand-hotel-spa-malo-les-bains-59 | Radisson Blu Grand Hotel & Spa, Malo-les-Bains : chien accepté
+59 | hebergement-residence-inn-marriott-lille-59 | Residence Inn by Marriott Lille : chien accepté, supplément 15 €/nuit
