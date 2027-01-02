@@ -538,7 +538,7 @@ Bonjour,
 
 Je m'occupe de Coco Explore, un site gratuit qui aide les propriétaires de chiens à trouver où partir en vacances et en balade avec leur compagnon, partout en France : plages, balades, hébergements, restaurants, vétérinaires, toiletteurs, pensions, clubs d'éducation canine (https://cocoexplore.com).
 
-Votre pension, ouverte toute l'année près de l'A6, est présentée sur Coco Explore dans notre rubrique des pensions canines de l'Yonne.
+Votre pension, ouverte toute l'année, est présentée sur Coco Explore dans notre rubrique des pensions canines de l'Yonne.
 
 Voici votre page : https://cocoexplore.com/fiche-dogsitter-domaine-de-vauplet-nitry
 
