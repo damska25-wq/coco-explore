@@ -13,3 +13,4 @@
 13|hebergement-hotel-beau-rivage-gerardmer-88|https://expedia.com/affiliate/PTbv4c3
 14|bb-hotel-lyon-grand-stade-meyzieu|https://expedia.com/affiliate/dZdp7fj
 15|hebergement-best-western-crequi-lyon|https://expedia.com/affiliate/SegKtA3
+16|hebergement-hotel-des-savoies-lyon|https://expedia.com/affiliate/KPNvBYW
