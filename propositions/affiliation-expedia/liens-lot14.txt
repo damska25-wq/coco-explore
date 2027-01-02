@@ -17,3 +17,4 @@
 17|best-western-grand-monarque-chartres-28|https://expedia.com/affiliate/4OVKA3S
 18|brit-hotel-chateaudun-28|https://expedia.com/affiliate/jYgsJ6g
 19|campanile-chartres-centre-28|https://expedia.com/affiliate/Sfm0PDH
+20|campanile-chartres-parc-propylees-28|https://expedia.com/affiliate/bvYoRmv
