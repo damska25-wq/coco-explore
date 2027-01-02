@@ -1,0 +1,36 @@
+Chantier « tri des dates passées » (2e passage) de Coco Explore (guide pour voyager avec son chien). Les fichiers ci-dessous contiennent une date de fin 2026 ou de début janvier 2027. Beaucoup ont déjà été reformulés au passé lors d'un premier passage : dans ce cas ne change rien. Ne corrige que les phrases qui présentent encore une date dépassée comme à venir ou en cours (aujourd'hui 02/01/2027 ; les fermetures qui finissent le 3 ou le 4 janvier 2027 sont à reformuler aussi, car la mise en ligne aura lieu le 4 janvier).
+
+Pour chaque fichier, avec l'outil Edit seulement (pas de build, pas de git) :
+1. Repère chaque phrase dont la date est passée (jusqu'au 31/12/2026, cotisation ou tarif 2026, horaires des vacances de Noël, « du 19 décembre au 3 janvier 2027 », etc.). Les dates de lecture des sources (« lu le », « copie du », « mail du ») ne se touchent jamais.
+2. Si la source officielle (site de l'établissement, mairie, office de tourisme) publie déjà l'information 2027, ouvre-la et remplace par la nouvelle (date de lecture : « lue le JJ/MM/2027 » seulement si tu as ouvert la page aujourd'hui, sinon « copie du … »), et ajoute-la à la carte Sources.
+3. Sinon, reformule au passé sans rien inventer, par exemple : « Tarif 2026 : 150 € ; tarif 2027 non publié » ou « Ouvert pendant les vacances de Noël 2026 ; horaires de l'hiver 2027 à confirmer ». Supprime une mention seulement si elle n'a plus aucune utilité (animation de Noël terminée), sans toucher au reste.
+4. Règles : tutoiement, jamais « je/nous » hors « Le conseil de Coco », jamais le mot « confiance », au plus 2 points dans l'encadré « À vérifier », YAML valide (pas de clé en double, guillemets doubles échappés), titres inchangés sauf s'ils contiennent eux-mêmes une date passée.
+5. Si une fiche anglaise existe (src/en/fiches/<slug>-en.njk), fais la même correction en anglais.
+
+RAPPORT FINAL court : fichier | ce qui a changé | source 2027 trouvée ou non.
+
+Date du jour : 02/01/2027. Outils de recherche : Parallel Search (mcp__Parallel_Search__web_search / web_fetch, à charger avec ToolSearch), session_id c0c0e7a1b2c34d5e6f7081920a1b2c3d. Dans le rapport, indique aussi « inchangé » pour les fichiers déjà corrects.
+Fichiers :
+src/fiches/belle-ile-en-mer-traversee-plages-56.njk
+src/fiches/dogsitter-animalegria-prevessin-moens.njk
+src/fiches/dogsitter-dogattitude06-mougins.njk
+src/fiches/dogsitter-victor-morin-educateur-canin-autun.njk
+src/fiches/hebergement-callunes-annot.njk
+src/fiches/hebergement-cap-hornu-saint-valery-sur-somme-80.njk
+src/fiches/hebergement-hotel-beau-rivage-gerardmer-88.njk
+src/fiches/hebergement-les-sources-savines-le-lac.njk
+src/fiches/hebergement-originals-saint-laurent-montfort-78.njk
+src/fiches/hebergement-remparts-chaumont-52.njk
+src/fiches/hebergement-residence-menado-cavalaire.njk
+src/fiches/hotel-des-lys-dreux-28.njk
+src/fiches/hotel-des-pins-lege-cap-ferret.njk
+src/fiches/hotel-domaine-golf-roncemay-chassy.njk
+src/fiches/hotel-du-lion-vesoul.njk
+src/fiches/hotel-karina-sigogne.njk
+src/fiches/hotel-la-grenouillere-vitre-35.njk
+src/fiches/hotel-le-poulmic-lanveoc-29.njk
+src/fiches/ile-de-groix-plages-56.njk
+src/fiches/le-colombet-nyons.njk
+src/fiches/lechappee-morlaix.njk
+src/fiches/phare-saint-mathieu-plougonvelin-29.njk
+src/fiches/restaurant-alizes-montbeliard.njk
