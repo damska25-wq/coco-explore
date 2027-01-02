@@ -13,3 +13,4 @@
 13|hebergement-hotel-spa-napoleon-fontainebleau-77|https://expedia.com/affiliate/ZHziWUf
 14|hebergement-vieux-remparts-provins-77|https://expedia.com/affiliate/3ianxsl
 15|bb-hotel-chartres-oceane-28|https://expedia.com/affiliate/YRCXSVs
+16|bb-hotel-dreux-nord-28|https://expedia.com/affiliate/IylJ7R3
