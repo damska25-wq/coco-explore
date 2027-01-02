@@ -11,3 +11,4 @@
 11|hebergement-chapitre-remiremont-88|https://expedia.com/affiliate/b20RYrJ
 12|hebergement-grand-hotel-spa-gerardmer-88|https://expedia.com/affiliate/QAhqBX1
 13|hebergement-hotel-beau-rivage-gerardmer-88|https://expedia.com/affiliate/PTbv4c3
+14|bb-hotel-lyon-grand-stade-meyzieu|https://expedia.com/affiliate/dZdp7fj
