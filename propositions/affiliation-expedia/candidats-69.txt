@@ -1,0 +1,15 @@
+69 | bb-hotel-lyon-grand-stade-meyzieu | B&B Hôtel Lyon Grand Stade, Meyzieu : chien accepté, supplément 6 €/nuit
+69 | hebergement-best-western-crequi-lyon | Best Western Hôtel Créqui, Lyon : chien accepté, supplément 12 €/jour
+69 | hebergement-hotel-des-savoies-lyon | Hôtel des Savoies, Lyon : chien accepté
+69 | hebergement-intercontinental-hotel-dieu-lyon | InterContinental Lyon Hôtel-Dieu : chien accepté, supplément 39 €/séjour
+69 | hotel-burnichon-tarare | Hôtel-Restaurant Burnichon, Tarare : chien accepté
+69 | hotel-ermitage-saint-cyr-au-mont-d-or-69 | L'Ermitage Hôtel, Saint-Cyr-au-Mont-d'Or : chien accepté
+69 | hotel-mont-brouilly-quincie-en-beaujolais | Hôtel Restaurant Le Mont Brouilly, Quincié-en-Beaujolais : chien accepté
+69 | hotelf1-lyon-gerland-venissieux | hotelF1 Lyon Gerland, Vénissieux : chien accepté
+69 | ibis-lyon-villefranche-sur-saone-limas | Ibis Lyon Villefranche-sur-Saône, Limas : chien accepté
+69 | ibis-styles-lyon-villeurbanne-parc-de-la-tete-dor | Ibis Styles Lyon Villeurbanne Parc de la Tête d'Or : chien accepté
+69 | le-nid-beaujolais-quincie-en-beaujolais | Le Nid Beaujolais, Quincié-en-Beaujolais : chien accepté
+69 | le-relais-des-bergers-saint-martin-en-haut | Hôtel Le Relais des Bergers, Saint-Martin-en-Haut : chien accepté
+69 | mercure-lyon-centre-charpennes-parc-de-la-tete-dor | Mercure Lyon Centre Charpennes, Villeurbanne : chien accepté
+69 | mercure-villefranche-sur-saone | Mercure Villefranche-sur-Saône, Villefranche-sur-Saône : chien accepté
+69 | tribe-lyon-croix-rousse-caluire-et-cuire | Hôtel TRIBE Lyon Croix-Rousse, Caluire-et-Cuire : chien accepté

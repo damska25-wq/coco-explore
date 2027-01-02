@@ -1,0 +1,20 @@
+1|hebergement-appartcity-lille-grand-palais-59|Appart'City Confort Lille Grand Palais, Lille|https://www.expedia.fr/Lille-Hotel-AppartCity-Confort-Lille-Grand-Palais.h1586421.Description-Hotel
+2|hebergement-bb-roubaix-campus-gare-59|B&B HOTEL Lille Roubaix Campus Gare, Roubaix|https://www.expedia.fr/Lille-Hotel-BB-Hotel-Lille-Roubaix-Centre-Gare.h13326822.Description-Hotel
+3|hebergement-brit-hotel-lille-centre-59|Brit Hotel Lille Centre, Lille|https://www.expedia.fr/Lille-Hotel-Best-Hotel-Lille.h1382553.Description-Hotel
+4|hebergement-brueghel-lille-59|Hôtel Brueghel, Lille|https://www.expedia.fr/Lille-Hotel-Hotel-Brueghel.h11949049.Description-Hotel
+5|hebergement-grand-hotel-valenciennes-59|Le Grand Hôtel de Valenciennes, Valenciennes|https://www.expedia.fr/Valenciennes-Hotel-Le-Grand-Hotel-De-Valenciennes.h81690.Description-Hotel
+6|hebergement-evancy-etoile-des-dunes-bray-dunes-59|Résidence Evancy Étoile des Dunes, Bray-Dunes|https://www.expedia.fr/Dunkirk-Hotel-Evancy-Etoile-Des-Dunes.h13074166.Description-Hotel
+7|hebergement-ibis-dunkerque-centre-59|ibis Dunkerque Centre, Dunkerque|https://www.expedia.fr/Dunkirk-Hotel-Ibis-Dunkerque-Centre.h1382021.Description-Hotel
+8|hebergement-appart-lido-gerardmer-88|Appart'hôtel Lido, Gérardmer|https://www.expedia.fr/Gerardmer-Hotel-Apparthotel-Lido.h15926313.Description-Hotel
+9|hebergement-best-western-lafayette-epinal-88|Best Western Plus La Fayette Hotel & Spa, Épinal|https://www.expedia.fr/Epinal-Hotel-Best-Western-Plus-Lafayette-Hotel-Spa.h14736.Description-Hotel
+10|hebergement-campanile-epinal-gare-88|Campanile Épinal Centre - Gare, Épinal|https://www.expedia.fr/Epinal-Hotel-Campanile-Epinal-Centre-Gare.h1465648.Description-Hotel
+11|hebergement-chapitre-remiremont-88|Best Western Premier Le Chapitre Hotel & Spa, Remiremont|https://www.expedia.fr/Remiremont-Hotel-Best-Western-Premier-Le-Chapitre-Hotel-Spa.h93491072.Description-Hotel
+12|hebergement-grand-hotel-spa-gerardmer-88|Le Grand Hôtel & Spa et son Chalet, Gérardmer|https://www.expedia.fr/Gerardmer-Hotel-Le-Grand-Hotel-Spa-Et-Son-Chalet.h1169068.Description-Hotel
+13|hebergement-hotel-beau-rivage-gerardmer-88|Hôtel Beau Rivage, Gérardmer|https://www.expedia.fr/Gerardmer-Hotel-Hotel-Beau-Rivage.h1451460.Description-Hotel
+14|bb-hotel-lyon-grand-stade-meyzieu|B&B Hôtel Lyon Grand Stade, Meyzieu|https://www.expedia.fr/Lyon-Hotel-BB-Hotel-Lyon-Grand-Stade-Meyzieu.h11664156.Description-Hotel
+15|hebergement-best-western-crequi-lyon|Best Western Créqui Lyon Part-Dieu, Lyon|https://www.expedia.fr/Lyon-Hotel-Best-Western-Crequi-Lyon-Part-Dieu.h898565.Description-Hotel
+16|hebergement-hotel-des-savoies-lyon|Hôtel des Savoies Lyon Perrache, Lyon|https://www.expedia.fr/Lyon-Hotel-Hotel-Des-Savoies-Lyon-Perrache.h885285.Description-Hotel
+17|hebergement-intercontinental-hotel-dieu-lyon|InterContinental Lyon Hôtel-Dieu, Lyon|https://www.expedia.fr/Lyon-Hotel-Intercontinental-Lyon-Hotel-Dieu.h29137397.Description-Hotel
+18|hotel-burnichon-tarare|Hôtel-Restaurant Burnichon, Tarare|https://www.expedia.fr/Vindry-Sur-Turdine-Hotel-Hotel-Burnichon.h16214673.Description-Hotel
+19|hotel-ermitage-saint-cyr-au-mont-d-or-69|L'Ermitage Hôtel, Saint-Cyr-au-Mont-d'Or|https://www.expedia.fr/Lyon-Hotel-LErmitage-Hotel-Cuisine-A-Manger.h2840383.Description-Hotel
+20|hotel-mont-brouilly-quincie-en-beaujolais|Hôtel Restaurant Le Mont Brouilly, Quincié-en-Beaujolais|https://www.expedia.fr/Quincie-En-Beaujolais-Hotel-Hotel-Restaurant-Le-Mont-Brouilly.h27918731.Description-Hotel

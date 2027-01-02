@@ -1,0 +1,19 @@
+88 | hebergement-appart-lido-gerardmer-88 | Appart'hôtel Lido, Gérardmer : chien accepté
+88 | hebergement-atypiques-chalets-barbey-seroux-88 | Les Atypiques Chalets, Barbey-Seroux : chien accepté
+88 | hebergement-best-western-lafayette-epinal-88 | Best Western Plus La Fayette Hôtel & Spa, Épinal : chien accepté
+88 | hebergement-campanile-epinal-gare-88 | Hôtel Campanile Épinal Centre-Gare : chien accepté
+88 | hebergement-chapitre-remiremont-88 | Hôtel Le Chapître, Remiremont : chien accepté, supplément 20 €/nuit
+88 | hebergement-grand-hotel-spa-gerardmer-88 | Le Grand Hôtel & Spa, Gérardmer : chien accepté, supplément 26 €/nuit
+88 | hebergement-hotel-beau-rivage-gerardmer-88 | Hôtel Beau Rivage, Gérardmer : chien accepté
+88 | hebergement-hotel-chalet-des-roches-la-bresse-88 | Hôtel-restaurant Chalet des Roches, La Bresse : chien accepté
+88 | hebergement-hotel-de-la-paix-gerardmer-88 | Hôtel de La Paix, Gérardmer : chien accepté
+88 | hebergement-hotel-la-jamagne-gerardmer-88 | Hôtel La Jamagne, Gérardmer : chien accepté
+88 | hebergement-hotel-le-vetine-le-valtin-88 | Hôtel Le Vétiné, Le Valtin : chien accepté, supplément 12 €/nuit
+88 | hebergement-hotel-les-vallees-la-bresse-88 | Hôtel Les Vallées, La Bresse : chien accepté
+88 | hebergement-hotelf1-epinal-nord-88 | Hôtel hotelF1 Épinal Nord, Chavelot : chien accepté
+88 | hebergement-ibis-budget-epinal-88 | Hôtel ibis budget, Épinal : chien accepté
+88 | hebergement-ibis-epinal-centre-88 | Hôtel ibis Épinal Centre-Ville : chien accepté
+88 | hebergement-kyriad-direct-epinal-88 | Kyriad Direct Épinal : chien accepté
+88 | hebergement-logis-hotel-les-chatelmines-la-bresse-88 | Logis Hôtel Les Chatelminés, La Bresse : chien accepté
+88 | hebergement-mercure-epinal-centre-88 | Hôtel Mercure Épinal Centre, Épinal : chien accepté
+88 | hebergement-residence-azureva-bussang-88 | Résidence Azureva Bussang : chien accepté
