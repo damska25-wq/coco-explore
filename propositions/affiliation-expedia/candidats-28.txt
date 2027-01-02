@@ -1,0 +1,19 @@
+28 | bb-hotel-chartres-oceane-28 | B&B Hôtel Chartres Océane : chien accepté, supplément 6 €/nuit
+28 | bb-hotel-dreux-centre-28 | B&B Hôtel Dreux Centre : chien accepté, supplément 6 €/nuit
+28 | bb-hotel-dreux-nord-28 | B&B Hôtel Dreux Nord : chien accepté, supplément 6 €/nuit
+28 | best-western-grand-monarque-chartres-28 | Best Western Premier Grand Monarque Hôtel & Spa, Chartres : chien accepté
+28 | brit-hotel-chateaudun-28 | Brit Hotel Châteaudun, Donnemain-Saint-Mamès : chien accepté
+28 | brit-hotel-du-perche-nogent-le-rotrou-28 | Brit Hôtel du Perche, Nogent-le-Rotrou : chien accepté, 1 chien maximum
+28 | campanile-chartres-centre-28 | Campanile Prime Chartres Centre, Chartres : chien accepté
+28 | campanile-chartres-parc-propylees-28 | Campanile Chartres Parc Propylées : chien accepté
+28 | campanile-dreux-28 | Campanile Dreux : chien accepté
+28 | castel-maintenon-hotel-spa-28 | Hôtel Mercure Maintenon 4* (ex-Castel Maintenon), Maintenon : chien accepté
+28 | hebergement-chateau-bois-guibert-bonneval-28 | Hôtel du Château du Bois Guibert, Bonneval : chien accepté
+28 | hotel-jehan-de-beauce-chartres-28 | Hôtel Jehan de Beauce, Chartres : chien accepté, supplément 12 €/nuit
+28 | hotel-sully-nogent-le-rotrou-28 | Hôtel Sully, Nogent-le-Rotrou : chien accepté, supplément 8,50 €/nuit
+28 | hotellerie-saint-yves-chartres-28 | Hôtellerie Saint-Yves, Chartres : chien accepté
+28 | ibis-chartres-ouest-luce-28 | ibis Chartres Ouest, Lucé : chien accepté
+28 | le-plat-detain-brou-28 | Hôtel Le Plat d’Étain, Brou : chien accepté
+28 | mercure-chartres-centre-cathedrale-28 | Mercure Chartres Centre Cathédrale : chien accepté
+28 | novotel-chartres-28 | Novotel Chartres : chien accepté
+28 | premiere-classe-dreux-28 | Première Classe Dreux : chien accepté sur demande, 2 maximum

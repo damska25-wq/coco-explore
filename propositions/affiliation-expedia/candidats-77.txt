@@ -1,0 +1,20 @@
+77 | hebergement-adagio-serris-val-d-europe-77 | Aparthôtel Adagio Serris Val d'Europe, Serris : chien accepté
+77 | hebergement-bb-hotel-bussy-saint-georges-77 | B&B Hotel Marne-la-Vallée Bussy-Saint-Georges, Bussy-Saint-Georges : chien accepté, 6 €/nuit
+77 | hebergement-bb-hotel-pontault-combault-77 | B&B Hotel Pontault-Combault : chien accepté, supplément 6 €/nuit
+77 | hebergement-bb-hotel-val-d-europe-serris-77 | B&B Hotel Marne-la-Vallée Val d'Europe, Serris : chien accepté
+77 | hebergement-campanile-fontainebleau-77 | Hôtel Campanile Fontainebleau : chien accepté
+77 | hebergement-campanile-marne-la-vallee-chelles-77 | Campanile Nature Marne-la-Vallée, Chelles : chien accepté
+77 | hebergement-campanile-melun-senart-77 | Campanile Melun Sénart, Vert-Saint-Denis : chien accepté
+77 | hebergement-campanile-melun-sud-77 | Campanile Melun Sud, Dammarie-lès-Lys : chien accepté
+77 | hebergement-davy-crockett-ranch-77 | Davy Crockett Ranch, Bailly-Romainvilliers : chien accepté
+77 | hebergement-folie-barbizon-77 | Hôtel La Folie Barbizon : chien accepté
+77 | hebergement-hostellerie-du-chatel-les-billettes-77 | Hostellerie du Châtel, Nangis : chien accepté, sans supplément
+77 | hebergement-hotel-de-l-ours-coulommiers-77 | Hôtel de l'Ours, Coulommiers : chien accepté
+77 | hebergement-hotel-spa-napoleon-fontainebleau-77 | Hôtel & Spa Napoléon, Fontainebleau : chien accepté, supplément 12 €/nuit
+77 | hebergement-ibis-budget-pontault-combault-77 | Ibis budget Pontault-Combault RN4, Pontault-Combault : chien accepté
+77 | hebergement-ibis-melun-77 | Ibis Melun, Melun : chien accepté
+77 | hebergement-ibis-provins-77 | Hôtel ibis Provins, Provins : chien accepté
+77 | hebergement-kyriad-brie-comte-robert-77 | Hôtel Kyriad, Brie-Comte-Robert : chien accepté
+77 | hebergement-mercure-bussy-saint-georges-77 | Mercure Marne-la-Vallée Bussy-Saint-Georges : chien accepté
+77 | hebergement-mercure-chateau-fontainebleau-77 | Mercure Château de Fontainebleau : chien accepté
+77 | hebergement-vieux-remparts-provins-77 | Hôtel Aux Vieux Remparts, Provins : chien accepté

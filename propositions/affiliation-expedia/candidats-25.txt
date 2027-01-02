@@ -1,0 +1,21 @@
+25 | club-azureva-metabief | Club Azureva Métabief, chien accepté, supplément 7 €/nuit
+25 | hebergement-hotel-beau-site-malbuisson-25 | Hôtel Beau Site, Malbuisson : chien accepté
+25 | hotel-all-suite-besancon | Temis Hôtel, Besançon : chien accepté, supplément 7 €/jour
+25 | hotel-bambi-baume-les-dames | Hôtel-restaurant Le Bambi, Baume-les-Dames : chien accepté
+25 | hotel-bb-chateaufarine-besancon | B&B Hotel Besançon Chateaufarine : chien accepté, supplément 6 €/nuit
+25 | hotel-campanile-pontarlier | Campanile Pontarlier, Pontarlier : chien accepté
+25 | hotel-de-la-poste-malbuisson | Hôtel de la Poste, Malbuisson : chien accepté
+25 | hotel-espace-morteau | Espace Morteau, Morteau : chien accepté
+25 | hotel-ibis-besancon-centre-la-city | ibis Besançon Centre La City, Besançon : chien accepté
+25 | hotel-ibis-besancon-centre-ville | ibis Besançon Centre Ville : chien accepté
+25 | hotel-ibis-budget-besancon-centre-gare | ibis budget Besançon Centre Gare, Besançon : chien accepté
+25 | hotel-ibis-budget-pontarlier | ibis budget Pontarlier : chien accepté
+25 | hotel-ibis-pontarlier | ibis Pontarlier : chien accepté
+25 | hotel-ibis-styles-besancon | ibis Styles Besançon : chien accepté
+25 | hotel-kyriad-pontarlier | Kyriad Pontarlier : chien accepté
+25 | hotel-le-france-villers-le-lac | Hôtel-restaurant Le France, Villers-le-Lac : chien accepté
+25 | hotel-le-lac-malbuisson | Hôtel-Restaurant Le Lac, Malbuisson : chien accepté
+25 | hotel-mercure-besancon-parc-micaud | Mercure Besançon Parc Micaud : chien accepté
+25 | hotel-saint-pierre-pontarlier | Hôtel Saint-Pierre, Pontarlier : chien accepté
+25 | hotel-table-de-gustave-ornans | La Table de Gustave, Ornans : chien accepté
+25 | hotel-val-hotel-valentigney | Val Hôtel, Valentigney : chien accepté
