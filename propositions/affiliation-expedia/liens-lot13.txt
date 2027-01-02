@@ -4,3 +4,4 @@
 4|hebergement-brueghel-lille-59|https://expedia.com/affiliate/PL7zHNy
 5|hebergement-grand-hotel-valenciennes-59|https://expedia.com/affiliate/hm7wuqP
 6|hebergement-evancy-etoile-des-dunes-bray-dunes-59|https://expedia.com/affiliate/dUNfjPB
+7|hebergement-ibis-dunkerque-centre-59|https://expedia.com/affiliate/BEp5RDC
