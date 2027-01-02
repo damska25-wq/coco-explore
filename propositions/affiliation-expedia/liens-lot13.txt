@@ -17,3 +17,4 @@
 17|hebergement-intercontinental-hotel-dieu-lyon|https://expedia.com/affiliate/hdSm8Tf
 18|hotel-burnichon-tarare|https://expedia.com/affiliate/5mIHNnh
 19|hotel-ermitage-saint-cyr-au-mont-d-or-69|https://expedia.com/affiliate/rv5lfLI
+20|hotel-mont-brouilly-quincie-en-beaujolais|https://expedia.com/affiliate/Sl6YM61
