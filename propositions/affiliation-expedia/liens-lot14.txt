@@ -2,3 +2,4 @@
 2|hebergement-hotel-beau-site-malbuisson-25|https://expedia.com/affiliate/hs59JOO
 3|hotel-bb-chateaufarine-besancon|https://expedia.com/affiliate/MzUKjaj
 4|hotel-campanile-pontarlier|https://expedia.com/affiliate/TWlcsQA
+5|hotel-ibis-besancon-centre-la-city|https://expedia.com/affiliate/cVCZ4dL
