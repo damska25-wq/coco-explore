@@ -1,0 +1,42 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><style>
+@font-face{font-family:Fraunces;src:url(../cartes-visite/fonts/f1.woff2);font-weight:600}
+@font-face{font-family:Karla;src:url(../cartes-visite/fonts/f2.woff2);font-weight:400 700}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Karla,sans-serif;background:#fff}
+/* Fichiers avec 2 mm de fond perdu : rond 60 mm -> 64 mm ; rectangle 80 x 40 -> 84 x 44 */
+.s{position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;margin:0 0 12px}
+.rond{width:64mm;height:64mm}
+.rect{width:84mm;height:44mm}
+.show-round .rond{border-radius:50%}
+.guides .s::after{content:"";position:absolute;border:.25mm dashed red;z-index:3}
+.guides .rond::after{inset:2mm;border-radius:50%}
+.guides .rect::after{inset:2mm;border-radius:3mm}
+.paw{width:22mm;height:22mm}
+.nom{font-family:Fraunces,serif;font-weight:600;line-height:1}
+/* A : logo */
+.a{background:#223A2E;color:#F8F3E7}
+.a .nom{font-size:17pt;margin:2.5mm 0 1.6mm}
+.a .url{font-size:8.2pt;color:#C99A4A;font-weight:600;letter-spacing:.02em}
+/* B : photo */
+.b{background:url(coco-b.jpg) center 30%/cover;justify-content:flex-end}
+.b .band{width:100%;background:rgba(34,58,46,.92);color:#F8F3E7;padding:2.6mm 0 7mm}
+.b .nom{font-size:14pt}
+.b .url{font-size:7pt;color:#C99A4A;font-weight:600;margin-top:1mm}
+/* C : voiture */
+.c{background:#F8F3E7;flex-direction:row;gap:4mm;padding:0 7mm}
+.c .paw{width:21mm;height:21mm;flex:none}
+.c .t{text-align:left}
+.c .phrase{font-family:Fraunces,serif;font-weight:600;font-size:13pt;line-height:1.1;color:#223A2E;margin-bottom:2mm}
+.c .phrase b{color:#BE5B3B;font-weight:600}
+.c .url{font-size:9pt;font-weight:700;color:#BE5B3B}
+</style></head><body class="show-round">
+<div class="s rond a" id="A">
+ <svg class="paw" viewBox="0 0 24 24"><rect width="24" height="24" rx="6" fill="#ECE1CB"/><g fill="#BE5B3B"><ellipse cx="12" cy="16.5" rx="5.2" ry="4.2"/><ellipse cx="5.5" cy="9.5" rx="2" ry="2.6"/><ellipse cx="10" cy="6.5" rx="2" ry="2.6"/><ellipse cx="14" cy="6.5" rx="2" ry="2.6"/><ellipse cx="18.5" cy="9.5" rx="2" ry="2.6"/></g></svg>
+ <p class="nom">Coco Explore</p><p class="url">cocoexplore.com</p>
+</div>
+<div class="s rond b" id="B"><div class="band"><p class="nom">Coco Explore</p><p class="url">cocoexplore.com</p></div></div>
+<div class="s rect c" id="C">
+ <svg class="paw" viewBox="0 0 24 24"><rect width="24" height="24" rx="6" fill="#223A2E"/><g fill="#ECE1CB"><ellipse cx="12" cy="16.5" rx="5.2" ry="4.2"/><ellipse cx="5.5" cy="9.5" rx="2" ry="2.6"/><ellipse cx="10" cy="6.5" rx="2" ry="2.6"/><ellipse cx="14" cy="6.5" rx="2" ry="2.6"/><ellipse cx="18.5" cy="9.5" rx="2" ry="2.6"/></g></svg>
+ <div class="t"><p class="phrase">Mon chien<br><b>m'emmène partout</b></p><p class="url">cocoexplore.com</p></div>
+</div>
+</body></html>
