@@ -1,0 +1,20 @@
+1|club-azureva-metabief|Azureva Métabief, Métabief|https://www.expedia.fr/Metabief-Hotel-Azureva-Metabief.h30557138.Description-Hotel
+2|hebergement-hotel-beau-site-malbuisson-25|Hôtel Beau Site, Malbuisson|https://www.expedia.fr/Malbuisson-Hotel-Hotel-Beau-Site.h16149432.Description-Hotel
+3|hotel-bb-chateaufarine-besancon|B&B HOTEL Besançon Chateaufarine, Besançon|https://www.expedia.fr/Besancon-Hotel-BB-Hotel-Besancon.h11664134.Description-Hotel
+4|hotel-campanile-pontarlier|Campanile Pontarlier, Pontarlier|https://www.expedia.fr/Pontarlier-Hotel-Campanile-Pontarlier.h1608868.Description-Hotel
+5|hotel-ibis-besancon-centre-la-city|ibis Besançon Centre La City, Besançon|https://www.expedia.fr/Besancon-Hotel-Ibis-Besancon-La-City.h1063049.Description-Hotel
+6|hotel-ibis-besancon-centre-ville|ibis Besançon Centre Ville, Besançon|https://www.expedia.fr/Besancon-Hotel-Ibis-Besancon-Centre-Ville.h1042.Description-Hotel
+7|hotel-ibis-budget-pontarlier|ibis budget Pontarlier, Pontarlier|https://www.expedia.fr/Pontarlier-Hotel-Ibis-Budget-Pontarlier.h21472416.Description-Hotel
+8|hebergement-adagio-serris-val-d-europe-77|Aparthôtel Adagio Serris Val d'Europe, Serris|https://www.expedia.fr/Paris-Hotel-Aparthotel-Adagio-Serris-Val-DEurope.h5250296.Description-Hotel
+9|hebergement-bb-hotel-bussy-saint-georges-77|B&B HOTEL Marne-la-Vallée Bussy-Saint-Georges, Bussy-Saint-Georges|https://www.expedia.fr/Paris-Hotel-BB-Hotel-Marne-La-Vallee-Bussy.h11656720.Description-Hotel
+10|hebergement-campanile-marne-la-vallee-chelles-77|Campanile NATURE Marne-la-Vallée, Chelles|https://www.expedia.fr/Paris-Hotel-Campanile-MARNE-LA-VALLEE-Chelles.h1177546.Description-Hotel
+11|hebergement-davy-crockett-ranch-77|Disney Davy Crockett Ranch, Bailly-Romainvilliers|https://www.expedia.fr/Paris-Hotel-Disneys-Davy-Crockett-Ranch.h1102904.Description-Hotel
+12|hebergement-folie-barbizon-77|La Folie Barbizon, Barbizon|https://www.expedia.fr/Barbizon-Hotel-La-Folie-Barbizon.h113115363.Description-Hotel
+13|hebergement-hotel-spa-napoleon-fontainebleau-77|Hôtel & SPA Napoléon, Fontainebleau|https://www.expedia.fr/Fontainebleau-Hotel-Hotel-SPA-Napoleon.h94915236.Description-Hotel
+14|hebergement-vieux-remparts-provins-77|Hôtel Aux Vieux Remparts, Provins|https://www.expedia.fr/Provins-Hotel-Hotel-Aux-Vieux-Remparts.h889138.Description-Hotel
+15|bb-hotel-chartres-oceane-28|B&B HOTEL Chartres Océane, Chartres|https://www.expedia.fr/Chartres-Hotel-BB-Hotel-Chartres-Oceane.h20019425.Description-Hotel
+16|bb-hotel-dreux-nord-28|B&B HOTEL Dreux Nord, Dreux|https://www.expedia.fr/Dreux-Hotel-BB-Hotel-Dreux-Nord.h87831561.Description-Hotel
+17|best-western-grand-monarque-chartres-28|Hôtel & Spa Le Grand Monarque, Best Western Premier Collection, Chartres|https://www.expedia.fr/Chartres-Hotel-Best-Western-Premier-Grand-Monarque-Hotel-Spa.h3377.Description-Hotel
+18|brit-hotel-chateaudun-28|Brit Hotel Châteaudun, Donnemain-Saint-Mamès|https://www.expedia.fr/Donnemain-Saint-Mames-Hotel-Hotel-Entre-Beauce-Et-Perche.h4461130.Description-Hotel
+19|campanile-chartres-centre-28|Campanile PRIME Chartres Centre Gare Cathédrale, Chartres|https://www.expedia.fr/Chartres-Hotel-Campanile-Chartres-Centre-Gare-Cathedrale.h1384779.Description-Hotel
+20|campanile-chartres-parc-propylees-28|Campanile Chartres (Parc des Propylées), Chartres|https://www.expedia.fr/Chartres-Hotel-Campanile-Chartres.h1601380.Description-Hotel
