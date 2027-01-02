@@ -4,3 +4,4 @@
 4|hotel-campanile-pontarlier|https://expedia.com/affiliate/TWlcsQA
 5|hotel-ibis-besancon-centre-la-city|https://expedia.com/affiliate/cVCZ4dL
 6|hotel-ibis-besancon-centre-ville|https://expedia.com/affiliate/5N6Nfmh
+7|hotel-ibis-budget-pontarlier|https://expedia.com/affiliate/nROn7DP
