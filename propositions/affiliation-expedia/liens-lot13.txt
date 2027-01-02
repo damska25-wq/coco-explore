@@ -5,3 +5,4 @@
 5|hebergement-grand-hotel-valenciennes-59|https://expedia.com/affiliate/hm7wuqP
 6|hebergement-evancy-etoile-des-dunes-bray-dunes-59|https://expedia.com/affiliate/dUNfjPB
 7|hebergement-ibis-dunkerque-centre-59|https://expedia.com/affiliate/BEp5RDC
+8|hebergement-appart-lido-gerardmer-88|https://expedia.com/affiliate/k9kh4k6
