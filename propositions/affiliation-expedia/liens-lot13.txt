@@ -15,3 +15,4 @@
 15|hebergement-best-western-crequi-lyon|https://expedia.com/affiliate/SegKtA3
 16|hebergement-hotel-des-savoies-lyon|https://expedia.com/affiliate/KPNvBYW
 17|hebergement-intercontinental-hotel-dieu-lyon|https://expedia.com/affiliate/hdSm8Tf
+18|hotel-burnichon-tarare|https://expedia.com/affiliate/5mIHNnh
